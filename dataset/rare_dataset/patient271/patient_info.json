@@ -1,0 +1,22 @@
+{
+    "Type": "rhumatological",
+    "Number": 271,
+    "Selected": "Yes",
+    "Final Name": "Primary cutaneous plasmacytosis",
+    "Case URL": 38487639,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 50-year-old woman residing in Thailand who has never traveled abroad.",
+        "Clinical Presentation": "The patient presents with a progressively increasing rash on her body over the course of a year. She had no rash on her face and other sun-exposed areas. Additional symptoms included telangiectasis and a positive Darier's sign. The patient did not report any other abnormal symptoms, such as dyspnea, arthralgia, nausea, vomiting, or diarrhea.",
+        "Physical Examination": "Physical examination revealed multiple discrete reddish-brown macules and papules on the chest wall and upper back. The lymph node was not palpable.",
+        "Past Medical History": "No specific past medical history was mentioned in the provided information.",
+        "Initial Test Results": "Complete blood count was normal, with no signs of atypical lymphocytes. Kidney function and electrolyte levels were all within the normal limit. Serum protein levels showed an elevated globulin protein level of 3.7 g/dL (reference range: 1.3–3 g/dL). Serum protein electrophoresis test indicated an abnormally high level of gamma globulin at 1.83 g/dL (reference range: 0.70–1.50 g/dL) without monoclonal gammopathy. IgG-4 levels were 148 mg/dL (reference range: 11–330 mg/dL). Serology tests were negative for syphilis (VDRL and TPHA), human immunodeficiency virus (HIV), hepatitis B virus, and hepatitis C virus. The antinuclear antibody result was negative. A bone survey showed no bone lytic lesions. Interleukin 6 (IL-6) levels in the patient's blood were less than 1.5 pg/mL (reference range: 0–7)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 50-year-old woman residing in Thailand who has never traveled abroad.",
+        "Clinical Presentation": "The patient presents with a progressively increasing rash on her body over the course of a year. She had no rash on her face and other sun-exposed areas. Additional symptoms included telangiectasis and a positive Darier's sign. The patient did not report any other abnormal symptoms, such as dyspnea, arthralgia, nausea, vomiting, or diarrhea.",
+        "Physical Examination": "Physical examination revealed multiple discrete reddish-brown macules and papules on the chest wall and upper back. The lymph node was not palpable.",
+        "Past Medical History": "No specific past medical history was mentioned in the provided information.",
+        "Initial Test Results": "Complete blood count was normal, with no signs of atypical lymphocytes. Kidney function and electrolyte levels were all within the normal limit. Serum protein levels showed an elevated globulin protein level of 3.7 g/dL (reference range: 1.3–3 g/dL). Serum protein electrophoresis test indicated an abnormally high level of gamma globulin at 1.83 g/dL (reference range: 0.70–1.50 g/dL) without monoclonal gammopathy. IgG-4 levels were 148 mg/dL (reference range: 11–330 mg/dL). Serology tests were negative for syphilis (VDRL and TPHA), human immunodeficiency virus (HIV), hepatitis B virus, and hepatitis C virus. The antinuclear antibody result was negative. A bone survey showed no bone lytic lesions. Interleukin 6 (IL-6) levels in the patient's blood were less than 1.5 pg/mL (reference range: 0–7).",
+        "Further Diagnostic Tests": "Bone marrow aspiration revealed a normal level of plasma cells. Karyotype analysis on the bone marrow specimen showed an apparently normal female pattern [46, XX]. Computed tomography of the chest and abdomen revealed no evidence of aberrant lymphadenopathy or hepatosplenomegaly. A skin biopsy taken from a reddish-brown macule on the left chest showed a piece of epidermis and dermis exhibiting superficial perivascular and periadnexal plasma cell infiltration alongside a small lymphocyte infiltrate. Immunohistochemical studies were used to suggest the polyclonality of the plasma cell infiltrates. CD38 and CD138 were utilized to confirm the presence of plasma cells."
+    }
+}

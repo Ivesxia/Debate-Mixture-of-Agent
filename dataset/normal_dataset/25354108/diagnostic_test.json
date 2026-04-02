@@ -1,0 +1,79 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "T2-weighted hyperintense lesion in the left motor strip involving the adjacent white matter; focal cortical dysplasia; no clear evidence of atrophy.",
+            "changes_over_time": "Progressive atrophy in the left cerebral hemisphere; enlargement of the left inferior, middle, and superior frontal sulci and left parieto-occipital sulci with underlying cortex thinning."
+        },
+        {
+            "procedure_name": "MRI (FLAIR)",
+            "date": "7 years of age",
+            "findings": "Lesion with high signal intensity in the precentral and postcentral gyri, involving the cortex and subcortical white matter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI (T2-weighted images)",
+            "date": "Between 6 years and 8 years of age",
+            "findings": "Progressive atrophy in the left cerebral hemisphere with features suggestive of focal cortical dysplasia; focal lesion with high signal intensity in the left precentral and postcentral gyral cortex.",
+            "changes_over_time": "Progressive enlargement of the cerebral sulci and contraction of the gyri in the left hemisphere over a period of 2 years; progressive cortical atrophy and loss of white-matter volume."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Spectroscopy",
+            "date": "Not specified",
+            "findings": "Decrease in the ratio of N-acetylaspartate to creatine with no increase in the ratio of choline to creatine.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Frequent left-sided discharges.",
+            "changes_over_time": "During a follow-up EEG, continuous right facial twitching was recorded with a focus in the left frontal area, with a broad electrical field involving the entire left hemisphere and characterized by spike-and-wave discharges."
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "Three months before the evaluation",
+            "findings": "Focus of continuous right facial twitching in the left frontal area; generalized tonic–clonic seizures recorded.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-hour EEG",
+            "date": "Three months after the initial evaluation",
+            "findings": "Focus of continuous right facial twitching in the left frontal area, with six generalized tonic–clonic seizures noted.",
+            "changes_over_time": "Not specified. Also reported as 'Three months after MEG' with identical findings."
+        },
+        {
+            "procedure_name": "Magnetoencephalography (MEG)",
+            "date": "Not specified",
+            "findings": "Seizure activity in the left frontal lobe, predominantly in the posterior left frontal cortex and area associated with motor control; abnormal somatosensory-evoked magnetic fields suggestive of cortical dysfunction.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Normal results on cerebrospinal fluid analysis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "Not specified",
+            "findings": "Chronic inflammation with CD3+ T cells, microglial activation, and loss of individual neurons.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Resection of left frontal lobe",
+            "date": "Not specified",
+            "findings": "Histologic features similar to the biopsy with diffuse chronic inflammation and hypercellularity.",
+            "changes_over_time": "Improvement in symptoms, absence of epilepsia partialis continua, and recovery in motor functions."
+        },
+        {
+            "procedure_name": "Pathological examination of resection specimen",
+            "date": "Not specified",
+            "findings": "No features suggestive of cortical dysplasia, consistent with Rasmussen’s encephalitis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,91 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC (complete blood count)",
+            "date": "Not specified",
+            "findings": "White cell count 12,000 per cubic millimeter; hemoglobin 12.4 g per deciliter; platelet count 269,000 per cubic millimeter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Coagulation profile",
+            "date": "Not specified",
+            "findings": "Prothrombin time 11.4 seconds; INR 1.05; partial-thromboplastin time 27.0 seconds.",
+            "changes_over_time": "Partial-thromboplastin times had been consistently in the therapeutic range during heparin therapy."
+        },
+        {
+            "procedure_name": "Thrombophilia testing",
+            "date": "Not specified",
+            "findings": "Heterozygosity for the thermolabile C677T polymorphism of MTHFR with normal homocysteine level; protein C, protein S, and antithrombin levels normal; factor V Leiden negative; prothrombin gene mutation G20210A negative; lupus anticoagulant test showed prolonged dilute Russell’s viper–venom time with positive hexagonal-phase phospholipid neutralization test; anti-cardiolipin antibodies negative; anti-β2-glycoprotein antibodies negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Platelet count (post-thrombolysis)",
+            "date": "Not specified",
+            "findings": "Post-thrombolysis platelet count dropped to 153,000 per cubic millimeter.",
+            "changes_over_time": "Returned to the normal range after changing anticoagulation from heparin to argatroban."
+        },
+        {
+            "procedure_name": "Heparin-PF4 enzyme immunoassay",
+            "date": "Not specified",
+            "findings": "Positive, with an optical density of 1.025 (normal, <0.40).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serotonin-release assay",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Follow-up platelet count",
+            "date": "Not specified",
+            "findings": "Remained in the range of 210,000 to 250,000 per cubic millimeter.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic (CT) Angiography of the Chest",
+            "date": "Not specified",
+            "findings": "Multiple pulmonary emboli in the pulmonary arteries in the left lower lobe and right lower lobe; a small wedge-shaped infarction at the left lung base.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Doppler Ultrasound of the Left Leg",
+            "date": "Not specified",
+            "findings": "Deep-vein thrombosis of the left common femoral vein extending into the tibial trunk.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Doppler Ultrasound of the Left Leg",
+            "date": "Five days after thrombolysis",
+            "findings": "Occlusive thrombus from the left common femoral vein to the tibial trunk and popliteal vein, with extension of the clot proximally.",
+            "changes_over_time": "Compared with the ultrasonogram obtained on admission, showed progression."
+        },
+        {
+            "procedure_name": "Doppler Ultrasound of the Left Leg",
+            "date": "Three months after initial presentation",
+            "findings": "Nonocclusive deep-vein thrombosis involving the left femoral, popliteal, and calf veins, with decreased respiratory variability in the Doppler waveforms of the left common and external iliac veins.",
+            "changes_over_time": "Indicated progression consistent with recurrent iliofemoral deep-vein thrombosis."
+        },
+        {
+            "procedure_name": "CT Scan of the Abdomen and Pelvis",
+            "date": "Not specified",
+            "findings": "Deep-vein thrombosis in the left common, external, and internal iliac veins extending into the common femoral vein.",
+            "changes_over_time": "Compatible with recurrent deep-vein thrombosis."
+        },
+        {
+            "procedure_name": "Venography",
+            "date": "Not specified",
+            "findings": "Complete occlusion of the iliac veins with an extensive network of collaterals.",
+            "changes_over_time": "Confirmed the diagnosis of May–Thurner syndrome; post-procedure showed successful crossing of the occlusion by a guidewire, leading to further intervention."
+        },
+        {
+            "procedure_name": "Intravascular ultrasonography",
+            "date": "Follow-up angiography after venography",
+            "findings": "Compression of the left external iliac vein by the crossing internal iliac artery.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

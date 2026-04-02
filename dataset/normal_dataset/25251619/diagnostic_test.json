@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count 10,300 (normal range 4,500–11,000); neutrophils 60.6% (40–70); lymphocytes 17.4% (22–44); monocytes 10.7% (4–11); eosinophils 8.9% (0–8); basophils 2.0% (0–3).",
+            "changes_over_time": "White-cell count: day 0 10,300; day 1 8,200; day 21 7,400 and 7,800. Neutrophils: day 0 60.6%; day 21 52.1% and 53.4%. Lymphocytes: day 0 17.4%; day 21 24.4% and 30.1%. Monocytes: day 0 10.7%; day 21 10.8% and 8.4%. Eosinophils: day 0 8.9%; day 21 10.7% and 6.8%. Basophils: day 0 2.0%; day 21 1.6% and 1.2%."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Alanine aminotransferase (ALT) 180 (normal range 10–55); aspartate aminotransferase (AST) 167 (10–40); alkaline phosphatase 111 (45–115); total bilirubin 1.7 (0.0–1.0); prothrombin time 17.7 (11.0–14.0); international normalized ratio 1.5 (0.9–1.1).",
+            "changes_over_time": "ALT: day 0 180; day 1 176; day 21 131; day 42 142; day 44 132. AST: day 0 167; day 1 172; day 21 154; day 42 167; day 44 143. Alkaline phosphatase: day 0 111; day 1 102; day 21 98; day 42 68; day 44 114. Total bilirubin: day 0 1.7; day 1 2.0; day 21 1.4; day 42 2.8; day 44 1.6. Prothrombin time: day 0 17.7; day 1 16.8. International normalized ratio: day 0 1.5; day 1 1.4."
+        },
+        {
+            "procedure_name": "Serum Protein Electrophoresis",
+            "date": "Not specified",
+            "findings": "Serum proteins: normal pattern.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Copper Quantitation",
+            "date": "Not specified",
+            "findings": "Copper 1,369 μg per gram of dry weight (normal range 10–35).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Color Doppler ultrasonography of the abdomen",
+            "date": "Not specified",
+            "findings": "Mild splenic enlargement, spleen measuring 14.3 cm in length; liver normal in size and echotexture; patent liver vasculature with normal flow pattern; no free fluid in the abdomen.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "3 weeks after initial presentation",
+            "findings": "Grade I varices in the lower third of the esophagus; otherwise normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "3 weeks after initial presentation",
+            "findings": "Normal mucosa.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transjugular liver biopsy",
+            "date": "Not specified",
+            "findings": "Established cirrhosis characterized by diffuse bridging fibrosis and nodularity; mild mononuclear septal inflammation; focal macrovesicular steatosis.",
+            "changes_over_time": "Histochemical staining for copper showed extensive copper deposition in hepatocytes at the edge of cirrhotic nodules, consistent with Wilson's disease."
+        }
+    ]
+}

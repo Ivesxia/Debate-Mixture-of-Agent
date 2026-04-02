@@ -1,0 +1,22 @@
+{
+    "Type": "endocrine",
+    "Number": 34,
+    "Selected": "Yes",
+    "Final Name": "WAGR syndrome",
+    "Case URL": 36011342,
+    "Initial Presentation": {
+        "Basic Information": "The study included 269 congenital cataract (CC) patients from the Home for Cataract Children of the Zhongshan Ophthalmic Center, seen between March 2016 and January 2021. The patients and their available family members were included in the study.",
+        "Clinical Presentation": "Patients underwent a thorough ocular examination. Facial photographs were taken with a digital camera. Anterior segment photographs were taken using slit-lamp photography (BX900; HAAG-STREIT AG, Bern, Switzerland). Detailed clinical data, including basic information, family history, and other medical history, were recorded in case report forms.",
+        "Physical Examination": "Ultrasound biomicroscopy (UBM) (SW-3200L; Tianjin Suowei Electronic Technology Co., Ltd., Tianjin, China), fundus photography (VISUCAM 224, Carl Zeiss Meditec AG, Jena, Germany), B-scan ultrasound (Aviso, Quantel Médical, Clermont-Ferrand, France), and optical coherence tomography (OCT) (CIRRUS HD-OCT 5000, Carl Zeiss Meditec AG, Jena, Germany) were performed to screen the anterior and posterior segment disorders.",
+        "Past Medical History": "Detailed clinical data, including family history and other medical history, were recorded in case report forms.",
+        "Initial Test Results": "No specific initial test results were mentioned in the provided information."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The study included 269 congenital cataract (CC) patients from the Home for Cataract Children of the Zhongshan Ophthalmic Center, seen between March 2016 and January 2021. The patients and their available family members were included in the study.",
+        "Clinical Presentation": "Patients underwent a thorough ocular examination. Facial photographs were taken with a digital camera. Anterior segment photographs were taken using slit-lamp photography (BX900; HAAG-STREIT AG, Bern, Switzerland). Detailed clinical data, including basic information, family history, and other medical history, were recorded in case report forms.",
+        "Physical Examination": "Ultrasound biomicroscopy (UBM) (SW-3200L; Tianjin Suowei Electronic Technology Co., Ltd., Tianjin, China), fundus photography (VISUCAM 224, Carl Zeiss Meditec AG, Jena, Germany), B-scan ultrasound (Aviso, Quantel Médical, Clermont-Ferrand, France), and optical coherence tomography (OCT) (CIRRUS HD-OCT 5000, Carl Zeiss Meditec AG, Jena, Germany) were performed to screen the anterior and posterior segment disorders.",
+        "Past Medical History": "Detailed clinical data, including family history and other medical history, were recorded in case report forms.",
+        "Initial Test Results": "No specific initial test results were mentioned in the provided information.",
+        "Further Diagnostic Tests": "Genomic DNA was extracted from peripheral blood samples of patients using QIAamp DNA Mini Kit (Qiagen, Hilden, Germany). Whole exome sequencing (WES) was performed in all of the probands using the Agilent v6 targeted sequence capture library process method with the Hiseq 2500 platform (Illumina Inc., San Diego, CA, USA). A copy number variation (CNV) kit was applied to the data. During CNV calling, two event-segmentation algorithms (circular binary segmentation and the hidden Markov model for germline (hmm-germline)) were chosen. An in-house tool utilizing both copy numbers and B-allele frequencies aligned against chromosome coordinates was designed for CNV event visualization. The threshold parameter for copy number reversion from the log2 ratio was altered to '-1.6, -0.8, 0.5, 1'. The B-allele frequencies were computed using the samtools mpileup tool. The AnnotSV program and corresponding annotation databases were used to annotate detected CNV events on each sample for clinical interpretation. An iterative approach was used to train the reference for CNV identification, starting with 60 samples and excluding samples with events over 1 Mbp in each iteration until more than 30 samples were left after exclusion."
+    }
+}

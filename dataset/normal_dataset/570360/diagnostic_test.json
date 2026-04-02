@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma Tricyclic Antidepressant Levels",
+            "date": "March 7, 1978",
+            "findings": "Total plasma tricyclic antidepressant level was 805 ng/ml (imipramine = 193, desipramine = 612), which is far above the usual therapeutic range of 180-250 ng/ml.",
+            "changes_over_time": "A repeat sample drawn on March 9 revealed a total plasma tricyclic level of 696 ng/ml (imipramine = 174, desipramine = 522). On March 20, the total plasma tricyclic level was 252 ng/ml (imipramine = 51, desipramine = 201). On March 31, the total plasma tricyclic level had fallen to 143 ng/ml (imipramine = 23, desipramine = 120). On May 2, the plasma tricyclic level was 307 ng/ml (imipramine = 85, desipramine = 222)."
+        },
+        {
+            "procedure_name": "Plasma Tricyclic Antidepressant Levels",
+            "date": "March 9",
+            "findings": "Total plasma tricyclic level was 696 ng/ml (imipramine = 174, desipramine = 522).",
+            "changes_over_time": "Compared to March 7, 1978 (805 ng/ml: imipramine = 193, desipramine = 612), the level decreased. Subsequent measurements: March 20 = 252 ng/ml (imipramine = 51, desipramine = 201); March 31 = 143 ng/ml (imipramine = 23, desipramine = 120); May 2 = 307 ng/ml (imipramine = 85, desipramine = 222)."
+        },
+        {
+            "procedure_name": "Plasma Tricyclic Antidepressant Levels",
+            "date": "March 20",
+            "findings": "Total plasma tricyclic level was 252 ng/ml (imipramine = 51, desipramine = 201).",
+            "changes_over_time": "Prior values: March 7, 1978 = 805 ng/ml (imipramine = 193, desipramine = 612); March 9 = 696 ng/ml (imipramine = 174, desipramine = 522). Subsequent values: March 31 = 143 ng/ml (imipramine = 23, desipramine = 120); May 2 = 307 ng/ml (imipramine = 85, desipramine = 222)."
+        },
+        {
+            "procedure_name": "Plasma Tricyclic Antidepressant Levels",
+            "date": "March 31",
+            "findings": "Total plasma tricyclic level was 143 ng/ml (imipramine = 23, desipramine = 120).",
+            "changes_over_time": "Prior values: March 7, 1978 = 805 ng/ml (imipramine = 193, desipramine = 612); March 9 = 696 ng/ml (imipramine = 174, desipramine = 522); March 20 = 252 ng/ml (imipramine = 51, desipramine = 201). Subsequent value: May 2 = 307 ng/ml (imipramine = 85, desipramine = 222)."
+        },
+        {
+            "procedure_name": "Plasma Tricyclic Antidepressant Levels",
+            "date": "May 2",
+            "findings": "Total plasma tricyclic level was 307 ng/ml (imipramine = 85, desipramine = 222).",
+            "changes_over_time": "Prior values: March 7, 1978 = 805 ng/ml (imipramine = 193, desipramine = 612); March 9 = 696 ng/ml (imipramine = 174, desipramine = 522); March 20 = 252 ng/ml (imipramine = 51, desipramine = 201); March 31 = 143 ng/ml (imipramine = 23, desipramine = 120)."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "brain scan",
+            "date": "Not specified",
+            "findings": "revealed no cause for her symptoms",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "lumbar puncture",
+            "date": "Not specified",
+            "findings": "Findings reported as 'not specified' in one source; elsewhere noted 'no cause for her symptoms identified'.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "revealed no cause for her symptoms; elsewhere noted 'no cause for her symptoms identified'.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

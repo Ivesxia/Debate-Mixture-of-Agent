@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Prolactin",
+            "date": "Not specified",
+            "findings": "185 g/L, normal <118 g/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Insulin-like Growth Factor-1 (IGF-1)",
+            "date": "Not specified",
+            "findings": "745 g/L, normal 64–369 g/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fasting Growth Hormone (GH)",
+            "date": "Not specified",
+            "findings": "235 g/L, GH suppressed to 29 g/L following standard oral glucose load, normal <<280 g/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing (GPR101 microduplication)",
+            "date": "Not specified",
+            "findings": "Negative for leukocyte, saliva, and buccal cell DNA; positive for pituitary tissue and forearm skin showing GPR101 duplication.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "genetic analysis",
+            "date": "Not specified",
+            "findings": "negative for germline PRKAR1A, MEN1, AIP, DICER1, CDKN1B, and somatic GNAS1 mutations",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Demonstrated a homogeneous bulky pituitary gland measuring 18x15x13mm without obvious adenoma.",
+            "changes_over_time": "The hyperplastic tissue re-expanded rapidly in the fossa postoperatively."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "5 weeks post-surgery",
+            "findings": "Not explicitly stated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "24 months post-surgery",
+            "findings": "Not explicitly stated.",
+            "changes_over_time": "Pituitary volume remained stable with treatment combination."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "pituitary biopsy",
+            "date": "Not specified",
+            "findings": "hyperplastic pituitary tissue with enlarged cords of GH and prolactin cells",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

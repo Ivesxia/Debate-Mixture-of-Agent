@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "14.9 mg/dL (Nl, 8.6–10.3)",
+            "changes_over_time": "Rapid succession falls; 6 hours post-trauma, calcium was 14.9 mg/dL, later retesting showed 13.5 mg/dL."
+        },
+        {
+            "procedure_name": "Ionized Calcium",
+            "date": "Not specified",
+            "findings": "7.4 mg/dL (Nl, 4.5–5.1)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "Not specified",
+            "findings": "16 pg/mL (Nl, 10–55)",
+            "changes_over_time": "PTH levels decreased from pre-trauma levels of 63 pg/mL."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "10.7 mg/dL (Nl, 0.7–1.5)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Inorganic Phosphate",
+            "date": "Not specified",
+            "findings": "5.0 mg/dL (Nl, 2.3–4.3)",
+            "changes_over_time": "Increased from pre-trauma level of 5.8–6.4 mg/dL."
+        },
+        {
+            "procedure_name": "Serum Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "36 IU/L (Nl, 38–126)",
+            "changes_over_time": "Levels were 36, 33, and 20 IU/L at 0, 1, and 7 days after fractures, suggesting no increase by the skeletal trauma."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skeletal Radiographic Survey",
+            "date": "Not specified",
+            "findings": "Characteristics of HPP in adults, including metatarsal stress fractures and a nonhealing subtrochanteric femoral pseudofracture.",
+            "changes_over_time": "Interval development of severe diffuse osteopenia admixed with mottled sclerosis resembling renal osteodystrophy."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Extensive calcification of the cerebral tentorium, increased for his age.",
+            "changes_over_time": "Somewhat increased calcification for age despite inhibition of skeletal mineralization from HPP."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Iliac crest biopsy",
+            "date": "Not specified",
+            "findings": "Severe osteomalacia with increased osteoid accumulation and low cellular activity; histopathology confirmed osteomalacia with increased osteoid surface (biopsy at age 55 years).",
+            "changes_over_time": "Increased osteoid compared to a previous biopsy; increased osteoid surface noted compared to the previous biopsy at age 41 years."
+        },
+        {
+            "procedure_name": "Iliac crest biopsy",
+            "date": "Not specified",
+            "findings": "Previous biopsy at age 41 years showing no hyperparathyroidism despite radiographic changes consistent with renal osteodystrophy.",
+            "changes_over_time": "Later biopsy at age 55 years demonstrated increased osteoid."
+        },
+        {
+            "procedure_name": "TNSALP mutation analysis",
+            "date": "Not specified",
+            "findings": "Compound heterozygosity for two mutations, including an insertion/deletion in exon 4 and a missense mutation in exon 6.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hexagonal bone specimen analysis",
+            "date": "Not specified",
+            "findings": "Severe osteomalacia and osteoid accumulation.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hematocrit (%) 27.8 (Normal range: 36.0–46.0); Hemoglobin (g/dl) 9.7 (Normal range: 12.0–16.0); White‑cell count (per mm3) 10,300 (Normal range: 4500–11,000); Neutrophils (%) 89.0 (Normal range: 40–70); Band forms (%) 3.0 (Normal range: 0–10); Lymphocytes (%) 7.0 (Normal range: 22–44); Monocytes (%) 1.0 (Normal range: 4–11); Mean corpuscular volume (μm3) 76 (Normal range: 80–100); Erythrocyte count (per mm3) 3,680,000 (Normal range: 4,000,000–5,200,000); Smear description: Microcytosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Prothrombin time (sec) 15.1 (Normal range: 11.0–14.0); Potassium (mmol/liter) 3.1 (Normal range: 3.4–4.8); Creatinine (mg/dl) 0.51 (Normal range: 0.60–1.50); Albumin (g/dl) 3.1 (Normal range: 3.3–5.0); Alkaline phosphatase (U/liter) 332 (Normal range: 30–100).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Not specified",
+            "findings": "Six of six blood cultures grew gram-positive cocci in clusters.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Within 48 hours of admission",
+            "findings": "Nine of 10 blood cultures grew S. aureus, drawn over a 48-hour period (within 48 hours of admission).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Specific gravity 1.020; pH 6.0; Ketones: Trace; Albumin: Trace; Urobilinogen: 2+; Bilirubin: 1+.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Low inspiratory volumes and multiple, bilateral, ill-defined nodular opacities, measuring up to approximately 1 cm in greatest dimension, throughout the right lung and left apex. The cardiomediastinal silhouette was slightly enlarged, but there were no pleural or pericardial effusions. Findings raised concern about possible septic pulmonary embolism.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Multiple thick-walled nodular opacities throughout both lungs, many with central cavitation suggestive of septic emboli, as well as more confluent consolidative opacities in the dependent right lower lobe. The largest opacity measured 3.7 cm by 2.3 cm in the right upper lobe along the major fissure. There was also bilateral hilar lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Echocardiography (Transthoracic)",
+            "date": "Hospital day 2",
+            "findings": "Tricuspid-valve thickening, with a large, mobile echodense mass; no vegetations on the aortic, mitral, or pulmonic valves; mild tricuspid regurgitation.",
+            "changes_over_time": "Transesophageal echocardiography on hospital day 4 confirmed two echodense masses on the tricuspid valve measuring 14 mm by 9 mm and 12 mm by 10 mm."
+        },
+        {
+            "procedure_name": "Echocardiography (Transesophageal)",
+            "date": "Hospital day 4",
+            "findings": "No aortic or mitral valve disease; confirmed presence of two separate echodense masses on the tricuspid valve.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

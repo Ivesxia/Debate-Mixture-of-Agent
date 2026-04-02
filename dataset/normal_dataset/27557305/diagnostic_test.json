@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal white-cell differential count; blood levels of electrolytes, calcium, glucose, urea nitrogen, and creatinine were normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs of the lumbosacral spine",
+            "date": "Not specified",
+            "findings": "Lytic lesion involving L5 with destruction of the left pedicle and central portions of the vertebral body.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the lumbar spine",
+            "date": "Not specified",
+            "findings": "Involvement of the lamina and presence of a very large, hypervascular paraspinal mass extending into and filling the spinal canal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Indeterminate nodule (3 mm in diameter) in the left upper lobe; otherwise normal.",
+            "changes_over_time": "Follow-up CT revealed enlarging lung metastases."
+        },
+        {
+            "procedure_name": "Radionuclide bone scan",
+            "date": "Not specified",
+            "findings": "High uptake between L5 and the first sacral vertebra (S1).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up CT scans",
+            "date": "Five months after tumor resection",
+            "findings": "Local recurrence at the tumor bed; lung metastases noted.",
+            "changes_over_time": "The mass had increased in size; lung nodules developed or grew."
+        },
+        {
+            "procedure_name": "CT scans (5 months after tumor resection)",
+            "date": "Not specified",
+            "findings": "Decrease in the size of the L5–S1 mass of more than 50% and reduction in the size of the duodenal metastasis of more than 80%.",
+            "changes_over_time": "Five months after radiotherapy, the patient had a left ureteral obstruction."
+        },
+        {
+            "procedure_name": "Follow-up CT scans",
+            "date": "5 months after completion of radiotherapy",
+            "findings": "Mass of L5–S1 decreased in size by more than 50%; duodenal metastasis reduced by more than 80%.",
+            "changes_over_time": "Chest CT revealed enlarging lung metastases."
+        },
+        {
+            "procedure_name": "Follow-up lung CT scan",
+            "date": "Six years after denosumab therapy began",
+            "findings": "Lung nodule remained stable.",
+            "changes_over_time": "No new lesions developed."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "10 days before admission",
+            "findings": "Pathological and cytologic examination of the biopsy specimen revealed a giant-cell tumor of bone.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Embolization",
+            "date": "6 days after the first stage of surgery",
+            "findings": "Embolization was performed to decrease vascularity in preparation for resection of the giant-cell tumor.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Surgery - Resection",
+            "date": "Second stage surgery performed 6 days after the first stage",
+            "findings": "En bloc excision of the tumor with sparing of the nerve roots; reconstruction of the vertebral body with expandable spinal-segment cage.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiotherapy",
+            "date": "After recovery from abdominal surgery",
+            "findings": "The recurrent tumor of the lumbar spine was treated with a cumulative dose of 58 Gy at 2 Gy per fraction; the duodenal metastasis was treated with 56 Gy at 2 Gy per fraction.",
+            "changes_over_time": "Follow-up CT revealed a decrease in size of the L5–S1 mass of more than 50% and a reduction in the size of the duodenal metastasis of more than 80%."
+        },
+        {
+            "procedure_name": "Denosumab Therapy",
+            "date": "Five months after completion of radiotherapy",
+            "findings": "The requirement for narcotics for pain control decreased, and no new lesions subsequently developed.",
+            "changes_over_time": "The lung nodule has remained stable in size."
+        }
+    ]
+}

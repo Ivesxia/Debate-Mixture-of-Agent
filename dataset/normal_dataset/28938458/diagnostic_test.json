@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hypokalemia Assessment",
+            "date": "Not specified",
+            "findings": "Marked hypokalemia (1.9-2.2 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "UFC (Urine Free Cortisol)",
+            "date": "Not specified",
+            "findings": "53 times above the ULN",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma ACTH (p-ACTH)",
+            "date": "Not specified",
+            "findings": "68-72 pmol/L (ref. <10 pmol/L)",
+            "changes_over_time": "After surgery, p-ACTH transiently decreased to 11 pmol/L; after subsequent treatments, it remained below 100 pmol/L for 10 months, then rapidly increased to 43000 pmol/L with liver enzyme elevations."
+        },
+        {
+            "procedure_name": "S-Cortisol",
+            "date": "Not specified",
+            "findings": "42 nmol/L after surgery",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MMR and MSI Analysis (Immunohistochemistry)",
+            "date": "Not specified",
+            "findings": "Loss of MSH2 and MSH6, retention of MLH1 and PMS2; classified as MSI-low.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Pituitary tumor eroding the floor of the sella and extending into the sphenoidal sinus; invasive, clinically silent macroadenoma with a solid and cystic component.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "18F-FDG-PET/CT scan",
+            "date": "Not specified",
+            "findings": "No metastases.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Multiple liver metastases confirmed by biopsy as pituitary origin.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "≥ 50% regression of the liver metastases after five cycles of temozolomide.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Progression of liver metastases and spread to the skeleton after 6 months on temozolomide.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pituitary Surgery",
+            "date": "Not specified",
+            "findings": "Tumor tissue was positive for ACTH, had high mitotic numbers, atypical nuclei, Ki-67 40%, p53 positive in the majority of cells.",
+            "changes_over_time": "After the first surgery, ACTH transiently decreased to 11 pmol/L and s-cortisol to 42 nmol/L. After subsequent treatments, ACTH remained below 100 pmol/L for 10 months, then rapidly increased to 43000 pmol/L with liver enzyme elevations."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy confirmed a pituitary origin of the liver metastases.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiotherapy",
+            "date": "Not specified",
+            "findings": "Received fractionated radiotherapy 50 Gy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Clinical history of microprolactinoma treated with dopamine agonists",
+            "date": "Not specified",
+            "findings": "Prolactin normalized but no shrinkage of tumor.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

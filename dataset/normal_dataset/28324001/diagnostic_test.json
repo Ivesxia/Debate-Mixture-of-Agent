@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum calcium",
+            "date": "Not specified",
+            "findings": "Prior to treatment: elevated (12.8 mg/dL). After treatment (case 1): Normalized to 9.6 mg/dL after rifampin.",
+            "changes_over_time": "Serum calcium declined from 10.7 mg/dL to 9.8 mg/dL in case 2."
+        },
+        {
+            "procedure_name": "Serum phosphorus",
+            "date": "Not specified",
+            "findings": "Prior to treatment (case 1): 3.6 mg/dL; after treatment: 4.1 mg/dL. (case 2): Baseline 4.2 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intact PTH",
+            "date": "Not specified",
+            "findings": "Case 1: Suppressed prior to treatment at 2 pg/mL; normalized to 16 pg/mL after 1 month of rifampin. Case 2: Suppressed at 4 pg/mL; increased to 31 pg/mL after treatment.",
+            "changes_over_time": "In case 1, serum PTH increased from 2 pg/mL to 16 pg/mL; in case 2, it rose from 3 pg/mL to 31 pg/mL."
+        },
+        {
+            "procedure_name": "Serum creatinine",
+            "date": "Not specified",
+            "findings": "Case 1: Increased to 1.4 mg/dL prior to treatment; improved to 1.1 mg/dL after rifampin. Case 2: Baseline level was 0.59 mg/dL.",
+            "changes_over_time": "Case 1 improved from 1.4 mg/dL to 1.1 mg/dL after treatment."
+        },
+        {
+            "procedure_name": "Vitamin D metabolites",
+            "date": "Not specified",
+            "findings": "Case 1: High levels of 1,25-dihydroxyvitamin D3 (elevated) before rifampin; improved to normal after treatment. Case 2: Inappropriately normal at 49 pg/mL before treatment, declined but stabilized post-treatment. Prior to treatment, elevated 1,25-dihydroxyvitamin D3 levels and suppressed serum PTH; after rifampin treatment, normalization of these parameters.",
+            "changes_over_time": "1,25-dihydroxyvitamin D3 did not significantly decrease during treatment but showed physiological levels after rifampin. With rifampin treatment, despite 1,25-dihydroxyvitamin D3 levels remaining relatively unchanged, associated calcium and PTH levels normalized. Rebound in 1,25-dihydroxyvitamin D3 levels noted after rifampin was stopped."
+        },
+        {
+            "procedure_name": "Urinary calcium",
+            "date": "Not specified",
+            "findings": "Declined after rifampin treatment, exact values not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "25-hydroxyvitamin D3",
+            "date": "Not specified",
+            "findings": "Case 1: Decreased from values not specified to 65 ng/mL; case 2 decreased from 16 to 35 ng/mL post-treatment.",
+            "changes_over_time": "In case 2, levels rose from 58 to 90 pg/mL after discontinuation of rifampin."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Extensive bilateral nephrocalcinosis and multiple renal parenchymal cysts (maximum size, 2 cm x 2.9 cm); reduced renal function with a serum creatinine concentration of 1.4 mg/dL.",
+            "changes_over_time": "Within 1 month of treatment with rifampin, serum creatinine improved to 1.1 mg/dL."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Rifampin Treatment",
+            "date": "Not specified",
+            "findings": "Normalization or improvement in all clinical and biochemical parameters including reduction in serum levels of 1,25-dihydroxyvitamin D3, calcium, and urinary calcium excretion; increase in PTH to normal range.",
+            "changes_over_time": "Marked improvement in Case 1 within 1 month with serum creatinine improving from 1.4 to 1.1 mg/dL; Case 2 showed decrease in serum albumin-adjusted calcium from 10.7 to 9.8 mg/dL and increase in PTH from 3 to 31 pg/mL during treatment. After discontinuation of rifampin, Case 2 experienced rebound hypercalcemia and suppression of PTH."
+        },
+        {
+            "procedure_name": "Biochemical Analyses",
+            "date": "Not specified",
+            "findings": "Initial hypercalcemia and hypercalciuria, suppressed serum PTH, elevated 1,25-dihydroxyvitamin D3, and low or undetectable levels of 24,25-dihydroxyvitamin D.",
+            "changes_over_time": "Improvement in serum calcium levels and urinary calcium excretion during treatment; however, increased levels after discontinuation in Case 2."
+        }
+    ]
+}

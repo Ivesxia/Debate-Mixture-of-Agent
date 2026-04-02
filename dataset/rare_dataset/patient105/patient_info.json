@@ -1,0 +1,22 @@
+{
+    "Type": "otorhinolaryngological",
+    "Number": 105,
+    "Selected": "Yes",
+    "Final Name": "MEGDEL syndrome",
+    "Case URL": 37711114,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 30-year-old individual with a moderate intellectual disability.",
+        "Clinical Presentation": "The patient developed a progressive loss of previous capacities, including hand dexterity and oral language, starting at the age of 25. This was followed by subacute generalized dystonic features. Currently, the patient exhibits spastic tetraparesis, dystonia, scoliosis, and autistic behavior.",
+        "Physical Examination": "The patient presents with spastic tetraparesis, dystonia, and scoliosis.",
+        "Past Medical History": "The patient has a history of moderate intellectual disability.",
+        "Initial Test Results": ""
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 30-year-old individual with a moderate intellectual disability.",
+        "Clinical Presentation": "The patient developed a progressive loss of previous capacities, including hand dexterity and oral language, starting at the age of 25. This was followed by subacute generalized dystonic features. Currently, the patient exhibits spastic tetraparesis, dystonia, scoliosis, and autistic behavior.",
+        "Physical Examination": "The patient presents with spastic tetraparesis, dystonia, and scoliosis.",
+        "Past Medical History": "The patient has a history of moderate intellectual disability.",
+        "Initial Test Results": "",
+        "Further Diagnostic Tests": "Brain MRI revealed bilateral basal ganglia lesions. Genetic study identified biallelic pathogenic variants in the SERAC1 gene."
+    }
+}

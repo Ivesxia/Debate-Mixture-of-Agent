@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Routine laboratory tests",
+            "date": "Not specified",
+            "findings": "All normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anti-GADAb test",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Amplification and direct sequencing of genomic coding DNA / Genomic DNA Sequencing",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of the Arg271Gln mutation in heterozygosity.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of brain and spinal cord",
+            "date": "Not specified",
+            "findings": "Showed congenital, low-lying cerebellar tonsils, without full criteria for Arnold-Chiari malformation, and was otherwise unremarkable.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Physical Therapy",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Notable improvement reported at 2 and 4 months after initiation."
+        },
+        {
+            "procedure_name": "Follow-up Examination",
+            "date": "Not specified",
+            "findings": "Absence of head retraction reflex.",
+            "changes_over_time": "Patient's quality of life has notably improved."
+        }
+    ]
+}

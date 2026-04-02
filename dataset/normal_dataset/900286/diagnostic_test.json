@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "Not specified",
+            "findings": "Serum cholesterol, T3, and T4 determinations have been normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "IQ assessment",
+            "date": "1973",
+            "findings": "Full-scale IQ of 96 (based on the WISC).",
+            "changes_over_time": "Fluctuating IQ between 82 and 91 from 1963 to 1967."
+        },
+        {
+            "procedure_name": "Neostigmine Bromide Treatment",
+            "date": "August 1970",
+            "findings": "Diagnosis of myasthenia gravis; notable improvement in posture, speech, alertness, and eye muscle function.",
+            "changes_over_time": "Patient continued to make excellent progress, showing no signs of schizophrenia after treatment and was discharged in 1972."
+        }
+    ]
+}

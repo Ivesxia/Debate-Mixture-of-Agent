@@ -1,0 +1,22 @@
+{
+    "Type": "skin",
+    "Number": 123,
+    "Selected": "Yes",
+    "Final Name": "Linear lichen planus",
+    "Case URL": 36590953,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 69-year-old man from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with a 1-year history of red papules and plaques with severe itching. He had a 20-year history of oral LP. The skin lesions started 3 days after receiving the second dose of COVID-19 vaccination, initially manifesting as isolated papules on both lower extremities, which quickly coalesced and spread throughout the entire body. Prior treatments included compound glycyrrhizin, antihistamine agent, tripterysium glycosides, fluticasone propionate, and fluoconodimethyl sulfoxide, resulting in an unsatisfactory response.",
+        "Physical Examination": "Physical examination revealed widespread red papules, edematous erythema, and multiple crusts on the scalp, face, neck, trunk, and extremities. Violet plaques with white stripes were observed on the bilateral buccal mucosa and soft palate. There were no nail or scalp lesions.",
+        "Past Medical History": "The patient had a 20-year history of oral LP. Other medical history included hypertension (well-controlled by nifedipine, bisoprolol fumarate, and losartan potassium tablets for about 20 years) and diabetes mellitus type 2 (poorly controlled by acarbose and isophane protamine biosynthetic human insulin, with a fast blood glucose of 9.8 mmol/L).",
+        "Initial Test Results": "Laboratory investigation showed eosinophilia (eosinophil percentage, 11.4%) and an elevated serum total IgE production (150 kU/L, normal range, 0–60 kU/L). IgG autoantibody targeting NC16A domain of bullous pemphigoid (BP) 180 by enzyme linked immunosorbent assay (ELISA) was weakly positive (12 U/ml, normal range, <9 U/ml)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 69-year-old man from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with a 1-year history of red papules and plaques with severe itching. He had a 20-year history of oral LP. The skin lesions started 3 days after receiving the second dose of COVID-19 vaccination, initially manifesting as isolated papules on both lower extremities, which quickly coalesced and spread throughout the entire body. Prior treatments included compound glycyrrhizin, antihistamine agent, tripterysium glycosides, fluticasone propionate, and fluoconodimethyl sulfoxide, resulting in an unsatisfactory response.",
+        "Physical Examination": "Physical examination revealed widespread red papules, edematous erythema, and multiple crusts on the scalp, face, neck, trunk, and extremities. Violet plaques with white stripes were observed on the bilateral buccal mucosa and soft palate. There were no nail or scalp lesions.",
+        "Past Medical History": "The patient had a 20-year history of oral LP. Other medical history included hypertension (well-controlled by nifedipine, bisoprolol fumarate, and losartan potassium tablets for about 20 years) and diabetes mellitus type 2 (poorly controlled by acarbose and isophane protamine biosynthetic human insulin, with a fast blood glucose of 9.8 mmol/L).",
+        "Initial Test Results": "Laboratory investigation showed eosinophilia (eosinophil percentage, 11.4%) and an elevated serum total IgE production (150 kU/L, normal range, 0–60 kU/L). IgG autoantibody targeting NC16A domain of bullous pemphigoid (BP) 180 by enzyme linked immunosorbent assay (ELISA) was weakly positive (12 U/ml, normal range, <9 U/ml).",
+        "Further Diagnostic Tests": "Histopathology demonstrated intercellular epidermal edema, a subepidermal blister with an underlying sparse dermal perivascular infiltrate consisting of lymphocytes and eosinophils. Direct immunofluorescence showed linear depositions of IgG and complement component 3 at the BMZ. Indirect immunofluorescence utilizing monkey esophagus substrate demonstrated serum anti-BMZ autoantibodies of IgG at 1:40 dilution. Based on the clinical features, histopathological and immunofluorescent findings, as well as an ELISA result, a diagnosis of BP was made, with an evaluation of BP disease area index (BPDAI) score of 104."
+    }
+}

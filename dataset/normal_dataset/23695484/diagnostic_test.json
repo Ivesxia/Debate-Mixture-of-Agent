@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histological examination of ileal biopsy",
+            "date": "November 2010",
+            "findings": "Showed chronic, focally active ileitis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Partial obstruction and thickening of the distal ileum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Enterography",
+            "date": "Not specified",
+            "findings": "Further assessment recommended to evaluate the extent and activity of Crohn disease and to rule out stricturing of the terminal ileum.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "November 2010",
+            "findings": "Demonstrated ileitis and a stricture 2 cm proximal to the ileocecal valve. Histological examination of an ileal biopsy showed chronic, focally active ileitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified.",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF Test",
+            "date": "Not specified.",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

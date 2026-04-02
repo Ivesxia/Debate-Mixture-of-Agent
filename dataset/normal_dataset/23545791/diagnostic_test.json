@@ -1,0 +1,48 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Before clozapine treatment",
+            "findings": "WBC count 4.2 x 10^9/L.",
+            "changes_over_time": "During clozapine treatment it remained above 4.0 x 10^9/L until February 2007."
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "February 2007",
+            "findings": "WBC count 3.7 x 10^9/L; neutrophils 1.9 x 10^9/L.",
+            "changes_over_time": "Earlier values had remained above 4.0 x 10^9/L during clozapine treatment; subsequently decreased to 2.5 x 10^9/L (neutrophils 1.3 x 10^9/L) in February 2009."
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "February 2009",
+            "findings": "WBC count 2.5 x 10^9/L; neutrophils 1.3 x 10^9/L.",
+            "changes_over_time": "Further decreased to 1.9 x 10^9/L (neutrophils 1.0 x 10^9/L) in April 2009; after discontinuation of clozapine, stabilized at 3.5 x 10^9/L one week later, increased to 4.7 x 10^9/L three weeks later, and reached 5.9 x 10^9/L in May 2011, remaining stable since that time."
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "April 2009",
+            "findings": "WBC count 1.9 x 10^9/L; neutrophils 1.0 x 10^9/L.",
+            "changes_over_time": "After discontinuation of clozapine, stabilized at 3.5 x 10^9/L one week later, increased to 4.7 x 10^9/L three weeks later, and to 5.9 x 10^9/L in May 2011, with stability thereafter."
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "One week after discontinuation of clozapine",
+            "findings": "WBC count stabilized at 3.5 x 10^9/L.",
+            "changes_over_time": "Increased to 4.7 x 10^9/L three weeks after discontinuation and to 5.9 x 10^9/L in May 2011; remained stable since that time."
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Three weeks after discontinuation of clozapine",
+            "findings": "WBC count 4.7 x 10^9/L.",
+            "changes_over_time": "Reached 5.9 x 10^9/L in May 2011 and remained stable since that time."
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "May 2011",
+            "findings": "WBC count 5.9 x 10^9/L.",
+            "changes_over_time": "Remained stable since that time."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

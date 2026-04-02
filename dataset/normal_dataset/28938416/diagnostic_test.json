@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Next-generation sequencing (NGS)",
+            "date": "Not specified",
+            "findings": "Genetic variants of probable clinical significance were found in four cases: KCNJ11 (p.Val290Met), HNF1A (p.Thr10Met), GATA6 (p.Arg456Cys), and LMNA (p.Asp300Asn). Identified likely pathogenic sequence changes in KCNJ11, HNF1A, GATA6, and LMNA.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Next-generation sequencing",
+            "date": "Not specified",
+            "findings": "Identified a rare heterozygous sequence change in KCNJ11 (p.Val290Met). C-peptide levels were below the lower limit of detection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Next-generation sequencing",
+            "date": "Not specified",
+            "findings": "Identified a rare heterozygous sequence change in HNF1A (p.Thr10Met). HbA1c was elevated at 8.3%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Next-generation sequencing",
+            "date": "Not specified",
+            "findings": "Identified a heterozygous sequence change in GATA6 (p.Arg456Cys). Severe pancreatic atrophy was noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Next-generation sequencing",
+            "date": "Not specified",
+            "findings": "Identified a heterozygous sequence change in LMNA (p.Asp300Asn). C-peptide level was within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-peptide test",
+            "date": "Not specified",
+            "findings": "C-peptide levels were below the lower limit of detection in KCNJ11 case; C-peptide levels in HNF1A case were not available; C-peptide level was low but detectable in GATA6 case; C-peptide level was within normal limits in LMNA case.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HbA1c test",
+            "date": "Not specified",
+            "findings": "HbA1c was elevated at 8.3% in HNF1A case.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Pancreas histopathology",
+            "date": "Not specified",
+            "findings": "KCNJ11 sample showed decreased pancreas weight and insulin mass similar to type 1 diabetes, but no insulitis. HNF1A sample had low pancreas weight and marked reduction in insulin mass. GATA6 sample had severe pancreatic atrophy with abundant beta cells and severe amyloidosis. LMNA sample had preserved pancreas weight with abnormal islet architecture and exocrine fatty infiltrates.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemistry for insulin",
+            "date": "Not specified",
+            "findings": "Marked loss of beta cells with 0% insulin area in KCNJ11 case. HNF1A case showed small insulin+ islets; GATA6 showed all islets with beta cells but severe amyloidosis; LMNA case had normal insulin area of 1.61%.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

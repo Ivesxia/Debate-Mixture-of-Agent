@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "pH of 5.0, specific gravity of 1.005, small amount of blood, and urobilinogen level of 0.2 mg/dL; otherwise normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Hematocrit: 29.1% (normal range 33.0–39.0%); Hemoglobin: 9.2 g/dL (normal range 10.5–13.5 g/dL); White-cell count: 10,400 per mm3 (normal range 6000–17,500 per mm3); Neutrophils: 38.4% (normal range 17–49%); Lymphocytes: 49.4% (normal range 67–77%); Monocytes: 11.5% (normal range 4–11%); Eosinophils: 0.3% (normal range 0–8%); Basophils: 0.1% (normal range 0–3%); Platelet count: 490,000 per mm3 (normal range 150,000–450,000 per mm3).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biochemical Panel",
+            "date": "Not specified",
+            "findings": "Sodium: 135 mmol/L (normal range 135–145 mmol/L); Potassium: 4.3 mmol/L (normal range 3.4–5.0 mmol/L); Chloride: 100 mmol/L (normal range 98–106 mmol/L); Carbon dioxide: 20 mmol/L (normal range 22–27 mmol/L); Urea nitrogen: 3 mg/dL (normal range 5–20 mg/dL); Creatinine: 0.23 mg/dL (normal range 0.30–1.00 mg/dL); Magnesium: 2.6 mg/dL (normal range 1.7–2.4 mg/dL); Lipase: 797 U/L (normal range 13–60 U/L); C-reactive protein: 134.4 mg/L (normal range <8.0 mg/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fluid Analysis",
+            "date": "On hospital day 4",
+            "findings": "Amylase: 5000 U/L; Lipase: Greater than 1,000,000 U/L; Neutrophils: Abundant; Organisms: No organisms cultured.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Not specified",
+            "findings": "Cultures of the fluid sample were negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal Radiography",
+            "date": "Not specified",
+            "findings": "Absence of bowel gas in the midabdomen and peripheral displacement of multiple bowel loops, suggestive of an abdominal mass; no free intra-peritoneal air or abnormal calcifications.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal Ultrasonography",
+            "date": "Not specified",
+            "findings": "A large, thick-walled complex cystic mass in the midabdomen, predominantly to the left of the midline, displacing the left kidney laterally, with internal dependent debris and multiple mural satellite cysts; no internal vascularity on Doppler imaging.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) of the Abdomen",
+            "date": "Not specified",
+            "findings": "A complex cystic mass measuring 14.5 cm in greatest dimension, in the midabdomen, filling the left side and separate from the bowel; several loculations abutted the pancreatic body and tail, contents consistent with fluid.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up CT after contrast injection",
+            "date": "Not specified",
+            "findings": "CT revealed a fluid collection (measuring 2 cm by 3 cm) near the pancreatic body. Contrast material filled the pancreatic duct; contrast material was seen in the distal duodenum and proximal jejunum, findings consistent with pancreatic communication.",
+            "changes_over_time": "Follow-up ultrasonography performed 2 weeks later revealed persistence of the fluid collection near the pancreas, but the patient was doing well, with no fever and a normal abdominal examination. Follow-up ultrasonography performed 3 months after the operation revealed no residual fluid collection, and the patient continued to do well, with no fever or abdominal pain."
+        },
+        {
+            "procedure_name": "Follow-up Ultrasonography",
+            "date": "2 weeks after operation",
+            "findings": "Persistence of fluid collection near the pancreas.",
+            "changes_over_time": "Patient was doing well, with no fever and a normal abdominal examination."
+        },
+        {
+            "procedure_name": "Follow-up Ultrasonography",
+            "date": "3 months after operation",
+            "findings": "No residual fluid collection.",
+            "changes_over_time": "Patient continued to do well, with no fever or abdominal pain."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ultrasound-guided percutaneous drainage",
+            "date": "Not specified",
+            "findings": "A 500-ml sample of cloudy fluid was aspirated from the cystic mass. Analysis of the fluid sample revealed an amylase level of 5000 U per liter and a lipase level higher than 1 million U per liter, with abundant neutrophils but no organisms.",
+            "changes_over_time": "The catheter drained 200 to 300 ml of clear fluid daily, and the infant was discharged from the hospital on day 13 with the catheter still in place. At home, she remained well; she was afebrile, active, and feeding well."
+        }
+    ]
+}

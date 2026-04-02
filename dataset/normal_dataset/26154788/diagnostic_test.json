@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "RT-qPCR",
+            "date": "Not specified",
+            "findings": "High VSBV-1 RNA loads observed in the squirrel brain, heart, lung, kidney, and oropharyngeal-swab samples. Intermediate viral genome loads in FFPE brain samples from Patients 1 and 2. High VSBV-1 RNA loads in the brain of Patient 3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemical Analysis",
+            "date": "Not specified",
+            "findings": "Positive immunostaining in the nuclei, cytoplasm, and neuronal and glial processes of brain cells for viral proteins N, X, and P in the squirrel and Patient 1.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Indirect Immunofluorescence Assay",
+            "date": "Not specified",
+            "findings": "Bornavirus-specific IgG antibodies detected in serum and cerebrospinal fluid from Patient 3 with high titers: 1:2560 in CSF and 1:5120 in serum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Not specified",
+            "findings": "Pleocytosis was noted in the cerebrospinal fluid.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "December 2011",
+            "findings": "Patient 1: Initial scan was normal.",
+            "changes_over_time": "Follow-up 3 weeks after initial scan: hyperintense (T2-weighted imaging) lesions in temporal, parietal, and insular cortex and midbrain; spine not affected."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "July 2013",
+            "findings": "Patient 2: Initial scan was normal.",
+            "changes_over_time": "10 days after initial scan: hyperintense (T2-weighted imaging), partly symmetric lesions in temporal, parietal, and frontal cortex, basal ganglia, and brainstem; spine not affected."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "December 2013",
+            "findings": "Patient 3: Initial scan showed dilated ventricles.",
+            "changes_over_time": "6 days after initial scan: meningeal contrast enhancement; spine not affected."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalography",
+            "date": "December 2011",
+            "findings": "Delta activity with short alpha episodes.",
+            "changes_over_time": "August 2013: Low-voltage theta and delta activity; December 2013: Delta and theta activity."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Tissue edema, necrosis, glial activation, and lymphocyte infiltration were noted, with no viral inclusions or microorganisms.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

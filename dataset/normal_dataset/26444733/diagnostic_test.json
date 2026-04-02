@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood uric acid level",
+            "date": "Not specified",
+            "findings": "11.4 mg/dL (678 µmol/L; reference range, 3.6 to 8.5 mg/dL [214 to 506 µmol/L]) - Outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Flow cytometry",
+            "date": "Not specified",
+            "findings": "Decreased total count of CD3+ T cells (403/mm3; normal range, 690 to 2540), CD4+ T cells (155/mm3; normal range, 419 to 1590), and CD19+ B cells (42/mm3; normal range, 90 to 660); total count of CD8+ T cells was within normal range. Low serum immunoglobulin levels: IgG level of 558 mg/dL (normal range, 614 to 1295) and IgM level of 31 mg/dL (normal range, 53 to 334); IgA level was within normal range.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "5 years before presentation",
+            "findings": "large mediastinal mass and left pleural effusion",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "5 years before presentation",
+            "findings": "anterior mediastinal soft-tissue mass measuring 10.0 cm craniocaudally, 10.1 cm transversely, and 5.0 cm anteroposteriorly, left pleural soft-tissue nodules, pleural effusion, and associated atelectasis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "13 months after initial presentation",
+            "findings": "new nodular left pleural thickening, suggestive of metastatic disease",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "13 days before presentation",
+            "findings": "pleural and pulmonary nodules stable, consistent with known thoracic metastases",
+            "changes_over_time": "pleural and pulmonary nodules had not changed"
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "13 days before presentation",
+            "findings": "mild circumferential wall thickening of the sigmoid colon and prominence of the vasa recta, suggestive of inflammation",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Flexible bronchoscopy with video-assisted thoracoscopic evaluation",
+            "date": "Not specified",
+            "findings": "Pleural-biopsy specimens showed nests of epithelioid tumor cells, some with numerous admixed lymphocytes separated by thick, hyalinized fibrous bands, diagnostic of type B2 thymoma, with areas of type B3 thymoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy specimens of colon and duodenum",
+            "date": "Not specified",
+            "findings": "Colonic mucosa with reactive epithelial injury, prominent crypt-cell apoptosis, mild lymphocytosis, and extensive loss of goblet cells; duodenal biopsy showed chronic duodenitis with villous shortening, reactive epithelial injury, basal-cell apoptosis, and loss of goblet and Paneth cells.",
+            "changes_over_time": "Findings are consistent with autoimmune enteropathy."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Five months after presentation",
+            "findings": "Slight hypocellularity in the bone marrow core and aspirate, with maturing myeloid precursors and megakaryocytes but no erythroid precursors.",
+            "changes_over_time": "Consistent with pure red-cell aplasia."
+        }
+    ]
+}

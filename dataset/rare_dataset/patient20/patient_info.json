@@ -1,0 +1,22 @@
+{
+    "Type": "Cardiacmalformation",
+    "Number": 20,
+    "Selected": "Yes",
+    "Final Name": "Tetralogy of Fallot",
+    "Case URL": 37734707,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 2-year-old female, born at 36 weeks 6 days gestational age by caesarean section due to non-reassuring fetal status. She is the second child of healthy nonconsanguineous parents.",
+        "Clinical Presentation": "The patient was diagnosed with Tetralogy of Fallot (TOF) prenatally through a fetal echocardiogram. A Blalock-Taussig shunt was performed at 9 months of age. At 18 months, she was referred for assessment of developmental delay, microcephaly, and growth retardation. Her developmental milestones were delayed: head control at four months, rolling at six months, sitting at 13 months, crawling at 18 months, walking with support at 21 months, and speaking words at 2 years old. The patient exhibited dysmorphic features including wide face, broad forehead, puffy eyelids, broad nasal base, broad and prominent philtrum, pointed chin, full cheeks, and prominent ears.",
+        "Physical Examination": "At birth, the patient's weight was 1680 g (− 2.0 SD), length was 43.5 cm (− 1.5 SD), and occipital-frontal head circumference (OFC) was 29.4 cm (− 1.7 SD). At 18 months of age, her height was 68.8 cm (− 3.9 SD), weight was 5.7 kg (− 4.2 SD), and OFC was 40 cm (− 4.3 SD).",
+        "Past Medical History": "The patient has a history of Tetralogy of Fallot (TOF) diagnosed prenatally. She underwent a Blalock-Taussig shunt procedure at 9 months of age.",
+        "Initial Test Results": "The patient's karyotype and chromosomal microarray were normal."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 2-year-old female, born at 36 weeks 6 days gestational age by caesarean section due to non-reassuring fetal status. She is the second child of healthy nonconsanguineous parents.",
+        "Clinical Presentation": "The patient was diagnosed with Tetralogy of Fallot (TOF) prenatally through a fetal echocardiogram. A Blalock-Taussig shunt was performed at 9 months of age. At 18 months, she was referred for assessment of developmental delay, microcephaly, and growth retardation. Her developmental milestones were delayed: head control at four months, rolling at six months, sitting at 13 months, crawling at 18 months, walking with support at 21 months, and speaking words at 2 years old. The patient exhibited dysmorphic features including wide face, broad forehead, puffy eyelids, broad nasal base, broad and prominent philtrum, pointed chin, full cheeks, and prominent ears.",
+        "Physical Examination": "At birth, the patient's weight was 1680 g (− 2.0 SD), length was 43.5 cm (− 1.5 SD), and occipital-frontal head circumference (OFC) was 29.4 cm (− 1.7 SD). At 18 months of age, her height was 68.8 cm (− 3.9 SD), weight was 5.7 kg (− 4.2 SD), and OFC was 40 cm (− 4.3 SD).",
+        "Past Medical History": "The patient has a history of Tetralogy of Fallot (TOF) diagnosed prenatally. She underwent a Blalock-Taussig shunt procedure at 9 months of age.",
+        "Initial Test Results": "The patient's karyotype and chromosomal microarray were normal.",
+        "Further Diagnostic Tests": "A head MRI at 13 months of age revealed a slight loss of white matter volume and hypoplastic corpus callosum, with no other anomalies. Exome sequencing was performed with a mean depth of coverage of 103.13 per base, and 96.3% of the coding region was covered by at least 20 reads. A de novo missense CAMK2B variant (NM_172079.2:c.895 A > G (p.Lys299Glu) NC_000007.14:g.44241708 T > C (hg38)) was identified. This variant was confirmed by Sanger sequencing and classified as 'Likely pathogenic (PS2+PM2_supporting+PP2+PP3+PP4)' according to ACMG 2015 variant interpretation guidelines. No other candidate variants were detected."
+    }
+}

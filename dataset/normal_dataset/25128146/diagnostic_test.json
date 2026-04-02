@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear Antibody Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rheumatoid Factor Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complement Levels (III/IV)",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HIV Panel",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hepatitis Panel",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pyrosequencing Analysis",
+            "date": "Not specified",
+            "findings": "BRAF V600E mutation detected.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Chronic degenerative arthritic changes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography Scan",
+            "date": "Not specified",
+            "findings": "No visceral involvement.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Medium vessel vasculitis consistent with polyarteritis nodosa (PAN).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "A mononuclear cell infiltrate consistent with Langerhans cell histiocytosis (LCH) expressing CD1a and S100-protein.",
+            "changes_over_time": "A new biopsy revealed the absence of remaining cells expressing LCH markers after 6 months of vemurafenib treatment."
+        },
+        {
+            "procedure_name": "Histopathology Biopsy",
+            "date": "Not specified",
+            "findings": "Medium vessel vasculitis consistent with polyarteritis nodosa.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

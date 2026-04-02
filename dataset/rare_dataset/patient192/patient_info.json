@@ -1,0 +1,22 @@
+{
+    "Type": "genetic",
+    "Number": 192,
+    "Selected": "Yes",
+    "Final Name": "Lhermitte-Duclos disease",
+    "Case URL": 38689816,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 51-year-old female from an unspecified geographic location.",
+        "Clinical Presentation": "The patient was brought to the emergency department (ED) by her son due to a first-time episode of generalized tonic-clonic seizure. The seizure was associated with tongue-biting and eye-rolling. A family member who witnessed the event reported that the patient was confused for more than 20 minutes after the episode before returning to her baseline. In the ED, the patient received levetiracetam. The neurologist on call requested to admit the patient and advised stopping levetiracetam. The patient's hospital course was uneventful, and she was discharged after 2 days with future follow-up scheduled in the neurology clinic. However, the patient lost follow-up.",
+        "Physical Examination": "In the emergency department, the patient's vital signs were within normal limits. Neurological examination was unremarkable except for a tongue laceration. Cranial nerves, sensation, and motor functions in both upper and lower extremities were all intact. Kernig's and Brudzinski's signs were negative. The examination of other systems was unremarkable.",
+        "Past Medical History": "The patient has a history of diabetes, hypertension, and neuroendocrine malignancy of the rectum treated with chemotherapy and radiotherapy.",
+        "Initial Test Results": "The results of the lab workup, including electrolytes and glucose levels, were all within normal ranges. A non-contrast computed tomography (CT) was performed, which showed no acute intracranial lesions or bleeding. No epileptiform waves were detected in EEG studies."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 51-year-old female from an unspecified geographic location.",
+        "Clinical Presentation": "The patient was brought to the emergency department (ED) by her son due to a first-time episode of generalized tonic-clonic seizure. The seizure was associated with tongue-biting and eye-rolling. A family member who witnessed the event reported that the patient was confused for more than 20 minutes after the episode before returning to her baseline. In the ED, the patient received levetiracetam. The neurologist on call requested to admit the patient and advised stopping levetiracetam. The patient's hospital course was uneventful, and she was discharged after 2 days with future follow-up scheduled in the neurology clinic. However, the patient lost follow-up.",
+        "Physical Examination": "In the emergency department, the patient's vital signs were within normal limits. Neurological examination was unremarkable except for a tongue laceration. Cranial nerves, sensation, and motor functions in both upper and lower extremities were all intact. Kernig's and Brudzinski's signs were negative. The examination of other systems was unremarkable.",
+        "Past Medical History": "The patient has a history of diabetes, hypertension, and neuroendocrine malignancy of the rectum treated with chemotherapy and radiotherapy.",
+        "Initial Test Results": "The results of the lab workup, including electrolytes and glucose levels, were all within normal ranges. A non-contrast computed tomography (CT) was performed, which showed no acute intracranial lesions or bleeding. No epileptiform waves were detected in EEG studies.",
+        "Further Diagnostic Tests": "Magnetic resonance imaging (MRI) showed a T2 left cerebellar hemisphere pseudomass lesion with iso-hyperintense signals associated with mild distortion of the adjacent cerebellar folia with asymmetry. Assessment of diffusion-weighted images (DWI) and diffusion coefficient (ADC) mapping showed no diffusion restriction. Magnetic resonance spectroscopy findings were nonspecific. The lesion showed no contrast enhancement. Perfusion studies showed no significant increase in cerebral blood flow (CBF)."
+    }
+}

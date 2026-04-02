@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Sputum Culture",
+            "date": "Not specified",
+            "findings": "Grew methicillin-susceptible Staphylococcus aureus, Moraxella catarrhalis, Haemophilus influenzae, and Streptococcus pneumoniae.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit and Blood Tests",
+            "date": "Not specified",
+            "findings": "Hematocrit was normal; white-cell count was 11,500 (outside normal range), elevated neutrophils (73%), thrombocytosis (891,000), elevated C-reactive protein (217.2 mg/liter).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray (frontal chest radiograph)",
+            "date": "Not specified",
+            "findings": "Consolidation in the right lower lobe; large pleural effusion on the right side with evidence of loculation; underlying pneumonia; air-space opacification in the right lower lung zone.",
+            "changes_over_time": "Seven months prior, chest radiograph showed clear lungs and no pleural effusion; admission radiographs showed dense opacification and a large pleural effusion."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest",
+            "date": "Not specified",
+            "findings": "Asymmetry of the chest wall; thickening of the soft tissue of the right chest wall; consolidation in the right lower lobe and portions of the right middle lobe; large loculated pleural effusion; irregularly shaped parenchymal nodules in the right upper lobe; prominent enhancing ipsilateral axillary lymph nodes; subtle periosteal elevation of the medial aspect of the right eighth rib.",
+            "changes_over_time": "Follow-up CT showed resolution of the chest-wall lesions, with residual pleural thickening and improving consolidation in the right lower lobe."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Flexible tracheoscopy",
+            "date": "Not specified",
+            "findings": "No exposed blood vessels or granulation tissue in the trachea or stoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Incisional biopsy of chest wall mass",
+            "date": "Not specified",
+            "findings": "Histopathological examination showed an abscess with purulent inflammation surrounded by granulomatous inflammation and fibrosis; identification of a sulfur granule and filamentous structures typical of Actinomyces species, indicative of Actinomyces israelii.",
+            "changes_over_time": "The culture of the tissue and abscess specimens grew Actinomyces israelii and Aggregatibacter actinomycetemcomitans."
+        }
+    ]
+}

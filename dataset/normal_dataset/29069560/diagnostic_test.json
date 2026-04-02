@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "26,440 per cubic millimeter (reference range, 6000 to 17,500); 86% neutrophils (reference range, 25 to 49), 8% lymphocytes (reference range, 60 to 67), and 5% monocytes (reference range, 4 to 11)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin Level",
+            "date": "Not specified",
+            "findings": "15.0 g per deciliter (reference range, 10.5 to 13.5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "44.2% (reference range, 33.0 to 39.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Bicarbonate Level",
+            "date": "Not specified",
+            "findings": "19 mmol per liter (reference range, 23 to 32)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Oxygen Saturation Measurements",
+            "date": "Not specified",
+            "findings": "In Twin A, fluctuated between 60% and 70% in the arm and 70% to 98% in the leg. Oxygen saturation increased during Twin B's agitation. In the PICU, measurements in the arm fell to between 30% and 40% and in the leg fluctuated between 70% and 80%.",
+            "changes_over_time": "Measurements in Twin A fluctuated significantly during hospitalization, with noted changes dependent on Twin B's activity."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography (CT) of the thorax, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "CT revealed a single liver that spanned the shared abdominal cavity, each twin had one dominant kidney with a ureter draining into a shared bladder, and a smaller dysplastic kidney. Major shared arterial blood supply was observed with a dilated superior mesenteric artery communicating with the abdominal aorta.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Chest radiograph revealed bibasilar air-space opacities that were more prominent on the left side than on the right side.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Twin A had complex congenital heart disease with single-ventricle physiology and chronic hypoxemic myocardium. Twin B had dextrocardia with otherwise normal cardiac anatomy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cardiac monitoring",
+            "date": "Not specified",
+            "findings": "Hypoxemia in Twin A with oxygen saturation in the arm between 30% and 40%, and in the leg, it was 90%.",
+            "changes_over_time": "Saturation measurements fluctuated but indicated Twin B’s circulation was largely responsible for perfusion."
+        },
+        {
+            "procedure_name": "Surgical separation",
+            "date": "Not specified",
+            "findings": "Twin A relied on Twin B for circulatory support; intraoperative challenges included managing shunting through the superior mesenteric artery.",
+            "changes_over_time": "During the operation, twin-to-twin shunting was observed, affecting oxygen saturation."
+        }
+    ]
+}

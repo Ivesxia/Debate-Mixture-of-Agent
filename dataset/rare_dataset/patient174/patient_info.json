@@ -1,0 +1,22 @@
+{
+    "Type": "circulatory",
+    "Number": 174,
+    "Selected": "Yes",
+    "Final Name": "Hypocomplementemic urticarial vasculitis",
+    "Case URL": 38711701,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 44-year-old male.",
+        "Clinical Presentation": "The patient presented to the emergency department with abdominal pain and chronic recurrent urticarial skin rash for nine months. He had oral mucosal ulcerations and diffuse purpuric and urticarial lesions on multiple locations in the body. During hospitalization, eosinophilia persisted. The patient underwent a biopsy of the skin rash that came back positive for leukocytoclastic vasculitis. He was started on methylprednisone 60 mg daily with improvement in his symptoms. He was also initiated on famotidine and cetirizine given the urticarial picture of his rashes. In addition to steroids, dapsone was added to his regimen with folic acid. Finally, hydroxychloroquine was added at the time of discharge. On a two-month follow-up, his rash was resolved.",
+        "Physical Examination": "On arrival, his blood pressure was 135/78 mmHg, pulse of 75 beats per minute, and saturating 99% on room air. Physical examination showed oral mucosal ulcerations and diffuse purpuric and urticarial lesions on multiple locations in the body.",
+        "Past Medical History": "His past medical history was significant for seropositive rheumatoid arthritis, and venous thromboembolism for which he was anticoagulated with apixaban.",
+        "Initial Test Results": "Laboratory workup showed eosinophilia. Initial inflammatory markers revealed elevated C-reactive protein and erythrocyte sedimentation rate. His inflammatory/rheumatological evaluation showed low complement levels C3 and C4. Anti-double stranded and anti-smith antibodies, c-ANCA, p-ANCA, human immunodeficiency virus, and cryoglobulin tests were negative."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 44-year-old male.",
+        "Clinical Presentation": "The patient presented to the emergency department with abdominal pain and chronic recurrent urticarial skin rash for nine months. He had oral mucosal ulcerations and diffuse purpuric and urticarial lesions on multiple locations in the body. During hospitalization, eosinophilia persisted. The patient underwent a biopsy of the skin rash that came back positive for leukocytoclastic vasculitis. He was started on methylprednisone 60 mg daily with improvement in his symptoms. He was also initiated on famotidine and cetirizine given the urticarial picture of his rashes. In addition to steroids, dapsone was added to his regimen with folic acid. Finally, hydroxychloroquine was added at the time of discharge. On a two-month follow-up, his rash was resolved.",
+        "Physical Examination": "On arrival, his blood pressure was 135/78 mmHg, pulse of 75 beats per minute, and saturating 99% on room air. Physical examination showed oral mucosal ulcerations and diffuse purpuric and urticarial lesions on multiple locations in the body.",
+        "Past Medical History": "His past medical history was significant for seropositive rheumatoid arthritis, and venous thromboembolism for which he was anticoagulated with apixaban.",
+        "Initial Test Results": "Laboratory workup showed eosinophilia. Initial inflammatory markers revealed elevated C-reactive protein and erythrocyte sedimentation rate. His inflammatory/rheumatological evaluation showed low complement levels C3 and C4. Anti-double stranded and anti-smith antibodies, c-ANCA, p-ANCA, human immunodeficiency virus, and cryoglobulin tests were negative.",
+        "Further Diagnostic Tests": "He underwent computed tomography that showed extensive mural thickening throughout the ileum, ascending colon, hepatic flexure, and duodenum suggestive of intestinal angioedema. Workup from an infectious and hematologic standpoint including bone marrow biopsy was unremarkable for parasitic infection or primary hematologic malignancy. The patient underwent a biopsy of the skin rash that came back positive for leukocytoclastic vasculitis. Anti-C1q antibody test was positive."
+    }
+}

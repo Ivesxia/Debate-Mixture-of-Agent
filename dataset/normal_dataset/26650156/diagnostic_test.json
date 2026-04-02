@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "23 Days before Admission",
+            "findings": "31.5% (reference range 41.0–53.0 for men)",
+            "changes_over_time": "Decreased from 31.5% to 27.3% on admission."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "23 Days before Admission",
+            "findings": "10.5 g/dL (reference range 13.5–17.5 for men)",
+            "changes_over_time": "Decreased from 10.5 g/dL to 8.8 g/dL on admission."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "23 Days before Admission",
+            "findings": "14,700 per mm³ (reference range 4500–11,000)",
+            "changes_over_time": "Increased from 14,700 to 17,200 on admission."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "23 Days before Admission",
+            "findings": "4720 U/L (reference range 110–210)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Alkaline phosphatase",
+            "date": "1 Day before Admission",
+            "findings": "249 U/L (reference range 45–115)",
+            "changes_over_time": "Increased from 133 to 249 U/L."
+        },
+        {
+            "procedure_name": "Aspartate aminotransferase (AST)",
+            "date": "1 Day before Admission",
+            "findings": "62 U/L (reference range 10–40)",
+            "changes_over_time": "Increased from 39 to 62 U/L."
+        },
+        {
+            "procedure_name": "Thyrotropin (TSH)",
+            "date": "1 Day before Admission",
+            "findings": "<0.01 μU/mL (reference range 0.40–5.00)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free thyroxine (T4)",
+            "date": "1 Day before Admission",
+            "findings": "2.6 ng/dL (reference range 0.9–1.8)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Human chorionic gonadotropin (hCG)",
+            "date": "Not specified.",
+            "findings": ">1,000,000 IU/L",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Bilateral, well-circumscribed pulmonary nodules and masses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Contrast-enhanced CT scans of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Bilateral pulmonary nodules and masses, greatest distribution in the lower lung zones; no notable mediastinal or hilar lymphadenopathy; bilateral, symmetric gynecomastia; multiple heterogeneous masses in the liver (up to 11 cm); necrotic retroperitoneal nodal mass observed; numerous pulmonary masses (up to 4 cm in diameter) at the lung bases; hepatomegaly with lesions in the liver (up to 13 cm by 9 cm); massive retroperitoneal lymphadenopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography of the scrotum",
+            "date": "Not specified",
+            "findings": "An area of calcification in the right lower testicle; dimensions of the right testis were 4.0 cm by 2.8 cm by 2.1 cm, and the left testis were 3.7 cm by 2.6 cm by 2.0 cm.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Muscle Relaxant Administration",
+            "date": "Not specified",
+            "findings": "Worsening symptoms; test results unchanged.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endoscopic Examination",
+            "date": "Four days before admission",
+            "findings": "No active bleeding observed.",
+            "changes_over_time": "Normal pathological examination of bowel-biopsy specimens."
+        },
+        {
+            "procedure_name": "Thyroid Scintigraphy",
+            "date": "Ten days before admission",
+            "findings": "Elevated and diffuse uptake of radioactive iodine.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fine-Needle Aspiration and Core Biopsy",
+            "date": "Not specified",
+            "findings": "Presence of intermixed mononuclear trophoblasts and syncytiotrophoblasts.",
+            "changes_over_time": "Supports the diagnosis of choriocarcinoma."
+        },
+        {
+            "procedure_name": "Right Orchiectomy",
+            "date": "Not specified",
+            "findings": "Small teratoma and fibrous scar consistent with regressed germ-cell tumor.",
+            "changes_over_time": "No viable choriocarcinoma seen in the specimen."
+        }
+    ]
+}

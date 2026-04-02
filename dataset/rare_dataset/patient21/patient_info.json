@@ -1,0 +1,22 @@
+{
+    "Type": "circulatory",
+    "Number": 21,
+    "Selected": "Yes",
+    "Final Name": "Livedoid vasculopathy",
+    "Case URL": 35760761,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 57-year-old woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with symmetrical erythematous patch and painful ulcers on the lower extremities. She had a 7-year history of recurrent chronic livedoid vasculitis (LV). She complained of severe pain of the skin and numbness of the legs. The patient had been previously diagnosed with livedoid vasculitis at a local hospital and was treated with corticosteroids, aspirin, and Chinese medicine for local recurrence, but these treatments were ineffective. After diagnosis, the patient was prescribed oral aspirin, cyclosporine A, and minocycline for 1 month, which were also ineffective. The patient experienced intense pain that affected her quality of life. Subsequently, Adalimumab was administered by subcutaneous injection of 80 mg, followed by 40 mg every 2 weeks, in combination with oral minocycline (100 mg/day for 1 month). The patient showed progressive and rapid improvement of pain, erythema, and wounding after 2 weeks. Almost complete remission of LV was achieved after the third dose. The patient continued treatment with adalimumab 40 mg subcutaneously a month alone, with gradually extended treatment intervals, without recurrence and adverse effects.",
+        "Physical Examination": "Physical examination revealed erythema, painful and crusted perforated ulcers, white atrophy, and small white atrophic scars around the ankle area and lower extremities.",
+        "Past Medical History": "The patient had a 7-year history of recurrent chronic livedoid vasculitis.",
+        "Initial Test Results": "Laboratory findings including antinuclear antibodies, ds-DNA, anticardiolipin antibodies (IgA and IgG), rheumatoid factor, C3, C4, ASO, C-reaction protein, and coagulation were negative. The erythrocyte sedimentation rate was increased."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 57-year-old woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with symmetrical erythematous patch and painful ulcers on the lower extremities. She had a 7-year history of recurrent chronic livedoid vasculitis (LV). She complained of severe pain of the skin and numbness of the legs. The patient had been previously diagnosed with livedoid vasculitis at a local hospital and was treated with corticosteroids, aspirin, and Chinese medicine for local recurrence, but these treatments were ineffective. After diagnosis, the patient was prescribed oral aspirin, cyclosporine A, and minocycline for 1 month, which were also ineffective. The patient experienced intense pain that affected her quality of life. Subsequently, Adalimumab was administered by subcutaneous injection of 80 mg, followed by 40 mg every 2 weeks, in combination with oral minocycline (100 mg/day for 1 month). The patient showed progressive and rapid improvement of pain, erythema, and wounding after 2 weeks. Almost complete remission of LV was achieved after the third dose. The patient continued treatment with adalimumab 40 mg subcutaneously a month alone, with gradually extended treatment intervals, without recurrence and adverse effects.",
+        "Physical Examination": "Physical examination revealed erythema, painful and crusted perforated ulcers, white atrophy, and small white atrophic scars around the ankle area and lower extremities.",
+        "Past Medical History": "The patient had a 7-year history of recurrent chronic livedoid vasculitis.",
+        "Initial Test Results": "Laboratory findings including antinuclear antibodies, ds-DNA, anticardiolipin antibodies (IgA and IgG), rheumatoid factor, C3, C4, ASO, C-reaction protein, and coagulation were negative. The erythrocyte sedimentation rate was increased.",
+        "Further Diagnostic Tests": "A skin biopsy was performed, which showed fibrin degeneration of some small blood vessel walls and small thrombi. The diagnosis of LV was made based on clinical presentation and pathological findings."
+    }
+}

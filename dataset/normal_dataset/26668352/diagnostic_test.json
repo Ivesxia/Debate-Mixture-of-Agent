@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Mild lymphocytosis related to chronic lymphocytic leukemia (CLL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Prothrombin time/international normalized ratio, partial thromboplastin time, liver enzymes, albumin, and total bilirubin were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV Screening",
+            "date": "Not specified",
+            "findings": "Negative results for HIV type 1 and type 2, as well as HIV-1 plasma RNA.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Concerns for metastatic disease in the liver and possible lytic lesions in the iliac bones.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Multiple, rounded, enhancing lesions of varying sizes in the liver, compatible with metastatic disease.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CT-guided biopsy",
+            "date": "Not specified",
+            "findings": "Demonstrated fibroblastic tissue with moderate mixed inflammatory infiltrate with no evidence of malignancy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ophthalmologic evaluation",
+            "date": "Approximately 6 months after initial symptoms",
+            "findings": "Uveitis and episcleritis.",
+            "changes_over_time": "Gradual amelioration after starting topical cyclopentolate and prednisolone."
+        }
+    ]
+}

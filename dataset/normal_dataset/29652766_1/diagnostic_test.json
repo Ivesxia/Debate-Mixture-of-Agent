@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Mild microcytic anemia without leukocytosis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "Elevated ESR level at 57 mm/hr; normal range 0-10 mm/hr",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Calprotectin",
+            "date": "Not specified",
+            "findings": "Elevated calprotectin, a sensitive marker for inflammatory bowel disease",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Follow-up after two years",
+            "findings": "Severely anemic",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Initial CT scan",
+            "findings": "Expanding, ground glass lesion involving the left mandible from parasymphysis to condyle, containing a central lytic area; associated periosteal reaction and diffuse inflammation involving the masseter and overlying soft tissues; negative cultures.",
+            "changes_over_time": "Follow-up CT showed initial reduction in mandibular lesion thickness and sclerosis without new lytic lesions or periosteal reaction; follow-up also noted significant reduction in mandibular angle thickness and sclerosis after treatment."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Right mandible ground-glass lesion with areas of sclerosis and osteolysis.",
+            "changes_over_time": "Marked improvement in the size of the mandibular lesion was demonstrated in follow-up CT scans."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Follow-up CT scan two months after maintenance indomethacin",
+            "findings": "Dramatic improvement in right mandible with minimal cortical thickening and decreased bone expansion.",
+            "changes_over_time": "Improvement remained stable clinically and radiologically almost 3 years later."
+        },
+        {
+            "procedure_name": "Full-body MRI",
+            "date": "Not specified",
+            "findings": "Additional lesions in the right acetabulum, proximal left tibial metaphysis, and bilateral distal tibia.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Biopsy",
+            "date": "Not specified",
+            "findings": "Edematous bone marrow with clusters of plasma cells and mild predominance of macrophages, mast cells, and lymphocytes, consistent with chronic inflammation. Negative cultures.",
+            "changes_over_time": "Initially a fast response to indomethacin with involution of the mandibular lesion, but there was a recurrence once the medication was stopped."
+        },
+        {
+            "procedure_name": "Surgical Biopsy",
+            "date": "Not specified",
+            "findings": "Sheet of bone with an irregular appearance, dense acute inflammation, and negative cultures.",
+            "changes_over_time": "Two CT scans throughout treatment showed marked improvement in the size of the mandibular lesion."
+        },
+        {
+            "procedure_name": "Repeat Biopsy",
+            "date": "Not specified",
+            "findings": "No inflammatory infiltrate, acute or chronic, and remodeling changes of the bone.",
+            "changes_over_time": "Remodeling changes expected in repeat biopsy were confirmed; dramatic improvement in radiographic results after maintenance indomethacin treatment."
+        },
+        {
+            "procedure_name": "Colonoscopy and Biopsy",
+            "date": "Not specified",
+            "findings": "Confirmed diagnosis of severe ulcerative colitis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

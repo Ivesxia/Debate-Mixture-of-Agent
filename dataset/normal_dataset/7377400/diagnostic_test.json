@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "WBC Count",
+            "date": "Not specified",
+            "findings": "WBC count of 16,900 with 10% eosinophils.",
+            "changes_over_time": "Returned to normal approximately 4 weeks after the toxic episode."
+        },
+        {
+            "procedure_name": "Serum Glucose",
+            "date": "Not specified",
+            "findings": "Elevated serum glucose of 202 mg/dL with 3+ glucosuria.",
+            "changes_over_time": "Resolved during the next 3 days after reducing lithium dosage."
+        },
+        {
+            "procedure_name": "Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "Elevated alkaline phosphatase of 352 IU.",
+            "changes_over_time": "Returned to normal approximately 4 weeks after the toxic episode."
+        },
+        {
+            "procedure_name": "Serum Lithium Concentration",
+            "date": "Not specified",
+            "findings": "Serum lithium concentration initially 0.93 mEq/liter; later elevated to 1.08 mEq/L during an acute episode.",
+            "changes_over_time": "Reduced to 0.81 mEq/L after discontinuing haloperidol and tapering lithium dosage; remains in the 0.6 to 0.7 mEq/L range as an outpatient."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "MMPI",
+            "date": "Not specified",
+            "findings": "Confirmed use of neurotic defenses to control anxiety; described as rigid and self-critical with intense dependency needs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biofeedback",
+            "date": "Not specified",
+            "findings": "Noted extreme breathing difficulty, erratic breathing, anxiety, and inability to maintain normal activities.",
+            "changes_over_time": "Marked clinical improvement in breathing pattern, anxiety level, and general appearance observed after several sessions."
+        }
+    ]
+}

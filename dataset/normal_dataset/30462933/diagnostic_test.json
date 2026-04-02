@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "hemoglobin: 14.3 (reference range 14.0–18.0), status within normal range; hematocrit: 44 (reference range 42–52), status within normal range; white_cell_count: 6400 (reference range 4500–11,000), status within normal range; platelet_count: 209000 (reference range 150,000–450,000), status within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes and Renal Function Tests",
+            "date": "Not specified",
+            "findings": "sodium: 140 (reference range 133–145), status within normal range; potassium: 3.7 (reference range 3.3–5.1), status within normal range; creatinine: 0.82 (reference range 0.7–1.2), status within normal range; urea_nitrogen: 10 (reference range 6–20), status within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "alanine_aminotransferase: normal (reference range Not specified), status within normal range; aspartate_aminotransferase: normal (reference range Not specified), status within normal range; total_bilirubin: normal (reference range Not specified), status within normal range; alkaline_phosphatase: normal (reference range Not specified), status within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "specific_gravity: 1.025 (reference range 1.015–1.025), status within normal range; pH: 5.5 (reference range 5.0–8.0), status within normal range; red_cells: Negative (reference range Negative), status within normal range; white_cells: Negative (reference range Negative), status within normal range; nitrite: Negative (reference range Negative), status within normal range; protein: Negative (reference range Negative), status within normal range",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography of the scrotum and testes",
+            "date": "Not specified",
+            "findings": "Normal testes, a varicocele on the left side, a cyst (0.6 cm in diameter) on the right side of the epididymal head, and a mixed solid and cystic mass (11.8 cm by 10.8 cm by 9.4 cm) arising from the lower aspect of the right kidney.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "A mixed solid and cystic mass (11 cm in diameter) at the lower pole of the right kidney with thin mural calcification. No evidence of hydronephrosis, venous invasion, enlarged lymph nodes, liver or pancreatic lesions, or adrenal nodules. The mass displaced the inferior vena cava to the left.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "An intrapulmonary lymph node, with no evidence of pulmonary nodules or lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Open right radical nephrectomy",
+            "date": "Not specified",
+            "findings": "Diagnosis of renal-cell carcinoma confirmed, a roughly spherical 10.5-cm well-circumscribed mass that was confined to the kidney with no invasion of adjacent fat or vasculature and negative resection margins.",
+            "changes_over_time": "The patient is doing well, with no evidence of recurrent disease or metastasis on surveillance imaging 2 years post-surgery."
+        },
+        {
+            "procedure_name": "Targeted exome sequencing",
+            "date": "Not specified",
+            "findings": "No mutations found in VHL, MET, FH, FLCN, SDH, TSC1/2, PTEN, MITF, BAP1, CDKN2B, or PBRM1 genes; germline variants of unknown significance found in KPR1B, GPR124, PDGFRA, SF3B1, FGFR4, JAK2 genes.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

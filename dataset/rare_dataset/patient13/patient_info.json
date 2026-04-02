@@ -1,0 +1,22 @@
+{
+    "Type": "Cardiac",
+    "Number": 13,
+    "Selected": "Yes",
+    "Final Name": "Glycogen storage disease due to glycogen debranching enzyme deficiency",
+    "Case URL": 35578201,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a two-year-old girl. Her parents are non-consanguineous. She resides in Tianjin, China.",
+        "Clinical Presentation": "The patient was admitted due to progressive enlargement of the abdomen resulting from hepatomegaly. Laboratory examinations revealed nocturnal fasting hypoglycemia, hyperlipidemia, and significantly elevated levels of transaminases. Hepatomegaly was confirmed with both abdominal ultrasound and abdominal computed tomography enhanced scan.",
+        "Physical Examination": "Physical examination showed no obvious growth retardation. Furthermore, electromyography excluded myopathy, and cardiomyopathy was ruled out by electrocardiogram and echocardiography.",
+        "Past Medical History": "There is no past medical history or familial medical disorders reported.",
+        "Initial Test Results": "Laboratory examinations revealed nocturnal fasting hypoglycemia, hyperlipidemia, and significantly elevated levels of transaminases. Abdominal ultrasound confirmed hepatomegaly. Electromyography excluded myopathy, cardiomyopathy was ruled out by electrocardiogram and echocardiography."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a two-year-old girl. Her parents are non-consanguineous. She resides in Tianjin, China.",
+        "Clinical Presentation": "The patient was admitted due to progressive enlargement of the abdomen resulting from hepatomegaly. Laboratory examinations revealed nocturnal fasting hypoglycemia, hyperlipidemia, and significantly elevated levels of transaminases. Hepatomegaly was confirmed with both abdominal ultrasound and abdominal computed tomography enhanced scan.",
+        "Physical Examination": "Physical examination showed no obvious growth retardation. Furthermore, electromyography excluded myopathy, and cardiomyopathy was ruled out by electrocardiogram and echocardiography.",
+        "Past Medical History": "There is no past medical history or familial medical disorders reported.",
+        "Initial Test Results": "Laboratory examinations revealed nocturnal fasting hypoglycemia, hyperlipidemia, and significantly elevated levels of transaminases. Abdominal ultrasound confirmed hepatomegaly. Electromyography excluded myopathy, cardiomyopathy was ruled out by electrocardiogram and echocardiography.",
+        "Further Diagnostic Tests": "Peripheral blood of the patient and parents were sent for whole-exome sequencing (WES), Sanger sequencing, and qRT-PCR at MyGenostics company (Beijing, China). Genetic analysis revealed biallelic novel pathogenic variants in the AGL gene. Sanger sequencing identified a previously unreported heterozygous variant in exon 5 of the AGL gene: c.597delG (p. Q199Hfs*2) (NM_000642), inherited from the mother, causing the glutamine at position 199 to change to histidine, leading to the insertion of a stop codon at position 200. Furthermore, the heterozygous deletion of exon 13 found by WES was also a previously unreported variant, which was inherited from the father. qRT-PCR results showed that the relative copy number of exon 13 in the control and the patient’s mother were normal, while the proband and the father had half of the normal copy number, confirming the absence of exon 13. This deletion causes deletions of amino acids from position 538 to 578, leading to the termination of transcription at the 540th amino acid. Both variants in the AGL gene could cause the early termination of gene transcription. The patient inherited both variants, becoming a compound heterozygote."
+    }            
+}

@@ -1,0 +1,12 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Abnormal Involuntary Movement Scale (AIMS)",
+            "date": "Not specified",
+            "findings": "Initial AIMS score was 2.4 at week 0, indicating low levels of tardive dyskinesia. Serial AIMS scores recorded: week 2: 0.9; week 4: 1.0; week 6: 1.6; week 13: 2.2; week 14: 1.1; week 19: 1.2; week 20: 1.1; week 26: 1.3; week 27: 1.2; week 28: 1.3; week 32: 1.2; week 39: 3.2. After treatment with reserpine, the AIMS score showed marked improvement, dropping to 1.0 at week 4.",
+            "changes_over_time": "The initial score of 2.4 at week 0 improved to 0.9 by week 2, 1.0 at week 4 (after treatment with reserpine), and 1.1 at week 14. Scores then fluctuated (e.g., 2.2 at week 13) and worsened after discontinuation of reserpine, peaking at 3.2 by week 39, indicating a worsening of tardive dyskinesia over time."
+        }
+    ]
+}

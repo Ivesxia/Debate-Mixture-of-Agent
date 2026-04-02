@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "General Laboratory Tests",
+            "date": "Not specified",
+            "findings": "Normal blood cell counts; normal renal and hepatic panels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Microscopic hematuria (6-10 red blood cells) and 1+ proteinuria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Spot Urine Protein-to-Creatinine Ratio",
+            "date": "Not specified",
+            "findings": "1.17 mg/mg creatinine.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum IgA Level",
+            "date": "Not specified",
+            "findings": "Elevated at 465 mg/dL (reference range, 60-413 mg/dL).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Histopathology showed transmural inflammation in arterioles, mesangial cell proliferation, early crescent formation (10% of glomeruli), and diffuse mesangial IgA deposits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Punch Biopsy",
+            "date": "Not specified",
+            "findings": "Hematoxylin-eosin staining showed leukocytoclastic vasculitis with intravascular IgA deposits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Direct Immunofluorescence (DIF)",
+            "date": "Not specified",
+            "findings": "Detected small-vessel intravascular IgA deposits suggestive of IgA vasculitis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

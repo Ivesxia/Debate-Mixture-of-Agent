@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "126 mg/dL (7.0 mmol/L) - annual well visit.",
+            "changes_over_time": "Blood glucose decreased from 126 mg/dL to 112 mg/dL over one year."
+        },
+        {
+            "procedure_name": "Blood glucose (fasting)",
+            "date": "Not specified",
+            "findings": "112 mg/dL (6.2 mmol/L; reference range, <100 mg/dL) - fasting test.",
+            "changes_over_time": "Decreased from 126 mg/dL to 112 mg/dL over one year."
+        },
+        {
+            "procedure_name": "Blood glucose (random)",
+            "date": "Not specified",
+            "findings": "217 mg/dL (12.0 mmol/L) - random blood glucose with polyuria.",
+            "changes_over_time": "Random glucose level was significantly elevated at 217 mg/dL nine years prior, indicating progression."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1c)",
+            "date": "Not specified",
+            "findings": "5.8% (reference range, 4.3 to 5.6) with normal hemoglobin level.",
+            "changes_over_time": "Initial level was 5.8%."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1c)",
+            "date": "Not specified",
+            "findings": "5.9% one year later.",
+            "changes_over_time": "Increased from 5.8% to 5.9%."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1c)",
+            "date": "Not specified",
+            "findings": "5.5% after dietary changes.",
+            "changes_over_time": "Decreased to 5.5% after lifestyle changes over six months."
+        },
+        {
+            "procedure_name": "1-hour oral glucose challenge test",
+            "date": "26 weeks gestation",
+            "findings": "186 mg/dL (10.3 mmol/L; reference range, <140 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "2-hour oral glucose tolerance test",
+            "date": "Six weeks postpartum",
+            "findings": "131 mg/dL (7.3 mmol/L; reference range, <140 mg/dL).",
+            "changes_over_time": "No previous results specified for comparison."
+        },
+        {
+            "procedure_name": "Fasting blood glucose",
+            "date": "Six weeks postpartum",
+            "findings": "120 mg/dL (6.7 mmol/L).",
+            "changes_over_time": "Increased from 120 mg/dL at six weeks postpartum to 133 mg/dL six weeks later, indicating rising levels."
+        },
+        {
+            "procedure_name": "2-hour oral glucose tolerance test",
+            "date": "Six weeks postpartum",
+            "findings": "236 mg/dL (13.1 mmol/L).",
+            "changes_over_time": "Indicates significant hyperglycemia at this time."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1c)",
+            "date": "Three months postpartum",
+            "findings": "6.1%.",
+            "changes_over_time": "Increased from 5.5% to 6.1% indicating worsening glycemic control."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1c)",
+            "date": "Not specified",
+            "findings": "6.2%.",
+            "changes_over_time": "Remained unchanged after stopping metformin."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "34 weeks of gestation (first pregnancy)",
+            "findings": "Fetal abdominal circumference was in the 76th percentile for gestational age.",
+            "changes_over_time": "Polyhydramnios developed at 37 weeks of gestation."
+        },
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "28 weeks of gestation (second pregnancy)",
+            "findings": "Fetal abdominal circumference was in the 35th percentile for gestational age and amniotic fluid level was normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "GCK sequencing test",
+            "date": "Not specified",
+            "findings": "One clinically significant variant was identified in the GCK gene (p.Ser263Pro) classified as 'likely pathogenic'.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GCK sequencing test (family members)",
+            "date": "Not specified",
+            "findings": "The same 'likely pathogenic' variant was identified in the patient's father and second child.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

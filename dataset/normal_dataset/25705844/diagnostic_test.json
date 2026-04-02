@@ -1,0 +1,79 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Sodium test",
+            "date": "Not specified",
+            "findings": "Hypo-natraemia (Na 129 mmol/L; normal 135–145 mmol/L)",
+            "changes_over_time": "Plasma sodium normalised over the next few hours."
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP) test",
+            "date": "Not specified",
+            "findings": "Raised CRP (305 mg/L; normal <5 mg/L)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Random cortisol test",
+            "date": "Not specified",
+            "findings": "Very low random cortisol (<17 nmol/L; normal 9 am cortisol 160–550 nmol/L)",
+            "changes_over_time": "Peaked at 19 nmol/L post-ACTH (normal >550 nmol/L)."
+        },
+        {
+            "procedure_name": "ACTH stimulation test",
+            "date": "Not specified",
+            "findings": "Peaked at 19 nmol/L post-ACTH (normal >550 nmol/L)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine sodium test",
+            "date": "Not specified",
+            "findings": "Urine sodium was 138 mmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma renin test",
+            "date": "Not specified",
+            "findings": "Raised plasma renin.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Aldosterone test",
+            "date": "Not specified",
+            "findings": "Low aldosterone.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anti-adrenal cortex antibody test",
+            "date": "Not specified",
+            "findings": "Positive anti-adrenal cortex antibody titre.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebrospinal fluid (CSF) analysis",
+            "date": "Not specified",
+            "findings": "No evidence of infection in CSF.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Head CT",
+            "date": "Not specified",
+            "findings": "Generalised cerebral oedema and obliteration of the suprasellar cistern, suggestive of uncal herniation; observed on initial scan.",
+            "changes_over_time": "Cerebral oedema resolved on repeat CT scan after 48 hours, showing normal appearance."
+        },
+        {
+            "procedure_name": "Follow-up CT scan of the brain",
+            "date": "Not specified",
+            "findings": "Normal appearance after treatment.",
+            "changes_over_time": "Resolution of prior cerebral oedema compared to initial scan."
+        },
+        {
+            "procedure_name": "MRI brain",
+            "date": "Not specified",
+            "findings": "Normal, other than a small focus of abnormal signal in the corpus callosum.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

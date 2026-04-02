@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit 31% (baseline 35%); white-cell count 10,480 per cubic millimeter; platelet count 167,000 per cubic millimeter.",
+            "changes_over_time": "Decreased hematocrit from 35% to 31%; the current value of 31% might not yet reflect acute blood loss."
+        },
+        {
+            "procedure_name": "Basic Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Blood urea nitrogen 32 mg/dL (baseline 24 mg/dL); serum creatinine 1.37 mg/dL (baseline 1.25 mg/dL).",
+            "changes_over_time": "Increased blood urea nitrogen from 24 mg/dL to 32 mg/dL; serum creatinine increased from 1.25 mg/dL to 1.37 mg/dL."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT with intravenous contrast",
+            "date": "Not specified",
+            "findings": "Prior aortoiliac repair; no evidence of an aortoenteric fistula or graft infection; two focal areas of hyperdensity in the distal jejunum.",
+            "changes_over_time": "No evidence of active bleeding when the CT was performed."
+        },
+        {
+            "procedure_name": "Technetium-99m–labeled red-cell scan",
+            "date": "Not specified",
+            "findings": "Increased tracer activity in the ascending and sigmoid colon, and possibly in the transverse colon, with no clear uptake in the small bowel.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominal radiograph",
+            "date": "Not specified",
+            "findings": "Two metallic clips in a midline position.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Angiography",
+            "date": "Not specified",
+            "findings": "Did not show active bleeding.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus bradycardia with nonspecific T-wave abnormalities, including in the lateral leads.",
+            "changes_over_time": "Findings similar to prior electrocardiograms."
+        },
+        {
+            "procedure_name": "Upper endoscopy",
+            "date": "Not specified",
+            "findings": "No blood; medium-sized hiatal hernia; nonobstructing Schatzki’s ring at the gastroesophageal junction; mild gastritis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Repeat Upper Endoscopy",
+            "date": "Not specified",
+            "findings": "Dark-red blood found in the distal duodenum with a fresh clot.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Video-Capsule Endoscopy",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Surgical Exploration",
+            "date": "Not specified",
+            "findings": "A 6-mm ulcer in the posterior aspect of the fourth portion of the duodenum, adherent to the aortic graft anastomosis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

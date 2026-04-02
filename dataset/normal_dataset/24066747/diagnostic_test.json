@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematology",
+            "date": "18 Days before Admission",
+            "findings": "White-cell count 13,400 (high); neutrophils 34% (low); band forms 6; lymphocytes 30%; atypical lymphocytes 23% (high); monocytes 7%; eosinophils 0%; basophils 0%.",
+            "changes_over_time": "Increased white-cell count from 13,400 to 14,100 on admission."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "18 Days before Admission",
+            "findings": "Alkaline phosphatase 167 (high); aspartate aminotransferase 86 (high); alanine aminotransferase 120 (high).",
+            "changes_over_time": "Alkaline phosphatase decreased to 117 on admission; aspartate aminotransferase decreased to 28 on admission; alanine aminotransferase decreased to 30 on admission."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "On Admission",
+            "findings": "Colorless and clear; red cells per mm3: 0 in Tube 1, 0 in Tube 4; white cells per mm3: 2 in Tube 1, 4 in Tube 4; protein 28 mg/dl; glucose 53 mg/dl.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the brain and temporal bones",
+            "date": "Not specified",
+            "findings": "Fluid in the right middle ear and mastoid air cells; hemorrhage within the right external auditory canal; no associated bony destruction.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Opacification of the right mastoid air cells and middle ear; no abnormality evident in the brain.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Repeat MRI of the brain with gadolinium",
+            "date": "Second day of hospitalization",
+            "findings": "Unchanged opacification in the right mastoid air cells and middle ear; no extraaxial fluid collection or acute infarction; no mass lesion or mass effect; no signal abnormality noted.",
+            "changes_over_time": "No changes noted in measurements or findings."
+        },
+        {
+            "procedure_name": "CT scan of the skull base after contrast",
+            "date": "Not specified",
+            "findings": "Opacification of the right middle ear and mastoid air cells; no destruction of bony mastoid septa.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Myringotomy",
+            "date": "Not specified",
+            "findings": "Perforation of the right tympanic membrane, with bloody purulent material in the external ear canal.",
+            "changes_over_time": "After the procedure, ear pain lessened, and hearing partially improved."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Cerebrospinal fluid (CSF) showed relatively few cells (mostly lymphocytes) and normal levels of protein and glucose.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Revealed lack of myelinated and unmyelinated somatic and autonomic nerve fibers (lack of sensory and autonomic nerve fibers). Absence and loss of Meissner corpuscles and epidermal nerve fibers, with loss of myelinated fibers, documented in both proximal and distal sites.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Quantitative Sensory Testing (QST)",
+            "date": "Not specified",
+            "findings": "Altered for all tested modalities. Patients were unable to perceive noxious thermal stimuli and innocuous warm stimuli. Very high intensity stimuli were necessary for the perception of cold, touch, and mechanical pain sensory modalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiovascular Reflex Tests (CVR)",
+            "date": "Not specified",
+            "findings": "Showed abnormalities of 30/15 ratio and blood pressure response to standing, consistent with impairment of both the sympathetic and parasympathetic systems.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dynamic Sweat Test",
+            "date": "Not specified",
+            "findings": "Markedly impaired sudomotor function with a severe reduction of sweat production in both upper and lower limbs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nerve Conduction Studies",
+            "date": "Not specified",
+            "findings": "Showed severe generalized axonal sensory neuropathy.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

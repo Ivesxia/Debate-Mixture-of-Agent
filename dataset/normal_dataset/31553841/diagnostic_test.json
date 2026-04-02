@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hemoglobin 10.6 g/dl (low); Hematocrit 33.0% (low); White-cell count 12,740 per mm3 (high); Platelet count 341,000 per mm3 (normal).",
+            "changes_over_time": "Hemoglobin and hematocrit levels decreased; white-cell count was elevated."
+        },
+        {
+            "procedure_name": "Basic Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Sodium 138 mmol/L (normal); Potassium 4.6 mmol/L (normal); Chloride 97 mmol/L (normal); Carbon dioxide 28 mmol/L (normal); Urea nitrogen 15 mg/dl (normal); Creatinine 0.61 mg/dl (normal).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cardiac Biomarkers",
+            "date": "Not specified",
+            "findings": "Troponin T 0.19 ng/ml (elevated prior), 0.21 ng/ml (elevated), 0.22 ng/ml (elevated), 1.08 ng/ml (increased), 1.68 ng/ml (increased).",
+            "changes_over_time": "Troponin T levels rose significantly over the hospital course."
+        },
+        {
+            "procedure_name": "Coagulation Studies",
+            "date": "Not specified",
+            "findings": "Prothrombin time 16.6 sec (prolonged); International normalized ratio 1.4 (elevated); Partial-thromboplastin time 37.9 sec (prolonged); D-dimer 2006 ng/ml (elevated).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Comprehensive Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Calcium 8.1 mg/dl (low); Albumin 2.5 g/dl (low); N-terminal pro–B-type natriuretic peptide 477 pg/ml (elevated).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "frontal radiograph of the chest",
+            "date": "Not specified",
+            "findings": "spiculated nodule in the left lung, with left hilar prominence.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "spiculated nodule (1.7 cm in diameter) in the left upper lobe and left hilar lymphadenopathy; bone lesions including a lytic lesion (2.3 cm in diameter) at the level of the ninth thoracic vertebra; no evidence of pulmonary embolism.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PET-CT",
+            "date": "Not specified",
+            "findings": "foci of 18F-fluorodeoxyglucose (FDG) avidity in the left upper lobe mass and in mediastinal and hilar lymph nodes, eighth transverse process, ninth thoracic vertebral body, and right ninth rib.",
+            "changes_over_time": "FDG-avid foci in the right ninth rib and in lymph nodes in the mediastinum, hilum, and right supraclavicular region had increased in size."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "atelectasis in the left upper lobe.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "complete collapse of the left upper lobe due to an obstructing endobronchial lesion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "frontal radiograph of the chest",
+            "date": "Not specified",
+            "findings": "elevated left hilum with adjacent opacity; consistent with a collapsed left upper lobe.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "dual-energy CT of the chest",
+            "date": "Not specified",
+            "findings": "low-attenuation lesion (2 cm in diameter) at the left hilum consistent with known lung cancer; complete occlusion of the bronchus of the left upper lobe, patchy consolidation in the left lower lobe, and multiple lytic lesions in the thoracic skeleton.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Evidence of lung adenocarcinoma with a mutation in KRAS.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia, a rightward axis, and minor nonspecific ST-segment and T-wave changes.",
+            "changes_over_time": "On hospital days 2 through 6, ST-segment depressions were more pronounced in the inferolateral leads."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Left ventricular ejection fraction of 57%; subtle hypokinesis in the mid-inferior, basal inferior, and basal inferoseptal walls, mild-to-moderate tricuspid regurgitation, no evidence of pericardial effusion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endomyocardial biopsy",
+            "date": "10th hospital day",
+            "findings": "Inflammatory infiltrate composed primarily of macrophages and lymphocytes associated with myocardial injury; characteristics of lymphocytic myocarditis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

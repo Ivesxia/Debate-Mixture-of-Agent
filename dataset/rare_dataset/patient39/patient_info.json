@@ -1,0 +1,22 @@
+{
+    "Type": "gastroenterological",
+    "Number": 39,
+    "Selected": "Yes",
+    "Final Name": "Goblet cell carcinoma",
+    "Case URL": 36685551,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 54-year-old male from an unspecified geographic location.",
+        "Clinical Presentation": "The patient initially presented with disturbance of consciousness, psychiatric symptoms, behavioral change, cognitive impairment, seizure, and hypotension for 11 days. The day before his first symptom, a resection of his right colon was performed in a local hospital, and appendiceal goblet cell carcinoma (aGCC) was diagnosed by the pathologist. After initial treatment, the symptoms of psychiatric symptoms and seizures disappeared one month later, but the patient remained cognitively impaired (Mini-mental State Examination score = 9). Seven months later, the patient was readmitted to the hospital with progressive head and trunk tremors, dysarthria, and gait instability for over 1 month. There was no improvement or deterioration of the neurological symptoms 3 months after the second admission.",
+        "Physical Examination": "Neurological examination revealed head and trunk tremors, cognitive dysfunctions, bilateral gaze-evoked nystagmus, and cerebellar ataxia.",
+        "Past Medical History": "The patient's family history was unremarkable. Exposure to toxic substances was denied.",
+        "Initial Test Results": "Routine laboratory tests were unremarkable, except for increased carbohydrate antigen 125 (35.2 U/ml; normal range, < 24 U/ml) and blood ammonia (53.7 µmol/L; normal range, 9-33 µmol/L). The anti-amphiphysin antibody tested by immunoblotting was positive in both cerebrospinal fluid (CSF) and serum. CSF analysis remained unchanged during the second admission."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 54-year-old male from an unspecified geographic location.",
+        "Clinical Presentation": "The patient initially presented with disturbance of consciousness, psychiatric symptoms, behavioral change, cognitive impairment, seizure, and hypotension for 11 days. The day before his first symptom, a resection of his right colon was performed in a local hospital, and appendiceal goblet cell carcinoma (aGCC) was diagnosed by the pathologist. After initial treatment, the symptoms of psychiatric symptoms and seizures disappeared one month later, but the patient remained cognitively impaired (Mini-mental State Examination score = 9). Seven months later, the patient was readmitted to the hospital with progressive head and trunk tremors, dysarthria, and gait instability for over 1 month. There was no improvement or deterioration of the neurological symptoms 3 months after the second admission.",
+        "Physical Examination": "Neurological examination revealed head and trunk tremors, cognitive dysfunctions, bilateral gaze-evoked nystagmus, and cerebellar ataxia.",
+        "Past Medical History": "The patient's family history was unremarkable. Exposure to toxic substances was denied.",
+        "Initial Test Results": "Routine laboratory tests were unremarkable, except for increased carbohydrate antigen 125 (35.2 U/ml; normal range, < 24 U/ml) and blood ammonia (53.7 µmol/L; normal range, 9-33 µmol/L). The anti-amphiphysin antibody tested by immunoblotting was positive in both cerebrospinal fluid (CSF) and serum. CSF analysis remained unchanged during the second admission.",
+        "Further Diagnostic Tests": "Brain magnetic resonance imaging (MRI) was initially unremarkable. During the second admission, brain MRI showed mild cerebellar atrophy. Positron emission tomography with computed tomography (PET/CT) scans revealed no tumor metastasis. Immunohistochemical staining of tissue blocks showed positive results for CK20, CDX-2, carcinoembryonic antigen (CEA), and neuroendocrine markers (synaptophysin and chromogranin). The expression of Ki67 protein was about 10%. MUC1 and MUC2 were also positive. Immunohistochemistry revealed positive CD3+ T cells, CD8+ T cells, and CD20+ B cells in the tumor tissue. However, CK7, CD138+ plasma cells, CD68+ macrophages, and IgG were negative in the tissue. Tumor cells showed reactivity with amphiphysin-Abs. Tissue-based indirect immunofluorescence assay (TBA) of the patient's serum revealed IgG antibody to Purkinje cells of the monkey cerebellum and dentate gyrus glia cells of the monkey hippocampus."
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "Type": "transplantrelated",
+    "Number": 293,
+    "Selected": "Yes",
+    "Final Name": "Duchenne muscular dystrophy",
+    "Case URL": 38629006,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 12-year-old male with an obese appearance. He is from a family where his elderly elder brother has similar symptoms and is now bedbound.",
+        "Clinical Presentation": "The patient reported difficulty breathing for two months and generalized weakness for over five years. He also complained of repeated falls, fatigue, and an inability to walk or climb stairs. The patient started toe-walking at the age of five years. He displayed a waddling gait, toe-walking, and lumbar hyperlordosis. The patient showed a positive grower's sign. Bilateral lower and upper limb muscle strength was reduced. Examination of the reflexes revealed reduced deep and superficial responses. Muscle tone exhibited hypotonia upon examination and palpation.",
+        "Physical Examination": "The child has an endomorphic build, calf hypertrophy on bilateral legs, and bilateral knee flexion contracture. The bilateral ankle demonstrated Pes Planus. Girth measurement revealed calf hypertrophy. Intraoral examination findings included an anterior open bite, left posterior crossbite, swollen tongue, crowding in the lower anterior region, decay in tooth 46, and poor dental hygiene status.",
+        "Past Medical History": "The patient's medical history revealed the presence of similar symptoms in his elderly elder brother, who is now bedbound. The patient started toe-walking at the age of five years.",
+        "Initial Test Results": "Biochemistry analysis showed elevated levels of CK (20,232 U/L), alanine aminotransferase (208 U/L), aspartate aminotransferase (190.5 U/L), and lactate dehydrogenase (647 U/L). Electromyography revealed a myopathic pattern in the right vastus lateralis and deltoid muscle, suggestive of primary muscle disease."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 12-year-old male with an obese appearance. He is from a family where his elderly elder brother has similar symptoms and is now bedbound.",
+        "Clinical Presentation": "The patient reported difficulty breathing for two months and generalized weakness for over five years. He also complained of repeated falls, fatigue, and an inability to walk or climb stairs. The patient started toe-walking at the age of five years. He displayed a waddling gait, toe-walking, and lumbar hyperlordosis. The patient showed a positive grower's sign. Bilateral lower and upper limb muscle strength was reduced. Examination of the reflexes revealed reduced deep and superficial responses. Muscle tone exhibited hypotonia upon examination and palpation.",
+        "Physical Examination": "The child has an endomorphic build, calf hypertrophy on bilateral legs, and bilateral knee flexion contracture. The bilateral ankle demonstrated Pes Planus. Girth measurement revealed calf hypertrophy. Intraoral examination findings included an anterior open bite, left posterior crossbite, swollen tongue, crowding in the lower anterior region, decay in tooth 46, and poor dental hygiene status.",
+        "Past Medical History": "The patient's medical history revealed the presence of similar symptoms in his elderly elder brother, who is now bedbound. The patient started toe-walking at the age of five years.",
+        "Initial Test Results": "Biochemistry analysis showed elevated levels of CK (20,232 U/L), alanine aminotransferase (208 U/L), aspartate aminotransferase (190.5 U/L), and lactate dehydrogenase (647 U/L). Electromyography revealed a myopathic pattern in the right vastus lateralis and deltoid muscle, suggestive of primary muscle disease.",
+        "Further Diagnostic Tests": "A muscle biopsy was performed. The report showed extensive loss of skeletal muscle fibers that were replaced by fat tissue, and extensive fibrosis was noted."
+    }
+}

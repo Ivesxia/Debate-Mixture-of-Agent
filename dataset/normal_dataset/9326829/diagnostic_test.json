@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "MGH Hairpulling Scale",
+            "date": "Not specified",
+            "findings": "Initial score was 18, indicating significant hair-pulling symptoms. Scores increased to 22 during a setback, later decreased to as low as 4, fluctuated around 6, and at other times fluctuated between 6 and 20 with increases after episodes of pulling due to boredom.",
+            "changes_over_time": "Fluctuated from 18 to 22 during a setback, then decreased to 4 with improvement; later increased up to 20 after episodes of pulling due to boredom; and at times fluctuated around 6."
+        },
+        {
+            "procedure_name": "Beck Depression Inventory",
+            "date": "Not specified",
+            "findings": "Ms. A's score was 13, indicating moderate levels of depression. Later improved to 12; subsequently reported 0 during an improvement period, and in another report further improved to 4.",
+            "changes_over_time": "Fluctuated, initially at 13; decreased to 12 on one follow-up; reported 0 during an improvement period; and also reported a decrease to 4 at a later visit."
+        },
+        {
+            "procedure_name": "Beck Anxiety Inventory",
+            "date": "Not specified",
+            "findings": "Ms. A's score was 16, indicating moderate anxiety. Later decreased to 7; then decreased to 3, and in another report decreased to 0, indicating a reduction in anxiety symptoms.",
+            "changes_over_time": "Scores decreased from 16 to 7, then to 3; and, in another report, to 0."
+        },
+        {
+            "procedure_name": "Paroxetine dosage",
+            "date": "Not specified",
+            "findings": "Started at 20 mg/day, increased to 40 mg/day, then decreased to 20 mg/day, followed by increases to 30 mg/day, 50 mg/day, and finally to 60 mg/day.",
+            "changes_over_time": "Doses adjusted several times based on response and side effects, with primary adjustments occurring in line with symptom severity."
+        },
+        {
+            "procedure_name": "Lorazepam",
+            "date": "Not specified",
+            "findings": "Prescribed 0.5 mg t.i.d. as needed.",
+            "changes_over_time": "Used regularly for increased anxiety when needed."
+        },
+        {
+            "procedure_name": "Haloperidol",
+            "date": "Not specified",
+            "findings": "Initial dose was 0.25 mg/day, increased to 0.5 mg/day.",
+            "changes_over_time": "Dosage adjusted following initial response to help reduce urges significantly after previous treatment attempts."
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinary Protein Excretion",
+            "date": "Not specified",
+            "findings": "24-hour urinary protein excretion was 8.34 g.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Albumin Test",
+            "date": "Not specified",
+            "findings": "Serum albumin was 24 g/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Cholesterol Test",
+            "date": "Not specified",
+            "findings": "Serum cholesterol was 4.55 mmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Creatinine Test",
+            "date": "Not specified",
+            "findings": "Serum creatinine was 53 mmol/L.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Renal biopsy / Histopathology (First Biopsy)",
+            "date": "1999",
+            "findings": "Light microscopy revealed 14 glomeruli with global sclerosis (in one glomerulus), segmental sclerosis (in two glomeruli), vessels with spheroidal hyaline degeneration (in two glomeruli), mesangial enlargement (in nine glomeruli), focal tubular atrophy, segmental fibrous proliferation, and inflammatory cell infiltrates in the tubulointerstitium but no lesions of small vessels. Immunofluorescence showed scattered mesangial deposits of both IgA (++) and IgM (+) but without deposits of IgG, C3, C4, C1q, fibrin, k, and l in five glomeruli.",
+            "changes_over_time": "Renal biopsy performed for the second time in 2002 revealed nine glomeruli with segmental sclerosis (in one glomerulus), mild segmental mesangial proliferation (in eight glomeruli), renal tubular atrophy, focal fibrous proliferation, and inflammatory cell infiltrates in the tubulointerstitium but no lesions in small vessels. Immunofluorescence showed scattered mesangial deposits of IgA (+++) but without deposit of IgM, IgG, C3, C4, C1q, fibrin, k, and l in five glomeruli. Electron microscopy showed effacement of podocyte foot processes, partial thickened and sclerosing glomerular basement membrane, mesangial hypercellularity, and subendothelial deposition of an electron dense material."
+        },
+        {
+            "procedure_name": "Renal biopsy / Histopathology (Second Biopsy)",
+            "date": "2002",
+            "findings": "Nine glomeruli with segmental sclerosis (in one glomerulus), mild segmental mesangial proliferation (in eight glomeruli), renal tubular atrophy, focal fibrous proliferation, and inflammatory cell infiltrates in the tubulointerstitium but no lesions in small vessels. Immunofluorescence showed scattered mesangial deposits of IgA (+++) but without deposit of IgM, IgG, C3, C4, C1q, fibrin, k, and l in five glomeruli. Electron microscopy showed effacement of podocyte foot processes, partial thickened and sclerosing glomerular basement membrane, mesangial hypercellularity, and subendothelial deposition of an electron dense material.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

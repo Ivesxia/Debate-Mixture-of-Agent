@@ -1,0 +1,22 @@
+{
+    "Type": "toxiceffects",
+    "Number": 138,
+    "Selected": "Yes",
+    "Final Name": "Cocaine intoxication",
+    "Case URL": 35561504,
+    "Initial Presentation": {
+        "Basic Information": "The patient was a 56-year-old man. Notable demographic details include a history of working as a fisherman and a geographic location consistent with a drug dealing district. The environmental temperature at the time of discovery was 16.5°C.",
+        "Clinical Presentation": "The patient was found dead on the street in the early hours before dawn. His body temperature was 38.5°C. History reported by relatives included cocaine abuse. No prior treatment or healthcare interventions were noted.",
+        "Physical Examination": "External examination of the body showed no injuries or fractures of any kind. Hypostasis moved completely to the newly dependent zones. Rigor mortis had not set in.",
+        "Past Medical History": "Relatives reported a history of cocaine abuse. No mention of other past medical conditions or family history of diseases.",
+        "Initial Test Results": "A rapid antigenic nasopharyngeal swab for Severe Acute Respiratory Syndrome CoronaVirus-2 (SARS-CoV-2) detection (PANBIO™ Covid-19 Ag Rapid Test) was performed with a negative result."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient was a 56-year-old man. Notable demographic details include a history of working as a fisherman and a geographic location consistent with a drug dealing district. The environmental temperature at the time of discovery was 16.5°C.",
+        "Clinical Presentation": "The patient was found dead on the street in the early hours before dawn. His body temperature was 38.5°C. History reported by relatives included cocaine abuse. No prior treatment or healthcare interventions were noted.",
+        "Physical Examination": "External examination of the body showed no injuries or fractures of any kind. Hypostasis moved completely to the newly dependent zones. Rigor mortis had not set in.",
+        "Past Medical History": "Relatives reported a history of cocaine abuse. No mention of other past medical conditions or family history of diseases.",
+        "Initial Test Results": "A rapid antigenic nasopharyngeal swab for Severe Acute Respiratory Syndrome CoronaVirus-2 (SARS-CoV-2) detection (PANBIO™ Covid-19 Ag Rapid Test) was performed with a negative result.",
+        "Further Diagnostic Tests": ""
+    }
+}

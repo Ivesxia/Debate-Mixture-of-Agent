@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hormone analysis",
+            "date": "Not specified",
+            "findings": "Patient 1: Severe growth hormone deficiency (GHD), mild central hypothyroidism, possible LH/FSH deficiency. Patient 2: GHD with undetectable IGF-I.",
+            "changes_over_time": "Patient 1's growth velocity increased to 22 cm/y after commencing rhGH treatment. Patient 2's growth velocity increased from 6.6 cm/y to 15 cm/y after treatment."
+        },
+        {
+            "procedure_name": "Endocrine testing",
+            "date": "Not specified",
+            "findings": "In the first patient, revealed mild central hypothyroidism and severe growth hormone deficiency (GHD). The second patient had GHD, LH/FSH deficiency, TSH deficiency, ACTH deficiency, and central hypothyroidism.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Patient 1: Small anterior pituitary, absent pituitary stalk, and ectopic posterior pituitary (EPP) at the tuber cinereum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "2 months of age (Patient 2)",
+            "findings": "Thin corpus callosum and a cavum septum pellucidum; bilateral colobomata.",
+            "changes_over_time": "MRI findings in Patient 2 showed progression of abnormalities from 2 months to 20 months of age."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "20 months of age (Patient 2)",
+            "findings": "Small anterior pituitary and an absent pituitary stalk with an ectopic posterior pituitary (EPP) at the tuber cinereum.",
+            "changes_over_time": "As compared to 2 months of age, abnormalities progressed by 20 months."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Generalized white matter loss and midline abnormalities (cavum septum pellucidum and vergae, small anterior pituitary, a single anterior cerebral artery, thin optic chiasm).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Syphilis serology",
+            "date": "Not specified",
+            "findings": "Positive syphilis antibody test and a positive Treponema pallidum particle agglutination (TPPA) assay with a titre of >1:5120. Rapid plasma reagin (RPR) was also positive with a titre of 1:16.",
+            "changes_over_time": "Not specified; Repeat serology showed improved findings after treatment."
+        },
+        {
+            "procedure_name": "Treponema pallidum PCR",
+            "date": "Not specified",
+            "findings": "Confirmed positive from one of the lesions. Confirmed positive for Treponema pallidum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete STI screen",
+            "date": "Not specified",
+            "findings": "Otherwise negative including a rapid HIV test.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat syphilis serology",
+            "date": "Four weeks after treatment",
+            "findings": "All three lesions had improved.",
+            "changes_over_time": "Improvement noted in all lesions after four weeks."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histology from right cheek and tongue biopsies supported a diagnosis of syphilis. Ulcer on tongue and superficial ulcers on the right cheek and left ala nasi.",
+            "changes_over_time": "Four weeks later, all three lesions had improved. All three lesions had improved four weeks after treatment."
+        }
+    ]
+}

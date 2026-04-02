@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count with Differential Analysis",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Comprehensive Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Workup",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Assessment for Hypothyroidism",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Assessment for Hypogonadism",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Assessment for Low Vitamin Levels",
+            "date": "Not specified",
+            "findings": "Noncontributory",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Volumetric MRI of the brain",
+            "date": "Not specified",
+            "findings": "Stable age-related volume loss and superimposed white matter changes suggesting chronic microvascular ischemia; hippocampal volume higher than the 5th percentile, lateral ventricular volume at the 79th percentile, both within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Montreal Cognitive Assessment",
+            "date": "Not specified",
+            "findings": "Score of 20 out of 30, consistent with mild neurocognitive disorder.",
+            "changes_over_time": "Score dropped by 6 points over the past 14 months."
+        },
+        {
+            "procedure_name": "Accelerometer/Actigraphy",
+            "date": "Not specified",
+            "findings": "Average of 836 steps per day; 440 steps per day when excluding one long walk.",
+            "changes_over_time": "Increased average step count to approximately 4,000 steps per day after medication adjustments over 3 weeks."
+        }
+    ]
+}

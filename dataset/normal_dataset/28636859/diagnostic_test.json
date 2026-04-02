@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vitamin B12 Level",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyrotropin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Oligoclonal banding was not present; cytologic studies showed increased lymphocytes that were polymorphous and occasionally reactive; immunophenotypic evaluation did not reveal evidence of a monoclonal B-cell or unusual T-cell population.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Admission",
+            "findings": "Opening pressure: Not available. Color: Colorless. Turbidity: Slight. Xanthochromia: None. Red cells: 241. Nucleated cells: 1280. Lymphocytes: 79%. Glucose: <2 mg/dL. Protein: 4620 mg/dL. Albumin: 3000 mg/dL. IgG: 1840 mg/dL. Cytology: abundant lymphocytes that were polymorphous, enlarged, reactive, and atypical.",
+            "changes_over_time": "Glucose level decreased from 41 mg/dL 3 months prior to less than 2 mg/dL on admission; protein level increased from 207 mg/dL to 4620 mg/dL."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the lumbar spine",
+            "date": "Not specified",
+            "findings": "Disk protrusions, hypertrophy of the ligamentum flavum, and facet arthropathy resulting in moderate to severe neural foraminal narrowing at the L4–L5 and L5–S1 levels. Thickened and clumped appearance of nerve roots between L3 and S1, with enhancement on contrast-enhanced images.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "Subcentimeter pulmonary nodules in the bilateral lower lobes that remained unchanged over a period of 4 years.",
+            "changes_over_time": "No clinically significant change in previously identified pulmonary nodules."
+        },
+        {
+            "procedure_name": "MRI of the lumbar spine and head",
+            "date": "Not specified",
+            "findings": "Diffuse, irregular, abnormal hyperintensity in the spinal cord extending from T10 inferiorly to the conus. Marked thickening and enhancement of the nerve roots with severe mass effect on the conus. Abnormal diffuse hyperintensity in the cerebral sulci and patchy ill-defined foci of enhancement in the periventricular white matter on the brain MRI.",
+            "changes_over_time": "Gradual progression of the clumping, thickening, and enhancement of the cauda equina nerve roots."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Nerve-conduction studies and needle electromyography",
+            "date": "3 months before admission",
+            "findings": "Nerve-conduction studies: sensory and motor responses were normal and symmetric; Hoffmann’s reflex was absent at the left soleus and normal at the right soleus. Needle electromyography: diminished recruitment of long-duration, polyphasic motor-unit potentials in proximal and distal muscles of the L5 myotome; right leg electromyography results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat nerve-conduction studies and electromyography",
+            "date": "Not specified",
+            "findings": "Nerve-conduction studies: asymmetric attenuation in the amplitudes of sensory and motor responses, more severe on the left than on the right; no evidence of primary demyelination. Electromyography: abnormal spontaneous activity in multiple muscles; evidence of acute or recent nerve injury in multiple muscles.",
+            "changes_over_time": "Substantial deterioration had occurred since the initial study."
+        },
+        {
+            "procedure_name": "Nerve-root biopsy",
+            "date": "Not specified",
+            "findings": "Marked increase in cellularity; infiltration by neoplastic lymphocytes; immunohistochemical staining confirmed the population was lymphocytic with large neoplastic lymphocytes.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

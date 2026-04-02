@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Routine Laboratory Examinations",
+            "date": "Not specified",
+            "findings": "Findings were within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Findings were normal; Normal findings from the CT scan.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Tensilon Test",
+            "date": "Not specified",
+            "findings": "Findings were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Findings were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biofeedback",
+            "date": "Not specified",
+            "findings": "Ms. A experienced significant bilateral contractions of the orbicularis oculi and oromandibular hypermotility. EMG potential ranged from 100 to 200 µV initially, with levels during relaxed periods between 10 and 20 µV, indicating muscle tension. Right finger temperature ranged from 92.0°F to 92.3°F initially and increased over sessions (increase of 1.2°F during therapy).",
+            "changes_over_time": "Improvement in EMG potential observed; Ms. A's symptoms showed gradual improvement with her blepharospasm decreasing during treatment sessions, and at the end of the treatment, she was often free from spasm for up to 30 minutes. However, she reported increased symptoms at home attributed to her husband's illness three months after treatment began."
+        }
+    ]
+}

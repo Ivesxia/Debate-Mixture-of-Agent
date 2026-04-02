@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing for DICER1 mutations",
+            "date": "Not specified",
+            "findings": "Case 1: Identified a deleterious germline DICER1 mutation c.3505dupT (p.[Ser1169Phefs*8]) in exon 21 and a somatic mutation c.5439G>T (p.[Glu1813Asp]).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for DICER1 mutations",
+            "date": "Not specified",
+            "findings": "Case 2: Revealed an inherited deleterious germline DICER1 mutation c.3579_3580delCA (predicted p.(Asn1193Lysfs*41)). An acquired somatic mutation in the thyroid carcinoma was identified as c.5438A>G (p.[Glu1813Gly]) (also reported as c.5438A3G).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for DICER1 mutations",
+            "date": "Not specified",
+            "findings": "Case 3: Identified an inherited deleterious germline DICER1 mutation c.2379T>G (predicted p.(Tyr793X)) and a somatic mutation c.5113G>A (p.[Glu1705Lys]). Genetic screening also reported: inherited deleterious germline mutation c.2379T 3G; acquired somatic mutation c.5113G 3A (p.[Glu1705Lys]) detected in thyroid carcinoma.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "At 7 years of age",
+            "findings": "Multiple nodules within both lobes of the thyroid.",
+            "changes_over_time": "Growth of the thyroid mass continued, leading to total thyroidectomy."
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "At 7 years of age",
+            "findings": "Clinically unsuspected thyroid nodule within the left lobe.",
+            "changes_over_time": "Nodule was removed, diagnosed as follicular variant papillary thyroid carcinoma."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT)",
+            "date": "Interval between PPB and thyroid diagnoses",
+            "findings": "Frequent scans were employed.",
+            "changes_over_time": "Specific findings not disclosed, but the total number of CT scans was nine, with an estimated radiation dose to the thyroid of 180 mGy."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thyroidectomy",
+            "date": "9 years",
+            "findings": "Pathological review revealed invasive follicular variant papillary thyroid carcinoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

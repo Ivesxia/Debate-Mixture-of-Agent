@@ -1,0 +1,73 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fundus Auto-fluorescence",
+            "date": "Not specified",
+            "findings": "Reticular pattern of hypoauto-fluorescence in the superior macula, focal hyperauto-fluorescence corresponding to drusen, and tiny hypoauto-fluorescent dots resembling ground pepper scattered throughout the central macula.",
+            "changes_over_time": "At last registered clinical evaluation, presence of drusen mostly in peripheral macula and absence of central macular atrophy noted."
+        },
+        {
+            "procedure_name": "Fluorescein Angiography (FA)",
+            "date": "11 years before death",
+            "findings": "Hyperfluorescent spots in the central macula corresponding to macular neovascularization (MNV) and drusen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fluorescein Angiography (FA)",
+            "date": "Not specified",
+            "findings": "Angiographic evidence of nonexudative type 1 macular neovascularization (MNV) in the left eye, with poorly defined staining throughout the central macula.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "OCT",
+            "date": "10 months after presentation",
+            "findings": "B-scans showed shallow irregular retinal pigment epithelium elevation/detachment (SIRE) without evidence of exudation.",
+            "changes_over_time": "SIRE maintained a consistent appearance over time."
+        },
+        {
+            "procedure_name": "OCT",
+            "date": "2.3 years after presentation",
+            "findings": "Small asymptomatic subretinal hemorrhage observed in the superior temporal macula.",
+            "changes_over_time": "Resolved without treatment within 3 months."
+        },
+        {
+            "procedure_name": "OCT",
+            "date": "9.3 years after presentation",
+            "findings": "No evidence of macular exudation in either eye.",
+            "changes_over_time": "Best-corrected visual acuity was 20/200 in the right eye and 20/30 in the left eye."
+        },
+        {
+            "procedure_name": "Ultra-wide field color imaging",
+            "date": "9.3 years after presentation",
+            "findings": "Presence of drusen mostly in peripheral macula and absence of central macular atrophy.",
+            "changes_over_time": "No changes in the area of SIRE visible over time; remained stable."
+        },
+        {
+            "procedure_name": "NIR and OCT Examination",
+            "date": "10 years, 8 years, and 1 year before patient death",
+            "findings": "Total area of SIRE measured by a retina specialist. The area of MNV was 13.70 mm².",
+            "changes_over_time": "The area of MNV increased over time, showing measurements of 11.36 mm² at 10 years, 12.02 mm² at 8 years, and 13.70 mm² at 1 year before death; growth rate of MNV was 0.26 mm²/year over 9 years."
+        },
+        {
+            "procedure_name": "Near-infrared reflectance (NIR)",
+            "date": "9 years before death",
+            "findings": "Visualization of drusen and subretinal drusenoid deposits.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Color fundus photography",
+            "date": "Not specified",
+            "findings": "Inactive subretinal fibrosis in the right eye and angiographic evidence of nonexudative type 1 MNV in the left eye.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Histologic Analysis",
+            "date": "16 months after the last clinical examination",
+            "findings": "Histologically confirmed type 1 MNV occupying half of the macular region, with fibrovascular tissue and normal retinal pigment epithelium.",
+            "changes_over_time": "Histologic results correlated with in vivo OCT findings despite a 16-month interval."
+        }
+    ]
+}

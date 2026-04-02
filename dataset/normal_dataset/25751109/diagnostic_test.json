@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified",
+            "findings": "Initially normal, with an increase observed before the fourth IVGC infusion: ALT 79 U/L, GGT 227 U/L, ALP 207 U/L. 5-fold increase of serum aspartate aminotransferase/alanine aminotransferase concentrations in patient 1.",
+            "changes_over_time": "Normal liver function was restored after discontinuation of simvastatin and IVGC for 2 weeks: ALT 20 U/L, AST 15 U/L, GGT 34 U/L, ALP 43 U/L. In patient 1, liver function remained normal after resuming IVGC without simvastatin."
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified",
+            "findings": "Baseline liver function normal, with a slight increase of ALT to 41 U/L after the fifth IVGC cycle (cumulative MP dose 2.5 g). Slight increase of AST after the fifth cycle of IVGC in patient 2. Further increase was observed: ALT 133 U/L and AST 64 U/L.",
+            "changes_over_time": "Three weeks post-IVGC discontinuation, further increase in serum AST and ALT was noted, followed by spontaneous progressive normalization of liver function; in patient 2, progressive normalization occurred after statin withdrawal."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Liver ultrasound",
+            "date": "Not specified",
+            "findings": "Moderate steatosis, without gallbladder and bile duct abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Consistent with ultrasound results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "6 weeks after discontinuation of IVGC and 1 week after stopping rosuvastatin and lysine acetylsalicylate (in patient 2)",
+            "findings": "Moderate lymphocytic (lymphomonocytic) portal and lobular inflammation, with scattered plasma cells and eosinophils, focal interface and bridging necrosis, and diffuse centrilobular necrosis, consistent with a diagnosis of acute hepatitis of probable toxic etiology.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

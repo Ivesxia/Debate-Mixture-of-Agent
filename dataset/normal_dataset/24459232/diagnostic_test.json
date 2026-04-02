@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Creatinine",
+            "date": "Not specified",
+            "findings": "3.05 mg/dL (270 mmol/L); normal urine sediment.",
+            "changes_over_time": "In May 2009, lowest serum creatinine measured was 2.3 mg/dL two months post-transplantation. Serum creatinine was 3.3 mg/dL at the first allograft biopsy taken 4 months after transplantation, indicating initial decline and subsequent increase."
+        },
+        {
+            "procedure_name": "APRT Activity Measurement",
+            "date": "Not specified",
+            "findings": "APRT activity of red blood cells was markedly reduced to a level of 2.5 nmol/h per mg (reference range: 520–800 nmol/h per mg; reference 520–80 nmol/h per mg), consistent with APRT deficiency.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Atrophy and several cysts in both kidneys and stones in the left kidney.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Allograft biopsy",
+            "date": "4 months after the first transplantation in 2009",
+            "findings": "Normal glomerular and vascular pattern with mild interstitial fibrosis and tubular atrophy; crystals were not found in reanalysis; serum creatinine was 3.3 mg/dl at the time of the biopsy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Allograft biopsy",
+            "date": "8 months after the first transplantation in 2009",
+            "findings": "Mild tubular cell necrosis and tubuli filled with amorphous material; no crystals were found.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Allograft biopsy",
+            "date": "10 days post-transplantation in 2012",
+            "findings": "Normal glomerular pattern and no signs of rejection; extensive acute tubular injury and intratubular obstruction by needle-shaped crystals of unknown type.",
+            "changes_over_time": "Crystals were absent in the initial donor biopsy specimen."
+        },
+        {
+            "procedure_name": "Allograft biopsy",
+            "date": "19 days post-transplantation in 2012",
+            "findings": "Normal glomerular pattern and no signs of rejection; extensive acute tubular injury and intratubular obstruction by needle-shaped crystals of unknown type.",
+            "changes_over_time": "Crystals were absent in the initial donor biopsy specimen."
+        },
+        {
+            "procedure_name": "Allograft biopsy",
+            "date": "38 days post-transplantation in 2012",
+            "findings": "Normal glomerular pattern and no signs of rejection; extensive acute tubular injury and intratubular obstruction by needle-shaped crystals of unknown type.",
+            "changes_over_time": "Crystals were absent in the initial donor biopsy specimen."
+        },
+        {
+            "procedure_name": "Genetic Analysis",
+            "date": "Not specified",
+            "findings": "A homozygous mutation in c.188G.A, p.G63D in the APRT gene was found.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

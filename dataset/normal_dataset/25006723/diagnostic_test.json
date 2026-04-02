@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Tests",
+            "date": "Not specified",
+            "findings": "Hematocrit: 33.7%; Hemoglobin: 11.2 g/dl; White-cell count: 10,400 per mm3; Neutrophils: 74%; Lymphocytes: 16%; Platelet count: 177,000 per mm3; Creatinine: 6.83 mg/dl; Glucose: 105 mg/dl.",
+            "changes_over_time": "Hematocrit (%): 33.7 → 30.3 → 26.8; Hemoglobin (g/dl): 11.2 → 10.3 → 8.8; White-cell count (per mm3): 10,400 → 11,400 → 7,400; Neutrophils (%): 74 → 88 → 81; Lymphocytes (%): 16 → 5 → 10; Platelet count (per mm3): 177,000 → 144,000 → 113,000; Creatinine (mg/dl): 6.83 → 6.58 → 6.17; Glucose (mg/dl): 105 → 154 → 131."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Not specified",
+            "findings": "Cerebrospinal fluid was colorless and clear with no xanthochromia; protein 65 mg/dl; mild pleocytosis.",
+            "changes_over_time": "On day 6, repeat CSF showed protein elevation to 99 mg/dl and an increase in white cell count."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Day 6",
+            "findings": "Cerebrospinal fluid was colorless and clear with no xanthochromia; protein 99 mg/dl; increased white cell count.",
+            "changes_over_time": "Compared with the prior CSF, protein increased from 65 mg/dl and the white cell count increased."
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Day 2",
+            "findings": "Remained sterile.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Day 1",
+            "findings": "Mild, scattered white-matter changes consistent with chronic microangiopathic disease, predominantly in the periventricular and subcortical regions and in the midbrain region.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Day 3",
+            "findings": "New, progressive, hyperintense punctate and linear cortical and subcortical foci bilaterally; some foci with restricted diffusion suggestive of infarction.",
+            "changes_over_time": "New lesions relative to day 1."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Day 6",
+            "findings": "New punctate focus of restricted diffusion in the right pons; diffuse hyperintense signal in the cerebellar vermis bilaterally; previously noted findings unchanged or slightly less conspicuous.",
+            "changes_over_time": "Progression from day 3 with additional pontine and cerebellar findings."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Day 10",
+            "findings": "Numerous new punctate cerebellar infarcts without susceptibility changes suggestive of microhemorrhage; previously noted findings unchanged.",
+            "changes_over_time": "New cerebellar infarcts compared with prior imaging."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Atelectasis and cholelithiasis with no evidence of cholecystitis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Cerebrospinal fluid was colorless, clear, with no xanthochromia; protein 65 mg/dl; mild pleocytosis.",
+            "changes_over_time": "On day 6, repeat lumbar puncture showed an elevation in CSF protein to 99 mg/dl and an increase in white cell count."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Day 6",
+            "findings": "Repeat procedure: CSF protein 99 mg/dl with increased white cell count.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

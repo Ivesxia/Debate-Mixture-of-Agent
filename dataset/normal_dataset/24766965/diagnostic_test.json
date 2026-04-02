@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Ferritin Concentration",
+            "date": "December, 2011",
+            "findings": "1125 μg/L (normal range 20–322)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Iron Concentration",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transferrin Saturation",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA testing",
+            "date": "Not specified",
+            "findings": "A point mutation (c.–160A →G) in the iron-response element of the 5ʹ untranslated region of the FTL gene in all affected family members.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Hepatobiliary ultrasonography",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Slit lamp examination",
+            "date": "Not specified",
+            "findings": "Cataracts with bilateral central and peripheral crystalline flecks in a radial pattern; best identified by retroillumination.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cataract surgery",
+            "date": "December, 2013",
+            "findings": "Successful cataract surgery on one eye.",
+            "changes_over_time": "Awaiting surgery for the second eye."
+        },
+        {
+            "procedure_name": "Therapeutic phlebotomy",
+            "date": "Not specified",
+            "findings": "Patient was later found to be wild-type for HFE loci C282 and H63.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

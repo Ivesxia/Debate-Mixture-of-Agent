@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "Not specified",
+            "findings": "Increased free T4 (fT4) and free T3 (fT3) with suppressed TSH in the index patient; increased fT4 and fT3 with suppressed TSH at presentation in multiple individuals. Normal fT4 levels in third child (IV.3) at age 8. Youngest child (IV.4) showed TSH suppression at 6 months, with fT4 at 1.37 ng/dL still normal.",
+            "changes_over_time": "All thiamazol-treated children show normal fT4 and fT3 values during treatment for varying durations (3 years for IV.1, 2 years for IV.2, 1 year for IV.3, and 1.5 years for IV.4). The youngest child exhibited TSH suppression at 6 months and was treated for hyperthyroidism starting at 2 years."
+        },
+        {
+            "procedure_name": "TSH measurement",
+            "date": "Not specified",
+            "findings": "TSH levels were suppressed: TSH/H110210.01 mU/L in the youngest boy (IV.4).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "DNA Sequencing",
+            "date": "Not specified",
+            "findings": "A newly discovered TSHR mutation L665F in transmembrane helix 7 of the receptor was detected in six members of this family, indicating constitutive activation for the Gs pathway.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Surgery",
+            "date": "22 years",
+            "findings": "The index patient underwent thyroid surgery after experiencing increased free T4 levels exceeding 40.94 pmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thiamazol treatment",
+            "date": "Not specified",
+            "findings": "Thiamazol therapy led to normal fT4 levels in treated children.",
+            "changes_over_time": "Currently, all thiamazol-treated children show normal fT4 and fT3 values during the antithyroid drug treatment for varying durations."
+        }
+    ]
+}

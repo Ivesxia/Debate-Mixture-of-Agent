@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyrotropin",
+            "date": "Not specified",
+            "findings": "26.4 μU per milliliter (normal range, 0.4 to 5.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroglobulin",
+            "date": "Not specified",
+            "findings": "1.8 ng per milliliter (normal range, 4 to 40)",
+            "changes_over_time": "Blood level of thyroglobulin was less than 0.2 ng per milliliter one month later; remained stable over time as reported."
+        },
+        {
+            "procedure_name": "Calcium, Phosphorus, Thyrotropin, and Thyroglobulin Antibody Levels",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "14 years after near-total thyroidectomy",
+            "findings": "Nodule, 9 cm in diameter, in the left lobe of the thyroid.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the neck",
+            "date": "When the patient was 34 years of age",
+            "findings": "An oval, homogeneous soft-tissue mass seen in the left side of the neck, at the level of the thyroid cartilage.",
+            "changes_over_time": "Corresponding solid mass, 4.7 cm by 3.4 cm by 4.0 cm, seen on subsequent ultrasound."
+        },
+        {
+            "procedure_name": "Whole-body scan",
+            "date": "Not specified.",
+            "findings": "Single, prominent focus of iodine uptake diagnostic for tissue of thyroid origin.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bilateral mammogram",
+            "date": "When the patient was 35.5 years of age",
+            "findings": "Previous biopsy clips, no other clinically significant findings.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Focused ultrasound of the left breast",
+            "date": "When the patient was 35.5 years of age",
+            "findings": "A tubular, predominantly hypoechoic, well-defined structure, 5 mm by 8 mm, with an echogenic, intralesional solid component.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the breast",
+            "date": "One month after focused ultrasound",
+            "findings": "A round, enhancing mass with circumscribed margins in the upper central left breast.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid ultrasonography",
+            "date": "At age 36.5 years",
+            "findings": "Small hypoechoic region of the left thyroid bed measuring 6 mm, increased from 3 mm 1.5 years earlier.",
+            "changes_over_time": "Increase in size from 3 mm to 6 mm."
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Age 33.5",
+            "findings": "Small amount of thyroid tissue on the right side and a new echogenic thyroid nodule on the left side, which displaced the carotid artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Eight months after initial examination",
+            "findings": "Left thyroid nodule measured 6 cm in diameter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Whole-body scanning",
+            "date": "Not specified",
+            "findings": "Iodine uptake in the midline and the right side of the neck, suggestive of a remnant of thyroid tissue.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-hour uptake of radioactive iodine (iodine-123)",
+            "date": "Not specified",
+            "findings": "9%",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-needle aspiration",
+            "date": "Not specified",
+            "findings": "Cytologic features that were suspicious for a follicular neoplasm; cytologic examination reportedly suspicious for a follicular neoplasm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Core needle biopsy",
+            "date": "Not specified",
+            "findings": "Suspicious for a follicular neoplasm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fine-needle aspiration biopsy",
+            "date": "Age 35.5",
+            "findings": "Ductal carcinoma in situ and benign ductal hyperplasia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Excisional biopsies",
+            "date": "Over 5 months following the prior biopsy",
+            "findings": "Ductal carcinoma in situ (grade 2), low-grade phyllodes tumor, hamartoma, atypical ductal hyperplasia, and proliferative fibrocystic changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing",
+            "date": "Not specified",
+            "findings": "Nonsense mutation, R233X (c.697C→T), in PTEN, diagnostic for the Cowden syndrome.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

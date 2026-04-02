@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bronchoscopy and Biopsy",
+            "date": "Not specified",
+            "findings": "Microscopic pathologic review of the glottic lesion revealed minute fragments of nonkeratinizing stratified epithelium with vague papillary appearance and occasional perinuclear cytologic changes including nuclear enlargement and darker than normal nuclear staining pattern. Polymerase chain reaction evaluation was negative for human papilloma virus (HPV). Minute fragments of nonkeratinizing stratified epithelium with vague papillary appearance; negative for human papilloma virus (HPV).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Flexible Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Obstructive glottic edema at the vocal cords with pinpoint airway.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Direct Laryngoscopy and Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Presence of an exophytic posterior glottic mass and edematous, polypoid lesions involving bilateral true vocal cords with grossly keratinized-appearing opposing edges resembling granulation tissue. Exophytic posterior glottic mass and edematous, polypoid lesions involving bilateral true vocal cords.",
+            "changes_over_time": "Postoperatively, the patient had resolution of his stridor."
+        }
+    ]
+}

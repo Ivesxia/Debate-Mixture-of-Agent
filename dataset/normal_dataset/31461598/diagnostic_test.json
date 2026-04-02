@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Prothrombin Time (PT)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Activated Partial Thromboplastin Time (aPTT)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium Level",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Glucose Level",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urea Nitrogen",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Factor VIII",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ristocetin Cofactor",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Von Willebrand Factor",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fibrinogen",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine Pregnancy Test",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Dual-energy CT angiography of the head",
+            "date": "Not specified",
+            "findings": "Did not reveal evidence of a basilar skull fracture or vascular injury.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographs of the cervical spine",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Neuropsychological Assessment",
+            "date": "Not specified",
+            "findings": "The patient had mild difficulties with attention and vigilance, as well as difficulties with some tasks of working memory. Vocabulary, nonverbal reasoning, and reading skills were all well above expected levels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Physical Therapy",
+            "date": "Not specified",
+            "findings": "The patient had limited ocular function, including impaired smooth pursuit movements, saccades, convergence, and accommodation, and impaired vestibular function. Diagnosis of benign paroxysmal positional vertigo (BPPV) was made.",
+            "changes_over_time": "By the patient's second appointment, the BPPV had resolved and other treatments for vestibular and ocular impairment and exertion intolerance were initiated."
+        }
+    ]
+}

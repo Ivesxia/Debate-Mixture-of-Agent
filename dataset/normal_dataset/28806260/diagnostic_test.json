@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "68Ga-PSMA-ligand PET/CT",
+            "date": "Not specified",
+            "findings": "Solitary 7-mm right perihilar (level 11R) noncalcified node with mild to moderate 68Ga-PSMA-ligand avidity; uptake slightly less than background liver. CT scan demonstrated scattered bilateral micronodules (<5 mm), which were stable over several years.",
+            "changes_over_time": "A follow-up PET/CT performed 3 months later showed a mild reduction in 68Ga-PSMA-ligand uptake within the morphologically stable node."
+        },
+        {
+            "procedure_name": "PET/CT",
+            "date": "3 months later (after bronchoscopy)",
+            "findings": "Mild reduction in 68Ga-PSMA-ligand uptake within the morphologically stable node.",
+            "changes_over_time": "Reduction in 68Ga-PSMA-ligand uptake observed."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy with transbronchial fine needle aspirate",
+            "date": "Not specified",
+            "findings": "Anthracosilicosis with macrophages in aggregates containing abundant anthracotic pigment and birefringent silica.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

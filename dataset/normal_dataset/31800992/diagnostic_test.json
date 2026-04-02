@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Basic metabolic panel and liver-function tests",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "White blood cell count",
+            "date": "Not specified",
+            "findings": "15,240 per cubic millimeter with 89% neutrophils, 5% atypical lymphocytes, 4% lymphocytes, 1% monocytes, and 1% basophils.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "42.3%",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "392,000 per cubic millimeter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "5 mm per hour (normal range, 0 to 18).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "C-reactive protein level",
+            "date": "Not specified",
+            "findings": "1.4 mg per liter (normal range, 0 to 3).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatine kinase level",
+            "date": "Not specified",
+            "findings": "162 U per liter (normal range, 26 to 192).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Aldolase level",
+            "date": "Not specified",
+            "findings": "5.8 U per liter (normal range, <7.7).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anti-nuclear antibodies assay",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Patchy opacities in the right lower and middle lobes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Perihilar nodule measuring 1.3 cm by 1.0 cm in the right lower lobe with enlarged right paratracheal lymph nodes and ground-glass opacities in the right lower lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PET-CT scan",
+            "date": "Not specified",
+            "findings": "Uptake of 18F-fluorodeoxyglucose in the right-lower-lobe lung nodule and perihilar, paratracheal, and prevascular lymph nodes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified",
+            "findings": "A focus of enhancement, 6 mm in diameter, at the medial inferior left cerebellum.",
+            "changes_over_time": "Repeat MRI of the head 2 months later showed multiple, new, punctate, enhancing foci with low diffusivity throughout the brain parenchyma, findings consistent with metastatic disease."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "2 months after treatment",
+            "findings": "Multiple, new, punctate, enhancing foci with low diffusivity throughout the brain parenchyma, findings consistent with metastatic disease.",
+            "changes_over_time": "Decrease in the size and number of the metastatic brain lesions but new hepatic hypodensities and a left adrenal mass consistent with progressive metastatic disease."
+        },
+        {
+            "procedure_name": "Repeat chest CT",
+            "date": "Not specified",
+            "findings": "Complete resolution of disease.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Interface dermatitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus rhythm at a rate of 97 beats per minute.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy with lymph-node biopsy",
+            "date": "Not specified",
+            "findings": "Metastatic small-cell lung carcinoma, with typical immunohistochemical staining pattern.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endobronchial ultrasound-guided core biopsy",
+            "date": "Not specified",
+            "findings": "Metastatic small-cell lung carcinoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

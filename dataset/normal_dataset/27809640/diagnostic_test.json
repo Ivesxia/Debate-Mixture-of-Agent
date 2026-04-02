@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bone turnover markers",
+            "date": "Not specified",
+            "findings": "Osteoprotegerin < 0.4 pmol/L; RANKL 9.1 – 23.2 pmol/L; RANKL/OPG ratio 13 – 33.3; TRAP-5b elevated; Osteocalcin upper normal range; Deoxypyridinoline (DPD) elevated in patient 1 and patient 2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Growth hormone stimulation test",
+            "date": "5 years for patient 1",
+            "findings": "Maximum GH level 6.27 ng/ml; insufficient growth hormone levels after stimulation.",
+            "changes_over_time": "Growth hormone therapy resulted in initial catch-up growth in patient 1 but was discontinued due to low serum levels of IGF-1 and IGFBP-3; therapy was discontinued due to compliance issues."
+        },
+        {
+            "procedure_name": "Growth hormone stimulation test",
+            "date": "2 years for patient 2",
+            "findings": "Maximum GH level 6.08 ng/ml (norm > 7.25 ng/ml); consistent with growth hormone deficiency.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Growth hormone stimulation test",
+            "date": "Not specified",
+            "findings": "Patient 3: IGF-1 level normal; did not undergo growth hormone stimulation test.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Incomplete partition of the cochlea Type III on the right and a common cavity on the left. Middle and inner ear are clearly separated, increased sclerosis of the petrous bone in general.",
+            "changes_over_time": "CT scans at the age of 4 months and 2 years showed a complex, cystic malformation of the inner ear and vestibular structures, without separation of inner and middle ear."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "15 months of age for patient 2",
+            "findings": "CT scans revealed a complex cystic malformation of the inner ear and vestibular structures, without separation of inner and middle ear.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "No structural changes of the pituitary or compromise by surrounding skeletal structures was detected.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Hearing test (BERA)",
+            "date": "Not specified",
+            "findings": "At 2 months of age, patient 2 had a click-threshold of 70 dB right and 60 dB left, which increased to 100 dB right and 70 dB left at 2 months.",
+            "changes_over_time": "Progression of hearing loss diagnosed, with thresholds at 15 months being 95 dB bilateral and at 20 months being unverifiable."
+        }
+    ]
+}

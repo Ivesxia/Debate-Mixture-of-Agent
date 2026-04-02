@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma Aldosterone",
+            "date": "Not specified",
+            "findings": "Plasma aldosterone was 24 ng/dL and suppressed PRA (0.6 ng/mL/h) during treatment with ACE-I.",
+            "changes_over_time": "Postoperatively, plasma aldosterone levels decreased, but 14 months after surgery (May 2010), plasma aldosterone increased and PRA remained suppressed."
+        },
+        {
+            "procedure_name": "Hormonal testing",
+            "date": "Not specified",
+            "findings": "Normal catecholamine levels and normal results from dexamethasone suppression tests were reported.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Renal function tests",
+            "date": "Not specified",
+            "findings": "The patient had reduced renal function, which progressed to end-stage renal disease (ESRD).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gene expression studies (HAC15 adrenal cells overexpressing KCNJ5Y152C)",
+            "date": "Not specified",
+            "findings": "In HAC15 adrenal cells overexpressing KCNJ5Y152C compared to the wild-type channel, CYP11B2 expression was increased (4-fold) and there was increased expression of its transcriptional regulator NR4A2.",
+            "changes_over_time": "Significant up-regulation of CYP11B2 (4-fold) and NR4A2 (5.4-fold) in cells overexpressing KCNJ5Y152C compared to wild-type."
+        },
+        {
+            "procedure_name": "Microarray Analysis",
+            "date": "Not specified",
+            "findings": "1.8-fold higher CYP11B2 levels than normal adrenals.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Immunohistochemistry",
+            "date": "Not specified",
+            "findings": "Nodular structures with diffuse KCNJ5 expression and variable CYP11B2 expression.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "KCNJ5 Gene Sequencing",
+            "date": "Not specified",
+            "findings": "Revealed a new p.Y152C germline mutation.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Nodularity in the left adrenal gland (several subcentimeter nodules, the largest being 8 mm).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Adrenal Vein Sampling (AVS)",
+            "date": "Not specified",
+            "findings": "Right adrenal vein was not cannulated successfully.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Left Adrenalectomy",
+            "date": "Not specified",
+            "findings": "Performed on the basis of CT findings and difficult to control blood pressure.",
+            "changes_over_time": "Postoperatively, plasma aldosterone levels had decreased, but PRA remained suppressed."
+        },
+        {
+            "procedure_name": "Electrophysiological Studies",
+            "date": "Not specified",
+            "findings": "Pathological Na+ permeability and cell membrane depolarization due to the p.Y152C mutation.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

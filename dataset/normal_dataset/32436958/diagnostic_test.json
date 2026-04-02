@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid Stimulating Hormone (TSH) Level",
+            "date": "Not specified",
+            "findings": "Normal level of 0.29 uIU/mL (reference range: 0.27 - 4.2).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium Level",
+            "date": "Not specified",
+            "findings": "Normal level of 9.5 mg/dL (reference range: 8.6 - 10.3 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intact Parathyroid Hormone (PTH) Level",
+            "date": "Not specified",
+            "findings": "Significantly elevated level of 199 pg/mL (reference range: 15 - 65).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium, Phosphorus, and Intact PTH Level",
+            "date": "At age 2.5 years",
+            "findings": "PTH increased to 218 pg/mL; calcium 8.8 mg/dL; phosphorus 7.6 mg/dL.",
+            "changes_over_time": "Normal levels until age 2.5 years."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Methylation analysis of exon A/B DMR",
+            "date": "Not specified",
+            "findings": "Patient 1: normal methylation at 45% (normal > 43%) and 57% of exon A/B DMR; Patient 2: reduced methylation at 34% (normal > 43%).",
+            "changes_over_time": "Patient 1 showed normal methylation (57%) at exon A/B, while Patient 2 showed a decrease to 32% at exon A/B."
+        },
+        {
+            "procedure_name": "Whole Genome Sequencing",
+            "date": "Not specified",
+            "findings": "Identified two novel heterozygous GNAS deletions: a 6.4-Kb deletion that includes exon 2 associated with normal methylation (57%) of exon A/B DMR; and a 1,438-bp deletion encompassing the promoter region and 5’UTR of Gsα transcripts associated with reduced methylation (32%) of exon A/B DMR. Identified a 6.4-Kb deletion in Patient 1 and a 1,438-bp deletion in Patient 2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pyrosequencing",
+            "date": "Not specified",
+            "findings": "Patient 2 showed a reduced average methylation level (32%) at CpGs within exon A/B of GNAS compared to normal subjects.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

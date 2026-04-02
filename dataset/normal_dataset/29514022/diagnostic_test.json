@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit: 38.6%; Hemoglobin: 13.2 g/dL; White-cell count: 6720 per mm3; Differential count — Neutrophils: 40.9%, Lymphocytes: 46.6%, Monocytes: 10.3%, Eosinophils: 1.3%, Basophils: 0.6%; Platelet count: 112,000 per mm3; Red-cell count: 4,170,000 per mm3; Mean corpuscular volume: 92.6 fL; Mean corpuscular hemoglobin: 31.7 pg; Mean corpuscular hemoglobin concentration: 34.2 g/dL; Red-cell distribution width: 13.8%; Reticulocyte count: 2.1%; Erythrocyte sedimentation rate: 36 mm/hr; Prothrombin time: 17.6 sec; Prothrombin-time international normalized ratio: 1.4; Partial-thromboplastin time: 40.9 sec; d-dimer: 441 ng/mL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Homocysteine Level",
+            "date": "Not specified",
+            "findings": "365 μmol/L (reference range: 0 to 14).",
+            "changes_over_time": "Initial homocysteine level: 365 μmol/L; after treatment with betaine: 129 μmol per liter."
+        },
+        {
+            "procedure_name": "Amino Acid Testing",
+            "date": "Not specified",
+            "findings": "High plasma methionine level: 570 nmol/mL (reference range: 4 to 44).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CBS sequence analysis",
+            "date": "Not specified",
+            "findings": "The patient was compound heterozygous for two known disease-causing mutations.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head, face, and cervical spine",
+            "date": "Not specified",
+            "findings": "Minimally displaced fractures of the nasal bones bilaterally; no acute intracranial process or fractures of the cervical spine.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified",
+            "findings": "Restricted diffusion in the cortex of the right superior frontal gyrus; marked hyperintensity in the cortex and white matter of the adjacent right frontal lobe consistent with vasogenic edema.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT angiography of the head",
+            "date": "Not specified",
+            "findings": "Nonocclusive filling defect in the anterior aspect of the superior sagittal sinus, a filling defect in the cortical vein of the right frontal lobe, a punctate filling defect in the left internal jugular vein, and an area of mild hypodensity and swelling in the middle aspect of the right superior frontal gyrus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "10 years before admission",
+            "findings": "Normal size and function of the right and left ventricles, no clinically significant valvular disease, and a normal aortic root and ascending aorta.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Reportedly normal at the time.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

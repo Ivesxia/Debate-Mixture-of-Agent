@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "RT-PCR for MERS-CoV",
+            "date": "Not specified",
+            "findings": "Positive for MERS-CoV on bronchial lavage from Patient 1 and on sputum from Patients 2 and 4.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Routine blood counts, serum electrolytes, and renal and liver function tests",
+            "date": "During hospitalization of Patients 2 and 3",
+            "findings": "Results were normal and remained unchanged for Patient 3; Patient 2 experienced worsening renal function.",
+            "changes_over_time": "Patient 3's results remained stable, while Patient 2's renal function was compromised before death."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Showed bilateral hilar interstitial infiltrates and worsening opacities over time.",
+            "changes_over_time": "Chest radiography showed worsening opacities for Patient 2. By November 11, infiltrates had resolved for Patient 3."
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "October 13, 2012",
+            "findings": "Bilateral hilar interstitial infiltrates.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "October 29, 2012",
+            "findings": "Coalescing patchy densities at the base of the right lung.",
+            "changes_over_time": "Worsening opacities observed on follow-up chest radiography."
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "November 6, 2012",
+            "findings": "Coalescing airspace densities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "November 7, 2012",
+            "findings": "Bilateral hilar infiltrates.",
+            "changes_over_time": "Infiltrates resolved by November 11, 2012."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Hemodialysis",
+            "date": "Not specified",
+            "findings": "Required for Patient 1 due to acute renal failure.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemodialysis",
+            "date": "On October 23, 2012",
+            "findings": "Required for Patient 1 due to renal failure.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Granulocyte colony-stimulating factor (G-CSF) treatment",
+            "date": "Not specified",
+            "findings": "Patient 4 exhibited thrombocytopenia and neutropenia, treated with G-CSF.",
+            "changes_over_time": "Treatment was given during hospitalization; specific changes not detailed."
+        },
+        {
+            "procedure_name": "ECG (not explicitly mentioned but referenced implicitly regarding cardiac function)",
+            "date": "Not specified",
+            "findings": "Patient 1 had cardiac failure noted during hospitalization.",
+            "changes_over_time": "Condition worsened, leading to cardiogenic and septic shock."
+        }
+    ]
+}

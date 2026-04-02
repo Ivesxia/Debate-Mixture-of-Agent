@@ -1,0 +1,22 @@
+{
+    "Type": "infertility",
+    "Number": 76,
+    "Selected": "Yes",
+    "Final Name": "hyperprolactinemia",
+    "Case URL": 37269767,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 50-year-old female with a known history of hypothyroidism.",
+        "Clinical Presentation": "The patient presented to the Emergency Department with a three-month history of headaches associated with dizziness and blurry vision. The headache was mainly involving the entire head, without any diurnal variation, and was not associated with nausea, vomiting, photophobia, neck pain or stiffness, or any new behavioral changes. The patient also reported menstrual irregularities, which led to medical attention.",
+        "Physical Examination": "On examination, the patient had a Glasgow Coma Scale (GCS) score of 15 with no other neurological deficits.",
+        "Past Medical History": "The patient has a known history of hypothyroidism.",
+        "Initial Test Results": "Laboratory investigations revealed high prolactin levels (1346 mIU/L)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 50-year-old female with a known history of hypothyroidism.",
+        "Clinical Presentation": "The patient presented to the Emergency Department with a three-month history of headaches associated with dizziness and blurry vision. The headache was mainly involving the entire head, without any diurnal variation, and was not associated with nausea, vomiting, photophobia, neck pain or stiffness, or any new behavioral changes. The patient also reported menstrual irregularities, which led to medical attention.",
+        "Physical Examination": "On examination, the patient had a Glasgow Coma Scale (GCS) score of 15 with no other neurological deficits.",
+        "Past Medical History": "The patient has a known history of hypothyroidism.",
+        "Initial Test Results": "Laboratory investigations revealed high prolactin levels (1346 mIU/L).",
+        "Further Diagnostic Tests": "An MRI pituitary scan was performed. The imaging showed a well-defined, completely suprasellar, homogenously enhancing mass lesion arising from the left lateral aspect of the pituitary infundibulum, abutting the left optic tract and tuber cinereum, measuring approximately 1.1 × 1.2 cm. The pituitary gland was seen separately. The lesion showed intermediate signal intensity on T1 and T2-weighted images."
+    }
+}

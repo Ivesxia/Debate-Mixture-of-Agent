@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "liver function test",
+            "date": "Not specified",
+            "findings": "Elevated gamma-glutamyl transpeptidase (103 IU/L) and alkaline phosphatase (104 IU/L) levels; normal bilirubin (0.4 mg/dL) and transaminase levels (alanine aminotransferase, 26 IU/L; aspartate aminotransferase, 25 IU/L); normal alpha-fetoprotein level (3 mg/L).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "The mass was heterogeneous with slight hyperintensity on T2-weighted images and slight hypointensity on T1-weighted images. Serpentine vessels appeared as flow voids through the mass. No central scar was observed. The rest of the liver parenchyma did not show any dysmorphic changes. The ADC of the mass varied from 0.9 to 1.8 mm2/sec.",
+            "changes_over_time": "Progressive and centripetal enhancement was observed after intravenous injection of a gadolinium chelate."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A large, well-defined isolated hepatic mass in the left lobe that measured 23 cm in diameter with marked heterogeneous enhancement.",
+            "changes_over_time": "The enhancement pattern progressed from peripheral in the arterial phase to more pronounced centripetal enhancement in the portal phase and finally to persistent and less heterogeneous enhancement in the delayed phase."
+        },
+        {
+            "procedure_name": "FDG PET/CT",
+            "date": "Not specified",
+            "findings": "Iso-uptake of the liver mass compared with the normal liver; low FDG uptake was noted.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histopathologic analysis showed a tumor composed of alternating hypo- and hypercellular areas, low Ki-67 proliferation index (estimated to be 5%) and minimal mitotic activity (less than 4 mitotic figures per 10 high-power fields).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "The tumor was composed of adipocytes of various sizes in a fibromyxoid background, with atypical spindle cells (with hyperchromatic and enlarged nuclei) and scattered lipoblasts; no areas of dedifferentiation were identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemistry",
+            "date": "Not specified",
+            "findings": "Substantial nuclear staining for both CDK4 and MDM2.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fibroscopy",
+            "date": "Not specified",
+            "findings": "Well-circumscribed mass of approximately 3×3×2 cm, with a smooth surface, located at the laryngeal side of the left aryepiglottic fold, covering nearby structures including the bilateral vocal cords and left pyriform sinus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transoral Laser Microsurgery",
+            "date": "Not specified",
+            "findings": "The laryngeal mass was excised with negative margins.",
+            "changes_over_time": "The wound had healed well 1 month after surgery, and the patient regained normal swallowing ability within 2 weeks."
+        }
+    ]
+}

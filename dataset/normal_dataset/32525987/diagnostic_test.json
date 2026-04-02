@@ -1,0 +1,54 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HbA1c",
+            "date": "2013",
+            "findings": "6.6% (49 mmol/mol), fluctuated between 5.7-6.4% (39-46 mmol/mol) until 2019 with a value of 6.4/6.6 (46/49 mmol/mol).",
+            "changes_over_time": "Increased to the diabetes range (>6.5% [48 mmol/mol]) over time."
+        },
+        {
+            "procedure_name": "HbA1c",
+            "date": "2011-2020",
+            "findings": "Varied between 4.5% (26 mmol/mol) to 5.7% (39 mmol/mol), with most recent being 5.7% (39 mmol/mol) in 2020.",
+            "changes_over_time": "A notable increase from 4.5% in 2016 to 5.7% in 2020."
+        },
+        {
+            "procedure_name": "Fasting Plasma Glucose (FPG)",
+            "date": "2016",
+            "findings": "102 mg/dl (5.7 mmol/L), indicative of mild impaired fasting glucose (IFG).",
+            "changes_over_time": "2018 OGTT showed normal fasting glucose levels."
+        },
+        {
+            "procedure_name": "Fasting Plasma Glucose (FPG)",
+            "date": "2020",
+            "findings": "Fasting glucose of 125 mg/dl (6.9 mmol/L).",
+            "changes_over_time": "Indicated a rising trend of glucose levels over the years."
+        },
+        {
+            "procedure_name": "Oral Glucose Tolerance Test (OGTT)",
+            "date": "2016",
+            "findings": "Fasting glucose 102 mg/dl (5.7 mmol/L) indicating mild impaired fasting glucose (IFG); 1-hour: normal; 2-hour: normal; no evidence of impaired glucose tolerance (IGT).",
+            "changes_over_time": "A second OGTT performed in 2018 was normal, with an absence of previously observed IFG. 2018 OGTT showed improved glucose tolerance with a 2-hour value of 63 mg/dl (3.5 mmol/L), and an elevated insulin level was noted at the 1-hour time point."
+        },
+        {
+            "procedure_name": "Oral Glucose Tolerance Test (OGTT)",
+            "date": "2018",
+            "findings": "Normal results; fasting glucose of 94 mg/dl (5.2 mmol/L), 1-hour glucose of 125 mg/dl (6.9 mmol/L), and 2-hour glucose of 63 mg/dl (3.5 mmol/L). No sign of IFG; an elevated insulin level was noted at the 1-hour time point.",
+            "changes_over_time": "Improved glucose tolerance observed from 2016 to 2018 despite elevated HbA1c."
+        },
+        {
+            "procedure_name": "Oral Glucose Tolerance Test (OGTT)",
+            "date": "2020",
+            "findings": "1-hour serum glucose of 241 mg/dl (13.4 mmol/L) and 2-hour glucose of 204 mg/dl (11.3 mmol/L), diagnostic of Type 2 diabetes.",
+            "changes_over_time": "Indicated impaired glucose metabolism leading to T2D diagnosis. Significant increase in insulin and glucose response indicating altered β-cell function and increased insulin resistance."
+        },
+        {
+            "procedure_name": "Fructosamine",
+            "date": "2016",
+            "findings": "Normal range 0-285 µmol/L (0-0.285 mmol/L).",
+            "changes_over_time": "Remained within the normal range over time."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

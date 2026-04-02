@@ -1,0 +1,22 @@
+{
+    "Type": "respiratory",
+    "Number": 112,
+    "Selected": "Yes",
+    "Final Name": "Sprengel deformity",
+    "Case URL": 37259666,
+    "Initial Presentation": {
+        "Basic Information": "The patient is an 82-year-old female from a region with a university hospital.",
+        "Clinical Presentation": "The patient was admitted to the emergency department with complaints of shortness of breath and back pain. The patient had a history of trauma 20 days prior to the presentation. The patient was referred to the radiology department for initial imaging as part of the trauma protocol. A posteroanterior chest X-ray was performed, which showed a round lesion with sclerotic and regular margins in the lower zone of the left lung, adjacent to the lower pole of the scapula. This finding necessitated further investigation with a chest CT.",
+        "Physical Examination": "Physical examination revealed slight elevation of the left shoulder and tenderness of the periscapular region. Auscultation of the lungs was normal.",
+        "Past Medical History": "The patient had a history of trauma 20 days prior to the presentation. No other past medical history was provided.",
+        "Initial Test Results": "The initial posteroanterior chest X-ray revealed a round lesion with sclerotic and regular margins in the lower zone of the left lung, adjacent to the lower pole of the scapula."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is an 82-year-old female from a region with a university hospital.",
+        "Clinical Presentation": "The patient was admitted to the emergency department with complaints of shortness of breath and back pain. The patient had a history of trauma 20 days prior to the presentation. The patient was referred to the radiology department for initial imaging as part of the trauma protocol. A posteroanterior chest X-ray was performed, which showed a round lesion with sclerotic and regular margins in the lower zone of the left lung, adjacent to the lower pole of the scapula. This finding necessitated further investigation with a chest CT.",
+        "Physical Examination": "Physical examination revealed slight elevation of the left shoulder and tenderness of the periscapular region. Auscultation of the lungs was normal.",
+        "Past Medical History": "The patient had a history of trauma 20 days prior to the presentation. No other past medical history was provided.",
+        "Initial Test Results": "The initial posteroanterior chest X-ray revealed a round lesion with sclerotic and regular margins in the lower zone of the left lung, adjacent to the lower pole of the scapula.",
+        "Further Diagnostic Tests": "Chest CT was performed for further evaluation. The bone window setting of the chest CT revealed a round-shaped accessory ossicle with a 2 cm diameter, corticated and smooth contours, separately located at the anterior part of the inferior angle of the left scapula. The CT also confirmed mild elevation of the left shoulder, which was classified as a Grade 1 Sprengel deformity according to the Rigault classification. 3D volume rendering images were also obtained, which confirmed the association of these findings."
+    }
+}

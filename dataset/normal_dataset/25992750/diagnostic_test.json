@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Capillary blood glucose",
+            "date": "Not specified",
+            "findings": "108 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "14,000 per cubic millimeter (reference range: 4500 to 13,500)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood potassium level",
+            "date": "Not specified",
+            "findings": "3.2 mmol per liter (reference range: 3.4 to 4.8)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood phosphorus level",
+            "date": "Not specified",
+            "findings": "3.5 mg/dL (reference range: 4.5 to 5.5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "Clear, colorless fluid, glucose level: 92 mg/dL (reference range: 50 to 75), total protein level: 33 mg/dL (reference range: 5 to 55), 5 red cells per cubic millimeter, no white cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum IgG antibodies to B. henselae",
+            "date": "Not specified",
+            "findings": "≥1:1024 (normal titer: <1:128)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT of the Cervical Spine",
+            "date": "Not specified",
+            "findings": "Straightening of the normal cervical lordosis and no acute osseous injury.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the Head",
+            "date": "Not specified",
+            "findings": "A small subgaleal hematoma adjacent to the right frontal bone, without evidence of an underlying fracture. No evidence of acute intracranial hemorrhage. A small arachnoid cyst was seen in the right middle cranial fossa.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the Head",
+            "date": "Three hours after arrival in the emergency department",
+            "findings": "Restricted diffusion involving the cortex of the right temporal lobe, right occipital lobe, right superior and inferior parietal lobule, and right cingulate gyrus, as well as the right insula and right thalamus; fluid-attenuated inversion recovery (FLAIR) images showed hyperintense signal and mild mass effect related to gyral swelling.",
+            "changes_over_time": "Improvement in the cortical swelling and FLAIR hyperintensities was noted on repeat MRI performed 5 days after admission."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Angiography",
+            "date": "Not specified",
+            "findings": "Increased flow-related enhancement of the right middle cerebral artery, the right posterior cerebral artery, and their branches, consistent with marked hyperemia on the side of the epileptic focus.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia at a rate of 134 beats per minute.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "Not specified",
+            "findings": "Continuous generalized background slowing in the delta and theta ranges, frequent intermittent focal delta-range slowing over the right hemisphere, and frequent sharp waves in the right frontotemporal region.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Seven hours after arrival",
+            "findings": "Clear, colorless cerebrospinal fluid with a glucose level of 92 mg/dL, total protein level of 33 mg/dL, 5 red cells, no white cells, and no organisms from Gram staining.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

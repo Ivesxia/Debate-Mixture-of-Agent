@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase",
+            "date": "Not specified",
+            "findings": "1856 U per liter (reference range, 40 to 150).",
+            "changes_over_time": "Decreased to 683 U per liter after treatment; increased again during the next several weeks."
+        },
+        {
+            "procedure_name": "CMV DNA PCR",
+            "date": "Hospital Day 4",
+            "findings": "Real-time CMV DNA viral load of 1,280,000 IU per milliliter (range of detection, 137 to 9,100,000).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Shell-vial culture for CMV",
+            "date": "Hospital Day 6",
+            "findings": "Homogeneous green staining of nuclei indicating the presence of CMV.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Hospital Day 5",
+            "findings": "Hematocrit 27%; Hemoglobin 8.7 g/dl; White-cell count 900 per mm3; Platelet count 107,000 per mm3; Red-cell count 3,100,000 per mm3.",
+            "changes_over_time": "Hematocrit decreased from 31 to 27; Hemoglobin decreased from 10.1 to 8.7; White-cell count decreased from 1580 to 900; Platelet count decreased from 103,000 to 107,000; Red-cell count decreased from 3,550,000 to 3,100,000."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Three months before admission",
+            "findings": "Bilateral ground-glass opacities in a mosaic distribution; no consolidation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "On admission",
+            "findings": "New consolidations in the dependent portions of the bilateral lower lobes and inferior lingula; new interlobular septal thickening, bilateral ground-glass opacities, trace bilateral pleural effusions, subpleural reticulations; no intrathoracic lymphadenopathy.",
+            "changes_over_time": "Progression from previously observed ground-glass opacities to consolidations."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Patchy linear opacity at the base of the left lung.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography",
+            "date": "Not specified",
+            "findings": "Abnormal spontaneous activity suggestive of ongoing muscle injury in the left deltoid and left vastus lateralis muscles.",
+            "changes_over_time": "Repeat electromyography of the arms revealed persistent myopathy in the proximal muscles and new myopathy in the distal muscles."
+        },
+        {
+            "procedure_name": "Electromyography",
+            "date": "One month before the current admission",
+            "findings": "Persistent myopathy in proximal muscles and new myopathy in distal muscles.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "skin biopsy",
+            "date": "Not specified",
+            "findings": "Interface dermatitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "muscle biopsy",
+            "date": "Not specified",
+            "findings": "Active inflammatory myopathy; electron microscopy revealed tubuloreticular inclusions in endothelial cells.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "video swallow study",
+            "date": "Not specified",
+            "findings": "Mild oropharyngeal dysphagia and no evidence of aspiration.",
+            "changes_over_time": "On hospital day 8, repeat study showed moderate oropharyngeal dysphagia and intermittent trace aspiration."
+        },
+        {
+            "procedure_name": "video swallow study (repeat)",
+            "date": "On hospital day 8",
+            "findings": "Moderate oropharyngeal dysphagia and intermittent trace aspiration.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

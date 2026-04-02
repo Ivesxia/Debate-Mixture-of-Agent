@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Point-of-care blood testing",
+            "date": "Not specified",
+            "findings": "Elevated postprandial glucose level of 260 mg per deciliter (normal range, <180 mg per deciliter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "SARS-CoV-2 RNA testing",
+            "date": "Not specified",
+            "findings": "Test positive for SARS-CoV-2 RNA (nasopharyngeal swab positive for SARS-CoV-2 RNA).",
+            "changes_over_time": "Follow-up tests for SARS-CoV-2 returned negative two days later"
+        },
+        {
+            "procedure_name": "Laboratory studies for diabetic ketoacidosis",
+            "date": "Not specified",
+            "findings": "Severe diabetic ketoacidosis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "SARS-CoV-2 test",
+            "date": "After diabetic ketoacidosis treatment",
+            "findings": "Test returned negative.",
+            "changes_over_time": "Another test one day later also returned negative."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Continuous insulin infusion",
+            "date": "Day 17 of stay at medical respite facility",
+            "findings": "Severe diabetic ketoacidosis.",
+            "changes_over_time": "Resolved with treatment."
+        }
+    ]
+}

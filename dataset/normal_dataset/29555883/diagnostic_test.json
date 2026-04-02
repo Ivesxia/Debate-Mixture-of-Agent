@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Wide-spectrum antibody assay",
+            "date": "Not specified",
+            "findings": "Presence of anti-LGI1 antibodies in serum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Detected chronic B-cell leukemia.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of thorax and abdomen",
+            "date": "Not specified",
+            "findings": "Prostatic hypertrophy and basal pleural-parenchymal hyperdensity in the left lung, interpreted as the result of an infective process.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the brain",
+            "date": "Not specified",
+            "findings": "Excluded the presence of basal ganglia calcification.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Punctiform T2 hyperintense lesions in bihemispheric white matter of probable vascular origin; basal ganglia appeared to be spared; mild bilateral hippocampal atrophy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total body FDG-PET scan",
+            "date": "Not specified",
+            "findings": "Hyperfixation of pulmonary bases and a few thoracic lymph nodes interpreted as basal pneumonia; diffuse cortical hypermetabolism particularly in the basal ganglia.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EMG",
+            "date": "Not specified",
+            "findings": "Prominent chronic sensory-motor axonal polyneuropathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "CSF pressure, cell count, protein, and glucose levels were normal. Oligoclonal bands were absent in serum and CSF.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

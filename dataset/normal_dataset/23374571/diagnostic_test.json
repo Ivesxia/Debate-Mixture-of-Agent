@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic analysis",
+            "date": "Not specified",
+            "findings": "Case 1 revealed a novel nucleotide substitution (c.151G/H11022A) resulting in a missense mutation (p.G51R). Genetic Analysis (Case 1) also reported a novel nucleotide substitution (c.151G>A) in exon 2 resulting in a missense mutation (p.G51R). Case 2 revealed compound heterozygous mutations of c.142C/H11022T (p.R48C) and c.311G/H11022A (p.R104Q). Genetic Analysis (Case 2) reported compound heterozygous mutations (p.R48C in exon 2 and p.R104Q in exon 3).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fundus photography",
+            "date": "April 1989",
+            "findings": "Cystic changes observed in the fovea.",
+            "changes_over_time": "Cystic changes became ambiguous 2 decades later."
+        },
+        {
+            "procedure_name": "Optical coherence tomography (OCT)",
+            "date": "Not specified",
+            "findings": "Subtle foveal schisis in the left eye; structure of the retina relatively well maintained. Optical Coherence Tomography (Case 2) also noted subtle foveal schisis in the left eye; outer nuclear layer structure relatively well maintained.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fundus photography and angiography",
+            "date": "After cataract surgery",
+            "findings": "Diffuse mild retinal degeneration with no pigmentation in both eyes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fundus examination / Funduscopy",
+            "date": "Not specified",
+            "findings": "Case 1: Retinal degeneration with cystic changes; retinal degeneration surrounding the vascular arcade with cystic changes in both maculae. Case 2: Diffuse mild retinal degeneration with no pigmentation (reported in both eyes).",
+            "changes_over_time": "In Case 1, clumped pigmentation has appeared over a 23-year follow-up, and cystic changes in the foveal region became ambiguous."
+        },
+        {
+            "procedure_name": "Goldmann perimetry",
+            "date": "Not specified",
+            "findings": "Case 1 showed decreased retinal sensitivity; ring-shaped scotoma noted. Case 2's visual field was maintained relatively well.",
+            "changes_over_time": "During the 2-decade follow-up, retinal sensitivity decreased in Case 1, while Case 2's visual field was maintained relatively well. Amplitude of electroretinography (ERG) was attenuated during the 2-decade follow-up."
+        },
+        {
+            "procedure_name": "Electrophysiology (ERG)",
+            "date": "Not specified",
+            "findings": "Both cases showed nonrecordable rod responses and significantly prolonged flash ERGs. Unique responses corresponding to Enhanced S-cone Syndrome were noted.",
+            "changes_over_time": "In Case 1, the amplitude of ERG was attenuated during the follow-up; Case 2 maintained relatively stable ERG findings despite advanced age. Decreased retinal sensitivity and attenuation of flash ERG amplitude were noted during the 2-decade follow-up."
+        }
+    ]
+}

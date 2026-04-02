@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Routine Laboratory Testing",
+            "date": "Not specified",
+            "findings": "Creatinine: 5.78 mg/dL (normal range 0.60 to 1.50 mg/dL); Blood urea nitrogen: 80 mg/dL (normal range 8 to 25 mg/dL); Hemoglobin: 10.4 g/dL (normal range 13.5–17.5 g/dL); Hematocrit: 30.2 % (normal range 41.0–53.0 %); Platelet count: 119,000 per μL (normal range 150,000–400,000 per μL); White cell count: 2760 per μL (normal range 4500–11,000 per μL); C-reactive protein: 287.5 mg/L (normal range <8.0 mg/L); Eosinophils: 0.9 % (normal range 0–8 %); Plasma cells: 0.9 % (normal range 0 %); Erythrocyte sedimentation rate: 41 mm/hr (normal range 0–13 mm/hr).",
+            "changes_over_time": "Progressive increase in creatinine, blood urea nitrogen, and changes in hemoglobin, hematocrit, and white cell count."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "3+ blood; 2+ protein; microscopic examination of the sediment revealed 10 to 20 red cells per high-power field, including acanthocytes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cytomegalovirus DNA detection",
+            "date": "Not specified",
+            "findings": "Cytomegalovirus DNA was detected in the blood: 4680 international units (IU) per milliliter (4680 IU/mL).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiography",
+            "date": "Not specified",
+            "findings": "faint air-space opacities in the left lower lobe and left perihilar region",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "repeat chest radiography",
+            "date": "Two months before admission",
+            "findings": "persistence of the air-space opacity in the left perihilar region",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "computed tomography (CT) of the chest, abdomen, and pelvis",
+            "date": "Three weeks after the repeat chest radiography",
+            "findings": "centrilobular nodules and patchy opacities in both lung bases, mediastinal and left hilar lymphadenopathy",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest radiography",
+            "date": "During readmission",
+            "findings": "pulmonary interstitial edema with patchy opacities in the left retrocardiac region",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "During readmission",
+            "findings": "diffuse ground-glass opacities with intralobular septal thickening and worsening mediastinal and hilar lymphadenopathy",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy (Cytologic Examination)",
+            "date": "Not specified",
+            "findings": "Cytologic examination of the bronchoalveolar-lavage (BAL) fluid revealed round, double-contoured, thick-walled, endospore-filled spherules, findings that were morphologically consistent with C. immitis or C. posadasii.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Central venous catheter placement",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Therapeutic plasma exchange",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

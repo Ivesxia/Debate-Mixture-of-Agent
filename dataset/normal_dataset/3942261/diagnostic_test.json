@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Carbamazepine serum levels",
+            "date": "Not specified",
+            "findings": "Serum levels between 6 and 8 µg/ml were attained.",
+            "changes_over_time": "Within 2 days after a therapeutic serum level was obtained, nursing staff reported a cessation of the nocturnal awakenings."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Independent bilateral temporal epileptiform sharp waves.",
+            "changes_over_time": "Not specified in one report. Nursing staff reported a cessation of the nocturnal awakenings within 2 days after a therapeutic serum level was obtained."
+        }
+    ]
+}

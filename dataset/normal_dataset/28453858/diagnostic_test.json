@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Whole Exome Sequencing (WES)",
+            "date": "Not specified",
+            "findings": "Heterozygous missense mutations in two genes: PROKR2 (c.253C.T; p.R85C) and WDR11 (c.1306A.G; p.I436V), indicating a digenic mechanism.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cortisol Level",
+            "date": "Not specified",
+            "findings": "Low serum cortisol levels of approximately 1 to 2 mg/dL.",
+            "changes_over_time": "Hydrocortisone replacement was begun at 6 weeks of life."
+        },
+        {
+            "procedure_name": "Biochemical Analysis",
+            "date": "Not specified",
+            "findings": "Low thyroid hormone levels on newborn screening; serum cortisol levels were low, indicating adrenal insufficiency.",
+            "changes_over_time": "Hydrocortisone replacement was initiated at 6 weeks of life due to these findings."
+        },
+        {
+            "procedure_name": "Growth Hormone Testing",
+            "date": "At age 2 9/12 years",
+            "findings": "Random growth hormone level was very low (0.93 ng/mL); insulin-like growth factor-1 level was low (27 ng/mL); insulin-like growth factor-binding protein 3 level was low (0.6 mg/L), consistent with GH deficiency.",
+            "changes_over_time": "Height was below the first percentile at age 2 years; after starting recombinant human growth hormone therapy, height increased to the 38th percentile and weight to the 20th percentile after approximately 15 months."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Demonstrated a small anterior pituitary, ectopic posterior pituitary, and a thin, interrupted pituitary stalk, consistent with PSIS.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma Metanephrines",
+            "date": "Not specified",
+            "findings": "Normetanephrine: 432 ng/mL (normal /H11021200); Metanephrine: 927 ng/mL (normal /H1102190)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Metanephrines",
+            "date": "Not specified",
+            "findings": "Normetanephrine: 2523 /H9262g/d (normal /H11021600); Metanephrine: 4110 /H9262g/d (normal /H11021350)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Metanephrines (post-surgery)",
+            "date": "Not specified",
+            "findings": "Within normal range ( /H1102188 pg/mL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Calcitonin",
+            "date": "Post-surgery",
+            "findings": "Nondetectable ( /H110212.0 pg/mL)",
+            "changes_over_time": "Patient considered to be in complete remission."
+        },
+        {
+            "procedure_name": "PTH and Serum Calcium",
+            "date": "Not specified",
+            "findings": "Always within normal range.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Bilateral adrenal masses with increased tracer accumulation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "I-131 meta-iodobezylguanidine positron emission tomography–computed tomography",
+            "date": "Not specified",
+            "findings": "Increased tracer accumulation suggesting bilateral pheochromocytoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid ultrasound",
+            "date": "At age 37 years; also described as '6 years later'.",
+            "findings": "Thyroid nodule with a diameter of 5 mm.",
+            "changes_over_time": "Basal calcitonin normal in all visits before, now mildly elevated at 7.9 pg/mL (normal /H110215.0); after stimulation with pentagastrin, calcitonin increased to 492 pg/mL, suspecting MTC. Nodule observed at age 37 years, indicating progression from previous normal results."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Exome Sequencing",
+            "date": "Not specified",
+            "findings": "A heterozygous in-frame deletion of six nucleotides in exon 7 of RET (c.1512_1517delGGAGGG), resulting in a deletion of two amino acids (p.505_506del).",
+            "changes_over_time": "The RET p.505_506 deletion was noted to lead to ligand-independent autophosphorylation and increased activation of the MAPK/ERK and PI3K/AKT pathways, promoting cell proliferation."
+        },
+        {
+            "procedure_name": "Histopathology",
+            "date": "Not specified",
+            "findings": "Confirmed diagnosis of bilateral pheochromocytoma after bilateral adrenalectomy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroidectomy and Central Lymphadenectomy",
+            "date": "Not specified",
+            "findings": "Histopathology confirmed a 4-mm medullary thyroid carcinoma (MTC) with stromal desmoplasia, positive for calcitonin and chromogranin A in immunohistochemical staining.",
+            "changes_over_time": "Post-surgical follow-up indicated plasma metanephrines were within the normal range and serum calcitonin was nondetectable, indicating complete remission."
+        }
+    ]
+}

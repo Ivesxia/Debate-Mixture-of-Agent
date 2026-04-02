@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "LE cell preparations",
+            "date": "Four years before admission",
+            "findings": "SLE had been first demonstrated by LE cell preparations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ANA test",
+            "date": "Four years before admission",
+            "findings": "SLE had been first demonstrated by elevated ANA levels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "LE cell preparations",
+            "date": "Not specified",
+            "findings": "Positive LE preparations indicating systemic lupus erythematosus (SLE).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ANA test",
+            "date": "Not specified",
+            "findings": "Elevated ANA levels indicating systemic lupus erythematosus (SLE).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes panel",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver profile",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECT",
+            "date": "Not specified",
+            "findings": "The patient was diagnosed with a severe depressive episode with psychosis and ECT was selected due to failure to respond to medicinal therapy and after failing to respond to psychotherapy and antidepressant medication. After the first ECT, she became verbal, cheerful, and started to eat. The patient responded to ECT, reporting improved mood, increased appetite, and resolution of suicidal ideation.",
+            "changes_over_time": "A series of 6 treatments was given with continuing improvement, and she was discharged as having completely regained her previous level of functioning. Improvement continued and was maintained through a series of 12 ECT treatments. Eight months after discharge, she had had no recurrence of her depression."
+        }
+    ]
+}

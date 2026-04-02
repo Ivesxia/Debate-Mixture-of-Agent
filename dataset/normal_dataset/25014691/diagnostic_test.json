@@ -1,0 +1,140 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "31.5% (On Admission), 40.1% (This Hospital)",
+            "changes_over_time": "Increased from 31.5% to 40.1%"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "11.0 g/dl (On Admission), 13.6 g/dl (This Hospital)",
+            "changes_over_time": "Increased from 11.0 g/dl to 13.6 g/dl"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "8700 per mm3 (On Admission), 20,900 per mm3 (This Hospital)",
+            "changes_over_time": "Increased from 8700 per mm3 to 20,900 per mm3"
+        },
+        {
+            "procedure_name": "Differential count - Neutrophils",
+            "date": "Not specified",
+            "findings": "67.6% (On Admission), 88% (This Hospital)",
+            "changes_over_time": "Increased from 67.6% to 88%"
+        },
+        {
+            "procedure_name": "Differential count - Lymphocytes",
+            "date": "Not specified",
+            "findings": "24.1% (On Admission), 9% (This Hospital)",
+            "changes_over_time": "Decreased from 24.1% to 9%"
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "Not specified",
+            "findings": "143 mmol/liter (On Admission), 142 mmol/liter (This Hospital)",
+            "changes_over_time": "Decreased from 143 mmol/liter to 142 mmol/liter"
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "Not specified",
+            "findings": "3.3 mmol/liter (On Admission), 3.1 mmol/liter (This Hospital)",
+            "changes_over_time": "Decreased from 3.3 mmol/liter to 3.1 mmol/liter"
+        },
+        {
+            "procedure_name": "Carbon dioxide",
+            "date": "Not specified",
+            "findings": "26 mmol/liter (On Admission), 17.5 mmol/liter (This Hospital)",
+            "changes_over_time": "Decreased from 26 mmol/liter to 17.5 mmol/liter"
+        },
+        {
+            "procedure_name": "Anion gap",
+            "date": "Not specified",
+            "findings": "5 mmol/liter (On Admission), 18 mmol/liter (This Hospital)",
+            "changes_over_time": "Increased from 5 mmol/liter to 18 mmol/liter"
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "Not specified",
+            "findings": "100 mg/dl (On Admission), 174 mg/dl (This Hospital)",
+            "changes_over_time": "Increased from 100 mg/dl to 174 mg/dl"
+        },
+        {
+            "procedure_name": "Troponin",
+            "date": "Not specified",
+            "findings": "0.03 ng/ml (On Admission), 0.12 ng/ml (This Hospital)",
+            "changes_over_time": "Increased from 0.03 ng/ml to 0.12 ng/ml"
+        },
+        {
+            "procedure_name": "N-terminal pro–B-type natriuretic peptide",
+            "date": "Not specified",
+            "findings": "1090 pg/ml (On Admission)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "1+ occult blood and trace albumin, with mucin in the sediment; otherwise normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Not specified",
+            "findings": "Negative cultures.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT angiography",
+            "date": "Not specified",
+            "findings": "Enlarged heart, small bilateral pleural effusions, patchy air-space disease with areas of patchy consolidation, thickening of the interlobular septa bilaterally; no evidence of pulmonary embolism, aortic aneurysm, or pericardial effusion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Endotracheal tube positioned 2 cm above the carina, enlarged heart, haziness over both costophrenic angles indicating small bilateral pleural effusions, patchy opacities in middle and lower lung zones consistent with pulmonary edema.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Day 1",
+            "findings": "Dilated left ventricular cavity; severely impaired left ventricular systolic function with ejection fraction of 11%; hypokinetic left ventricular walls; incomplete closure of mitral valve leaflets; mild-to-moderate mitral regurgitation; dilated left atrium.",
+            "changes_over_time": "Ejection fraction increased to 36% on Day 6, 39% at 2-month follow-up, and 46% at 7-month follow-up; by 7 months, left ventricular size and left atrial size decreased and mitral regurgitation reduced."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Day 6",
+            "findings": "Left ventricular ejection fraction 36%.",
+            "changes_over_time": "Increased from 11% on Day 1; subsequent follow-ups were 39% at 2 months and 46% at 7 months."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "2-month follow-up",
+            "findings": "Left ventricular ejection fraction 39%.",
+            "changes_over_time": "Increased from 11% on Day 1 and 36% on Day 6; further increased to 46% at 7 months."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "7-month follow-up",
+            "findings": "Left ventricular ejection fraction 46%; left ventricular size and left atrial size decreased and mitral regurgitation reduced.",
+            "changes_over_time": "Improved from baseline ejection fraction of 11% on Day 1."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus rhythm at 130 beats per minute and possible left atrial enlargement, with no ST-segment elevation or depression.",
+            "changes_over_time": "Nonspecific ST-segment and T-wave abnormalities observed."
+        },
+        {
+            "procedure_name": "Right heart catheterization",
+            "date": "Not specified",
+            "findings": "Right atrial pressure of 7 mm Hg, right ventricular pressure of 32/6 mm Hg, pulmonary-artery pressure of 31/22 mm Hg with a mean pressure of 25 mm Hg.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

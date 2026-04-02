@@ -1,0 +1,22 @@
+{
+    "Type": "cardiac",
+    "Number": 165,
+    "Selected": "Yes",
+    "Final Name": "Primary triglyceride deposit cardiomyovasculopathy",
+    "Case URL": 36846631,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 51-year-old Japanese man with a body mass index of 17.8. His parents were born in the same small village in the Kyushu island, Japan, but consanguinity was denied.",
+        "Clinical Presentation": "The patient was admitted to hospital for first-time heart failure with dilated cardiomyopathy-like morphology. He complained of orthopnea. Echocardiography and cardiac magnetic resonance imaging revealed diffuse hypokinesis of the left ventricle. The left ventricular ejection fraction was 20%. In scintigraphy, the myocardial washout (WR) of 123I-β-iodophenyl-p-pentadecanoic acid (BMIPP) was −7.4%. A peripheral blood smear showed Jordans' anomaly in the polymorphonuclear leukocytes. The patient had mild hearing loss as an extra-cardiac symptom. No skin lesions or fatty liver were observed.",
+        "Physical Examination": "Neurological examination revealed normal manual muscle test results.",
+        "Past Medical History": "The patient's parents have been free from heart diseases.",
+        "Initial Test Results": "Echocardiography showed diffuse hypokinesis of the left ventricle. The left ventricular ejection fraction was 20%. In scintigraphy, the myocardial washout (WR) of 123I-β-iodophenyl-p-pentadecanoic acid (BMIPP) was −7.4%. A peripheral blood smear showed Jordans' anomaly in the polymorphonuclear leukocytes."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 51-year-old Japanese man with a body mass index of 17.8. His parents were born in the same small village in the Kyushu island, Japan, but consanguinity was denied.",
+        "Clinical Presentation": "The patient was admitted to hospital for first-time heart failure with dilated cardiomyopathy-like morphology. He complained of orthopnea. Echocardiography and cardiac magnetic resonance imaging revealed diffuse hypokinesis of the left ventricle. The left ventricular ejection fraction was 20%. In scintigraphy, the myocardial washout (WR) of 123I-β-iodophenyl-p-pentadecanoic acid (BMIPP) was −7.4%. A peripheral blood smear showed Jordans' anomaly in the polymorphonuclear leukocytes. The patient had mild hearing loss as an extra-cardiac symptom. No skin lesions or fatty liver were observed.",
+        "Physical Examination": "Neurological examination revealed normal manual muscle test results.",
+        "Past Medical History": "The patient's parents have been free from heart diseases.",
+        "Initial Test Results": "Echocardiography showed diffuse hypokinesis of the left ventricle. The left ventricular ejection fraction was 20%. In scintigraphy, the myocardial washout (WR) of 123I-β-iodophenyl-p-pentadecanoic acid (BMIPP) was −7.4%. A peripheral blood smear showed Jordans' anomaly in the polymorphonuclear leukocytes.",
+        "Further Diagnostic Tests": "Cardiac magnetic resonance imaging was performed (data not shown). Detailed analyses of paraffin-embedded endomyocardial biopsy specimens showed multiple vacuoles in cardiomyocytes positive for PLIN2, which is a marker for lipid droplets. Immunostaining for ATGL was positive on the rim and surrounding area of lipid droplets. Genetic analyses revealed that this patient was homozygous for a novel point mutation in exon 4 (c.446C > G, P149R) of PNPLA2 (LC705680). The amino acid residue P149, located in the catalytic domain of ATGL, is conserved between species. In vitro experiments using HeLa cells stably expressing this mutant ATGL showed more lipid droplets when treated with oleic acid, compared with those expressing wild-type ATGL, suggesting reduced lipolytic activity."
+    }
+}

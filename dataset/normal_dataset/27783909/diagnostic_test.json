@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "White-cell count 27400 (normal range 4500–11000), above normal; polymorphonuclear cells 93.1 (normal range 40–70), above normal; lymphocytes 2.4 (normal range 22–44), below normal; hemoglobin 13.7 (normal range 12.0–16.0), within normal; hematocrit 39.1 (normal range 36.0–46.0), within normal; platelet count 335000 (normal range 150000–400000), within normal.",
+            "changes_over_time": "On day 2, white-cell count decreased to 18800 (decreased from 27400); decreased white-cell count after treatment with antibiotics was noted."
+        },
+        {
+            "procedure_name": "Electrolytes and Renal Function Tests",
+            "date": "Not specified",
+            "findings": "Sodium 132 (normal range 135–145), below normal; potassium 3.5 (normal range 3.4–5.0), within normal; creatinine 0.56 (normal range 0.60–1.50), below normal.",
+            "changes_over_time": "On day 2, sodium increased to 134 (from 132); creatinine decreased to 0.35 (from 0.56)."
+        },
+        {
+            "procedure_name": "CA-125",
+            "date": "Not specified",
+            "findings": "CA-125 level 196.1 U/ml (normal range 0.0–35.0), above normal.",
+            "changes_over_time": "No specific changes in CA-125 levels over time were mentioned."
+        },
+        {
+            "procedure_name": "Urine Analysis",
+            "date": "Not specified",
+            "findings": "Specific gravity 1.02, within normal; leukocyte esterase 1+, positive; urobilinogen 2+, positive; ketones 2+, positive; sediment: white cells 20-50, elevated.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Not specified",
+            "findings": "Cultures grew varying amounts of methicillin-sensitive Staphylococcus aureus; thorough cultures negated anaerobic, mycobacterial, and fungal infections.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Low lung volumes and patchy bibasilar opacities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "A cystic structure (maximum diameter 8.8 cm) with an asymmetrically thickened and enhancing wall in the pelvis, associated with the right adnexa; a similar peripherally enhancing cystic structure (maximum diameter 4.3 cm) associated with the left adnexa; extensive retroperitoneal lymphadenopathy, ascites, and mild, diffuse thickening of multiple bowel loops.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Laparotomy and Right Salpingo-Oophorectomy",
+            "date": "Not specified",
+            "findings": "The right ovary had been replaced by a unilocular cyst measuring 9.3 cm by 6.0 cm containing a brown purulent fluid and inflammatory exudate.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Appendectomy",
+            "date": "Not specified",
+            "findings": "Appendix appeared generally inflamed but otherwise normal.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

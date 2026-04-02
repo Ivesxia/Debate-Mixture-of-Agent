@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum LEP Concentration",
+            "date": "At 16 years of age",
+            "findings": "Elevated serum LEP concentration at 16 years (162 ng/mL; normal range 26–86 ng/mL for BMI-matched men), suggesting possible LEPR deficiency.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GH secretion",
+            "date": "16 years",
+            "findings": "Low GH secretion in response to stimulation (6.2 ng/mL; expected peak 17 ng/mL).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum sLEPR Concentration",
+            "date": "Not specified",
+            "findings": "No sLEPR detectable in patient serum, suggesting absence of a secreted mutant protein.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hormone Concentrations",
+            "date": "Age 3.5 to 26 years",
+            "findings": "Leptin: 136 ng/mL at age 3.5, 162 ng/mL at age 16. LH: baseline 0.5 IU/L at age 3.5, increased to 4.7 IU/L at age 22. Free Testosterone: 1.35 nmol/L at age 22, normalized. Somatomedin C (IGF-I): VARIED from 41.9 to 34.7 nmol/L over the years. TSH: VARIED from 1.9 mU/L to 0.9 mU/L over the years. Free T4: VARIED from 5.8 pmol/L to 13.2 pmol/L over the years.",
+            "changes_over_time": "Hormone levels such as testosterone normalized between 22–26 years; TSH and Free T4 levels showed fluctuations."
+        },
+        {
+            "procedure_name": "Hormone stimulation tests",
+            "date": "At 19 years of age",
+            "findings": "Normal human chorionic gonadotropin hormone stimulation tests.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Hand and wrist radiography",
+            "date": "At 20 years of age",
+            "findings": "Bone age evaluated by hand and wrist radiography was 17 years.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Resting energy expenditure (REE) measurement",
+            "date": "16 years",
+            "findings": "Measured REE 2580 kcal; 16% lower than predicted by the Harris-Benedict equation (3080 kcal).",
+            "changes_over_time": "At 18 years, REE was 26% lower (measured REE not specified); normalized at 19 years (measured REE 2730 kcal vs 2930 kcal predicted)."
+        },
+        {
+            "procedure_name": "Resting energy expenditure (REE) measurement",
+            "date": "At 18 years of age",
+            "findings": "REE was 26% lower than predicted (measured REE not specified).",
+            "changes_over_time": "REE normalized close to the predicted value at 19 years (measured REE 2730 kcal vs 2930 kcal predicted)."
+        },
+        {
+            "procedure_name": "Resting energy expenditure (REE) measurement",
+            "date": "At 19 years of age",
+            "findings": "Measured REE 2730 kcal vs 2930 kcal predicted; normalized close to the predicted value.",
+            "changes_over_time": "Previously, REE was 16% lower at 16 years (2580 kcal vs 3080 kcal predicted) and 26% lower at 18 years."
+        },
+        {
+            "procedure_name": "Gastroplasty",
+            "date": "At 16 years of age",
+            "findings": "Weight loss of 46 kg after first gastroplasty; required removal due to complications, followed by rapid weight regain.",
+            "changes_over_time": "First gastroplasty led to significant weight loss but required removal due to complications, followed by rapid weight regain."
+        },
+        {
+            "procedure_name": "Gastroplasty",
+            "date": "At 18 years of age",
+            "findings": "Weight loss of 40 kg and maintenance after second gastroplasty.",
+            "changes_over_time": "Second gastroplasty led to both weight loss and maintenance over 8 years."
+        },
+        {
+            "procedure_name": "Testicular measurements",
+            "date": "At 19 years of age",
+            "findings": "Testicular hypotrophy diagnosed based on clinical and ultrasonographic measurements.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

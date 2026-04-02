@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Routine biochemistry (full blood count and renal function)",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total cholesterol test",
+            "date": "Not specified",
+            "findings": "Total cholesterol level was 3.6 mmol/L (normal, <5.0 mmol/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cholestanol level test",
+            "date": "Not specified",
+            "findings": "Cholestanol level was reduced from 122 mmol/L to 13 mmol/L (normal range, 3–16 mmol/L).",
+            "changes_over_time": "Cholestanol level decreased substantially after treatment."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Lateral radiograph of the right ankle",
+            "date": "Not specified",
+            "findings": "Well-defined elongated soft-tissue mass posterior to the distal tibia and calcaneus in the region of the Achilles tendon.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MR images of the ankle (Sagittal T1-weighted and Axial proton density)",
+            "date": "Not specified",
+            "findings": "Fusiform enlargement of the Achilles tendon, isointense to muscle; Convex anterior border of Achilles tendon with low-signal-intensity tendon bundles interspersed within.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MR images of the brain (Axial T2-weighted, Coronal T1-weighted, Axial T2-weighted FLAIR, Axial diffusion-weighted)",
+            "date": "Not specified",
+            "findings": "Cerebral and cerebellar atrophy; bilateral symmetric periventricular white matter T2 hyperintensity; abnormal T2 hyperintensity in the dentate nucleus and surrounding deep cerebellar white matter; Hypointensity in both dentate nuclei and surrounding deep cerebellar white matter; Hypointensity of the deep cerebellar white matter; Increased diffusivity of the deep cerebellar white matter.",
+            "changes_over_time": "More advanced than expected for a 60-year-old patient."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CSF test",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

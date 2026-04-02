@@ -1,0 +1,73 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "rRT-PCR for MERS-CoV",
+            "date": "April 29, 2014",
+            "findings": "Positive in serum; nasopharyngeal sample/swab was negative; serum antibody titer was 1:3200.",
+            "changes_over_time": "Subsequent samples showed positive rRT-PCR in sputum on April 30 (DOI 13) and oropharyngeal swab on May 1 (DOI 14); viral load in sputum on DOI 13 was 5.31 x 10^6 copies/ml, decreased to 1.26 x 10^5 copies/ml on DOI 16. By May 3, 2014, the sputum sample was rRT-PCR-positive with a viral load of 5.31 x 10^6 copies/ml. On May 5, 2014, the viral load decreased to 1.26 x 10^5 copies/ml."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "April 28, 2014",
+            "findings": "WBC 7.01 x 10^9/L, Lymphocytes 0.81 x 10^9/L (low), Hemoglobin 13.2 g/dL, Platelets 224,000.",
+            "changes_over_time": "Total lymphocyte count remained low throughout hospitalization, with a nadir of 0.69 x 10^9/L and a discharge value of 1.44 x 10^9/L."
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "April 28, 2014",
+            "findings": "ALT 80 U/L (high), AST 95 U/L (high), Alkaline Phosphatase 270 U/L (high).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "April 28, 2014",
+            "findings": "Sodium 132 mEq/L (low).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Inflammatory markers",
+            "date": "April 28, 2014",
+            "findings": "ESR 44 mm/h (high), C-reactive Protein 10 mg/dL (high), Procalcitonin 0.54 mg/dL (high).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sputum culture",
+            "date": "Not specified",
+            "findings": "Negative for MERS-CoV.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genome sequencing",
+            "date": "Not specified",
+            "findings": "The genome sequence was similar (>99%) to other known MERS-CoV sequences from KSA.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serology (ELISA)",
+            "date": "Not specified",
+            "findings": "Serum antibody titers remained high, greater than 1:6400 until the last day of collection.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest X-ray",
+            "date": "April 28, 2014",
+            "findings": "Right lower lobe infiltrates.",
+            "changes_over_time": "Worsening bilateral infiltrates noted on subsequent imaging."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "April 29, 2014",
+            "findings": "Bilateral infiltrates predominantly in the lower lobes.",
+            "changes_over_time": "Improvement in X-ray on May 5, 2014."
+        },
+        {
+            "procedure_name": "chest X-ray",
+            "date": "May 5, 2014",
+            "findings": "Improving CXR.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

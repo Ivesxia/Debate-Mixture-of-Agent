@@ -1,0 +1,22 @@
+{
+    "Type": "inbornmetabolism",
+    "Number": 219,
+    "Selected": "Yes",
+    "Final Name": "GM2 gangliosidosis, AB variant",
+    "Case URL": 37215589,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 7-month-old Chinese girl. She was born at 37 weeks' gestation and weighed 3,400 g. Her growth and development were normal, except that she was unable to sit.",
+        "Clinical Presentation": "The patient presented to the hospital with nystagmus for 2 months. One and a half months after diagnosis, the girl lost the ability to roll over and hold her bottle. She developed hyperacusis, a heightened sensitivity to sound, and her natural smile lessened.",
+        "Physical Examination": "An examination of the anterior segment of both her eyes revealed no abnormalities. Color fundus photography showed a cherry-red spot with a ring of whitish infiltrate surrounding both macula. Fluorescein fundus angiography (FFA) showed normal retinal circulation and vessels. Optical Coherence Tomography (OCT) revealed a thickening and increased reflectivity of the inner retinal layers with a shadowing effect on the outer structures. The marked thickening and hyperreflective part was within a 1–2 papillary diameter (PD) area around the fovea. It was difficult to distinguish the inner retinal structure.",
+        "Past Medical History": "The patient's family history was negative for this condition, and her parents were not known to be consanguineous.",
+        "Initial Test Results": "The head MRI of the girl's head revealed no visible anomalies."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 7-month-old Chinese girl. She was born at 37 weeks' gestation and weighed 3,400 g. Her growth and development were normal, except that she was unable to sit.",
+        "Clinical Presentation": "The patient presented to the hospital with nystagmus for 2 months. One and a half months after diagnosis, the girl lost the ability to roll over and hold her bottle. She developed hyperacusis, a heightened sensitivity to sound, and her natural smile lessened.",
+        "Physical Examination": "An examination of the anterior segment of both her eyes revealed no abnormalities. Color fundus photography showed a cherry-red spot with a ring of whitish infiltrate surrounding both macula. Fluorescein fundus angiography (FFA) showed normal retinal circulation and vessels. Optical Coherence Tomography (OCT) revealed a thickening and increased reflectivity of the inner retinal layers with a shadowing effect on the outer structures. The marked thickening and hyperreflective part was within a 1–2 papillary diameter (PD) area around the fovea. It was difficult to distinguish the inner retinal structure.",
+        "Past Medical History": "The patient's family history was negative for this condition, and her parents were not known to be consanguineous.",
+        "Initial Test Results": "The head MRI of the girl's head revealed no visible anomalies.",
+        "Further Diagnostic Tests": "Whole-exome genome sequencing of the patient detected a novel homozygous pathogenic variant in GM2A. The sequencing results showed that there was a homozygous deletion (Chr5: 150639196-150639548) of exon 2 in the GM2A gene, which revealed GM2 activator protein deficiency. The parents of the patient had heterozygous mutations in the same genetic locus. Based on these findings, the patient was diagnosed with AB variant GM2 gangliosidosis."
+    }
+}

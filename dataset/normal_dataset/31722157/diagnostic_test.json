@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "8 days before admission",
+            "findings": "White cell count: 800 per microliter (reference range, 4200 to 9900); hemoglobin: 9.2 g per deciliter (reference range, 13.0 to 17.4); platelet count: 58,000 per microliter (reference range, 140,000 to 440,000); mean corpuscular volume: 89 fl (reference range, 82 to 100).",
+            "changes_over_time": "Continued pancytopenia throughout the hospitalization."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Aspartate aminotransferase: 316 U/liter (reference range, 0–37); alanine aminotransferase: 141 U/liter (reference range, 0–40).",
+            "changes_over_time": "Elevated liver enzymes on admission."
+        },
+        {
+            "procedure_name": "Ferritin Level",
+            "date": "8 days after admission",
+            "findings": "Ferritin: 15,846 ng per milliliter (reference range, 20 to 300).",
+            "changes_over_time": "Decreased from 29,600 ng per milliliter on admission to 15,846 ng per milliliter on day 8."
+        },
+        {
+            "procedure_name": "Ferritin Level",
+            "date": "Not specified",
+            "findings": "Ferritin: 29,600 ng per milliliter (reference range, 20 to 300).",
+            "changes_over_time": "Increased from 12,620 ng per milliliter before hospitalization to 29,600 ng per milliliter on admission."
+        },
+        {
+            "procedure_name": "Soluble CD25 Level",
+            "date": "Not specified",
+            "findings": "Soluble CD25: 8635 pg per milliliter (reference range, 532 to 1891).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Nucleic Acid Testing for EBV DNA",
+            "date": "Not specified",
+            "findings": "EBV DNA: 1340 IU per milliliter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Triglycerides Level",
+            "date": "Not specified",
+            "findings": "Triglycerides: 378 mg/dl (reference range, <150).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lactate Dehydrogenase",
+            "date": "Not specified",
+            "findings": "Lactate dehydrogenase: 1,106 U/liter (reference range, 94–250).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiography",
+            "date": "Not specified",
+            "findings": "Atelectasis but otherwise normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT Scan of the Chest",
+            "date": "Not specified",
+            "findings": "Small bilateral pleural effusions; no evidence of lymphadenopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT Scan of the Abdomen and Pelvis",
+            "date": "Not specified",
+            "findings": "Normal hepatic parenchyma; moderate amount of ascites; mild splenomegaly; no evidence of lymphadenopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Positron-Emission Tomography (PET)",
+            "date": "Not specified",
+            "findings": "Homogeneous FDG uptake in the spleen; no evidence of hypermetabolism in the abdominal or pelvic lymph nodes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT Scan of the Face",
+            "date": "Not specified",
+            "findings": "Ill-defined areas of increased attenuation along the preseptal soft tissues and inferior orbital areas bilaterally, with no signs of a focal drainable collection.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of the Face and Orbits",
+            "date": "Not specified",
+            "findings": "Signal hyperintensity within bilateral preseptal soft tissues and within the right lateral pterygoid and temporalis muscles; asymmetric mild enlargement and enhancement of the left superior oblique, medial, and lateral recti.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT Scan of the Head",
+            "date": "Not specified",
+            "findings": "Large intraparenchymal hemorrhage in the left cerebellar hemisphere with mass effect on the brain stem and fourth ventricle.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "Maturing trilineage hematopoiesis and mildly hypercellular marrow with many histiocytes and numerous engulfed erythroid elements in the cytoplasm. Findings consistent with hemophagocytosis; no evidence of infection or lymphoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Punch Biopsy",
+            "date": "Not specified",
+            "findings": "Focal epidermal erosion with impetiginized scale crust and a mild lymphohistiocytic infiltrate; no fungal organisms identified. Findings were nondiagnostic, with no evidence of lymphoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fine-Needle Aspiration Biopsy",
+            "date": "Two days after admission",
+            "findings": "No evidence of malignant cells; staining for amyloid was negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Subsequent Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Atypical proliferation of medium-to-large pleomorphic cells in the dermis and subcutaneous tissue, associated with prominent karyorrhexis. Immunohistochemical stains showed CD3+ T cells; retention of CD2 with loss of CD4, CD8, and CD5.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

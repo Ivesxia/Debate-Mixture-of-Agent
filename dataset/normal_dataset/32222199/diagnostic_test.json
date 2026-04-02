@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroglobulin",
+            "date": "Not specified",
+            "findings": "Thyroglobulin concentration of 3750 ng/mL, should be undetectable after thyroidectomy.",
+            "changes_over_time": "Thyroglobulin concentration decreased considerably to 17 ng/mL at last follow-up."
+        },
+        {
+            "procedure_name": "TSH concentration",
+            "date": "Not specified",
+            "findings": "Raised TSH concentration (>80 mU/L) during the fifth course of RIT.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "Low serum calcium concentrations leading to treatment for postoperative hypoparathyroidism.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Parathormone",
+            "date": "Not specified",
+            "findings": "Low parathormone concentrations leading to treatment for postoperative hypoparathyroidism.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound scan",
+            "date": "Not specified",
+            "findings": "Suspicious nodule of more than 2 cm in diameter in the thyroid gland; multiple bilaterally enlarged lymph nodes in the neck.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Post-therapy scan",
+            "date": "Not specified",
+            "findings": "Intense uptake of iodine-131 (¹³¹I) in both lungs; normal chest X-ray; intense ¹³¹I uptake in the lungs; correspondingly high serum concentration of thyroglobulin (3750 ng/mL).",
+            "changes_over_time": "No change occurred in the level of ¹³¹I uptake in the lungs; ¹³¹I uptake in the lung metastases finally disappeared."
+        },
+        {
+            "procedure_name": "Post-therapeutic scan",
+            "date": "1993",
+            "findings": "Intense uptake in pulmonary metastases.",
+            "changes_over_time": "In 1996, no uptake was seen in the post-therapeutic scan."
+        },
+        {
+            "procedure_name": "Post-therapeutic scan",
+            "date": "1996",
+            "findings": "No uptake was seen in the post-therapeutic scan.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lung CT",
+            "date": "September 2019",
+            "findings": "Mild pulmonary fibrosis.",
+            "changes_over_time": "No scintigraphic or radiological remnants of pulmonary metastases were seen; thyroglobulin concentration decreased to 17 ng/mL."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thyroidectomy and bilateral lymphadenectomy",
+            "date": "Not specified",
+            "findings": "Histology showed invasive papillary thyroid cancer over 2 cm in diameter and bilateral lymph node metastases (pathological stage T4N1bM0).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiotherapy with iodine-131 (RIT)",
+            "date": "Not specified",
+            "findings": "Post-therapy scan showed intense ¹³¹I uptake in the lungs; serum concentration of the thyroid-specific tumor marker thyroglobulin was 3750 ng/mL.",
+            "changes_over_time": "¹³¹I uptake in lung metastases finally disappeared after repeated RIT. At the last follow-up in September 2019, thyroglobulin concentration had decreased to 17 ng/mL, classified as a stable partial response."
+        }
+    ]
+}

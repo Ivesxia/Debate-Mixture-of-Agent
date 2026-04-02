@@ -1,0 +1,22 @@
+{
+    "Type": "bone",
+    "Number": 11,
+    "Selected": "Yes",
+    "Final Name": "Osteochondritis dissecans",
+    "Case URL": 37709256,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 17-year-old male who has been practicing recreational indoor climbing for a few months. Geographic location and other demographic details were not provided.",
+        "Clinical Presentation": "The patient developed progressive pain and swelling of the proximal interphalangeal (PIP) joint of the third finger. This led him to stop all physical activities due to the pain. He reported no history of local trauma, infection, or other pathology of the finger before the onset of the present symptoms. After 3 months, he consulted his family doctor. Standard X-rays at this stage were interpreted as a non-union of a fracture of the proximal epiphysis of the middle phalanx.",
+        "Physical Examination": "Physical examination at 4 months showed tenderness of the dorsum of the PIP joint, without swelling, and full range of active and passive PIP motion.",
+        "Past Medical History": "The patient reported no history of local trauma, infection, or other pathology of the finger prior to the onset of the present symptoms.",
+        "Initial Test Results": "Standard X-rays were interpreted as a non-union of a fracture of the proximal epiphysis of the middle phalanx."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 17-year-old male who has been practicing recreational indoor climbing for a few months. Geographic location and other demographic details were not provided.",
+        "Clinical Presentation": "The patient developed progressive pain and swelling of the proximal interphalangeal (PIP) joint of the third finger. This led him to stop all physical activities due to the pain. He reported no history of local trauma, infection, or other pathology of the finger before the onset of the present symptoms. After 3 months, he consulted his family doctor. Standard X-rays at this stage were interpreted as a non-union of a fracture of the proximal epiphysis of the middle phalanx.",
+        "Physical Examination": "Physical examination at 4 months showed tenderness of the dorsum of the PIP joint, without swelling, and full range of active and passive PIP motion.",
+        "Past Medical History": "The patient reported no history of local trauma, infection, or other pathology of the finger prior to the onset of the present symptoms.",
+        "Initial Test Results": "Standard X-rays were interpreted as a non-union of a fracture of the proximal epiphysis of the middle phalanx.",
+        "Further Diagnostic Tests": "CT showed sclerosis of a dorsal epiphyseal fragment still attached to the growth plate, without any sign of displacement or consolidation. MRI without contrast enhancement excluded pulley rupture, or abnormal findings in the extensor or flexor tendons but showed a high signal between the two epiphyseal fragments on T2-weighted sequences."
+    }
+}

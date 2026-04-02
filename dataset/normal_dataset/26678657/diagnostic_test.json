@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA sequencing",
+            "date": "Not specified",
+            "findings": "Confirmed germline PTEN mutation c.697C > T (p.R233*). No LOH or copy number changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tumor DNA sequencing / Genetic Sequencing (Tumor DNA)",
+            "date": "Not specified",
+            "findings": "No LOH or any copy number changes. No other deleterious genetic alterations were found or identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RNA-seq / High-Throughput Transcriptome Analysis by RNA-seq",
+            "date": "Not specified",
+            "findings": "Did not reveal genetic alterations or any missed genetic alterations, aberrant splicing variants, gene fusions, or gene expression alterations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemistry for PTEN",
+            "date": "Not specified",
+            "findings": "Abnormal, uniformly strong cytoplasmic staining of tumor cells with virtually absent nuclear staining.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biomarkers workup",
+            "date": "Not specified",
+            "findings": "chogranin_A: 436 ng/ml (elevated; normal 0-99 ng/ml); 5_hydroxyIndoleacetic_acid: 12 mg/24h (slightly elevated; normal 0-10 mg/24h); gastrin: 50 pg/ml (normal); neuron_specific_enolase: 6.2 ng/ml (normal); glucagon: 57 pg/ml (normal); vasointestinal_peptide: 28 pg/ml (normal); pancreatic_polypeptide: Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A large 9 x 11 x 4 cm ill-defined mass of the head and neck of the pancreas, invading the celiac axis and encasing the celiac artery, superior mesenteric and splenic arteries and veins, compressing the portal vein confluence. Several enlarged loco-regional lymph nodes.",
+            "changes_over_time": "The primary tumor size increased from 9 cm to 12 cm in its greatest dimension."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "The primary tumor size increased from 9 cm to 12 cm in its greatest dimension."
+        },
+        {
+            "procedure_name": "68-Gallium DOT-ATATE-PET/CT",
+            "date": "Not specified",
+            "findings": "A large central lesion in the abdomen with a maximum standardized uptake value of 58, corresponding to the pancreatic head mass.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endoscopic Ultrasound Guided Fine Needle Aspiration (EUS-guided FNA)",
+            "date": "Not specified",
+            "findings": "Cytopathological features consistent with a tumor of neuroendocrine cell origin, positive immunohistochemical staining for chromogranin A and synaptophysin.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Exploratory Laparotomy",
+            "date": "Not specified",
+            "findings": "Planned Whipple procedure was not feasible; debulking of tumor was performed with involved margins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tumor Ablation by NanoKnife Technique",
+            "date": "Not specified",
+            "findings": "Not successful.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathological Evaluation",
+            "date": "Not specified",
+            "findings": "Well-differentiated, WHO grade 1 NET with Ki-67 index of 12%.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

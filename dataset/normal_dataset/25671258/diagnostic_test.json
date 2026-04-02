@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Combined positron-emission tomography and computed tomography (PET-CT)",
+            "date": "Not specified",
+            "findings": "Enlarged right common iliac, external iliac, and inguinal lymph nodes; the largest inguinal node was 4.1 cm by 2.4 cm showing increased FDG avidity.",
+            "changes_over_time": "On follow-up imaging studies performed 3 weeks before evaluation, the inguinal lymph nodes had decreased in size to 2.0 cm by 0.6 cm and no longer showed increased FDG avidity."
+        },
+        {
+            "procedure_name": "lymph node imaging follow-up",
+            "date": "3 weeks before this evaluation",
+            "findings": "The inguinal lymph nodes had decreased in size; the largest node was 2.0 cm by 0.6 cm and no longer showed increased FDG avidity.",
+            "changes_over_time": "The largest lymph node had decreased from 4.1 cm by 2.4 cm to 2.0 cm by 0.6 cm."
+        },
+        {
+            "procedure_name": "CT scan of the upper thighs",
+            "date": "7 months after the initial diagnosis",
+            "findings": "Skin thickening along the lateral right thigh showing increased FDG avidity.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination of the biopsy specimen revealed evidence of a CD30+ lymphoproliferative disorder consistent with ALK-negative ALCL.",
+            "changes_over_time": "New lesions appeared 2 months after completion of chemotherapy, with subsequent biopsies reporting evidence of recurrent ALCL."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy specimens reportedly revealed evidence of recurrent ALCL; pathological examination of the new lesions revealed evidence of recurrent ALCL.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

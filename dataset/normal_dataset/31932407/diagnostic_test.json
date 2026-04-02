@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "CSF with lymphocytic pleocytosis, hypoglycorrhachia, increased protein, positive cryptococcal antigen. 1st LP: colorless, 21 μL red blood cells, 289-313 μL nucleated cells, 45% neutrophils, 55% lymphocytes, 434 mg/dL protein, 34 mg/dL glucose; Cytology negative, no culture growth, no organisms on Gram stain, cryptococcal antigen not tested. 2nd LP: straw color, 1 μL red blood cells, 100-238 μL nucleated cells, 29% neutrophils, 68% lymphocytes, 2% monocytes/macrophages, 442 mg/dL protein, <20 mg/dL glucose; Cytology performed showed atypical cells that were poorly preserved, no culture growth, no organisms on Gram stain, cryptococcal antigen not tested. 3rd LP: straw color, 13 μL red blood cells, 248 μL nucleated cells, 39% neutrophils, 55% lymphocytes, 6% monocytes/macrophages, 429 mg/dL protein, 33 mg/dL glucose; Cryptococcal antigen positive (1:10 titer), cytology not tested, no culture growth, no organisms on Gram stain, negative fungal culture.",
+            "changes_over_time": "CSF showed progression from lymphocytic pleocytosis and increased protein in all LPs, with variable red blood cell counts. Positive cryptococcal antigen was found in the 3rd LP. The first LP showed 434 mg/dL protein and no organisms on Gram stain. The second LP had 442 mg/dL protein and also showed atypical cells that were poorly preserved. The third LP showed 429 mg/dL protein and positive cryptococcal antigen."
+        },
+        {
+            "procedure_name": "Blood tests",
+            "date": "Not specified",
+            "findings": "White blood cell count was normal. LDL was 131 mg/dL and A1c was 6.2%. Cryptococcal antigen in serum was positive with titer 1:80.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Multiple foci of leptomeningeal nodular enhancement of the brainstem and cerebellum; multiple acute infarcts within the midbrain and pons.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the cervical spine",
+            "date": "Not specified",
+            "findings": "No hyperintensity within the visualized portion of the cord.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the abdomen/pelvis",
+            "date": "Not specified",
+            "findings": "4-mm punctate T2 hyperintensity in the pancreatic body.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT head",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography head",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PET CT",
+            "date": "Not specified",
+            "findings": "L3 pedicle lesion suspicious for malignancy.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Granuloma and fungal elements with appearance of Cryptococcus. Positive Grocott methenamine silver (GMS) stain and negative acid-fast bacilli.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

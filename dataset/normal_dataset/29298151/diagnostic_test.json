@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Leukocyte count 10,960 per cubic millimeter; hemoglobin 18.9 g per deciliter; platelet count 167,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified",
+            "findings": "Sodium 126 mmol per liter; potassium 3.9 mmol per liter; chloride 85 mmol per liter; bicarbonate 28 mmol per liter.",
+            "changes_over_time": "Hyponatremia resolved after fluid resuscitation."
+        },
+        {
+            "procedure_name": "Blood Urea Nitrogen and Creatinine",
+            "date": "Not specified",
+            "findings": "Blood urea nitrogen (BUN) 14 mg per deciliter (5.0 mmol per liter); creatinine 1.8 mg per deciliter (159 μmol per liter).",
+            "changes_over_time": "Creatinine decreased to 1.1 mg per deciliter (97 μmol per liter) after fluid resuscitation."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Total protein 7.9 g per deciliter (normal range, 6.0 to 8.2); albumin 4.4 g per deciliter; aminotransferases normal; alkaline phosphatase normal; bilirubin normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastrin Level",
+            "date": "Not specified",
+            "findings": "Gastrin 2678 pg per milliliter (normal value, <100).",
+            "changes_over_time": "Fell to 950 pg per milliliter following transcatheter arterial chemoembolization."
+        },
+        {
+            "procedure_name": "Chromogranin A Level",
+            "date": "Not specified",
+            "findings": "Chromogranin A 144 ng per milliliter (normal value, <15).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lipase Level",
+            "date": "Not specified",
+            "findings": "Lipase 137 U per liter (normal range, 16 to 63).",
+            "changes_over_time": "Decreased to 84 U per liter after intravenous hydration."
+        },
+        {
+            "procedure_name": "ESR",
+            "date": "Not specified",
+            "findings": "ESR 3 mm per hour (normal range, 0 to 20).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CRP",
+            "date": "Not specified",
+            "findings": "CRP 2.1 mg per liter (normal value, <5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Polymerase-chain-reaction (PCR) assay of stool",
+            "date": "Not specified",
+            "findings": "Negative for Clostridium difficile toxin.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stool specimen analysis",
+            "date": "Not specified",
+            "findings": "No ova or parasites detected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stool culture",
+            "date": "Not specified",
+            "findings": "Negative for enteric pathogens and cytomegalovirus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour urine sample for 5-hydroxyindoleacetic acid",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "2.2-cm spherical solitary liver mass with contrast enhancement, consistent/suggestive of hepatocellular carcinoma.",
+            "changes_over_time": "One year after diagnosis, subsequent MRI showed further tumor expansion."
+        },
+        {
+            "procedure_name": "Gallium-68 Dotatate PET-CT",
+            "date": "One year after the initial diagnosis",
+            "findings": "Radiotracer uptake in a 1.8-cm mass adjacent to the previously treated hepatic lesion; suggested recurrent or residual disease.",
+            "changes_over_time": "Revealed no intestinal uptake but indicated metastatic disease in a 1.5-cm periportal lymph node and in the right anterior iliac bone."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Not specified",
+            "findings": "Evidence of mild GERD without ulceration or H. pylori infection.",
+            "changes_over_time": "Repeat esophagogastroduodenoscopy showed gastritis and esophagitis with no ulceration or H. pylori infection."
+        },
+        {
+            "procedure_name": "Biopsy of hepatic mass",
+            "date": "Not specified",
+            "findings": "Immunohistochemical analysis showed strong expression of chromogranin A and gastrin, consistent with gastrinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Aspiration of fasting gastric contents",
+            "date": "Not specified",
+            "findings": "Clear fluid with a pH of 1.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

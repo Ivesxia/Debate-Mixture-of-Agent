@@ -1,0 +1,22 @@
+{
+    "Type": "Embryogenesis",
+    "Number": 25,
+    "Selected": "Yes",
+    "Final Name": "Meckel Syndrome",
+    "Case URL": 35360848,
+    "Initial Presentation": {
+        "Basic Information": "The case involves a non-consanguineous couple seeking preimplantation genetic testing (PGT) at the Institute of Reproduction and Genetics, Chongqing Health Center for Women and Children in Chongqing, China. The couple had experienced abnormal pregnancies.",
+        "Clinical Presentation": "The couple visited the institute three times due to abnormal pregnancies and to consult for PGT. Pedigree data were obtained from the couple and their parents. Clinical assessments, including ultrasonic examination and assisted reproductive technology (ART), were performed in the related clinical departments. The couple underwent controlled ovarian stimulation (COS) using a gonadotropin-releasing hormone (GnRH) antagonist protocol. The COS was initiated on day 2 of the cycle with 250 IU recombinant follicle-stimulating hormone. GnRH antagonist was given on cycle day 8. Human chorionic gonadotropin was administered as a trigger on cycle day 10, and transvaginal oocyte retrieval was performed after 36 hours. As a result, 13 oocytes were obtained, and five blastocysts were biopsied after intracytoplasmic sperm injection (ICSI).",
+        "Physical Examination": "No specific physical examination details were provided in the given information.",
+        "Past Medical History": "The couple had a history of abnormal pregnancies. No other specific past medical history was provided.",
+        "Initial Test Results": "No initial test results were provided in the given information."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The case involves a non-consanguineous couple seeking preimplantation genetic testing (PGT) at the Institute of Reproduction and Genetics, Chongqing Health Center for Women and Children in Chongqing, China. The couple had experienced abnormal pregnancies.",
+        "Clinical Presentation": "The couple visited the institute three times due to abnormal pregnancies and to consult for PGT. Pedigree data were obtained from the couple and their parents. Clinical assessments, including ultrasonic examination and assisted reproductive technology (ART), were performed in the related clinical departments. The couple underwent controlled ovarian stimulation (COS) using a gonadotropin-releasing hormone (GnRH) antagonist protocol. The COS was initiated on day 2 of the cycle with 250 IU recombinant follicle-stimulating hormone. GnRH antagonist was given on cycle day 8. Human chorionic gonadotropin was administered as a trigger on cycle day 10, and transvaginal oocyte retrieval was performed after 36 hours. As a result, 13 oocytes were obtained, and five blastocysts were biopsied after intracytoplasmic sperm injection (ICSI).",
+        "Physical Examination": "No specific physical examination details were provided in the given information.",
+        "Past Medical History": "The couple had a history of abnormal pregnancies. No other specific past medical history was provided.",
+        "Initial Test Results": "No initial test results were provided in the given information.",
+        "Further Diagnostic Tests": "Whole-Exome Sequencing (WES) was performed using the Agilent SureSelect Human All Exon V6 Kit and sequenced on an Illumina NovaSeq 6000 platform. Single-nucleotide variants (SNVs) and InDels were called using Genome Analysis Toolkit (GATK) and annotated with Ensembl Variant Effect Predictor. Variants were filtered using multiple databases and annotated according to ACMG guidelines. Sanger sequencing was used to validate MKS1 mutations in the aborted fetuses and the couple. RT-PCR and qPCR were performed to analyze MKS1 expression. Western blot analysis and co-immunoprecipitation (co-IP) were conducted to study protein expression and interactions. For Preimplantation Genetic Testing for Monogenic Disorders (PGT-M), whole-genome amplification of each embryo biopsy sample was performed using the MALBAC WGA kit. A total of 60 single-nucleotide polymorphism (SNP) markers linked to the mutation alleles were selected for linkage analysis. The mutation site and SNPs were amplified, and the products were sequenced. Chromosomal copy number and mutation site analysis were performed."
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "18F-FDG PET/CT",
+            "date": "Not specified",
+            "findings": "Calcified plaque of the right carotid with focal uptake; SUV max was 3.7.",
+            "changes_over_time": "A complete occlusion of the right carotid was found on Doppler examination performed 2 weeks later. Another PET/CT performed after the vascular event confirmed right frontal lobe infarction and persistence of the right carotid focus."
+        },
+        {
+            "procedure_name": "Doppler examination",
+            "date": "Two weeks later",
+            "findings": "Complete occlusion of the right carotid by an atherosclerotic plaque.",
+            "changes_over_time": "The patient later presented neurological symptoms, suggesting a right hemisphere stroke, and MRI confirmed frontal infarction in the anterior cerebral artery territory."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Frontal infarction in the anterior cerebral artery territory; confirmed right frontal lobe infarction.",
+            "changes_over_time": "Persistent right carotid focus and conservation of left hemiparesis."
+        },
+        {
+            "procedure_name": "PET/CT",
+            "date": "After the vascular event",
+            "findings": "Right frontal lobe infarction and persistence of the right carotid focus.",
+            "changes_over_time": "Patient conserved left hemiparesis."
+        }
+    ],
+    "other_examinations": []
+}

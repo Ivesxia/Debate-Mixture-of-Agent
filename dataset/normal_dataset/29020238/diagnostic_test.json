@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Full blood count",
+            "date": "Not specified",
+            "findings": "Within the normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Immunoglobulin levels",
+            "date": "Not specified",
+            "findings": "Within the normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HbA1C",
+            "date": "Not specified",
+            "findings": "Raised at 74 mmol/mol.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fundus biomicroscopy",
+            "date": "Not specified",
+            "findings": "Cells (++) in the left vitreous cavity associated with haze (++). A white lesion in the super-temporal aspect of her left ocular fundus consistent with an area of retinitis was observed.",
+            "changes_over_time": "The area of retinitis healed leaving a pigmented scar."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pars plana vitrectomy with vitreous fluid analysis for Varicella zoster virus (VZV) DNA",
+            "date": "Not specified",
+            "findings": "Cytological analysis revealed reactive lymphocytes in the vitreous fluid. The fluid was positive for Varicella zoster virus (VZV) DNA by qPCR, confirmed by genotype-specific qPCR to be the vaccine Oka strain (vOka). Whole genome sequencing showed no recombination with wild type VZV.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

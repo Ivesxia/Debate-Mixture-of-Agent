@@ -1,0 +1,22 @@
+{
+    "Type": "gastroenterological",
+    "Number": 188,
+    "Selected": "Yes",
+    "Final Name": "Anal fistula",
+    "Case URL": 38784326,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 54-year-old male seeking treatment in the digestive department. His body mass index is 22.9 kg/m2.",
+        "Clinical Presentation": "The patient has experienced recurrent diarrhea for the past 10 years, accompanied by abdominal distension, weight loss, and occasional abdominal pain. Recently, he has had frequent diarrhea, occurring five to six times per day, with yellow, loose, or watery stools. He also reports perianal pain and dull pain in the posterior lateral muscle group of the left thigh, which affects his walking. The day before seeking medical attention, he developed a fever. The patient has undergone multiple surgeries at other hospitals during this period.",
+        "Physical Examination": "The physical examination revealed swollen perianal skin, but no obvious external opening was observed.",
+        "Past Medical History": "The patient has a 10-year history of recurrent diarrhea and has undergone multiple surgeries at other hospitals.",
+        "Initial Test Results": "The three-dimensional computed tomography (CT) imaging of the patient's small intestine and blood vessels showed segmental inflammation of the ileum, inflammatory thickening of the rectal and anal walls, narrowing and obstruction of the intestinal lumen, and secondary colon dilation and fluid accumulation. Widespread inflammation and fistula formation were found in the lower segment of the rectum and perianal space, sacral anterior space, bilateral ischiorectal fossa, and gluteus maximus muscle space."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 54-year-old male seeking treatment in the digestive department. His body mass index is 22.9 kg/m2.",
+        "Clinical Presentation": "The patient has experienced recurrent diarrhea for the past 10 years, accompanied by abdominal distension, weight loss, and occasional abdominal pain. Recently, he has had frequent diarrhea, occurring five to six times per day, with yellow, loose, or watery stools. He also reports perianal pain and dull pain in the posterior lateral muscle group of the left thigh, which affects his walking. The day before seeking medical attention, he developed a fever. The patient has undergone multiple surgeries at other hospitals during this period.",
+        "Physical Examination": "The physical examination revealed swollen perianal skin, but no obvious external opening was observed.",
+        "Past Medical History": "The patient has a 10-year history of recurrent diarrhea and has undergone multiple surgeries at other hospitals.",
+        "Initial Test Results": "The three-dimensional computed tomography (CT) imaging of the patient's small intestine and blood vessels showed segmental inflammation of the ileum, inflammatory thickening of the rectal and anal walls, narrowing and obstruction of the intestinal lumen, and secondary colon dilation and fluid accumulation. Widespread inflammation and fistula formation were found in the lower segment of the rectum and perianal space, sacral anterior space, bilateral ischiorectal fossa, and gluteus maximus muscle space.",
+        "Further Diagnostic Tests": "Colonoscopy revealed black-speckled changes throughout the entire colonic mucosa. Biopsies were performed in multiple locations of the colon. The pathological results indicated mild inflammation of the intestinal mucosa, with aggregation of tissue cells that phagocytose pigments in the lamina propria. The colon lesion was consistent with changes in colonic melanosis. No crypt deformation or non-caseating granuloma was observed in the biopsy specimens. Magnetic Resonance Imaging (MRI) results showed extensive inflammation and fistula formation in the lower rectal segment and the perianal space, sacral anterior space, bilateral ischiorectal fossa, and gluteus maximus space, as well as the formation of perianal abscess. A biopsy of three skin tissue samples was performed, and the pathological results indicated perianal mucinous adenocarcinoma."
+    }
+}

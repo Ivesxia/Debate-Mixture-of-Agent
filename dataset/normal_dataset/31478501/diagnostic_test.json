@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "Both the generator and lead were in the correct position.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrogram (EGM)",
+            "date": "Not specified",
+            "findings": "During the episode, a period of fast, sustained ventricular tachycardia was recorded and treated with an internal shock at a low impedance of 24 Ω with a fixed energy level of 80 J. The first shock was followed by ventricular fibrillation (22 s), and a second shock at a low impedance of 24 Ω converted the patient back into sinus rhythm.",
+            "changes_over_time": "2 months later, during a skiing incident, the device converted ventricular tachycardia back into sinus rhythm with normal shock impedance of 64 Ω, without causing skin redness."
+        },
+        {
+            "procedure_name": "Device Shock Test",
+            "date": "Not specified",
+            "findings": "The device was confirmed to work properly, delivering shocks at a normal impedance of 57 Ω and a fixed energy level of 80 J.",
+            "changes_over_time": "2 months after the incident, another episode was recorded where the device delivered a shock with normal impedance of 64 Ω and energy level of 80 J."
+        }
+    ]
+}

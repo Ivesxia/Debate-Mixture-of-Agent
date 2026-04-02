@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Laboratory Studies",
+            "date": "Not specified",
+            "findings": "All routine laboratory studies done at the time of admission were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Sodium",
+            "date": "Not specified",
+            "findings": "Serum sodium was elevated to 180 mEq/liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Osmolality",
+            "date": "Not specified",
+            "findings": "Serum osmolality was 350 mosmol/liter.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain scan",
+            "date": "Not specified",
+            "findings": "Negative for brain tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radio-nucleotide brain scan",
+            "date": "Not specified",
+            "findings": "Midline suprasellar uptake; brain scan revealed midline suprasellar uptake.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "skull X-rays",
+            "date": "Not specified",
+            "findings": "Negative for brain tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebral arteriogram",
+            "date": "Not specified",
+            "findings": "Essentially normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pneumoencephalogram",
+            "date": "Not specified",
+            "findings": "Demonstrated a large tumor in the midline displacing the anterior aspect and the floor of the third ventricle superiorly and posteriorly.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Negative for brain tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Visual field examination",
+            "date": "Not specified",
+            "findings": "Bitemporal quadrantopsia suggesting superior chiasmatic involvement.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

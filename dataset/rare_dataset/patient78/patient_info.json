@@ -1,0 +1,22 @@
+{
+    "Type": "neoplastic",
+    "Number": 78,
+    "Selected": "Yes",
+    "Final Name": "Tuberous sclerosis complex",
+    "Case URL": 35928867,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a middle-aged individual. Demographics include gender information yet to be specified, of a certain race, from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with multiple tumors located in the pancreas, spleen, and liver. Following surgical resection, several tumors were identified: a tumor of diameter 2.5 cm in the body of the pancreas, the tails of the pancreas and spleen were removed, and a tumor of approximately 1 cm in diameter in the caudate lobe of the liver was also excised in a wedge shape. The patient's spleen revealed a grayish-red and brown mass, while the liver tumor displayed gray-white nodules in the center. Pathological diagnosis during and after the operation suggested that the splenic tumors were likely benign, whereas the pancreatic tumors suggested pancreatic pseudopapillary tumors.",
+        "Physical Examination": "",
+        "Past Medical History": "",
+        "Initial Test Results": ""
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a middle-aged individual. Demographics include gender information yet to be specified, of a certain race, from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with multiple tumors located in the pancreas, spleen, and liver. Following surgical resection, several tumors were identified: a tumor of diameter 2.5 cm in the body of the pancreas, the tails of the pancreas and spleen were removed, and a tumor of approximately 1 cm in diameter in the caudate lobe of the liver was also excised in a wedge shape. The patient's spleen revealed a grayish-red and brown mass, while the liver tumor displayed gray-white nodules in the center. Pathological diagnosis during and after the operation suggested that the splenic tumors were likely benign, whereas the pancreatic tumors suggested pancreatic pseudopapillary tumors.",
+        "Physical Examination": "",
+        "Past Medical History": "",
+        "Initial Test Results": "",
+        "Further Diagnostic Tests": "Microscopic examination of paraffin-embedded histopathological sections showed that the pancreatic tumor cells were mostly distributed in strips or diffuse sheets, with characteristic salt and pepper-like nuclei. Immunohistochemistry confirmed that cytokeratin (CK) and beta-catenin were positive, supporting the diagnosis of pancreatic neuroendocrine tumors. The liver-associated tumor contained epithelioid cells, perivascular muscle-like cells, and adipocytes, with immunohistochemistry revealing that GPC-3 was negative and Melan A was positive, supporting the diagnosis of a perivascular epithelioid cell tumor (PEcoma). The splenic tumor was a round-shaped nodule with clear boundaries, consisting of uniformly sized oval-shaped tissue-like cells and spindle-shaped muscle-like cells. Immunohistochemistry showed positive staining for both smooth muscle actin (SMA) and cluster of differentiation 68 (CD68), leading to the diagnosis of splenic hamartoma (myoid hamartoma). Genetic mutation detection using the patient's genomic DNA revealed heterozygous variants in the BRCA1 related protein 1 (BAP1) and tuberous sclerosis complex 2 gene (TSC2), suggesting a possible tumor susceptibility syndrome."
+    }
+}

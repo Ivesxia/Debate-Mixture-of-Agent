@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "Not specified",
+            "findings": "Baseline: FT4 low-normal, T4 low-normal, T3 increased, rT3 decreased, TSH normal.",
+            "changes_over_time": "After initiation of LT4 treatment at age 6: TSH suppressed, FT4 and T4 elevated, rT3 normalized, T3 increased slightly. During GH therapy at age 8.5: FT4, T4, T3, and rT3 decreased; T3/rT3 and T3/T4 ratios decreased; rT3/T4 ratio remained normal. Cessation of LT4: TSH increased; FT4, T4, and rT3 decreased to low-normal; T3 at upper limit of normal. Resumption of LT4: suppression of TSH and normalization of FT4 and rT3."
+        },
+        {
+            "procedure_name": "Serum cholesterol levels",
+            "date": "Not specified",
+            "findings": "Total cholesterol elevated; LDL cholesterol elevated; LT4 resulted in normalization.",
+            "changes_over_time": "Before and during LT4, total and LDL cholesterol were elevated; after 35 days off LT4, levels returned to pretreatment values; reinitiation of LT4 normalized serum cholesterol levels."
+        },
+        {
+            "procedure_name": "Serum IGF-I level",
+            "date": "Not specified",
+            "findings": "Index patient: IGF-I low to low-normal; father: no clear changes observed.",
+            "changes_over_time": "In the index patient, IGF-I levels increased with LT4 treatment, decreased during withdrawal, and increased again after resumption."
+        },
+        {
+            "procedure_name": "Serum creatine kinase (CK)",
+            "date": "Not specified",
+            "findings": "Index patient CK: 149 U/L (before LT4), 196 U/L (on LT4), 121 U/L (after); reference range ≤ 190 U/L.",
+            "changes_over_time": "CK levels increased with LT4 treatment and decreased upon cessation."
+        },
+        {
+            "procedure_name": "Complete blood count (CBC)",
+            "date": "Not specified",
+            "findings": "Normocytic anemia. Index patient hemoglobin: 11.5 g/dL (before LT4), 10.6 g/dL (on LT4). Father hemoglobin: 10 g/dL (before LT4), 14.2 g/dL (after 1 year on LT4).",
+            "changes_over_time": "Anemia in the index patient did not respond to LT4; the father's anemia improved during LT4 therapy."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal brain MRI.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Confirmed hearing loss likely due to otosclerosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Dual-energy X-ray absorptiometry",
+            "date": "Not specified",
+            "findings": "Both patients had normal BMD. Index patient: 0.911 g/cm² in the lumbar spine and 0.881 g/cm² in the femoral head. Father: 1.110 g/cm² in the spine and 1.209 g/cm² in the femoral head.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "TRH test",
+            "date": "Not specified",
+            "findings": "Subnormal TSH response but normal prolactin response in both patients.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "Not specified",
+            "findings": "Normal duration of the QRS complex and a normal corrected QT interval in both patients.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Neurophysiological examination",
+            "date": "Not specified",
+            "findings": "Index patient: mildly affected distal motor latency prolongation and borderline sensory conduction velocity in the median nerve; normal measurements in all other nerves. Father: severe bilateral carpal tunnel syndrome.",
+            "changes_over_time": "Follow-up neurophysiological examination after LT4 re-initiation showed normalization of the motor conduction of the median nerve in the index patient; improvements were noted in the father but not to normal."
+        }
+    ]
+}

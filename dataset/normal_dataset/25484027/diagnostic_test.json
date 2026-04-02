@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum calcium and phosphate",
+            "date": "Not specified",
+            "findings": "Normal serum calcium and phosphate levels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Parathyroid hormone (PTH) levels",
+            "date": "Not specified",
+            "findings": "Intact PTH levels.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Hand radiographs",
+            "date": "Not specified",
+            "findings": "Symmetric abnormalities of both hands with shortening of the first and third distal phalanges and fourth and fifth metacarpals bilaterally.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

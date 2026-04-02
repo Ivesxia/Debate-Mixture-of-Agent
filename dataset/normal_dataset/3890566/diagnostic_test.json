@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Pressure Measurement",
+            "date": "Not specified",
+            "findings": "Initial blood pressure was 150/80 mmHg after starting captopril. Subsequently recorded as 160/100 mmHg upon readmission.",
+            "changes_over_time": "Blood pressure control remained good after treatment with captopril; however, blood pressure increased to 160/100 mmHg during re-evaluation due to fever and depressive symptoms."
+        },
+        {
+            "procedure_name": "Oral Temperature Measurement",
+            "date": "Not specified",
+            "findings": "Oral temperature on admission was 101.3°F.",
+            "changes_over_time": "Fever persisted until the fifth hospital day; normalized after captopril discontinuation and treatment with nadolol and methyclothiazide."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Renal Angiography",
+            "date": "Not specified",
+            "findings": "Demonstrated bilateral medial fibroplasia.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Psychiatric Evaluation",
+            "date": "Not specified",
+            "findings": "Patient demonstrated irritability, pressured speech, and inappropriate laughter. Talked grandiosely.",
+            "changes_over_time": "Acute psychotic symptoms diminished after treatment with haloperidol."
+        },
+        {
+            "procedure_name": "Physical Examination",
+            "date": "Not specified",
+            "findings": "Unremarkable; patient appeared depressed and tearful with moderate psychomotor retardation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fever and Collagen Vascular Workup",
+            "date": "Not specified",
+            "findings": "Failed to identify a source for increased temperature and malaise.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Drug Reaction Evaluation",
+            "date": "Not specified",
+            "findings": "Developed macular rash; drug reaction to captopril suspected.",
+            "changes_over_time": "Captopril was discontinued and skin rash resolved."
+        }
+    ]
+}

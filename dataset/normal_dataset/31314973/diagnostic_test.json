@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase",
+            "date": "Not specified",
+            "findings": "20,793 U per liter (elevated)",
+            "changes_over_time": "Creatine kinase level normalized after 2 months of IVIG treatment."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase",
+            "date": "Not specified",
+            "findings": "360 U/liter (elevated)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Aspartate Aminotransferase",
+            "date": "Not specified",
+            "findings": "813 U/liter (elevated)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "N-terminal pro–B-type natriuretic peptide",
+            "date": "Not specified",
+            "findings": "2091 pg/ml (elevated)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Autoantibodies to HMGCR",
+            "date": "Not specified",
+            "findings": "More than 200 IU per milliliter (elevated). Autoantibody titer was more than 200 IU per milliliter, indicative of statin-associated myopathy.",
+            "changes_over_time": "Level of autoantibodies to HMGCR has markedly declined after treatment; has markedly declined during follow-up."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT angiography",
+            "date": "Not specified",
+            "findings": "Changes consistent with ischemic stroke in the territory of the right middle cerebral artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of acute ischemic stroke in the territory of the right middle cerebral artery, occlusion of the right middle cerebral artery, acute infarction of the right supramarginal gyrus, angular gyrus, insula, corona radiata, and putamen, with small hemorrhages in the corona radiata and putamen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Diffusion-weighted MRI",
+            "date": "Not specified",
+            "findings": "Revealed restricted diffusion in the territory of the right middle cerebral artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography",
+            "date": "17 months before current admission",
+            "findings": "Nonvisualization of the right internal carotid artery and some of the right M2 branches.",
+            "changes_over_time": "Changes consistent with chronic infarcts in the territory of the right middle cerebral artery but no acute infarction."
+        },
+        {
+            "procedure_name": "CT of the head",
+            "date": "At the time of the current admission",
+            "findings": "Evidence of previous infarcts in the territory of the right middle cerebral artery and right external capsule.",
+            "changes_over_time": "No new infarction or hemorrhage."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Left ventricular ejection fraction of 32% and dilatation of the left atrium and left ventricle, without intracardiac thrombus, valvular disease, or intracardiac shunting.",
+            "changes_over_time": "Left ventricular ejection fraction improved to 31% at a later assessment."
+        },
+        {
+            "procedure_name": "Electrodiagnostic studies",
+            "date": "Not specified",
+            "findings": "Nerve-conduction studies were essentially normal; electromyography revealed abnormal spontaneous activity and short-duration motor-unit potentials with altered amplitude; motor-unit potentials with reduced amplitude and polyphasia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Not specified",
+            "findings": "Mild variation in fiber size, a few angulated and atrophic fibers, slight increase in endomysial cellularity, and a macrophage infiltrate, with no evidence of necrosis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

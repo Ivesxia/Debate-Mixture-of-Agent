@@ -1,0 +1,22 @@
+{
+    "Type": "rhumatological",
+    "Number": 119,
+    "Selected": "Yes",
+    "Final Name": "Overlap myositis",
+    "Case URL": 36220202,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 67-year-old woman with a history of breast cancer and thymectomy.",
+        "Clinical Presentation": "The patient was referred to rheumatology with pain in thighs and biceps. This pain started after she began aromatase inhibitor therapy and continued even after stopping the therapy. Initially, there was no proximal muscle weakness or tenderness. An impression of polymyalgia was made on initial review. After a stable course for 3 years, the patient started deteriorating over 1 month. She developed proximal muscle weakness to the extent where she was unable to walk without support. She also developed bilateral ptosis and difficulty in swallowing towards the end of her meals.",
+        "Physical Examination": "Initially, there was no proximal muscle weakness or tenderness. After 3 years, the patient developed proximal muscle weakness to the extent where she was unable to walk without support. She also presented with bilateral ptosis.",
+        "Past Medical History": "The patient has a history of breast cancer and thymectomy. She had previously been on aromatase inhibitor therapy.",
+        "Initial Test Results": "Blood tests showed elevated serum levels of creatinine kinase. Extended myositis spectrum antibody screen showed positive antinuclear antibodies and transcription intermediary factor 1-gamma antibodies. Electromyography didn't show any evidence of neuropathy."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 67-year-old woman with a history of breast cancer and thymectomy.",
+        "Clinical Presentation": "The patient was referred to rheumatology with pain in thighs and biceps. This pain started after she began aromatase inhibitor therapy and continued even after stopping the therapy. Initially, there was no proximal muscle weakness or tenderness. An impression of polymyalgia was made on initial review. After a stable course for 3 years, the patient started deteriorating over 1 month. She developed proximal muscle weakness to the extent where she was unable to walk without support. She also developed bilateral ptosis and difficulty in swallowing towards the end of her meals.",
+        "Physical Examination": "Initially, there was no proximal muscle weakness or tenderness. After 3 years, the patient developed proximal muscle weakness to the extent where she was unable to walk without support. She also presented with bilateral ptosis.",
+        "Past Medical History": "The patient has a history of breast cancer and thymectomy. She had previously been on aromatase inhibitor therapy.",
+        "Initial Test Results": "Blood tests showed elevated serum levels of creatinine kinase. Extended myositis spectrum antibody screen showed positive antinuclear antibodies and transcription intermediary factor 1-gamma antibodies. Electromyography didn't show any evidence of neuropathy.",
+        "Further Diagnostic Tests": "Magnetic resonance imaging indicated pelvic girdle and thigh muscle myositis. Muscle biopsy was consistent with necrotising myopathy. Computed tomography was performed to rule out active cancer."
+    }
+}

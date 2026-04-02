@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid Function Test (TFT)",
+            "date": "Not specified",
+            "findings": "Free T3: 4.89 pg/mL (normal 2.57–4.43); Free T4: 2.04 ng/dL (normal 0.9–1.8); TSH: 2.38 IU/mL (normal 0.23–4.2).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Test (TFT)",
+            "date": "Not specified",
+            "findings": "Free T3: 4.66 pg/mL (normal 2.5–3.9); Free T4: 2.51 ng/dL (normal 0.61–1.12); TSH: 1.52 IU/mL (normal 0.35–5.5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Test (TFT)",
+            "date": "Not specified",
+            "findings": "Free T4: 1.88 ng/dL (normal 0.74–1.79); TSH: 12.3 IU/mL (normal 0.35–5.5); Thyroglobulin antibodies: 95 IU/mL (normal 0–40).",
+            "changes_over_time": "Free T4 declined from 1.88 ng/dL to 1.64 ng/dL; TSH declined from 12.3 IU/mL to 3.44 IU/mL."
+        },
+        {
+            "procedure_name": "Thyroid Function Test (TFT)",
+            "date": "Not specified",
+            "findings": "TSH: 2.4 IU/mL (normal 0.4–3.6); Total T4: 14.0 µg/dL (normal 7.4–14.0); Total T3: 176 ng/dL (normal 90–180); Free T4 index: 16.9; Thyroglobulin: 26 (normal 1–30); Thyroperoxidase antibodies: Not specified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Test (TFT)",
+            "date": "Not specified",
+            "findings": "Free T4: 15.0; Free T3: Not specified; TSH: Not specified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "T3-suppression test",
+            "date": "Not specified",
+            "findings": "Results suggestive of resistance to thyroid hormone (RTH). Also reported as 'L-T3 suppression test' with results suggestive of RTH.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "Not specified",
+            "findings": "High serum levels of TSH, T3, and T4; normal or slightly elevated TSH concentration.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Thyroid ultrasound",
+            "date": "Not specified",
+            "findings": "The right lobe was 0.95 x 0.64 x 3.6 cm and the left lobe was 0.74 x 1.09 x 2.08 cm.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "DNA mutation analysis",
+            "date": "Not specified",
+            "findings": "Proband found to be heterozygous for THRB mutation (P453A) and brother hemizygous for TBG mutation (P50 fs51X).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

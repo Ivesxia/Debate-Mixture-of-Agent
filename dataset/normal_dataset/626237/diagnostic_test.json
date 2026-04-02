@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Wechsler Adult Intelligence Scale (WAIS)",
+            "date": "Not specified",
+            "findings": "Initial WAIS scores: verbal comprehension IQ 120, performance IQ 90, memory scale score 101.",
+            "changes_over_time": "10 days after drug withdrawal: verbal comprehension score 128, performance score 121, memory scale score 143."
+        },
+        {
+            "procedure_name": "Wechsler Adult Intelligence Scale (WAIS)",
+            "date": "Not specified",
+            "findings": "Initial WAIS scores: verbal score 98, performance score 96.",
+            "changes_over_time": "20 days after last dose (at discharge, 20 days post-drug withdrawal): verbal score 110."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Sleep Deprivation",
+            "date": "Not specified",
+            "findings": "Patient remained depression-free after initiation of sleep deprivation therapy.",
+            "changes_over_time": "Before treatment: 15 episodes of severe depression over two years. After sleep deprivation therapy: no depressive relapses for 8 months."
+        }
+    ]
+}

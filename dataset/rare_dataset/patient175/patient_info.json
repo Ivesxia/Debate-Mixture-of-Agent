@@ -1,0 +1,22 @@
+{
+    "Type": "circulatory",
+    "Number": 175,
+    "Selected": "Yes",
+    "Final Name": "Susac syndrome",
+    "Case URL": 38098926,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 38-year-old Caucasian female from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to the emergency provider with confusion, aphasia, and headache. She was diagnosed with an unspecified condition about four months prior to this visit. Initially, she had presented with persistent vomiting and headaches. She continued to have ongoing headaches along with periods of confusion and was subsequently brought back to the hospital. She was noted to have new expressive aphasia which did not improve despite being started on IV pulse dose steroids for 3 days. The patient underwent treatment with high-dose methylprednisolone (IV of 1 g daily) and was transitioned to oral prednisone with an outpatient taper regimen. Due to subsequent deterioration, the IV methylprednisolone course was repeated and she was started on mycophenolate mofetil, along with IVIG every 2 weeks. A decision was made to initiate TPE using Spectra Optia continuous-flow centrifugal apheresis system using 5% albumin as replacement every other day for five sessions with a centrifugal device, achieving resolution of aphasia and headache. The patient was then discharged home with an outpatient regimen of prednisone and MMF.",
+        "Physical Examination": "Funduscopic examination was notable for a cotton wool spot on the left eye.",
+        "Past Medical History": "The patient has a history of anxiety and depression.",
+        "Initial Test Results": "Brainstem auditory evoked response showed dysfunction of the distal auditory nerve on the right. Lumbar puncture was unremarkable except for lymphocytic pleocytosis with positive serum GAD65."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 38-year-old Caucasian female from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to the emergency provider with confusion, aphasia, and headache. She was diagnosed with an unspecified condition about four months prior to this visit. Initially, she had presented with persistent vomiting and headaches. She continued to have ongoing headaches along with periods of confusion and was subsequently brought back to the hospital. She was noted to have new expressive aphasia which did not improve despite being started on IV pulse dose steroids for 3 days. The patient underwent treatment with high-dose methylprednisolone (IV of 1 g daily) and was transitioned to oral prednisone with an outpatient taper regimen. Due to subsequent deterioration, the IV methylprednisolone course was repeated and she was started on mycophenolate mofetil, along with IVIG every 2 weeks. A decision was made to initiate TPE using Spectra Optia continuous-flow centrifugal apheresis system using 5% albumin as replacement every other day for five sessions with a centrifugal device, achieving resolution of aphasia and headache. The patient was then discharged home with an outpatient regimen of prednisone and MMF.",
+        "Physical Examination": "Funduscopic examination was notable for a cotton wool spot on the left eye.",
+        "Past Medical History": "The patient has a history of anxiety and depression.",
+        "Initial Test Results": "Brainstem auditory evoked response showed dysfunction of the distal auditory nerve on the right. Lumbar puncture was unremarkable except for lymphocytic pleocytosis with positive serum GAD65.",
+        "Further Diagnostic Tests": "Initial MRI of the brain showed multifocal T1 hypointensities along corpus callosum lesions. A repeat MRI of the brain was remarkable for multiple T2/Flare hyperintense foci throughout the supratentorial cerebral hemisphere, with interval development of diffuse multifocal parenchymal and leptomeningeal enhancement."
+    }
+}

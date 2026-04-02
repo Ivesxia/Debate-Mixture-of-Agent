@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "Not specified",
+            "findings": "Elevated dopamine 3482 nmol per 24 hours (RR 400–2600); elevated noradrenaline 979 nmol per 24 hours (RR 70–500).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma normetanephrine",
+            "date": "During the fifth pregnancy",
+            "findings": "Mildly elevated at 1130 pmol/L (RR 0–900) with a normal plasma metanephrine level.",
+            "changes_over_time": "Three-fold elevated normetanephrines during the eighth pregnancy."
+        },
+        {
+            "procedure_name": "Plasma normetanephrine",
+            "date": "Not specified",
+            "findings": "1860 pmol/L (RR 0–900).",
+            "changes_over_time": "Elevated from previous normal values"
+        },
+        {
+            "procedure_name": "Plasma normetanephrine",
+            "date": "Not specified",
+            "findings": "Significantly elevated at 7770 pmol/L (RR 0–900; RR 900) with normal metanephrine and chromogranin A of 31 U/L (RR 0–20 U/L).",
+            "changes_over_time": "Elevated from previous normal values; significantly elevated again at 7680 pmol/L (RR 900) during the second pregnancy."
+        },
+        {
+            "procedure_name": "Plasma metanephrines",
+            "date": "Not specified",
+            "findings": "Normal with normetanephrine at 382 pmol/L (RR 0–900) and metanephrine less than 100 pmol/L (RR 0–500).",
+            "changes_over_time": "Normal after treatment and prior to delivery"
+        },
+        {
+            "procedure_name": "Plasma-free metanephrines",
+            "date": "Not specified",
+            "findings": "Markedly elevated at 10115 pmol/L (RR 0–1100); chromogranin A elevated at 135 U/L (RR 0–20 U/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma metanephrines",
+            "date": "Not specified",
+            "findings": "Normal post-operative.",
+            "changes_over_time": "Normal after a period of elevated levels"
+        },
+        {
+            "procedure_name": "Plasma 3-methoxytyramine level test",
+            "date": "Not specified",
+            "findings": "Markedly elevated at 10,115 pmol/L (RR < 110 pmol/L).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "30 weeks’ gestation",
+            "findings": "A complex retroperitoneal mass near the right kidney with T2 enhancement and central necrosis; reported measurements include 81 × 76 mm and 81–77–76 mm; initially reported as consistent with a retroperitoneal sarcoma.",
+            "changes_over_time": "Repeat MRI imaging postpartum demonstrated a second mass in the right presacral region."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "A 13-mm lesion with high signal on T2-weighted imaging in the paraaortic region near the left renal hilum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "A large retroperitoneal mass surrounding the mesenteric vessels and encasing the superior mesenteric artery.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "A 3.5 × 2.2-cm lesion behind the uncinate process of the pancreas, compressing the inferior vena cava.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Two lesions, both 2.2 cm in maximum diameter: one to the left of the aorta and one between the superior mesenteric artery and the aorta.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FDG-PET",
+            "date": "Postpartum",
+            "findings": "Two lesions: one adjacent to the right carotid body and a second adjacent to the inferior vena cava posterior to the caudate lobe of the liver; demonstrating abdominal paragangliomas.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Suggestive of a paraganglioma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histology",
+            "date": "Not specified",
+            "findings": "Confirmed to be paragangliomas.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

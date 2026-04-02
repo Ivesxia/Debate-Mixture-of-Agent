@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "WBC count: 3,920 cells/mL; hemoglobin level: 11.6 g/dL; platelet count: 296,000/mL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "right upper lobe infiltrate consistent with pneumonia",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "LMA Supreme insertion",
+            "date": "Not specified",
+            "findings": "Ventilation markedly improved with improved chest rise and SpO2 of 92%.",
+            "changes_over_time": "After gastric decompression via the orogastric tube, the SpO2 increased to 100%."
+        },
+        {
+            "procedure_name": "Orogastric tube placement",
+            "date": "Not specified",
+            "findings": "Successful placement through the gastric port of the LMA Supreme without complication.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intubation attempt",
+            "date": "Not specified",
+            "findings": "First intubation attempt aborted due to rapid desaturation.",
+            "changes_over_time": "Successful intubation on the next attempt after gastric decompression, with SpO2 remaining at 100%."
+        }
+    ]
+}

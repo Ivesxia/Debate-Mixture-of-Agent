@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Potassium",
+            "date": "Not specified",
+            "findings": "Lowest of 2.1 mEq/L was reported, and later serum potassium was 2.6 mEq/L despite oral supplementation.",
+            "changes_over_time": "Decreased potassium levels (from 2.1 mEq/L to 2.6 mEq/L) despite treatment."
+        },
+        {
+            "procedure_name": "Serum Potassium",
+            "date": "Not specified",
+            "findings": "Serum potassium was 2.8 mEq/L despite supplementation.",
+            "changes_over_time": "No significant change noted before surgery."
+        },
+        {
+            "procedure_name": "Serum Aldosterone",
+            "date": "Not specified",
+            "findings": "Normal serum aldosterone levels at 12 ng/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Aldosterone",
+            "date": "Not specified",
+            "findings": "Serum aldosterone was 79 ng/dL, more than twice the normal level.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid Function Tests",
+            "date": "Not specified",
+            "findings": "Thyroid function was normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest CT scan",
+            "date": "Not specified",
+            "findings": "Unremarkable; incidentally, a 1.8 × 1.2 cm mass on the left adrenal gland found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal MRI",
+            "date": "Not specified",
+            "findings": "2.2 × 2.1 cm right adrenal adenoma.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Adrenal venous sampling",
+            "date": "Not specified",
+            "findings": "Markedly increased aldosterone levels on the left, confirming the diagnosis of aldosterone-producing adenoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Laparoscopic resection of the left adrenal gland",
+            "date": "Not specified",
+            "findings": "Hypertension resolved immediately after surgery, allowing discontinuation of antihypertensive medications.",
+            "changes_over_time": "The patient reported improvement of her symptoms and remained normotensive and asymptomatic 7 years after surgery."
+        },
+        {
+            "procedure_name": "Laparoscopic right adrenalectomy",
+            "date": "Not specified",
+            "findings": "Blood pressure returned to normal range shortly after surgery, without the need for antihypertensive medications.",
+            "changes_over_time": "On follow-up, potassium levels were within normal limits and she reported resolution of all her original symptoms."
+        }
+    ]
+}

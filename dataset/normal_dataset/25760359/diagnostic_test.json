@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "1 Month before presentation",
+            "findings": "Hematocrit 38.3%; Hemoglobin 12.6 g/dL; White-cell count 7200 per mm³; Platelet count 325,000 per mm³.",
+            "changes_over_time": "Hematocrit decreased to 29.3% and Hemoglobin to 9.4 g/dL within 5 weeks."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes and Renal Function Tests",
+            "date": "Not specified",
+            "findings": "Creatinine 0.84 mg/dL; Urea nitrogen 14 mg/dL.",
+            "changes_over_time": "Creatinine increased to 4.38 mg/dL over the course of several months."
+        },
+        {
+            "procedure_name": "C-Reactive Protein",
+            "date": "Not specified",
+            "findings": "54.7 mg per liter (reference value, <8.0 mg/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine Protein Test",
+            "date": "Not specified",
+            "findings": "Total urine protein was 90 mg per liter (reference range, 0 to 135 mg/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Antinuclear Antibodies Test",
+            "date": "Not specified",
+            "findings": "Positive at 1:1280 dilution.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Free Light Chains",
+            "date": "Not specified",
+            "findings": "Free kappa light chain 24.5 mg/L; Free lambda light chain 33.5 mg/L.",
+            "changes_over_time": "Free lambda light chain significantly increased over time."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Multilevel degenerative changes, multiple enhancing lesions in the lumbar spine and left iliac bone, and compression fractures of the first and second lumbar vertebrae.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the Chest",
+            "date": "Not specified",
+            "findings": "Reticulation in the subpleural region at the lung bases; bronchiolectasis; small pleural effusion on the right side; generalized osteopenia; multiple lytic lesions throughout the spine and ribs; multiple healed fractures.",
+            "changes_over_time": "Findings suggested progressive disease consistent with multiple myeloma."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "30% plasma cells; flow-cytometric studies revealed an IgG lambda M component.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fine-Needle Aspiration Biopsy",
+            "date": "Not specified",
+            "findings": "No evidence of malignant cells or amyloid.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic Echocardiogram",
+            "date": "Not specified",
+            "findings": "Trace mitral regurgitation, trace tricuspid insufficiency; left ventricular ejection fraction of 64%; ascending aorta 41 mm in diameter; no evidence of amyloid or pericardial effusion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endoscopic Examination",
+            "date": "Not specified",
+            "findings": "Severe acute gastritis with marked erythema and friability.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gastric Biopsy",
+            "date": "Not specified",
+            "findings": "Expansion of the lamina propria and prominent fibromuscular hyperplasia consistent with gastric antral vascular ectasia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Histologic examination revealed fibrosing dermopathy; fibrosing dermopathy with interstitial mucin deposition and collagen expansion of the dermis extending to the subcutaneous tissue; sparse lymphoplasmacytic infiltrate present.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

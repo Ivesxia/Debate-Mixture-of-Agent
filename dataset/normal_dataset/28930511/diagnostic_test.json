@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count was 13,300 per cubic millimeter (reference range, 4500 to 11,000); remainder of CBC was normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Antinuclear Antibody Assay",
+            "date": "Not specified",
+            "findings": "Positive at a titer of 1:40 with a speckled pattern.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "47.7 mg per liter (reference range, <8.0).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "62 mm per hour (reference range, 0 to 20).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal by dipstick; sediment revealed no red cells, no bacteria, and 5 to 10 white cells per high-power field (reference range, 0 to 2).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "15th day of illness",
+            "findings": "Positive for growth of gram-negative diplococci, confirming N. gonorrhoeae.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Culture of synovial fluid",
+            "date": "Not specified",
+            "findings": "Positive for N. gonorrhoeae, with resistance to penicillin and tetracycline but susceptibility to ceftriaxone, ciprofloxacin, and spectinomycin.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs of the hand and wrist",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiographs of the ankles and feet",
+            "date": "Not specified",
+            "findings": "Mild, scattered degenerative changes, with no displaced fractures or dislocations.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiographs of the right hand",
+            "date": "Not specified",
+            "findings": "No fractures or dislocations.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiograph of the chest",
+            "date": "Not specified",
+            "findings": "Normal lung volumes, with a normal cardiac silhouette and no focal consolidation, pulmonary edema, or pleural effusions.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Arthrocentesis",
+            "date": "Not specified",
+            "findings": "Nucleated-cell count of 96,000 per cubic millimeter with neutrophil predominance.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical débridement",
+            "date": "Hospital day 4",
+            "findings": "Serosanguineous fluid noted on the right ankle and purulent fluid on the left ankle.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Flexor tenosynovectomy",
+            "date": "Hospital day 7",
+            "findings": "Tenosynovium inflamed with no gross purulence encountered.",
+            "changes_over_time": "Progressive limitations in flexion of the right thumb developed."
+        }
+    ]
+}

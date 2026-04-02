@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "8 Days before Admission",
+            "findings": "Hematocrit 54.6%; Hemoglobin 19.1 g/dL; White-cell count 9800 per mm3; Neutrophils 71%; Lymphocytes 16%; Monocytes 10%; Eosinophils 2%; Basophils 1%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "On Admission",
+            "findings": "Hematocrit 54%; Hemoglobin 17.9 g/dL; White-cell count 16,600 per mm3; Neutrophils 76%; Lymphocytes 17%; Monocytes 5%; Eosinophils 1%; Basophils 1%.",
+            "changes_over_time": "Increase in white-cell count from 9800 to 16600; Neutrophils increased from 71% to 76%; Hemoglobin decreased from 19.1 to 17.9."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "2nd Hospital Day",
+            "findings": "Hematocrit 49.6%; Hemoglobin 16.0 g/dL; White-cell count 17,300 per mm3; Neutrophils 79%; Lymphocytes 12%; Monocytes 7%; Eosinophils 1%; Basophils 1%.",
+            "changes_over_time": "White-cell count further increased from 16600 to 17300; Neutrophils increased from 76% to 79%; Hemoglobin decreased from 17.9 to 16.0."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "8 Days before Admission",
+            "findings": "Sodium 139 mmol/liter; Potassium 3.3 mmol/liter; Chloride 91 mmol/liter; Carbon dioxide 26.2 mmol/liter; Anion gap 22 mmol/liter.",
+            "changes_over_time": "Potassium levels increased to 3.6 mmol/L on admission, while Sodium decreased to 133 mmol/L."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "On Admission",
+            "findings": "Sodium 133 mmol/liter; Potassium 3.6 mmol/liter; Chloride 92 mmol/liter; Carbon dioxide 30.3 mmol/liter; Anion gap 11 mmol/liter.",
+            "changes_over_time": "Sodium decreased from 139 to 133 mmol/L; Anion gap decreased from 22 to 11."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "2nd Hospital Day",
+            "findings": "Sodium 137 mmol/liter; Potassium 3.5 mmol/liter; Chloride 98 mmol/liter; Carbon dioxide 29.8 mmol/liter; Anion gap 9 mmol/liter.",
+            "changes_over_time": "Sodium increased to 137 from 133 mmol/L; Chloride increased to 98 from 92."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "8 Days before Admission",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Gastrin Level",
+            "date": "At Time of Surgery",
+            "findings": "1329 pg/mL (reference range <100).",
+            "changes_over_time": "Elevated gastrin levels noted; levels returned to normal after surgery."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Thickening and enhancement of the proximal small-bowel walls; mild dilatation in the small bowel; a large amount of fluid in the small bowel and colon with air–fluid levels; an enlarged retroperitoneal node (1.3 cm in the short axis); calcific atherosclerosis of the aorta; and a ground-glass nodule (0.7 cm in diameter) in the lower lobe of the right lung.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Two years before admission",
+            "findings": "Inlet patch involving the circumference of the cervical esophagus; multiple erosions of the gastric antrum; antral gastritis; superficial ulcerations in the duodenum; and a prominent mucosal fold in the gastric side of the gastroesophageal junction.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Two years before admission",
+            "findings": "Several small polyps; pathological examination showed adenomatous changes and low-grade dysplasia in one polyp, a hyperplastic rectal polyp, and normal fragments of duodenal mucosa.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool examination",
+            "date": "Nine months prior to admission",
+            "findings": "Blastocystis hominis found in stool specimen.",
+            "changes_over_time": "Symptoms resolved after treatment with metronidazole."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Eight days before admission",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Four days after admission",
+            "findings": "Grade III esophagitis with erosive or exudative circumferential lesions; excessive fluid in the gastric body; a partially obstructing duodenal ulcer (30 mm in diameter); and multiple ulcers in the second part of the duodenum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Pathological examination of biopsy specimens",
+            "date": "After surgical resection",
+            "findings": "Nests of tumor cells with characteristics of neuroendocrine cells; positive for gastrin; classified as a well-differentiated pancreatic neuroendocrine neoplasm (gastrinoma), grade 1.",
+            "changes_over_time": "Serum gastrin levels remained normal after surgery."
+        }
+    ]
+}

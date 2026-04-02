@@ -1,0 +1,22 @@
+{
+    "Type": "ophthalmic",
+    "Number": 250,
+    "Selected": "Yes",
+    "Final Name": "Infantile cerebellar-retinal degeneration",
+    "Case URL": 35368710,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a female who was initially referred for evaluation at 30 months of age. She is now 19 years old. Her geographic location is not specified, but the use of the Korean Wechsler Intelligence Scale suggests she may be from Korea.",
+        "Clinical Presentation": "The patient was referred at 30 months for occupational and physical therapies due to delayed development from early infancy. She experienced febrile seizures requiring multiple hospital admissions. As she grew older, she developed symptoms including ataxia, dysmetria, poor sitting balance, strabismus, and myopia. At 9 years old, she was diagnosed with atrophy of the bilateral optic nerves. At 19 years old, she can only speak a few words, walk or lean against a wall, and has severe vision impairment that only allows her to discern light.",
+        "Physical Examination": "Ophthalmic examination at 9 years of age revealed atrophy of the bilateral optic nerves. At 19 years old, the patient has severe vision impairment that only allows her to discern light. She can walk or lean against a wall and speaks only a few words.",
+        "Past Medical History": "The patient has a history of global developmental delay (GDD) from early infancy. She experienced febrile seizures but did not have partial seizures other than generalized tonic-clonic type convulsion accompanied by high fever. She did not take anticonvulsants.",
+        "Initial Test Results": "The Bayley Scales of Infant Development II (BSID-II) test showed global developmental delay (GDD). Electroencephalography (EEG) suggested partial seizures. At 9 years of age, her total intelligence quotient (TIQ), evaluated using the Korean Wechsler Intelligence Scale for Children-III, was 31, indicating severe intellectual disability. A metabolic work-up, including blood lactic acid, pyruvic acid, amino acids, and urine organic acid tests, showed no abnormal findings."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a female who was initially referred for evaluation at 30 months of age. She is now 19 years old. Her geographic location is not specified, but the use of the Korean Wechsler Intelligence Scale suggests she may be from Korea.",
+        "Clinical Presentation": "The patient was referred at 30 months for occupational and physical therapies due to delayed development from early infancy. She experienced febrile seizures requiring multiple hospital admissions. As she grew older, she developed symptoms including ataxia, dysmetria, poor sitting balance, strabismus, and myopia. At 9 years old, she was diagnosed with atrophy of the bilateral optic nerves. At 19 years old, she can only speak a few words, walk or lean against a wall, and has severe vision impairment that only allows her to discern light.",
+        "Physical Examination": "Ophthalmic examination at 9 years of age revealed atrophy of the bilateral optic nerves. At 19 years old, the patient has severe vision impairment that only allows her to discern light. She can walk or lean against a wall and speaks only a few words.",
+        "Past Medical History": "The patient has a history of global developmental delay (GDD) from early infancy. She experienced febrile seizures but did not have partial seizures other than generalized tonic-clonic type convulsion accompanied by high fever. She did not take anticonvulsants.",
+        "Initial Test Results": "The Bayley Scales of Infant Development II (BSID-II) test showed global developmental delay (GDD). Electroencephalography (EEG) suggested partial seizures. At 9 years of age, her total intelligence quotient (TIQ), evaluated using the Korean Wechsler Intelligence Scale for Children-III, was 31, indicating severe intellectual disability. A metabolic work-up, including blood lactic acid, pyruvic acid, amino acids, and urine organic acid tests, showed no abnormal findings.",
+        "Further Diagnostic Tests": "The patient's first brain magnetic resonance imaging (MRI) showed no significant abnormalities. Follow-up brain MRI at 9 years of age showed mild atrophy of the bilateral cerebellum. Another follow-up brain MRI at 19 years of age showed no significant changes compared to the previous MRI."
+    }
+}

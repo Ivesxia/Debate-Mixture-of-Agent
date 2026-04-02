@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing",
+            "date": "24 years",
+            "findings": "DNA sequencing showed the presence of serine 284 to leucine mutation in the CHRNa4 gene, reported as a disease-associated mutation in individuals with ADNFLE.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "At age 20 years",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "At age 19 years",
+            "findings": "Normal results on routine EEG recording in wakefulness and stage 1 sleep.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sleep study",
+            "date": "At age 20 years",
+            "findings": "Absence of slow-wave sleep and reduced amounts of REM sleep, without evidence of central or obstructive apnea.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "cVEEG",
+            "date": "age 17 years",
+            "findings": "Normal results; brother was confirmed seizure-free.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "cVEEG",
+            "date": "age 20 years",
+            "findings": "Absence of slow-wave sleep and reduced amounts of REM sleep, without any evidence of central or obstructive apnea.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "cVEEG",
+            "date": "age 24 years",
+            "findings": "Clinical suspicion of ADNFLE confirmed; DNA sequencing showed the presence of serine 284 to leucine mutation in the CHRNa4 gene.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "cVEEG",
+            "date": "Not specified",
+            "findings": "EEG showed abrupt onset of sharply contoured 9 Hz waves increasing slightly in voltage and evolving into medium voltage 5 – 6 Hz theta activity, without focal onset or discrete spikes. Paucity of slow wave and REM sleep noted. The awake background was normal.",
+            "changes_over_time": "Increased seizure frequency was noted between ages 16 and 27 years, characterized by multiple clinical and electrical seizures arising out of stage 2 sleep every 10-30 minutes, lasting 30-60 seconds each."
+        },
+        {
+            "procedure_name": "cVEEG",
+            "date": "At age 26 years",
+            "findings": "Multiple events during stage 2 sleep occurred on average every 60 seconds, lasting on average 6-8 seconds, with some seizures lasting up to 60 seconds; similar to prior studies and prior seizures. A paucity of slow-wave sleep and complete absence of REM sleep were noted.",
+            "changes_over_time": "Frequent seizures led to a paucity of slow-wave sleep and complete absence of REM sleep. On the second day of admission, following application of a 7-mg nicotine patch, there was almost complete resolution of clinical and electrical events, increased duration of slow-wave sleep, and REM sleep was recorded."
+        },
+        {
+            "procedure_name": "cVEEG",
+            "date": "age 26 years (after nicotine patch)",
+            "findings": "Almost complete resolution of clinical and electrical events; increase in duration of slow-wave sleep and REM sleep.",
+            "changes_over_time": "Patient reported improved sleep and less anxiety two weeks later."
+        }
+    ]
+}

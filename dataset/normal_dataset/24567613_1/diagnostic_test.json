@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "INR",
+            "date": "Not specified",
+            "findings": "3.6 (patient on warfarin)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Perforation of the ICD lead into the pericardium; pericardial effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ICD interrogation",
+            "date": "Not specified",
+            "findings": "Ventricular pacing threshold: 2.75 V at 1.0 ms (elevated); sensing amplitude: 5.6 mV (reduced); pacing impedances: 403 Ohms (normal).",
+            "changes_over_time": "Similar values had been observed 2 months earlier during routine follow-up."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Large pericardial effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pericardiocentesis",
+            "date": "Not specified",
+            "findings": "Evacuation of 1300 ml of hemorrhagic liquid.",
+            "changes_over_time": "The pericardial drainage catheter had not been draining further blood, leading to its removal the next day."
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Creatinine",
+            "date": "Not specified",
+            "findings": "Initial serum creatinine of 2.4 mg/dL, increased to 2.8 mg/dL two months later.",
+            "changes_over_time": "Serum creatinine gradually increased from 2.4 mg/dL to 2.8 mg/dL over two months."
+        },
+        {
+            "procedure_name": "eGFR",
+            "date": "Not specified",
+            "findings": "eGFR of 27 ml/min.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "Not specified",
+            "findings": "Potassium level of 5.5 mmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "Not specified",
+            "findings": "Sodium level of 136 mmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "Hemoglobin level of 10 g/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Troponin",
+            "date": "Five months postrenal biopsy",
+            "findings": "Troponin T level of 0.12 ng/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "NT-proBNP",
+            "date": "Five months postrenal biopsy",
+            "findings": "NT-proBNP level of 4890 pg/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-hour Urine Protein",
+            "date": "Five months postrenal biopsy",
+            "findings": "24-hour urine protein of 0.4 g.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "1+ protein, 1+ blood, 0 WBC/hpf, and 0 RBC/hpf.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool Occult Blood Test",
+            "date": "Not specified",
+            "findings": "Positive.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Moderate to severe concentric increase in left ventricular wall thickness; left ventricular ejection fraction of 68%; systolic left ventricular cavity obliteration during Valsalva maneuver; reduced global average peak systolic strain.",
+            "changes_over_time": "The patient had a mildly elevated troponin T level (0.12 ng/ml) and elevated NT-proBNP (4890 pg/ml) five months post-renal biopsy."
+        },
+        {
+            "procedure_name": "Pyrophosphate scan ([99mTc]-PYP)",
+            "date": "Not specified",
+            "findings": "Did not detect myocardium tracer uptake.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cardiac gadolinium magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Not performed due to renal failure.",
+            "changes_over_time": "Not applicable."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, normal voltage QRS complexes, no Q waves; t-wave inversion in leads I and aVL; mild biphasic t waves in leads V5 and V6.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Renal biopsy",
+            "date": "Not specified",
+            "findings": "Extensive acellular eosinophilic material staining strongly positive with Congo red; consistent with amyloidosis, affecting glomeruli, vessels, and medulla; moderate tubular atrophy, interstitial fibrosis, and arteriolosclerosis/arteriosclerosis; negative for IgG, IgA, k, and l on immunofluorescence.",
+            "changes_over_time": "Serum creatinine increased from 2.4 mg/dl to 2.8 mg/dl over two months, prompting the kidney biopsy. After the biopsy, serum creatinine level was 2.3 mg/dl."
+        },
+        {
+            "procedure_name": "Gastrointestinal endoscopic biopsy",
+            "date": "Not specified",
+            "findings": "Detected amyloid in the gastric, duodenal, and rectal mucosa.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Basic laboratory tests",
+            "date": "Not specified",
+            "findings": "Normal sodium, potassium, and renal function tests; persistent, mild transaminitis without hyperbilirubinemia or raised alkaline phosphatase.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate and C-reactive protein",
+            "date": "Not specified",
+            "findings": "Both within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Essentially normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Mild bilateral peripheral pulmonary artery stenoses (narrowing of the proximal left pulmonary artery and the upper lobe branch of the right pulmonary artery), small patent ductus arteriosus, and normal biventricular function.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coronary angiography",
+            "date": "Not specified",
+            "findings": "Normal right coronary artery; retrograde filling of the left coronary system via collaterals. No evidence of atherosclerosis and calcification.",
+            "changes_over_time": "Confirmed mild peripheral pulmonary artery stenoses."
+        },
+        {
+            "procedure_name": "Selective right coronary angiogram",
+            "date": "Not specified",
+            "findings": "Normal right coronary artery with retrograde filling of the left coronary system via collaterals from the right coronary artery.",
+            "changes_over_time": "Indicator of congenital origin ostial stenosis, though no evidence of atherosclerosis and calcification."
+        },
+        {
+            "procedure_name": "Aortic root angiogram",
+            "date": "Not specified",
+            "findings": "Complete absence of antegrade flow in the left coronary artery; small patent ductus arteriosus (PDA).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Descending aortogram",
+            "date": "Not specified",
+            "findings": "Normal renal arteries with no evidence of renal artery involvement.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiography of Pulmonary Artery",
+            "date": "Not specified",
+            "findings": "Mild peripheral pulmonary artery stenoses at the level of the right upper lobe pulmonary artery and mild stenosis in the left pulmonary artery.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Right heart catheterization",
+            "date": "Not specified (2 years previously)",
+            "findings": "Moderate increase in pulmonary artery pressures (mean PA pressure = 43 mm Hg) with a systolic pressure gradient of 22 mm Hg between the right pulmonary artery and the right upper lobe pulmonary artery.",
+            "changes_over_time": "Repeat catheterization confirmed mild pulmonary artery stenosis; repeat catheterization confirmed mild peripheral pulmonary artery stenoses."
+        }
+    ]
+}

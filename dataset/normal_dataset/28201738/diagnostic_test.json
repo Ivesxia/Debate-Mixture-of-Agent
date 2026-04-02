@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Triglyceride Measurement",
+            "date": "Not specified",
+            "findings": "Triglyceride (TG) levels ranged from 700 to 4000 mg/dL, maximum 7112 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ApoC-II Measurement",
+            "date": "Not specified",
+            "findings": "ApoC-II protein was undetectable in the patient’s plasma, below the detectable limit of 1 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ApoC-II Cofactor Study",
+            "date": "Not specified",
+            "findings": "Lack of functional apoC-II activity confirmed; lipolytic activity did not enhance with exogenous rhLPL due to the absence of functional apoC-II. The patient’s plasma revealed no detectable apoC-II, with a level below the detectable limit of 1 mg/dL. Functional apoC-II activity was absent.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western blot analysis of ApoC-II",
+            "date": "Not specified",
+            "findings": "No discernible band corresponding to apoC-II was observed in the patient’s plasma, confirming the absence of functional protein.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic analysis",
+            "date": "Not specified",
+            "findings": "A homozygous missense variant c.215G>C in APOC2 was identified, translating to p.R72T in apoC-II.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

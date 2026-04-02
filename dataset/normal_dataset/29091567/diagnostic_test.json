@@ -1,0 +1,73 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "White-cell count 19,800 per cubic millimeter; hemoglobin level 16.0 g per deciliter; platelet count 196,000 per cubic millimeter; neutrophils 86%; lymphocytes 5%; monocytes 8%.",
+            "changes_over_time": "On the second hospital day, the white-cell count decreased to 14,200 per cubic millimeter."
+        },
+        {
+            "procedure_name": "Liver function test",
+            "date": "Not specified",
+            "findings": "Total bilirubin 6.7 mg per deciliter (reference range, 0.2 to 1.1 mg per deciliter); direct bilirubin 2.6 mg per deciliter (reference range, 0.0 to 0.3 mg per deciliter); alanine aminotransferase 185 U per liter (normal value, <54 U); aspartate aminotransferase 157 U per liter (normal range, 10 to 42 U); alkaline phosphatase 101 U per liter (normal range, 40 to 130 U); albumin 4.7 g per deciliter; international normalized ratio 1.1.",
+            "changes_over_time": "On the second hospital day, total bilirubin level increased to 19.5 mg per deciliter, direct bilirubin level to 11.2 mg per deciliter, alanine aminotransferase to 519 U per liter, aspartate aminotransferase to 188 U per liter, and alkaline phosphatase to 171 U per liter."
+        },
+        {
+            "procedure_name": "Liver function test",
+            "date": "On the third hospital day",
+            "findings": "Total bilirubin 5.7 mg per deciliter; direct bilirubin 2.5 mg per deciliter; alanine aminotransferase 292 U per liter; aspartate aminotransferase 89 U per liter; alkaline phosphatase 174 U per liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Reticulocyte count",
+            "date": "After discharge",
+            "findings": "Reticulocyte percentage 3.2% (normal range, 0.5 to 2.2) and absolute reticulocyte count 172,100 per cubic millimeter (normal range, 31,500 to 108,800).",
+            "changes_over_time": "Sustained reticulocytosis observed indicates ongoing hemolysis."
+        },
+        {
+            "procedure_name": "Peripheral-blood smear",
+            "date": "Not specified",
+            "findings": "Showed Pappenheimer bodies (iron-containing granules), no spur cells, schistocytes, or spherocytes.",
+            "changes_over_time": "Peripheral-blood smear obtained 7 months later showed multiple spherocytes. A perioperative peripheral-blood smear reviewed after cholecystectomy showed occasional spherocytes."
+        },
+        {
+            "procedure_name": "Osmotic fragility test",
+            "date": "Not specified",
+            "findings": "Revealed increased erythrocyte fragility.",
+            "changes_over_time": "Confirmed the diagnosis of hereditary spherocytosis."
+        },
+        {
+            "procedure_name": "Liver function test",
+            "date": "One month after cholecystectomy",
+            "findings": "Total bilirubin 3.3 mg per deciliter (56 μmol per liter) and direct bilirubin 0.9 mg per deciliter (15 μmol per liter); aminotransferase levels normalized.",
+            "changes_over_time": "Returned to baseline levels."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Normal-sized liver with mild steatosis and splenomegaly (16 cm in sagittal diameter), no gallstones, biliary-duct dilatation, or evidence of cholecystitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography of the abdomen",
+            "date": "Not specified",
+            "findings": "Sludge-filled gallbladder with wall thickening and pericholecystic fluid, consistent with acute cholecystitis. No hepatic or common bile-duct dilatation or choledocholithiasis.",
+            "changes_over_time": "Findings confirmed with magnetic resonance cholangiopancreatography (MRCP) showing gallbladder-wall thickening and irregularity."
+        },
+        {
+            "procedure_name": "Magnetic resonance cholangiopancreatography (MRCP)",
+            "date": "Not specified",
+            "findings": "Gallbladder wall thickening and irregularity with associated pericholecystic fluid and a moderate amount of dependent sludge in the gallbladder; fatty infiltration of the liver and splenomegaly noted.",
+            "changes_over_time": "Confirmed findings from ultrasonography."
+        },
+        {
+            "procedure_name": "Ultrasonography (2 years earlier)",
+            "date": "Not specified",
+            "findings": "Hepatomegaly with fatty liver infiltration and splenomegaly (16 cm in sagittal diameter), no gallstones.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

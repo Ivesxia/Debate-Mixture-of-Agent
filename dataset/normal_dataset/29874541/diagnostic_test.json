@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Whole-exome sequencing",
+            "date": "Not specified",
+            "findings": "Identified germline and somatic pathogenic variants in the chromatin-remodeling gene SMARCA4. Germline variant: c.2932C→T (p.R978*). Somatic variant: c.4723_4724delAG (p.S1575*).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Tumor size: 14 × 8 × 8 cm. Macroscopic features: pale, friable, nodular with small peripheral cysts. Histologic features: mostly solid sheets of small round blue cells organized into poorly circumscribed nodules; nodules intermixed with myxoid and spindle-cell areas with small capillary networks; presence of cysts lined by ciliated pseudostratified epithelium and squamous epithelium. No rhabdoid cells found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum alpha-fetoprotein and beta human chorionic gonadotropin test",
+            "date": "Not specified",
+            "findings": "Alpha-fetoprotein within normal range; beta human chorionic gonadotropin within normal range.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Identification of a peripheral lung mass leading to diagnosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Right lower lobectomy",
+            "date": "Not specified",
+            "findings": "Pale, friable, and nodular tumor with small peripheral cysts, measuring 14 × 8 × 8 cm.",
+            "changes_over_time": "Remained disease-free 7 years after diagnosis."
+        }
+    ]
+}

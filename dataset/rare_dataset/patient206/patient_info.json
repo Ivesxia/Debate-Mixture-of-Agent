@@ -1,0 +1,22 @@
+{
+    "Type": "haematological",
+    "Number": 206,
+    "Selected": "Yes",
+    "Final Name": "Hemoglobin E disease",
+    "Case URL": 37377720,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 53-year-old male farmer residing in Morang, eastern Nepal.",
+        "Clinical Presentation": "The patient presented with abdominal fullness for 15 years, which had increased in the last week, and easy fatigability for two months. He had undergone multiple blood transfusions in the past 5 years, with the most recent transfusion being 20 weeks ago.",
+        "Physical Examination": "The patient's vitals were stable, and he had pallor. Abdominal examination revealed a palpable spleen 9 cm below the left costal margin, suggesting splenomegaly. There was no lymphadenopathy or hepatomegaly. The rest of the systemic examinations were unremarkable.",
+        "Past Medical History": "The patient's family history revealed a history of multiple blood transfusions and traumatic splenic injury to his younger brother after an accidental injury by a cricket ball. There was no history of consanguineous marriage in his family and no history of any drug allergies.",
+        "Initial Test Results": "Laboratory investigations showed pancytopenia, unconjugated hyperbilirubinemia, and decreased reticulocyte count. Direct Coombs test and ANA were negative. A peripheral blood smear suggested a hemolytic picture. An osmotic fragility test showed decreased fragility. Ultrasound abdomen showed massive splenomegaly with multiple well-defined echogenic lesions throughout the splenic parenchyma. No features suggested vesicular lithiasis or signs of portal hypertension."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 53-year-old male farmer residing in Morang, eastern Nepal.",
+        "Clinical Presentation": "The patient presented with abdominal fullness for 15 years, which had increased in the last week, and easy fatigability for two months. He had undergone multiple blood transfusions in the past 5 years, with the most recent transfusion being 20 weeks ago.",
+        "Physical Examination": "The patient's vitals were stable, and he had pallor. Abdominal examination revealed a palpable spleen 9 cm below the left costal margin, suggesting splenomegaly. There was no lymphadenopathy or hepatomegaly. The rest of the systemic examinations were unremarkable.",
+        "Past Medical History": "The patient's family history revealed a history of multiple blood transfusions and traumatic splenic injury to his younger brother after an accidental injury by a cricket ball. There was no history of consanguineous marriage in his family and no history of any drug allergies.",
+        "Initial Test Results": "Laboratory investigations showed pancytopenia, unconjugated hyperbilirubinemia, and decreased reticulocyte count. Direct Coombs test and ANA were negative. A peripheral blood smear suggested a hemolytic picture. An osmotic fragility test showed decreased fragility. Ultrasound abdomen showed massive splenomegaly with multiple well-defined echogenic lesions throughout the splenic parenchyma. No features suggested vesicular lithiasis or signs of portal hypertension.",
+        "Further Diagnostic Tests": "Bone marrow aspiration and biopsy were performed. The bone marrow report showed grade 4 iron stores on Perl's stain. Contrast-enhanced computed tomography (CECT) of the abdomen revealed multiple hypointense lesions in the spleen, most likely splenic infarcts, without evidence of lymphadenopathy. Hemoglobin electrophoresis test using high-pressure liquid chromatography (HPLC) showed 79% HbA2 + E. Further evaluation with capillary electrophoresis revealed a band at the HbE zone."
+    }
+}

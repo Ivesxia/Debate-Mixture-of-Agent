@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Magnesium",
+            "date": "Not specified",
+            "findings": "Normal range (0.98 mmol/L) reported once. It increased to 1.22 mmol/L at several occasions during re-evaluation.",
+            "changes_over_time": "Persistently normal to even increased levels noted; specific increases during re-evaluation not detailed."
+        },
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "Upper normal to high range noted, specifically ranging from 2.54 to 2.59 mmol/L.",
+            "changes_over_time": "Persistent hypocalciuria and high serum calcium levels noted at re-evaluation."
+        },
+        {
+            "procedure_name": "Urinary Electrolytes",
+            "date": "Not specified",
+            "findings": "Hypocalciuria indicated.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "abdominal CT scan",
+            "date": "Not specified",
+            "findings": "no structural renal abnormalities apart from the small right kidney and the normal-sized left kidney or signs of nephrocalcinosis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "renal ultrasound",
+            "date": "Not specified",
+            "findings": "no structural renal abnormalities apart from the small right kidney and the normal-sized left kidney or signs of nephrocalcinosis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Whole-exome sequencing",
+            "date": "Not specified",
+            "findings": "Identified compound heterozygous CLDN10 sequence variants [c.446C.G (p.Pro149Arg) and c.465-1G.A (p.Glu157_Tyr192del)] in patient 1 and [c.446C.G (p.Pro149Arg) and c.217G.A (p.Asp73Asn)] in patient 2. Compound heterozygous CLDN10 sequence variants found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thiazide responsiveness testing",
+            "date": "2012",
+            "findings": "Exaggerated response rather than the generally blunted response expected in Gitelman syndrome.",
+            "changes_over_time": "Response consistent with diagnosis not changing over time."
+        },
+        {
+            "procedure_name": "Furosemide response testing",
+            "date": "2012",
+            "findings": "Exaggerated response, which can be blunted in patients with Bartter syndrome.",
+            "changes_over_time": "Response remained exaggerated during testing."
+        },
+        {
+            "procedure_name": "Urinary concentration tests (DDAVP response testing)",
+            "date": "Not specified",
+            "findings": "Blunted urine concentrating response to thirsting and DDAVP administration. Reduced response to DDAVP, indicative of disturbed concentrating ability due to insufficient buildup of interstitial osmolality.",
+            "changes_over_time": "Response on two separate occasions showed a similar blunted reaction."
+        }
+    ]
+}

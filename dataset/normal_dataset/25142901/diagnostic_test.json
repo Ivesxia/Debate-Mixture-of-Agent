@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "Normal cell counts and normal chemical profile.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "CSF cell count and chemistry were normal, although protein electrophoresis showed 2 pronounced and 2 weak immunoglobulin G oligoclonal bands.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "2 white cells and 60 red cells with moderate total protein elevation and equivocal presence of oligoclonal bands.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "ANA testing",
+            "date": "Not specified",
+            "findings": "Serum ANA were measured at 1:640 dilution; increased ANA were measured at a 1:640 dilution.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum anti-dsDNA titer",
+            "date": "Age 33",
+            "findings": "Significantly elevated to 68 (negative: <30.0 IU/mL).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain CT scan",
+            "date": "At age 3 years 9 months",
+            "findings": "Extensive left frontal cortical atrophy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Age 8 years 6 months",
+            "findings": "Mild left hemisphere atrophy.",
+            "changes_over_time": "Progressive atrophy of the affected hemisphere."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Age 3 years 10 months (1 month following presentation)",
+            "findings": "Left frontotemporal atrophy and T2 hypersignal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "At age 9 years",
+            "findings": "Area of abnormal signal in the left frontal lobe that involved both gray matter and the underlying white matter, consistent with focal encephalitis.",
+            "changes_over_time": "MRI at age 14 years showed left hemispheric atrophy."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Age 11 years 9 months",
+            "findings": "Diffuse atrophy of the left hemisphere, more prominent over the parieto-occipital region.",
+            "changes_over_time": "A second MRI at age 13 years 2 months showed progressive atrophy of the affected hemisphere."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "At age 14 years",
+            "findings": "Left hemispheric atrophy; clear left hemispheric atrophy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Age 14 years",
+            "findings": "Left frontal hyperintensity changes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Consistent with Rasmussen encephalitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid ultrasound",
+            "date": "Not specified",
+            "findings": "Diffuse hypoechogenicity and pseudonodules.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Consistently showed slow-wave and multifocal epileptic activity over the left hemisphere, particularly over the posterior temporal and parietal regions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "At age 28 years",
+            "findings": "Confirmed diagnosis of Rasmussen encephalitis; pathologic examination consistent with Rasmussen encephalitis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

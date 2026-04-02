@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA sequencing",
+            "date": "Not specified",
+            "findings": "One somatic mutation shared by all five tumor samples: ARID1B p.A334G. Additionally, a germ-line mutation in EGFR: c.G2327A, p.R776H. Somatic mutation in ARID1B and germ-line mutation in EGFR were detected.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Bilateral multiple lung nodules (maximum diameter 1.2 cm) and multiple thyroid nodules (measuring from 0.3 to 0.5 cm in diameter); 166 nodules measuring 2 to 17 mm in diameter distributing across 5 lobes of the lung, including pure ground glass nodules (GGN), partial-solid nodules, solid nodules, and cavitary nodules; one of the largest lesions in the left upper lobe had become progressively solid.",
+            "changes_over_time": "From November 2012 to April 2016, the CT scan showed an increase in the number and size of nodules, with one lesion in the left upper lobe becoming progressively solid."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Invasive adenocarcinoma, atypical adenomatous hyperplasia, and adenocarcinoma in situ found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathology Examination",
+            "date": "Not specified",
+            "findings": "Identified five tumor samples: one thyroid cancer, one invasive adenocarcinoma, two adenocarcinomas in situ, and one atypical adenomatous hyperplasia.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

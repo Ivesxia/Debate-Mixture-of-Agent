@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CD4 T-lymphocyte count",
+            "date": "Not specified",
+            "findings": "Current count is 440 cells/μL; nadir was 140 cells/μL in 1991.",
+            "changes_over_time": "The CD4 count has increased from a nadir of 140 cells/μL in 1991 to the current count of 440 cells/μL since diagnosis."
+        },
+        {
+            "procedure_name": "Plasma HIV RNA level (viral load)",
+            "date": "Not specified",
+            "findings": "Undetectable since 1996.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "imaging",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Medication assessment",
+            "date": "Not specified",
+            "findings": "Mr H takes 9 medications including 4 antiretrovirals, 2 lipid-lowering agents, testosterone, an antidepressant, and an anxiolytic.",
+            "changes_over_time": "Rosuvastatin was discontinued and he was switched to a single-tablet regimen (emtricitabine/tenofovir/rilpivirine), but due to increased depressive symptoms, he was switched back to his previous regimen."
+        }
+    ]
+}

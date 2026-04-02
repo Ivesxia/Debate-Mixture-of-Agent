@@ -1,0 +1,22 @@
+{
+    "Type": "genetic",
+    "Number": 41,
+    "Selected": "Yes",
+    "Final Name": "Idiopathic syringomyelia",
+    "Case URL": 37490682,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a child under the care of pediatric neurology and traumatology services.",
+        "Clinical Presentation": "The patient presented with axial lateralization to the left and a significant painless asymmetry at the level of the shoulder girdle. After surgery for Chiari malformation type I, the patient developed meningitis and was hospitalized for intravenous treatment, with good evolution and resolution. One month post-surgery, the patient showed a reduction of the syringomyelic cavity to 5 mm. However, scoliotic posture persisted with a final angle of 31°, for which a thoracolumbosacral orthosis (TLSO) was indicated. The patient is currently under follow-up by clinical, neurology, ophthalmology, and pediatric traumatology teams.",
+        "Physical Examination": "The patient presented axial lateralization to the left, with symmetrical tone, volume, muscle mass, and strength. Bicipital and patellar reflexes were 2/4. There was a significant painless asymmetry at the level of the shoulder girdle.",
+        "Past Medical History": "",
+        "Initial Test Results": ""
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a child under the care of pediatric neurology and traumatology services.",
+        "Clinical Presentation": "The patient presented with axial lateralization to the left and a significant painless asymmetry at the level of the shoulder girdle. After surgery for Chiari malformation type I, the patient developed meningitis and was hospitalized for intravenous treatment, with good evolution and resolution. One month post-surgery, the patient showed a reduction of the syringomyelic cavity to 5 mm. However, scoliotic posture persisted with a final angle of 31°, for which a thoracolumbosacral orthosis (TLSO) was indicated. The patient is currently under follow-up by clinical, neurology, ophthalmology, and pediatric traumatology teams.",
+        "Physical Examination": "The patient presented axial lateralization to the left, with symmetrical tone, volume, muscle mass, and strength. Bicipital and patellar reflexes were 2/4. There was a significant painless asymmetry at the level of the shoulder girdle.",
+        "Past Medical History": "",
+        "Initial Test Results": "",
+        "Further Diagnostic Tests": "Brain and spine MRI was performed due to suspicion of scoliosis secondary to neuroanatomical alteration. MRI results showed a descent of the cerebellar tonsils to C2 (22 mm), associated with extensive syringomyelia measuring about 14.8 mm of the spinal cord. These findings confirmed the diagnosis of Chiari malformation type I. A follow-up imaging one month after surgery showed a reduction of the syringomyelic cavity to 5 mm."
+    }
+}

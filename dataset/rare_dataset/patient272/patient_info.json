@@ -1,0 +1,22 @@
+{
+    "Type": "rhumatological",
+    "Number": 272,
+    "Selected": "Yes",
+    "Final Name": "Gorham-Stout disease",
+    "Case URL": 38617872,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 45-year-old male from an unspecified geographic location.",
+        "Clinical Presentation": "The patient visited the outpatient clinic with refractory right pleural effusion. He had a chest tube at the time of visit. Two months prior, he experienced chest pain caused by lifting heavy objects. At the 4-month follow-up after initial treatment, the patient revisited the outpatient clinic with mild symptoms of chest discomfort. A chest radiograph at this time showed right pleural effusion. Percutaneous catheter drainage was performed to relieve the symptoms. Despite subsequent medication with sirolimus, the patient presented with a newly developed pain in the right shoulder.",
+        "Physical Examination": "No specific physical examination findings were provided in the given information.",
+        "Past Medical History": "The patient had no previous medical or surgical history prior to the current condition.",
+        "Initial Test Results": "Chest CT showed an osteolytic lesion in the right 1st rib and a fracture in the right 2nd rib. The triglyceride level in the pleural effusion was 335 mg/dL. Noncontrast MR lymphangiograms showed suspicious leakage and web-like lymphatic channels around the right lower neck and subclavian vein. An intranodal lymphangiogram showed no abnormalities, except for prominent lymphatic channels in the right upper hemithorax. A subsequent thoracic ductogram showed no definite contrast leakage."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 45-year-old male from an unspecified geographic location.",
+        "Clinical Presentation": "The patient visited the outpatient clinic with refractory right pleural effusion. He had a chest tube at the time of visit. Two months prior, he experienced chest pain caused by lifting heavy objects. At the 4-month follow-up after initial treatment, the patient revisited the outpatient clinic with mild symptoms of chest discomfort. A chest radiograph at this time showed right pleural effusion. Percutaneous catheter drainage was performed to relieve the symptoms. Despite subsequent medication with sirolimus, the patient presented with a newly developed pain in the right shoulder.",
+        "Physical Examination": "No specific physical examination findings were provided in the given information.",
+        "Past Medical History": "The patient had no previous medical or surgical history prior to the current condition.",
+        "Initial Test Results": "Chest CT showed an osteolytic lesion in the right 1st rib and a fracture in the right 2nd rib. The triglyceride level in the pleural effusion was 335 mg/dL. Noncontrast MR lymphangiograms showed suspicious leakage and web-like lymphatic channels around the right lower neck and subclavian vein. An intranodal lymphangiogram showed no abnormalities, except for prominent lymphatic channels in the right upper hemithorax. A subsequent thoracic ductogram showed no definite contrast leakage.",
+        "Further Diagnostic Tests": "PET/CT was performed to further evaluate the osteolytic bone lesions. FDG uptake in the right 1st and 2nd ribs increased (maximal standardized uptake value = 4.0). A bone biopsy was also conducted, leading to the pathological diagnosis of Gorham–Stout disease. Chest CT performed at the 15-month follow-up (after administering sirolimus for 1 month) showed a newly developed osteolytic lesion in the right scapula, suggesting a pathological fracture."
+    }
+}

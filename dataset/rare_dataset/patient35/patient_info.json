@@ -1,0 +1,22 @@
+{
+    "Type": "endocrine",
+    "Number": 35,
+    "Selected": "Yes",
+    "Final Name": "Lysosomal acid lipase deficiency",
+    "Case URL": 34922935,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 29-year-old woman. She has two first-degree relatives with similar endoscopic findings.",
+        "Clinical Presentation": "The patient reported intermittent diarrhea associated with abdominal pain for 7 years. Two years after the onset of symptoms, she received a diagnosis of Whipple's disease based on previous endoscopy. The patient was treated with continuous sulfamethoxazole and trimethoprim, but there was no improvement of the condition. Recently, she was admitted for repeated endoscopy, which revealed multiple yellowish, elevated, coalescent lesions in the second duodenal portion. Antibiotics were discontinued, and the patient and her relatives are being followed up and treated for disorders related to the accumulation of cholesterol esters.",
+        "Physical Examination": "Endoscopy revealed multiple yellowish, elevated, coalescent lesions in the second duodenal portion.",
+        "Past Medical History": "The patient had been diagnosed with Whipple's disease two years after the onset of symptoms. She had been treated with continuous sulfamethoxazole and trimethoprim without improvement. Two first-degree relatives also had diagnoses of Whipple's disease with similar endoscopic findings.",
+        "Initial Test Results": "Laboratory tests revealed normal liver biochemical results. Dyslipidemia was observed with total cholesterol 210 mg/dL, low-density lipoprotein 132 mg/dL, high-density lipoprotein 25 mg/dL, and triglycerides 184 mg/dL."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 29-year-old woman. She has two first-degree relatives with similar endoscopic findings.",
+        "Clinical Presentation": "The patient reported intermittent diarrhea associated with abdominal pain for 7 years. Two years after the onset of symptoms, she received a diagnosis of Whipple's disease based on previous endoscopy. The patient was treated with continuous sulfamethoxazole and trimethoprim, but there was no improvement of the condition. Recently, she was admitted for repeated endoscopy, which revealed multiple yellowish, elevated, coalescent lesions in the second duodenal portion. Antibiotics were discontinued, and the patient and her relatives are being followed up and treated for disorders related to the accumulation of cholesterol esters.",
+        "Physical Examination": "Endoscopy revealed multiple yellowish, elevated, coalescent lesions in the second duodenal portion.",
+        "Past Medical History": "The patient had been diagnosed with Whipple's disease two years after the onset of symptoms. She had been treated with continuous sulfamethoxazole and trimethoprim without improvement. Two first-degree relatives also had diagnoses of Whipple's disease with similar endoscopic findings.",
+        "Initial Test Results": "Laboratory tests revealed normal liver biochemical results. Dyslipidemia was observed with total cholesterol 210 mg/dL, low-density lipoprotein 132 mg/dL, high-density lipoprotein 25 mg/dL, and triglycerides 184 mg/dL.",
+        "Further Diagnostic Tests": "Anatomopathologic examination showed infiltration of xanthomatous macrophages, compatible with duodenal xanthomas. Macrophages with PAS-positive material were not observed. Lysosomal acid lipase was measured, and the result was <3 pmol/h/mL (reference value 69-203 pmol/h/mL)."
+    }
+}

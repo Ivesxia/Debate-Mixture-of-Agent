@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Biochemical profile",
+            "date": "Not specified",
+            "findings": "Calcium: 2.44 (2.3–2.70) mmol/L; Inorganic phosphate: 0.63 (1.1–1.95) mmol/L; Alkaline phosphatase (ALP): 731 (200–600) U/L; Intact PTH: 37.3 (10–55) pg/mL; 25-hydroxy-Vitamin D [25(OH)D]: 139.2 (>250) nmol/L; 1,25(OH)2D: 18.1 (20.2–46.2) pg/mL; TRP: 75.6% (85–97%); TmP/GFR: 0.48 (1.2–2.6) mmol/L; Hemoglobin: 122 g/L; Serum ferritin: 5 µg/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biochemical profile",
+            "date": "At age 5.6 years",
+            "findings": "Calcium: 2.32 mmol/L; Inorganic phosphate: 0.68 mmol/L; Alkaline phosphatase (ALP): 356 U/L; Intact PTH: 28.0 pg/mL; 25-hydroxy-Vitamin D [25(OH)D]: 24.4 nmol/L; 1,25(OH)2D: 42 pg/mL; TRP: 77.3%; TmP/GFR: 0.53 mmol/L",
+            "changes_over_time": "At 5.6 years of age, the patient's biochemistry indicated improvements, but no changes in height or weight were observed."
+        },
+        {
+            "procedure_name": "Phosphate and iron status",
+            "date": "Age 8.3 years",
+            "findings": "Phosphate: 0.85 mmol/L; Calcium: 2.33 mmol/L; ALP: 347 U/L; TRP: 88%; TmP/GFR: 0.75 mmol/L; 1,25(OH)2D: 49.7 pg/mL; Serum iron: 10.5 µmol/L; Ferritin: 26 µg/L",
+            "changes_over_time": "During iron supplementation, phosphate and iron metabolism normalized."
+        },
+        {
+            "procedure_name": "Phosphate and iron status",
+            "date": "Age 9.3 years",
+            "findings": "Phosphate: 0.94 mmol/L; Calcium: 2.34 mmol/L; ALP: 271 U/L; TRP: 91.9%; TmP/GFR: 0.86 mmol/L; 1,25(OH)2D: 42 pg/mL; Serum iron: 31.5 µmol/L; Ferritin: 19 µg/L",
+            "changes_over_time": "Iron supplementation continued to show improvements."
+        },
+        {
+            "procedure_name": "Phosphate and iron status",
+            "date": "Age 11.5 years",
+            "findings": "Phosphate: 1.11 mmol/L; Calcium: 2.30 mmol/L; ALP: 221 U/L; TRP: 90.8%; TmP/GFR: 1.01 mmol/L; 1,25(OH)2D: 27.3 pg/mL; Serum iron: 29.1 µmol/L; Ferritin: 25 µg/L",
+            "changes_over_time": "Following cessation of iron supplementation, her phosphate reabsorption and other profiles indicated stability."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-rays",
+            "date": "Not specified",
+            "findings": "Severe rickets",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic Analysis",
+            "date": "Not specified",
+            "findings": "Heterozygous mutation in exon 3 of the FGF23 gene (c.536G /H11022A, p.Arg179Gln) confirming ADHR.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Withdrawal of Rickets Medication",
+            "date": "At age 5.6 years",
+            "findings": "FGF23 values nearly doubled within a week after withdrawal, with declining serum phosphate levels.",
+            "changes_over_time": "Phosphate loss remained evident after 4 weeks with TRP values similar to those before withdrawal."
+        },
+        {
+            "procedure_name": "Bone Metabolic Response Monitoring",
+            "date": "Beginning at age 5.6 years when medication was withdrawn",
+            "findings": "FGF23 remained within reference range but elevated for the level of hypophosphatemia.",
+            "changes_over_time": "After medication withdrawal, serum phosphate levels continued to decline and were not normalized until iron supplementation began."
+        },
+        {
+            "procedure_name": "Iron Supplementation",
+            "date": "Started at age 8.1 years",
+            "findings": "Serum iron and ferritin levels improved, TRP and TmP/GFR eventually normalized.",
+            "changes_over_time": "Rickets medication could be halved twice and fully withdrawn by age 9.3 years; phosphate and iron metabolism remained normal following withdrawal."
+        }
+    ]
+}

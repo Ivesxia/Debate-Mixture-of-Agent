@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Next-generation sequencing",
+            "date": "Not specified",
+            "findings": "A novel heterozygous splicing variant in the MYH7 gene (c.896-1G>A) identified in the patient and her father. A heterozygous missense variant in the CD36 gene (c.760T>C, p.Phe254Leu) identified in the patient and her mother. Variants were considered likely pathogenic by multiple in silico algorithms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Flow cytometry analysis",
+            "date": "Not specified",
+            "findings": "The patient and her mother showed reduced CD36 expression compared with the father in both monocytes and platelets.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "fetal echocardiography",
+            "date": "26 weeks of gestation",
+            "findings": "LVNC and double outlet of the right ventricle, in addition to the interruption of the aorta and aortic stenosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "echocardiography",
+            "date": "30 weeks of gestation",
+            "findings": "Abnormal, highly trabeculated left ventricular myocardium.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "echocardiography",
+            "date": "0 days of age",
+            "findings": "Prominent trabeculation of the left ventricle and blood signals within the intertrabecular region.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "echocardiography",
+            "date": "38 days of age",
+            "findings": "Continuation of findings related to left ventricular trabeculation and heart failure signs.",
+            "changes_over_time": "Heart failure worsened with pericardial effusion, pleural effusion, and ascites."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bilateral pulmonary artery banding",
+            "date": "6 days after birth",
+            "findings": "Worsening heart failure with pericardial effusion, pleural effusion, and ascites.",
+            "changes_over_time": "Heart failure worsened after surgical intervention."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal white-cell count",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "D-dimer level",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin I",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sputum Culture",
+            "date": "Not specified",
+            "findings": "Grew very few colonies of yeast and normal respiratory flora.",
+            "changes_over_time": "During hospitalization, a sputum culture grew enterococcus, coagulase-negative staphylococcus, and two candida species."
+        },
+        {
+            "procedure_name": "Sputum Culture",
+            "date": "During hospitalization",
+            "findings": "Grew enterococcus, coagulase-negative staphylococcus, and two candida species.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tuberculin Skin Test",
+            "date": "During hospitalization",
+            "findings": "Negative at 48 hours.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Induced-Sputum Specimens",
+            "date": "During hospitalization",
+            "findings": "Negative for acid-fast bacilli.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gram's Staining of Sputum",
+            "date": "During hospitalization",
+            "findings": "Moderate leukocytes, moderate gram-positive bacteria in clusters, and very few colonies of yeast.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "Left basilar opacity obscuring the left hemidiaphragm and blunting of the left costophrenic angle indicative of a left pleural effusion and atelectasis or consolidation in the left lower lobe.",
+            "changes_over_time": "Persistent left pleural effusion and left basilar opacity unchanged; new bandlike opacity in the right lower lung consistent with subsegmental atelectasis."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Small loculated left pleural effusion, thickened and enhancing pleura, patchy consolidation in the left lower lobe, scattered small indeterminate lung nodules, and no pulmonary emboli.",
+            "changes_over_time": "Persistent loculated left pleural effusion with worsening patchy consolidation in the left lower lobe; stable previously noted small lung nodules; new small right pleural effusion."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "1 year earlier",
+            "findings": "No left pleural effusion or thickening.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fluoroscopic studies",
+            "date": "Not specified",
+            "findings": "Normal oropharyngeal swallowing with moderate intraesophageal retrograde flow.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Video-assisted thoracoscopic surgery (VATS)",
+            "date": "Not specified",
+            "findings": "Parietal pleura speckled with white nodules; biopsy revealed malignant epithelioid neoplasm diagnostic of diffuse malignant mesothelioma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Malignant epithelioid neoplasm with various histologic features indicative of diffuse malignant mesothelioma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

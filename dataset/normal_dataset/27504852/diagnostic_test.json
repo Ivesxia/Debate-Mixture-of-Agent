@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose test",
+            "date": "Not specified",
+            "findings": "39 mg/dL (hypoglycemic)",
+            "changes_over_time": "Decreased from 93 mg/dL at the start of the fast to 37 mg/dL at 25 hours."
+        },
+        {
+            "procedure_name": "Insulin test",
+            "date": "Not specified",
+            "findings": "40 mcU/mL (26 hours into fasting), 1.0 mcU/mL (initial admission), 15.7 mcU/mL (25 hours into fast)",
+            "changes_over_time": "Increased from 1.0 mcU/mL to 15.7 mcU/mL over 25 hours."
+        },
+        {
+            "procedure_name": "C-peptide test",
+            "date": "Not specified",
+            "findings": "1 ng/mL (initial admission), 1.6 ng/mL (3.5 hours into fasting), 2.2 ng/mL (25 hours into fasting)",
+            "changes_over_time": "Increased from 1 ng/mL to 2.2 ng/mL over 25 hours."
+        },
+        {
+            "procedure_name": "Proinsulin test",
+            "date": "Not specified",
+            "findings": "35 pmol/L (hypoglycemic condition)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Contrast Enhanced CT",
+            "date": "Not specified",
+            "findings": "Did not reveal any abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Did not reveal any abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "68Ga-DOTATATE PET/CT",
+            "date": "Not specified",
+            "findings": "Showed focal uptake in the neck of the pancreas with an SUV of 12.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intraoperative ultrasound",
+            "date": "Not specified",
+            "findings": "No pancreatic mass appreciated.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Supervised fasting test",
+            "date": "Not specified",
+            "findings": "Patient was hypoglycemic at 39 mg/dL with insulin of 40 mcU/mL at 26 hours into the fast and a proinsulin of 35 pmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intra-arterial calcium stimulation testing",
+            "date": "Not specified",
+            "findings": "Step-up of venous insulin levels on injection of the superior mesenteric artery and proximal and mid-splenic artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mixed meal test",
+            "date": "Not specified",
+            "findings": "Post-meal test not detailed but conducted prior to fasting.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histological examination",
+            "date": "Not specified",
+            "findings": "Revealed four subcentimeter neuroendocrine tumors that were positive for insulin, consistent with a diagnosis of multiple microadenomas.",
+            "changes_over_time": "Post-surgery, the patient had normalization of biochemical levels and resolution of her symptoms."
+        }
+    ]
+}

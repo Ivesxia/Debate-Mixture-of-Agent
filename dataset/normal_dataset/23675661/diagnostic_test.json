@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count: 11500 (reference range 4500–11000; outside normal range). Differential count: Neutrophils 86% (reference range 40–70; outside normal range), Band forms 5% (reference range 0–10; within normal range), Lymphocytes 8% (reference range 22–44; outside normal range), Monocytes 5% (reference range 4–11; within normal range), Basophils 1% (reference range 0–3; within normal range). Platelet count: 59000 (reference range 150,000–400,000; outside normal range).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Aspartate aminotransferase: 63 (reference range 10–40; outside normal range).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Chemistry",
+            "date": "Not specified",
+            "findings": "Creatinine: 2.26 (reference range 0.60–1.50; outside normal range). Urea nitrogen: 34 (reference range 8–25; outside normal range).",
+            "changes_over_time": "Creatinine level decreased from 2.9 mg/dL to 2.26 mg/dL over time."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis",
+            "date": "Not specified",
+            "findings": "Opening pressure: 21.5 cm of water (reference range not specified; status not specified). Color: Pink (tube 1) to faint yellow (tube 4) (reference: colorless; outside normal range). Turbidity: Slight to clear (reference: clear; outside normal range). Xanthochromia: Present (reference: none; outside normal range). Red cells: tube 1 = 1660, tube 4 = 116. Total nucleated cells: tube 1 = 159, tube 4 = 170. Differential: neutrophils 47%, lymphocytes 40%, reactive lymphocytes 3%, monocytes 10%. Protein: 130 mg/dl. Glucose: 56 mg/dl. Gram stain: Abundant polymorpho-nuclear leukocytes, no organisms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF Arbovirus Testing",
+            "date": "8 days after onset of illness",
+            "findings": "West Nile virus IgM: Positive (indicates acute infection). West Nile virus IgG: Negative (indicates no prior infection).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the brain",
+            "date": "Not specified",
+            "findings": "No evidence of an acute intracranial process; mild, nonspecific periventricular hypoattenuation; extraaxial mass (9 mm in greatest dimension) consistent with a meningioma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the abdomen",
+            "date": "Not specified",
+            "findings": "Moderate bilateral hydronephrosis and hydroureter.",
+            "changes_over_time": "Findings were not changed from studies 2 months earlier"
+        },
+        {
+            "procedure_name": "MRI and magnetic resonance angiography",
+            "date": "Not specified",
+            "findings": "Small amount of material with restricted diffusion in the occipital horns; mass visualized with no evidence of infarction or intracranial hemorrhage.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Ventricular bigeminy at a rate of approximately 100 beats per minute, but a true ventricular rate of 55 beats per minute; narrow native QRS complex without a prolonged PR interval.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of prostate gland",
+            "date": "Not specified",
+            "findings": "Hypertrophy and inflammation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Analysis consistent with possible viral infection, evidenced by the presence of xanthochromia and elevated protein.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

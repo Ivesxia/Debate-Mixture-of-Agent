@@ -1,0 +1,24 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic Angiography",
+            "date": "Not specified",
+            "findings": "Aneurysm of the ascending aorta measuring up to 6 cm in diameter with a focal outpouching posteriorly; high-attenuation pericardial effusion; apparent filling defects in the right and left main pulmonary arteries suggestive of extensive pulmonary embolism; complete occlusion of blood flow into the right main pulmonary artery.",
+            "changes_over_time": "Intraoperative echocardiography demonstrated a focal dissection of the mid ascending aorta with a posterior wall hematoma; no flow in the right main pulmonary artery and minimal flow detected in the left main pulmonary artery. Postoperative computed tomographic angiography demonstrated unobstructed main, right, and left pulmonary arteries with normal flow; contrast opacified pulmonary arteries without filling defect."
+        },
+        {
+            "procedure_name": "Intraoperative Echocardiography",
+            "date": "Not specified",
+            "findings": "Demonstrated a focal dissection of the mid ascending aorta with a posterior wall hematoma; no flow seen in the right main pulmonary artery and minimal flow detected in the left main pulmonary artery.",
+            "changes_over_time": "After graft replacement of the ascending aorta, unobstructed main, right, and left pulmonary arteries were demonstrated. Postoperative computed tomographic angiography showed contrast opacified main, right, and left pulmonary arteries without filling defect and normal flow."
+        },
+        {
+            "procedure_name": "Postoperative Computed Tomographic Angiography",
+            "date": "Not specified",
+            "findings": "Contrast opacified main, right, and left pulmonary arteries without filling defect; demonstrated unobstructed main, right, and left pulmonary arteries with normal flow.",
+            "changes_over_time": "Changes noted from preoperative occlusion to postoperative unobstructed flow; contrast opacified arteries were seen after ascending aortic replacement, indicating improvement."
+        }
+    ],
+    "other_examinations": []
+}

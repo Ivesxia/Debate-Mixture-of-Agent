@@ -1,0 +1,22 @@
+{
+    "Type": "rhumatological",
+    "Number": 122,
+    "Selected": "Yes",
+    "Final Name": "Buerger's Disease",
+    "Case URL": 36675769,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 36-year-old man with a smoking history of more than 20 packs per year.",
+        "Clinical Presentation": "The patient was admitted to the hospital with osteomyelitis after surgery for an ingrown nail of the right first toe at another hospital. At the Department of Orthopedics, the patient underwent disarticulation of the interphalangeal joint of the right first toe. After disarticulation, the wound was dressed using ordinary methods and closely monitored. However, wound healing was delayed for over a month, and wound disruption and skin necrosis occurred. Subsequently, a consultation for plastic surgery was requested, and the patient was transferred. Debridement and wound repair of the right first toe was performed with antibiotic treatment. Despite persistent negative findings in the wound culture and no signs of wound infection, the wound healed very slowly.",
+        "Physical Examination": "Upon physical examination, the dorsalis pedis artery was hardly palpable, and poor blood flow was confirmed through handheld Doppler examination.",
+        "Past Medical History": "The patient has a smoking history of more than 20 packs per year.",
+        "Initial Test Results": "Laboratory findings showed erythrocyte sedimentation rate (ESR) = 5 mm/h, C-reactive protein (CRP) = 0.1 mg/dL (normal range 0.1–0.5 mg/dL), and HbA1C 5.4%. Other typical laboratory test results were also within a normal range. Chest X-ray and standard Electrocardiogram findings were normal. Immunologic tests showed negative results with anti-phospholipid antibody <1.0 U/mL and anti-cardiolipin antibody <3.0 immunoglobulin G [IgG] phospholipid U/mL."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 36-year-old man with a smoking history of more than 20 packs per year.",
+        "Clinical Presentation": "The patient was admitted to the hospital with osteomyelitis after surgery for an ingrown nail of the right first toe at another hospital. At the Department of Orthopedics, the patient underwent disarticulation of the interphalangeal joint of the right first toe. After disarticulation, the wound was dressed using ordinary methods and closely monitored. However, wound healing was delayed for over a month, and wound disruption and skin necrosis occurred. Subsequently, a consultation for plastic surgery was requested, and the patient was transferred. Debridement and wound repair of the right first toe was performed with antibiotic treatment. Despite persistent negative findings in the wound culture and no signs of wound infection, the wound healed very slowly.",
+        "Physical Examination": "Upon physical examination, the dorsalis pedis artery was hardly palpable, and poor blood flow was confirmed through handheld Doppler examination.",
+        "Past Medical History": "The patient has a smoking history of more than 20 packs per year.",
+        "Initial Test Results": "Laboratory findings showed erythrocyte sedimentation rate (ESR) = 5 mm/h, C-reactive protein (CRP) = 0.1 mg/dL (normal range 0.1–0.5 mg/dL), and HbA1C 5.4%. Other typical laboratory test results were also within a normal range. Chest X-ray and standard Electrocardiogram findings were normal. Immunologic tests showed negative results with anti-phospholipid antibody <1.0 U/mL and anti-cardiolipin antibody <3.0 immunoglobulin G [IgG] phospholipid U/mL.",
+        "Further Diagnostic Tests": "Upper- and lower-extremity computed tomography angiography was performed. The findings showed abrupt occlusion of the right popliteal artery and both ulnar arteries with corkscrew collaterals."
+    }
+}

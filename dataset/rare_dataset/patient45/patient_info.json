@@ -1,0 +1,22 @@
+{
+    "Type": "genetic",
+    "Number": 45,
+    "Selected": "Yes",
+    "Final Name": "Lobar holoprosencephaly",
+    "Case URL": "PMC9949831",
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 41-year-old multigravida (G6P5) woman from Syria, in her 33rd week of gestation.",
+        "Clinical Presentation": "The patient presented to the maternity unit complaining of uterine contractions. She had no antenatal checkups or ultrasounds due to living in a war-affected area in Syria. She mentioned working in picking 'Capparis spinosa' during her pregnancy. A spontaneous development of labor occurred with spontaneous rupture of membranes, followed by normal vaginal delivery of a live female newborn. The newborn died 2 hours after delivery despite several resuscitation attempts. The mother was discharged the next day without any complications.",
+        "Physical Examination": "The newborn exhibited special facial and cranial features, including hypotelorism with a single nostril, a blind-ended nose, and craniosynostosis. Other organs were normal. The esophagus was patent, allowing passage of a nasogastric tube through the mouth.",
+        "Past Medical History": "The patient's medical and surgical history was unremarkable. She had four healthy children and one deceased infant due to cerebral atrophy. Consanguineous marriage and familial malformations were denied. The patient negated any drug exposure or infection during pregnancy. She also denied smoking.",
+        "Initial Test Results": "Laboratory tests were within normal limits. An ultrasound on admission showed severe polyhydramnios and hydrocephalus."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 41-year-old multigravida (G6P5) woman from Syria, in her 33rd week of gestation.",
+        "Clinical Presentation": "The patient presented to the maternity unit complaining of uterine contractions. She had no antenatal checkups or ultrasounds due to living in a war-affected area in Syria. She mentioned working in picking 'Capparis spinosa' during her pregnancy. A spontaneous development of labor occurred with spontaneous rupture of membranes, followed by normal vaginal delivery of a live female newborn. The newborn died 2 hours after delivery despite several resuscitation attempts. The mother was discharged the next day without any complications.",
+        "Physical Examination": "The newborn exhibited special facial and cranial features, including hypotelorism with a single nostril, a blind-ended nose, and craniosynostosis. Other organs were normal. The esophagus was patent, allowing passage of a nasogastric tube through the mouth.",
+        "Past Medical History": "The patient's medical and surgical history was unremarkable. She had four healthy children and one deceased infant due to cerebral atrophy. Consanguineous marriage and familial malformations were denied. The patient negated any drug exposure or infection during pregnancy. She also denied smoking.",
+        "Initial Test Results": "Laboratory tests were within normal limits. An ultrasound on admission showed severe polyhydramnios and hydrocephalus.",
+        "Further Diagnostic Tests": "Computed tomography scan of the newborn showed a single, severely dilated ventricle in the midline of the brain, characteristic of alobar holoprosencephaly. The cisterna magna was also very dilated. There were no clear anatomical landmarks of a corpus callosum, a thalamus, or a falx cerebri. A single nasal cavity that ends blindly and a single nostril were also observed. Based on these findings, a diagnosis of cobocephaly was made."
+    }
+}

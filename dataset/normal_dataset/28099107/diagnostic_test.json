@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Pleural fluid chemistry",
+            "date": "Not specified",
+            "findings": "pH 7.16 (range, 7.30–7.40); glucose 56 mg/dL (3.1 mmol/L) (range, 60–139 mg/dL [3.3–7.7 mmol/L]); fluid protein 4.7 g/dL (range, 0.4–2.0 g/dL); lactate dehydrogenase 826 U/L (range, 20–300 U/L); positive for rheumatoid factor; pleural fluid classified as an exudate.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cytology of pleural fluid",
+            "date": "Not specified",
+            "findings": "Presence of lymphocytes without evidence of infectious microorganisms; no malignant cells identified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Posteroanterior and lateral chest radiographs",
+            "date": "Not specified",
+            "findings": "Moderate right pneumothorax without evidence of mediastinal shift or tracheal deviation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "Moderate right-sided pneumothorax with multiple bilateral subcentimeter pulmonary nodules and bilateral upper lobe–predominant centrilobular emphysema.",
+            "changes_over_time": "Persistent right-sided pneumothorax, with an interval increase in right pleural effusion and increase in right pleural thickening."
+        },
+        {
+            "procedure_name": "Follow-up chest radiography",
+            "date": "1 month later",
+            "findings": "Persistent right-sided pneumothorax.",
+            "changes_over_time": "Remained unchanged despite treatment."
+        },
+        {
+            "procedure_name": "Repeat CT",
+            "date": "1 month later",
+            "findings": "Persistent right-sided pneumothorax, interval increase in right pleural effusion and increase in right pleural thickening.",
+            "changes_over_time": "Suggestive of trapped lung due to persistent inflammation."
+        },
+        {
+            "procedure_name": "Subsequent CT",
+            "date": "Not specified",
+            "findings": "No change in the size of the pneumothorax.",
+            "changes_over_time": "Indicated persistent inflammation leading to trapped lung."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CT-guided percutaneous needle biopsy",
+            "date": "Not specified",
+            "findings": "Hematoxylin-eosin staining showed areas of geographic stellate necrobiosis with extensive fibrin deposition surrounded by a palisading histiocytic rim; positive for rheumatoid factor. The nodule also contained a scattered mix infiltrate of lymphocytes, plasma cells, multinucleated giant cells, and occasional eosinophils. Special stains for fungal and mycobacterial organisms were negative. The pleural fluid chemistry proved to be an exudate without evidence of malignant cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest tube decompression",
+            "date": "Not specified",
+            "findings": "Resulted in no change in the size of the pneumothorax and a persistent air leak.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Decortication of the pleural rind",
+            "date": "Not specified",
+            "findings": "Led to resolution of the pneumothorax.",
+            "changes_over_time": "After the procedure, the patient’s immunomodulating drugs were gradually tapered down to a maintenance dose."
+        }
+    ]
+}

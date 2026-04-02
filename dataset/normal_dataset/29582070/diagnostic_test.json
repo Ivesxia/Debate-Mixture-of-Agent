@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Creatinine",
+            "date": "Not specified",
+            "findings": "176.8 μmol/L [2 mg/dL]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Whole-exome sequencing",
+            "date": "Not specified",
+            "findings": "Identified a heterozygous variant in COL4A1, with a deleterious mutation predicted to replace glycine with arginine at protein position 486, and confirmed the variant by Sanger sequencing. No deleterious mutations in PKD1 or PKD2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sanger sequencing",
+            "date": "Not specified",
+            "findings": "Confirmed the variant in COL4A1; no deleterious mutations found in PKD1, PKD2, or other associated genes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "Bilateral renal cysts",
+            "changes_over_time": "Confirmed on computed tomography"
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Bilateral renal cysts",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "13 years ago",
+            "findings": "Confirmed bilateral renal cysts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Minimally enlarged kidneys, relatively well-preserved intervening renal parenchyma, large dominant cysts projecting from the renal cortex. Showed minimally enlarged kidneys, well-preserved intervening renal parenchyma, and large dominant cysts projecting from the renal cortex.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

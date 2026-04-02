@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "18F-FDG PET/CT scan",
+            "date": "Not specified",
+            "findings": "Demonstrated multiple 18F-FDG-avid lesions involving the nasal tip (SUV max 15.5), bilateral lungs (SUV max 11.5), right hilum and mediastinum (SUV max 11.3), and rectum (SUV max 18.2). The nasal-tip mass was diagnosed as metastasis from squamous lung carcinoma. The rectal lesion was confirmed to be an adenoma by biopsy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CT-guided core needle biopsy of lung lesion",
+            "date": "Not specified",
+            "findings": "Revealed a pulmonary squamous cell carcinoma, consistent with the nasal-tip lesion pathologically.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy pathology indicated a metastatic squamous carcinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of rectal lesion",
+            "date": "Not specified",
+            "findings": "Confirmed adenoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

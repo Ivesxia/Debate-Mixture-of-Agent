@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "Mild hypercalcemia: 11.1 mg/dL at 2 years, 11.2 mg/dL at 6 years. Normal serum phosphate levels.",
+            "changes_over_time": "Progression from normal calcium levels to mild hypercalcemia in patient 1."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "Not specified",
+            "findings": "Undetectable or reduced PTH levels for patient 1; 6.0 pg/ml at 6 years for patient 1.",
+            "changes_over_time": "PTH levels well below normal range over time for patient 1."
+        },
+        {
+            "procedure_name": "Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "Elevated total alkaline phosphatase activity: 701 IU/L at 2 years, 507 IU/L at 6 years for patient 1.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "40 days",
+            "findings": "Normal serum calcium level: 9.0 mg/dL for patient 3.",
+            "changes_over_time": "Progressed to mild hypercalcemia (11.2 mg/dL) by 4 years."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "40 days",
+            "findings": "PTH at the lower end of the normal range for patient 3.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "Never overtly hypercalcemic for patient 2; at age 38, ionized calcium at upper end of normal (1.29 mmol/L).",
+            "changes_over_time": "Calcium at the lower end of the normal range at age 32."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "32 years, 38 years",
+            "findings": "PTH levels either slightly elevated or within normal range for patient 2.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium to Creatinine Ratio",
+            "date": "Not specified",
+            "findings": "Urinary calcium-to-creatinine ratio significantly increased for all patients; specific values not stated.",
+            "changes_over_time": "Increased ratio over time."
+        },
+        {
+            "procedure_name": "1,25(OH)2D",
+            "date": "Not specified",
+            "findings": "Elevated at 94.9 pg/ml for patient 2 at age 38.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Narrowing of the upper chest leading to a 'bell-shaped' thorax deformity. Cupping was noticeable at the anterior ends of ribs. The vertebrae were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "radiography of the skull",
+            "date": "Not specified",
+            "findings": "Marked sclerosis of the base and vault, underdevelopment of the paranasal sinuses and mastoid cells.",
+            "changes_over_time": "Sclerosis of the base of the skull is typically recognized by late childhood but has also been documented during infancy."
+        },
+        {
+            "procedure_name": "radiography of the hands",
+            "date": "Not specified",
+            "findings": "Notable radiographic findings included widening, cupping, and fraying of the metaphysis of the distal radius, ulna, and metacarpals.",
+            "changes_over_time": "The changes encountered in both feet were similar to those of the hands."
+        },
+        {
+            "procedure_name": "radiography of the lower limbs",
+            "date": "Not specified",
+            "findings": "Considerable metaphyseal expansion, fragmentation and calcification of the upper and lower ends of the femur with bowing.",
+            "changes_over_time": "The epiphyses of both knees were normal."
+        },
+        {
+            "procedure_name": "radiographs of the pelvis",
+            "date": "Not specified",
+            "findings": "Severe shortening of the femoral neck with varus deformity and flattening of the femoral heads.",
+            "changes_over_time": "The joint spaces of both hip joints were narrowed with more involvement of the left hip."
+        },
+        {
+            "procedure_name": "radiographic evaluation of the second patient",
+            "date": "Not specified",
+            "findings": "Massive sclerosis of the base, calvarium, and supraorbital ridges, with total absence of all paranasal sinuses and antegonial notching of the mandible.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "radiographic evaluation of the younger sibling (Patient 3)",
+            "date": "Not specified",
+            "findings": "Rachiti-form-like changes at the ends of all tubular bones with cupping and fraying of the metaphyses with wide growth plates; both femurs showed bowing.",
+            "changes_over_time": "Both femurs showed bowing."
+        },
+        {
+            "procedure_name": "Bone X-ray",
+            "date": "At 28 months and 40 days",
+            "findings": "Radiographic evidence for progressive bowing of legs, widened and eroded metaphyses, abnormalities simulating rickets.",
+            "changes_over_time": "Bowing worsened progressively since walking was delayed until 19 months."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Sanger sequencing and endonuclease digestion",
+            "date": "Not specified",
+            "findings": "Heterozygous H223R mutation identified in all three affected individuals.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasound",
+            "date": "Not specified",
+            "findings": "Nephrocalcinosis observed in all three patients.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

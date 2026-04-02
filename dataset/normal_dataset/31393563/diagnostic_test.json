@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "LH",
+            "date": "Not specified",
+            "findings": "0.01 mIU/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FSH",
+            "date": "Not specified",
+            "findings": "0.319 mIU/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Estradiol",
+            "date": "Not specified",
+            "findings": "<1 pg/mL",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Breast Ultrasound",
+            "date": "Not specified",
+            "findings": "Breast ductal development measuring 3.28 cm x 2.8 cm in diameter and 1.12 cm in depth. In one case, a breast ultrasound confirmed the presence of ductal development measuring 3.28 cm x 2.8 cm.",
+            "changes_over_time": "Total resolution of breast tissue was noted 6 months after discontinuation of the soap containing lavender oil."
+        },
+        {
+            "procedure_name": "Pelvic Ultrasound",
+            "date": "Not specified",
+            "findings": "Uterus enlarged to peripubertal size with a thin endometrial stripe of 0.07 cm and prepubertal ovaries.",
+            "changes_over_time": "Breast tissue completely regressed upon evaluation 3 months later. Breast tissue completely regressed upon evaluation 3 months after discontinuation of lavender oil exposure."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Clinical Evaluation",
+            "date": "Not specified",
+            "findings": "Four prepubertal patients (3 girls and 1 boy) with clinical evidence of estrogenic action and a history of continuous exposure to lavender-containing fragrances.",
+            "changes_over_time": "Breast growth dissipated in all patients with discontinuation of the fragranced products."
+        },
+        {
+            "procedure_name": "Physical Examination",
+            "date": "Not specified",
+            "findings": "Breast tissue growth observed in one girl measured 4 cm x 3 cm on the left side with no growth on the right. In another girl, breast tissue growth was noted on the right side measuring 3 cm x 3 cm.",
+            "changes_over_time": "Breast development resolved 6 months after discontinuing use of the fragranced products."
+        }
+    ]
+}

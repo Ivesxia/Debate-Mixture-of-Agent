@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Chemistry",
+            "date": "Not specified",
+            "findings": "Hyponatremia: 129 mmol/L; AST: 184 U/L; ALT: 124 U/L; Leukopenia: 1.1 × 10^3 cells/µL; Thrombocytopenia: 59.0 × 10^3 platelets/µL; Hemoglobin: 16.8 g/dL; Prothrombin time: 13.7 seconds.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Thrombocytopenia nadir: 24 × 10^3 platelets/µL on hospital day 8; Hemoglobin nadir: 8.7 g/dL on hospital day 14; WBC count normalization: on hospital day 10; Platelet count peak: 116 × 10^3 platelets/µL on hospital day 15; Immature platelet fraction: 25.2% (normal range, 0.9% – 7.0%).",
+            "changes_over_time": "Worsening thrombocytopenia, persistent leukopenia."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "On hospital day 4",
+            "findings": "AST peak: 626 U/L; ALT peak: 166 U/L.",
+            "changes_over_time": "Increased AST and ALT peaking on hospital day 4."
+        },
+        {
+            "procedure_name": "Lactate Dehydrogenase (LDH)",
+            "date": "On hospital day 5",
+            "findings": "LDH peak: 1801 U/L.",
+            "changes_over_time": "LDH elevated, peaked on hospital day 5."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "On hospital day 12",
+            "findings": "Creatinine peak: 4.1 mg/dL.",
+            "changes_over_time": "Creatinine elevated, peaked on hospital day 12."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Proteinuria: Yes; Microscopic hematuria: Yes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "No significant acute abnormalities",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "No significant acute abnormalities",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Unable to be performed due to persistent thrombocytopenia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemistry",
+            "date": "Postmortem",
+            "findings": "HRTV antigens detected in postmortem spleen and lymph nodes.",
+            "changes_over_time": "HRTV antigen was also present in large hematopoietic cells within the spleen and mediastinal and mesenteric lymph nodes at autopsy (hospital day 15), but not in bone marrow."
+        },
+        {
+            "procedure_name": "RT-PCR",
+            "date": "Hospital day 2 and 5",
+            "findings": "HRTV RNA detected in premortem blood and serum samples.",
+            "changes_over_time": "Isolate derived from the whole-blood sample on day 16 after inoculation confirmed as HRTV."
+        }
+    ]
+}

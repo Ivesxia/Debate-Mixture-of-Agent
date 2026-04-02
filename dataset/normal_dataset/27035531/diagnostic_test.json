@@ -1,0 +1,30 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Neuropsychological Assessment",
+            "date": "Not specified",
+            "findings": "Performance was within the low average to average range; verbal learning was within the borderline range.",
+            "changes_over_time": "At follow-up, performance was stable in some domains but there was a significant decline in verbal learning, working memory, and speed of information processing."
+        },
+        {
+            "procedure_name": "Repeat Neuropsychological Testing",
+            "date": "9 months after initial evaluation",
+            "findings": "Demonstrated stability in some domains but significant decline in verbal learning, working memory, and speed of information processing.",
+            "changes_over_time": "Overall IQ declined from average to low average."
+        },
+        {
+            "procedure_name": "Neuropsychological Assessment",
+            "date": "15-month follow-up",
+            "findings": "Performance was stable in some domains; there was a significant decline in verbal learning, working memory, and speed of information processing. Overall IQ declined from average to low average.",
+            "changes_over_time": "Demonstrated a significant decline in verbal learning, working memory, and processing speed from initial assessment to follow-up."
+        },
+        {
+            "procedure_name": "Hospitalization for Psychotic Episode",
+            "date": "9 months after initial evaluation",
+            "findings": "Extreme paranoia mixed with auditory hallucinations; reported hearing the voice of God.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

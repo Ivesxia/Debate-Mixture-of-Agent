@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "White cell count: 13,900 per cubic milliliter; polymorphonuclear leukocytes: 74%; lymphocytes: 11%; monocytes: 9%; eosinophils: 5%; basophils: 1%; hemoglobin: 14.0 g per deciliter; hematocrit: 45%; platelet count: 490,000 per cubic milliliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Basic Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Creatinine: 1.0 mg per deciliter; liver tests: normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified",
+            "findings": "Sodium: 132 mmol per liter; potassium: 8.0 mmol per liter; chloride: 98 mmol per liter; bicarbonate: 12 mmol per liter; blood urea nitrogen: 176 mg per deciliter; creatinine: 22.6 mg per deciliter; glucose: 132 mg per deciliter; calcium: 8.7 mg per deciliter; phosphorus: 12.9 mg per deciliter; serum albumin: 2.1 g per deciliter.",
+            "changes_over_time": "Increased creatinine level from 1.0 mg per deciliter to 22.6 mg per deciliter."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cell count: 14,600 per cubic milliliter; hemoglobin: 11.4 g per deciliter; hematocrit: 36.0%; platelet count: 458,000 per cubic milliliter.",
+            "changes_over_time": "Decreased hemoglobin from 14.0 g per deciliter to 11.4 g per deciliter and decreased hematocrit from 45% to 36.0%."
+        },
+        {
+            "procedure_name": "Creatine Kinase",
+            "date": "Not specified",
+            "findings": "Creatine kinase level: 31 U per liter; normal range: 30 to 240.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyrotropin",
+            "date": "Not specified",
+            "findings": "Thyrotropin level: 3.5 mIU per liter; normal range: 0.3 to 5.6.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Erythrocyte sedimentation rate: 75 mm per hour.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-Reactive Protein",
+            "date": "Not specified",
+            "findings": "C-reactive protein: 27.4 mg per deciliter; normal range: 0 to 7.5.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Complement Levels",
+            "date": "Not specified",
+            "findings": "Complement factor 3: 101 mg per deciliter (normal range: 70 to 156); complement factor 4: 81 mg per deciliter (normal range: 15 to 56).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ANCA Testing",
+            "date": "Not specified",
+            "findings": "Indirect immunofluorescence: positive; titer: >1:640; normal value: <1:20.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-GBM Antibody Test",
+            "date": "Not specified",
+            "findings": "Anti-GBM antibody level: 207 units; normal range: 0 to 20.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antistreptolysin O Antibody Test",
+            "date": "Not specified",
+            "findings": "Titer: 76 IU per milliliter; normal range: 0 to 200.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "Opacity at the right cardiophrenic angle; no pleural effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Small right pleural effusion with associated atelectasis; no lung mass or lymphadenopathy.",
+            "changes_over_time": "The absence of parenchymal opacities may signify resolution of a bacterial or viral pneumonia that was seen on the chest radiograph."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Renal Biopsy",
+            "date": "Not specified",
+            "findings": "The biopsy specimen showed severe glomerulitis on light microscopy; 96% of glomeruli showed cellular to early fibrocellular crescents or necrosis. Bright linear immunofluorescence staining for IgG and complement along the glomerular basement membrane, pathognomonic for anti-GBM disease.",
+            "changes_over_time": "Approximately 1 year later, the patient had no recurrent vasculitic events, and ANCA and anti-GBM antibody levels were undetectable."
+        }
+    ]
+}

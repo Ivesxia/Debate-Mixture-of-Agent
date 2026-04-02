@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "T-cell–receptor excision circles (TRECs) screening",
+            "date": "Not specified",
+            "findings": "0/68,900 TRECs per microliter, indicating profound T-cell lymphopenia; no detectable TRECs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunologic studies",
+            "date": "20 days of age",
+            "findings": "CD3+ T-cell count: 182 cells/μl (abnormal), CD4+ helper T-cell count: 130 cells/μl (abnormal), CD8+ cytotoxic T-cell count: 26 cells/μl (abnormal), CD45+ lymphocytes proliferating in response to PHA: 18% (abnormal)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunologic studies",
+            "date": "2 years of age",
+            "findings": "CD3+ T-cell count: 2157 cells/μl, CD4+ helper T-cell count: 1239 cells/μl, CD8+ cytotoxic T-cell count: 826 cells/μl, CD45+ lymphocytes proliferating in response to PHA: 100% (normal)",
+            "changes_over_time": "Improvement in counts and function after hematopoietic stem cell transplant."
+        },
+        {
+            "procedure_name": "Whole-exome sequencing",
+            "date": "Not specified",
+            "findings": "Identified a heterozygous de novo missense mutation, p.N441K, in BCL11B.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chromosome-breakage studies",
+            "date": "Not specified",
+            "findings": "Did not pinpoint an anomaly in DNA-repair defects.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Post-transplantation chimerism assessment",
+            "date": "Not specified",
+            "findings": "Full T-cell engraftment with normal proliferation to phytohemagglutinin.",
+            "changes_over_time": "Engraftment has remained stable for more than 2 years."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "At 2.2 years of age",
+            "findings": "Callosal agenesis, gyri radiating from the third ventricle, parallel configuration of the lateral ventricles, prominent occipital horns, malrotated hippocampi, volume loss of white matter and lentiform nuclei, and T2-weighted hyperintensities in the caudate nuclei; abnormal gyri; volume loss of white matter.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Functional analysis of candidate gene",
+            "date": "Not specified",
+            "findings": "Revealed that p.N441K BCL11B impaired lymphocyte development.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

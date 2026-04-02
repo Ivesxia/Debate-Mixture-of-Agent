@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Leptin measurement (including ELISA method)",
+            "date": "Not specified",
+            "findings": "Detected high levels of circulating leptin in both siblings by ELISA: Patient A 250 ng/mL; Patient B 270 ng/mL. Serial leptin measurements: Patient A—Day 0: 59.7 ng/mL, Day 4: 56.2 ng/mL, Day 9: 46.9 ng/mL, Week 8: 64 ng/mL. Patient B—Day 0: 74.6 ng/mL, Day 4: Not determined, Day 9: 56.8 ng/mL, Week 8: 20.4 ng/mL.",
+            "changes_over_time": "Patient A: Initially high levels decreasing then increasing again by Week 8 (Day 0: 59.7 ng/mL to Week 8: 64 ng/mL). Patient B: High levels at Day 0 decreasing by Day 9, then significantly decreasing again by Week 8 (Day 0: 74.6 ng/mL to Week 8: 20.4 ng/mL)."
+        },
+        {
+            "procedure_name": "Insulin measurement",
+            "date": "Not specified",
+            "findings": "Patient A—Day 0: 32.5 mU/L, Day 4: 30.6 mU/L, Day 9: 51.1 mU/L, Week 8: 22.7 mU/L. Patient B—Day 0: 19.8 mU/L, Day 4: 13.8 mU/L, Day 9: 8.8 mU/L, Week 8: 10.8 mU/L.",
+            "changes_over_time": "Patient A: Levels decreased initially then increased at Day 9 before decreasing again at Week 8. Patient B: Decreasing levels throughout the observation."
+        },
+        {
+            "procedure_name": "C-peptide measurement",
+            "date": "Not specified",
+            "findings": "Patient A—Day 0: 3.8 ng/mL, Day 4: 3.6 ng/mL, Day 9: 4.6 ng/mL, Week 8: 3 ng/mL. Patient B—Day 0: 3 ng/mL, Day 4: 2.8 ng/mL, Day 9: 1.8 ng/mL, Week 8: 2.2 ng/mL.",
+            "changes_over_time": "Patient A: Slight decrease after initial measurement with a slight increase by Day 9. Patient B: Decreasing levels with a slight increase at Week 8."
+        },
+        {
+            "procedure_name": "Triglycerides measurement",
+            "date": "Not specified",
+            "findings": "Patient A—Day 0: 1.4 mmol/L, Day 4: 1.5 mmol/L, Day 9: 1.6 mmol/L, Week 8: 1.5 mmol/L. Patient B—Day 0: 0.8 mmol/L, Day 4: 1.2 mmol/L, Day 9: 0.4 mmol/L, Week 8: 0.9 mmol/L.",
+            "changes_over_time": "Patient A: Slight increase followed by a stabilization. Patient B: Fluctuating levels with a peak at Day 4."
+        },
+        {
+            "procedure_name": "ALT measurement",
+            "date": "Not specified",
+            "findings": "Patient A—Day 0: 20 U/L, Day 4: 18 U/L, Day 9: 21 U/L, Week 8: 35 U/L. Patient B—Day 0: 16 U/L, Day 4: 32 U/L, Day 9: 41 U/L, Week 8: 37 U/L.",
+            "changes_over_time": "Patient A: Overall increase from baseline over time. Patient B: Steady increase with a slight decrease at Week 8."
+        },
+        {
+            "procedure_name": "AST measurement",
+            "date": "Not specified",
+            "findings": "Patient A—Day 0: 22 U/L, Day 4: 25 U/L, Day 9: 27 U/L, Week 8: 35 U/L. Patient B—Day 0: 25 U/L, Day 4: 36 U/L, Day 9: 53 U/L, Week 8: 43 U/L.",
+            "changes_over_time": "Patient A: Gradual increase in levels indicating possible liver response. Patient B: Increase overall with a peak at Day 9."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Leptin gene sequencing",
+            "date": "Not specified",
+            "findings": "Homozygous cytosine to adenine base substitution (c.309C /H11022A) resulting in asparagine to lysine amino acid exchange (p.N103K) in the leptin gene. Also described as a homozygous c.309C/H11022A substitution in the LEP gene resulting in a p.N103K mutation.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Treatment with metreleptin",
+            "date": "Not specified",
+            "findings": "Led to improvement in hyperphagia and weight loss.",
+            "changes_over_time": "Weight decreased from 77.9 kg to 71.7 kg for Patient A and from 50.4 kg to 46.6 kg for Patient B after the start of treatment."
+        }
+    ]
+}

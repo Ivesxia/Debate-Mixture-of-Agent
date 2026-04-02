@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Whole-exome sequencing",
+            "date": "Not specified",
+            "findings": "Detected a known homozygous mutation of p.Glu57Lys in fibulin-4 (the EFEMP2 gene).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Right pneumothorax, lungs with ground glass appearance, elevation of the right hemidiaphragm, and scoliosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "At 6 months",
+            "findings": "Extreme arterial tortuosity involving the aortic arch, supra-aortic trunks, pulmonary branches, and descending aorta. Dilation of the aneurysm had progressed (ascending aorta 27 mm; aortic root 22 mm).",
+            "changes_over_time": "Dilation of the aneurysm progressed from 11 mm (ascending aorta) to 27 mm, and from 11 mm (aortic root) to 22 mm. Dilation of the aneurysm had progressed despite treatment."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Normal for the age of the patient except for a mild left ventricular hypertrophy.",
+            "changes_over_time": "Confirmed by computed tomography at 6 months."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Aortic annulus of 7.4 mm with mild aortic insufficiency, a dilated aortic root (11 mm), and ascending aortic aneurysm (11 mm). Normal-sized aortic arch and descending aorta. Dilated pulmonary trunk (11 mm).",
+            "changes_over_time": "Not specified. At 6 months, dilation of the aneurysm had progressed (ascending aorta 27 mm; aortic root 22 mm)."
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "Type": "allergic",
+    "Number": 155,
+    "Selected": "Yes",
+    "Final Name": "Idiopathic chronic eosinophilic pneumonia",
+    "Case URL": 37691733,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 27-year-old man, active military. He is an ex-smoker with a history of two-five packs per year.",
+        "Clinical Presentation": "The patient was admitted for increasing dyspnea, cough, and wheezing that had been present for a few weeks. He had been diagnosed with asthma one year earlier. After initial treatment and diagnosis of Idiopathic Chronic Eosinophilic Pneumonia (ICEP), the patient responded well to therapy with rapid resolution of symptoms. However, attempts at tapering the corticosteroids below 35 mg were met with three relapses in 16 months, associated with clinical worsening, reascension of eosinophil count, recurrence of pulmonary lesions, and multiple hospital admissions. A high glucose level due to chronic steroid use was noted. Subcutaneous mepolizumab 100 mg monthly was initiated, allowing for a gradual decrease of oral steroids. At four months of overlap of anti-IL5 and tapering doses of corticosteroids, with a current dose of 20 mg of prednisone, no relapse has occurred.",
+        "Physical Examination": "",
+        "Past Medical History": "The patient had been diagnosed with asthma one year earlier.",
+        "Initial Test Results": "Tests showed blood eosinophilia (2G/L, 15%). The C-reactive protein level was 10 mg/L. The serum Immunoglobulin E level was 502 IU/mL. ANCA were negative."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 27-year-old man, active military. He is an ex-smoker with a history of two-five packs per year.",
+        "Clinical Presentation": "The patient was admitted for increasing dyspnea, cough, and wheezing that had been present for a few weeks. He had been diagnosed with asthma one year earlier. After initial treatment and diagnosis of Idiopathic Chronic Eosinophilic Pneumonia (ICEP), the patient responded well to therapy with rapid resolution of symptoms. However, attempts at tapering the corticosteroids below 35 mg were met with three relapses in 16 months, associated with clinical worsening, reascension of eosinophil count, recurrence of pulmonary lesions, and multiple hospital admissions. A high glucose level due to chronic steroid use was noted. Subcutaneous mepolizumab 100 mg monthly was initiated, allowing for a gradual decrease of oral steroids. At four months of overlap of anti-IL5 and tapering doses of corticosteroids, with a current dose of 20 mg of prednisone, no relapse has occurred.",
+        "Physical Examination": "",
+        "Past Medical History": "The patient had been diagnosed with asthma one year earlier.",
+        "Initial Test Results": "Tests showed blood eosinophilia (2G/L, 15%). The C-reactive protein level was 10 mg/L. The serum Immunoglobulin E level was 502 IU/mL. ANCA were negative.",
+        "Further Diagnostic Tests": "Chest CT revealed peripheral and diffuse ground glass opacities. The bronchoalveolar lavage fluid (BALF) showed a marked percentage of eosinophils of 31%. Further investigations were unrevealing for parasitic or fungus infections, and hematologic disorders."
+    }
+}

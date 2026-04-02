@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White blood cell count 6400/µL; hemoglobin 10 g/dL; platelet count 143,000/µL; mean corpuscular volume 103.6 fL.",
+            "changes_over_time": "On the second day, white blood cell count increased to 11,700/µL, hemoglobin dropped to 7.2 g/dL, and platelet count dropped to 48,000/µL."
+        },
+        {
+            "procedure_name": "Basic Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Serum urea nitrogen 45 mg/dL; creatinine 1.7 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Injury Tests",
+            "date": "Not specified",
+            "findings": "Total bilirubin 4.3 mg/dL; alkaline phosphatase 79 U/L; aspartate aminotransferase 128 U/L; alanine aminotransferase 36 U/L.",
+            "changes_over_time": "On the second day, total bilirubin increased to 10.4 mg/dL, alkaline phosphatase decreased to 27 U/L, aspartate aminotransferase increased to 1100 U/L, and alanine aminotransferase increased to 270 U/L."
+        },
+        {
+            "procedure_name": "Lactic Acid",
+            "date": "Not specified",
+            "findings": "Lactic acid 1.7 mmol/L.",
+            "changes_over_time": "Increased to 5.1 mmol/L on the second day."
+        },
+        {
+            "procedure_name": "Peripheral Blood Smear",
+            "date": "Not specified",
+            "findings": "Erythrocytes with abundant intracellular parasite forms morphologically consistent with Babesia spp., estimated at 15% based on a representative 2000-cell count.",
+            "changes_over_time": "Post exchange transfusion, parasitemia decreased to <1%."
+        },
+        {
+            "procedure_name": "Repeat blood smear",
+            "date": "Not specified",
+            "findings": "Confirmed babesiosis with 10.1% parasitemia.",
+            "changes_over_time": "Post-procedure blood smear showed a decrease in parasitemia to <1%."
+        },
+        {
+            "procedure_name": "Real-time Polymerase Chain Reaction (PCR)",
+            "date": "Not specified",
+            "findings": "Positive for Babesia divergens–like DNA and negative for Babesia microti.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Cardiomegaly with central vascular congestion and right-sided pleural effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography of the head",
+            "date": "Not specified",
+            "findings": "No acute process.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Red Blood Cell Exchange",
+            "date": "Not specified",
+            "findings": "Procedure performed urgently to reduce parasitemia.",
+            "changes_over_time": "Parasitemia decreased from 10.1% to <1% immediately after the procedure."
+        }
+    ]
+}

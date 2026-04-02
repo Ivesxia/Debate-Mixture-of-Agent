@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "17 Days before Admission",
+            "findings": "Hematocrit 28.4%, Hemoglobin 9.1 g/dl, White-cell count 8300 per mm3, Neutrophils 77%, Lymphocytes 14%, Monocytes 6%, Eosinophils 3%",
+            "changes_over_time": "Hematocrit decreased from 28.4% to 27.4% on admission; Hemoglobin decreased from 9.1 g/dl to 8.7 g/dl on admission."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "16 Days before Admission",
+            "findings": "Hematocrit 27.8%, Hemoglobin 8.5 g/dl, White-cell count 8120 per mm3, Neutrophils 83%, Lymphocytes 7%, Monocytes 8%, Eosinophils 1%",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "On Admission",
+            "findings": "Hematocrit 27.4%, Hemoglobin 8.7 g/dl, White-cell count 8700 per mm3, Neutrophils 83%, Lymphocytes 7%, Monocytes 8%, Eosinophils 1%",
+            "changes_over_time": "Hematocrit decreased from 27.8% to 27.4% from the previous test on 16 days before admission."
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "17 Days before Admission",
+            "findings": "Sodium 127 mmol/liter (low)",
+            "changes_over_time": "Sodium increased from 127 mmol/liter to 134 mmol/liter 16 days before admission, and then to 131 mmol/liter on admission."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "17 Days before Admission",
+            "findings": "Creatinine 3.52 mg/dl (high)",
+            "changes_over_time": "Creatinine decreased from 3.52 mg/dl to 2.25 mg/dl 16 days before admission, then increased to 3.43 mg/dl on admission."
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "17 Days before Admission",
+            "findings": "Glucose 104 mg/dl (normal)",
+            "changes_over_time": "Glucose increased from 104 mg/dl to 143 mg/dl 16 days before admission, then decreased to 103 mg/dl on admission."
+        },
+        {
+            "procedure_name": "Peritoneal Fluid Analysis",
+            "date": "Not specified",
+            "findings": "White-cell count 1240 per mm3, Differential count: Neutrophils 14%, Lymphocytes 44%, Monocytes 29%",
+            "changes_over_time": "White-cell count increased from 1240 to 1500 per mm3 on second sample."
+        },
+        {
+            "procedure_name": "Adenosine Deaminase (ADA)",
+            "date": "Not specified",
+            "findings": "ADA level 23.6 U per liter (high, reference range 0 to 7.6)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Diffuse interstitial opacities, consistent with interstitial edema; mild cardiac enlargement; aortic atherosclerosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis without intravenous contrast material",
+            "date": "Not specified",
+            "findings": "Atelectasis in both lung bases; small calcified nodules in the right lower lung; a nodule (3 mm in diameter) in the lingula; free-flowing ascites throughout the abdomen, surrounding the liver and spleen, and in the paracolic gutters and cul-de-sac; a lytic lesion in the fifth lumbar vertebral body.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "A lytic destructive process in the sternum with a soft-tissue mass anteriorly; tree-in-bud opacities in the upper lobe of the left lung.",
+            "changes_over_time": "The mass over the sternum enlarged during the first 2 months of therapy and then eventually decompressed spontaneously."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, 88 beats per minute, with evidence of left ventricular hypertrophy and strain.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laparoscopic peritoneal biopsy",
+            "date": "Not specified",
+            "findings": "Extensive granulomatous inflammation with focal necrosis consistent with mycobacterial peritonitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sternal biopsy",
+            "date": "Not specified",
+            "findings": "Granulomatous inflammation with large zones of necrosis, multiple acid-fast bacilli identified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

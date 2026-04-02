@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "98 mg/dL (5.4 mmol/L) - Within normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "On Presentation",
+            "findings": "Hemoglobin: 13.4 g/dL - Normal (13.5–17.5 g/dL); Hematocrit: 36.7% - Low (41.0–53.0%); White-cell count: 6200/mm³ - Normal (4500–11,000/mm³); Platelet count: 222,000/mm³ - Normal (150,000–400,000/mm³).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes and Blood Urea Nitrogen",
+            "date": "On Presentation",
+            "findings": "Sodium: 129 mmol/L - Low (135–145 mmol/L); Potassium: 3.1 mmol/L - Low (3.4–4.8 mmol/L); Chloride: 92 mmol/L - Low (100–108 mmol/L); Carbon dioxide: 22.4 mmol/L - Low (23.0–31.9 mmol/L); Urea nitrogen: 10 mg/dL - Normal (8–25 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "On Presentation",
+            "findings": "1.17 mg/dL - Normal (0.60–1.50 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "On Presentation",
+            "findings": "Alanine aminotransferase: 38 U/L - Normal (10–55 U/L); Aspartate aminotransferase: 60 U/L - High (10–40 U/L); Lipase: 128 U/L - High (13–60 U/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ethanol Level",
+            "date": "On Presentation",
+            "findings": "2347 mg/L - Toxic (>1000 mg/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Troponin",
+            "date": "On Presentation",
+            "findings": "0.04 ng/mL - Elevated (<0.03 ng/mL).",
+            "changes_over_time": "On 9 Hr after Presentation, it decreased to 0.03 ng/mL."
+        },
+        {
+            "procedure_name": "Creatine Kinase",
+            "date": "On Presentation",
+            "findings": "887 U/L - High (60–400 U/L).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Portable chest radiograph",
+            "date": "Not specified",
+            "findings": "Clear lungs; borderline enlargement of the cardiomediastinal silhouette; atherosclerotic calcification of the aortic arch.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the head",
+            "date": "Not specified",
+            "findings": "Mild, diffuse cerebral parenchymal volume loss; prominence of the cerebrospinal fluid spaces; no evidence of acute intracranial hemorrhage, territorial infarction, or intracranial mass lesion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram (TTE)",
+            "date": "Not specified",
+            "findings": "Normal left ventricular ejection fraction and cavity size; mild hypertrophy in the left ventricle; subtle hypokinesis of the inferior wall; two masses with heterogeneous echotexture compressing the tricuspid annulus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cardiac MRI",
+            "date": "Hospital day 3",
+            "findings": "Two aneurysmal segments of the saphenous-vein graft measuring 4.4 cm and 4.0 cm in greatest dimension, causing mass effect and compression of the right atrioventricular groove, tricuspid annulus, and right ventricle.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intraoperative transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "Two masses with heterogeneous echotexture compressing the tricuspid annulus and right atrium.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Preoperative coronary angiogram",
+            "date": "Not specified",
+            "findings": "Large proximal aneurysmal segment with poor but intact distal flow.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus rhythm; borderline first-degree atrioventricular block; left atrial abnormality; anterolateral J-point elevation with no ST-segment changes indicative of ischemia; horizontal ST-segment depressions of 1 mm in the inferior leads.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

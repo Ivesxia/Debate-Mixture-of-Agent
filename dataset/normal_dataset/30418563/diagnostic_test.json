@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Calcium, Phosphate, and PTH Levels",
+            "date": "Age 4 years",
+            "findings": "Calcium 7.6 mg/dL (hypocalcemia), Phosphate 7 mg/dL (elevated), Creatinine 77 mmol/L (mild increase), PTH 997 pg/mL (markedly elevated).",
+            "changes_over_time": "PTH levels decreased from 458 pg/mL at age 7 to 23 pg/mL 4 months after transplantation. Calcium and Phosphate levels normalized post-transplantation."
+        },
+        {
+            "procedure_name": "Calcium, Phosphate, and PTH Levels",
+            "date": "Age 7 years",
+            "findings": "PTH 458 pg/mL (high), Calcium 7.9 mg/dL (hypocalcemia), Phosphate 9.2 mg/dL (hyperphosphatemia).",
+            "changes_over_time": "PTH levels decreased from 458 pg/mL at age 7 to 23 pg/mL 4 months after transplantation. Calcium and Phosphate levels normalized post-transplantation."
+        },
+        {
+            "procedure_name": "Calcium, Phosphate, and PTH Levels",
+            "date": "4 months after kidney transplantation",
+            "findings": "PTH 23 pg/mL, normal Calcium and Phosphate levels.",
+            "changes_over_time": "PTH levels decreased from 458 pg/mL at age 7 to 23 pg/mL 4 months after transplantation. Calcium and Phosphate levels normalized post-transplantation."
+        },
+        {
+            "procedure_name": "TSH and Free T4 Levels",
+            "date": "Age 4 years",
+            "findings": "TSH 5.66 mU/mL (increased), Free T4 at lower limit of normal.",
+            "changes_over_time": "TSH remained at the upper limit of the normal range over time."
+        },
+        {
+            "procedure_name": "TSH and Free T4 Levels",
+            "date": "Age 7 years",
+            "findings": "TSH 4.40 mIU/mL (despite levothyroxine treatment).",
+            "changes_over_time": "TSH remained at the upper limit of the normal range over time."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Renal ultrasonography",
+            "date": "Not specified",
+            "findings": "Bilateral hypodysplasia (right kidney length, 6.7 cm; left kidney length, 6.9 cm). Both kidneys appeared hyperechogenic.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic testing (GNAS gene analysis)",
+            "date": "Not specified",
+            "findings": "Deletion of two nucleotides (delTT140) at codon 140 of exon 5 in the GNAS gene.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Kidney transplant",
+            "date": "Age 16 years",
+            "findings": "Post-transplantation, calcium, phosphate, and PTH levels rapidly normalized.",
+            "changes_over_time": "Within 1 year of transplantation, vitamin D supplements could be tapered; 4 months after discontinuation, PTH level was 23 pg/mL."
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiography",
+            "date": "Not specified",
+            "findings": "Case 1 (osteochondroma in the left distal ulna): Preoperative radial articular angle 40 degrees, carpal slip 50 percent, and ulnar shortening 14 mm. At 2 weeks post-surgery, the length of the ulna was corrected. At 2 months post-surgery, bone union occurred. At 8 years post-surgery, radial articular angle was 18 degrees, carpal slip was 10 percent, ulnar shortening was 5 mm, and the reconstructed growth plate had a tendency toward early union.",
+            "changes_over_time": "Ulnar shortening improved from 14 mm preoperatively to 5 mm at 8 years; radial articular angle decreased from 40 degrees to 18 degrees. Timeline: 2-week postoperative correction of ulna length, 2-month postoperative bone union, and sustained improvements at 8-year follow-up."
+        },
+        {
+            "procedure_name": "Radiography",
+            "date": "Not specified",
+            "findings": "Case 2 (multiple hereditary osteochondroma): Preoperative radial articular angle 35 degrees, carpal slip 55 percent, and ulnar shortening 22 mm. At 2 weeks post-surgery, ulnar shortening was corrected. At 2 months post-surgery, bone union was observed. At 1 year post-surgery, radial articular angle was 30 degrees and carpal slip was 50 percent.",
+            "changes_over_time": "Ulnar shortening improved from 22 mm preoperatively to none at 1 year postoperative; radial articular angle decreased from 35 degrees to 30 degrees. Timeline: 2-week postoperative correction of ulnar shortening, 2-month postoperative bone union, and 1-year follow-up measurements."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Distal Ulnar Epiphysis Reconstruction",
+            "date": "Not specified",
+            "findings": "Bone union between fibular grafts and hosts was found 2 months postoperatively. The reconstructed distal ulna and contralateral limbs were growing almost simultaneously.",
+            "changes_over_time": "The morphology and function were satisfactory at 1- and 8-year follow-up. The radial articular angle improved from 40 degrees to 18 degrees, carpal slip decreased from 50 percent to 10 percent, and ulnar shortening improved from 14 mm to 5 mm, with a noted tendency toward premature epiphyseal closure 8 years postoperatively."
+        },
+        {
+            "procedure_name": "Distal Ulnar Osteochondroma Excision",
+            "date": "Not specified",
+            "findings": "Radiography confirmed the presence of multiple hereditary osteochondromas, with preoperative findings including a radial articular angle of 35 degrees, carpal slip of 55 percent, and ulnar shortening of 22 mm.",
+            "changes_over_time": "Postoperative observations included correction of ulnar shortening within 2 weeks and bone union noted by 2 months. At 1-year follow-up, the radial articular angle was recorded at 30 degrees and carpal slip at 50 percent, with no recurrence of ulnar shortening."
+        }
+    ]
+}

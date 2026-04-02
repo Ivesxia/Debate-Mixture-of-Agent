@@ -1,0 +1,22 @@
+{
+    "Type": "teratologic",
+    "Number": 130,
+    "Selected": "Yes",
+    "Final Name": "Fetal cytomegalovirus syndrome",
+    "Case URL": 36949380,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 28-year-old woman with spontaneous conception, admitted to the University Hospital of Patras at 29 weeks of gestation.",
+        "Clinical Presentation": "The patient initially presented with fever, fatigue, pharyngitis, and cough. During the first 5 days of hospitalization, she was under observation and in good clinical condition. On the 6th day, she experienced acute chest pain and shortness of breath. On the 10th day, she developed progressive dyspnea, fever, and shallow breathing. Her clinical condition deteriorated with increasing oxygen needs and respiratory failure (acute respiratory distress syndrome), necessitating intubation. A preterm emergency cesarean section was performed at 30 weeks of gestation.",
+        "Physical Examination": "The upper abdominal ultrasound showed splenomegaly. The obstetric ultrasonography did not show any fetal abnormalities.",
+        "Past Medical History": "The patient was seronegative for CMV through the first and second trimester of pregnancy.",
+        "Initial Test Results": "Nasopharyngeal swab for SARS-CoV-2, Influenza virus antigen and RSV antigen were negative. Maternal serum revealed elevated CRP (C-reactive protein) (7.18 mg/dl, normal values: < 0.5 mg/dl), as well as positive both CMV IgM and IgG with low IgG avidity test (< 10%). The patient was seronegative for both ΗΙV I&II, HSV and EBV. Maternal whole blood test was strongly positive for CMV DNA (40,917 iu/mL, positive > 178 iu/mL) by real-time polymerase chain reaction (RT-PCR). Serological immune control tests were not indicative of autoimmune disorder (ANA, p-ANCA, ASMA, RF, complement system and control for the major immunoglobulin classes). On the 6th day, a chest x-ray revealed a reticular pattern indicative of pneumonia. Bronco-alveolar lavage fluid was negative for bacterial superinfection. CRP further increased to 15.5 mg/dl."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 28-year-old woman with spontaneous conception, admitted to the University Hospital of Patras at 29 weeks of gestation.",
+        "Clinical Presentation": "The patient initially presented with fever, fatigue, pharyngitis, and cough. During the first 5 days of hospitalization, she was under observation and in good clinical condition. On the 6th day, she experienced acute chest pain and shortness of breath. On the 10th day, she developed progressive dyspnea, fever, and shallow breathing. Her clinical condition deteriorated with increasing oxygen needs and respiratory failure (acute respiratory distress syndrome), necessitating intubation. A preterm emergency cesarean section was performed at 30 weeks of gestation.",
+        "Physical Examination": "The upper abdominal ultrasound showed splenomegaly. The obstetric ultrasonography did not show any fetal abnormalities.",
+        "Past Medical History": "The patient was seronegative for CMV through the first and second trimester of pregnancy.",
+        "Initial Test Results": "Nasopharyngeal swab for SARS-CoV-2, Influenza virus antigen and RSV antigen were negative. Maternal serum revealed elevated CRP (C-reactive protein) (7.18 mg/dl, normal values: < 0.5 mg/dl), as well as positive both CMV IgM and IgG with low IgG avidity test (< 10%). The patient was seronegative for both ΗΙV I&II, HSV and EBV. Maternal whole blood test was strongly positive for CMV DNA (40,917 iu/mL, positive > 178 iu/mL) by real-time polymerase chain reaction (RT-PCR). Serological immune control tests were not indicative of autoimmune disorder (ANA, p-ANCA, ASMA, RF, complement system and control for the major immunoglobulin classes). On the 6th day, a chest x-ray revealed a reticular pattern indicative of pneumonia. Bronco-alveolar lavage fluid was negative for bacterial superinfection. CRP further increased to 15.5 mg/dl.",
+        "Further Diagnostic Tests": "On the 10th day, a chest CT (computed tomography) revealed infiltration of both lungs."
+    }
+}

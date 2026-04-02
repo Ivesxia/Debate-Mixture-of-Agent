@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "On Presentation",
+            "findings": "Hematocrit (%): 38.3 (normal range 41.0–53.0); Hemoglobin (g/dL): 12.5 (normal range 13.5–17.5); White-cell count (per mm3): 4300 (normal range 4500–11,000); Neutrophils (%): 62 (normal range 40–70); Lymphocytes (%): 26 (normal range 22–44); Monocytes (%): 12 (normal range 4–11); Eosinophils (%): 0 (normal range 0–8); Platelet count (per mm3): 213000 (normal range 150,000–400,000).",
+            "changes_over_time": "Hematocrit: 38.3 → 33.7 → 31.0 → 28.9 → 23.4; Hemoglobin: 12.5 → 11.5 → 10.9 → 10.1 → 8.6; White-cell count: 4300 → 3500 → 1600 → 1000 → 200."
+        },
+        {
+            "procedure_name": "Hemoglobin Electrophoresis",
+            "date": "2 Days after Presentation",
+            "findings": "Hemoglobin D Punjab: 91.8 (normal range not specified); Hemoglobin A: 0 (normal range 95.8 to 98.0); Hemoglobin A2: 7.0 (normal range 2.0 to 3.3); Hemoglobin F: 1.2 (normal range 0.0 to 0.9).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Culture",
+            "date": "Not specified",
+            "findings": "Sterile.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "5th Hospital Day",
+            "findings": "Yellow, clear fluid, with 1+ occult blood, trace albumin.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Protein Electrophoresis",
+            "date": "5th Hospital Day",
+            "findings": "Normal pattern.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan of the neck and chest",
+            "date": "Not specified",
+            "findings": "Lymph nodes up to 9 mm in diameter at multiple cervical locations; mediastinal and hilar lymph nodes measuring 9 mm; bilateral axillary lymph nodes up to 10 mm; small anterior pericardial effusion; soft-tissue nodule 4 mm in diameter in the left lower lobe; mild centrilobular emphysema; occasional subcentimeter cystic lucencies; splenomegaly.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Splenomegaly measuring 16.5 cm; cystic structure in the interpolar region of the right kidney; no evidence of lymphadenopathy in the abdomen or pelvis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-Needle Aspiration Biopsy",
+            "date": "Not specified",
+            "findings": "Aspirate showed a mixed population of lymphocytes, histiocytes, and occasional plasma cells; no organisms were found on Gram’s and acid-fast staining.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Excisional Biopsy",
+            "date": "Not specified",
+            "findings": "Microscopical examination revealed patchy eosinophilic areas with necrotic debris, small lymphocytes, immunoblasts, and phagocytic histiocytes, consistent with Kikuchi–Fujimoto disease.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

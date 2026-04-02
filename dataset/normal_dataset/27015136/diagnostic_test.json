@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "PRKACA rearrangements by Fluorescence in situ Hybridization (FISH)",
+            "date": "Not specified",
+            "findings": "All four hepatic adenomas were negative for PRKACA rearrangements by FISH.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "LFABP immunohistochemistry",
+            "date": "Not specified",
+            "findings": "All four hepatic adenomas showed complete loss or significant reduction of LFABP expression. Three synchronous adenomas classified as type 1 showed complete loss, while one showed partial loss. All adenomas showed complete loss of LFABP staining; the adenoma from the patient with Carney complex showed partial LFABP loss and partial positivity for CRP.",
+            "changes_over_time": "The adenoma that arose in the setting of the Carney complex showed partial loss of LFABP."
+        },
+        {
+            "procedure_name": "Mass Spectrometry-based Proteomic Analysis",
+            "date": "Not specified",
+            "findings": "Average 10-fold reduction in LFABP protein levels compared with matched normal liver tissue.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "RT-PCR",
+            "date": "Not specified",
+            "findings": "Confirmed that the fibrolamellar carcinoma lacked PRKACA rearrangements.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Histological Examination",
+            "date": "Not specified",
+            "findings": "Three adenomas showed typical morphology of HNF1-α inactivated adenomas; one showed myxoid adenoma morphology. All adenomas were negative for PRKACA rearrangements by FISH analysis and showed complete loss or significant reduction of LFABP expression by immunohistochemistry.",
+            "changes_over_time": "One adenoma, which was resected in a 14-year-old female, was previously reported. Five years after the adenoma resection, a fibrolamellar carcinoma developed in the same lobe of the liver."
+        }
+    ]
+}

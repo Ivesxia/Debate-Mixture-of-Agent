@@ -1,0 +1,22 @@
+{
+    "Type": "rheumatologicalchildhood",
+    "Number": 114,
+    "Selected": "Yes",
+    "Final Name": "Eosinophilic fasciitis",
+    "Case URL": 36606046,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 52-year-old woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient initially presented with locally advanced non-small-cell lung carcinoma (NSCLC) with a PD-L1 expression level of 5%. She was treated with radiochemotherapy. After 2 years, she experienced an adrenal relapse, which was treated with stereotactic radiotherapy and pembrolizumab. She achieved a complete response (CR) after 15 months of treatment (20 cycles). During treatment, she developed immune-induced hypothyroidism (CTCAE 5.0 grade 2) which was treated with supplementation. After six cycles of pembrolizumab, evaluation showed persistence of CR but revealed subcutaneous and fascial hypermetabolism without morphological or clinical translation, except for a transitory elevation of eosinophil count. After four more cycles of pembrolizumab, the patient complained of CTCAE 5.0 grade 2 asthenia, inflammatory muscle and joint pain, subcutaneous nodules, and symmetrical edema of the lower limbs.",
+        "Physical Examination": "The patient presented with subcutaneous nodules and symmetrical edema of the lower limbs.",
+        "Past Medical History": "The patient had a history of locally advanced non-small-cell lung carcinoma (NSCLC) treated with radiochemotherapy. She later developed an adrenal relapse.",
+        "Initial Test Results": "Blood tests revealed a slightly elevated CRP of 20.5 mg/L, with normal levels of cortisol and TSH. Autoantibody assays (antinuclear antibodies, rheumatoid factors, anti-cyclic citrullinated peptide, and anti-Scl70) were negative. Electroneuromyogram was also negative."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 52-year-old woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient initially presented with locally advanced non-small-cell lung carcinoma (NSCLC) with a PD-L1 expression level of 5%. She was treated with radiochemotherapy. After 2 years, she experienced an adrenal relapse, which was treated with stereotactic radiotherapy and pembrolizumab. She achieved a complete response (CR) after 15 months of treatment (20 cycles). During treatment, she developed immune-induced hypothyroidism (CTCAE 5.0 grade 2) which was treated with supplementation. After six cycles of pembrolizumab, evaluation showed persistence of CR but revealed subcutaneous and fascial hypermetabolism without morphological or clinical translation, except for a transitory elevation of eosinophil count. After four more cycles of pembrolizumab, the patient complained of CTCAE 5.0 grade 2 asthenia, inflammatory muscle and joint pain, subcutaneous nodules, and symmetrical edema of the lower limbs.",
+        "Physical Examination": "The patient presented with subcutaneous nodules and symmetrical edema of the lower limbs.",
+        "Past Medical History": "The patient had a history of locally advanced non-small-cell lung carcinoma (NSCLC) treated with radiochemotherapy. She later developed an adrenal relapse.",
+        "Initial Test Results": "Blood tests revealed a slightly elevated CRP of 20.5 mg/L, with normal levels of cortisol and TSH. Autoantibody assays (antinuclear antibodies, rheumatoid factors, anti-cyclic citrullinated peptide, and anti-Scl70) were negative. Electroneuromyogram was also negative.",
+        "Further Diagnostic Tests": "18F-FDG-PET/CT evaluation showed persistence of complete response to cancer treatment but revealed the appearance and subsequent increase of subcutaneous and fascial hypermetabolism. The SUVmax on fascia was 12.3 and on subcutaneous nodules was 9.5. The scan also showed diffuse tracer uptake on the synovial walls of both knees. A subcutaneous nodule biopsy was performed, and histologic analysis revealed panniculitis with septal inflammation. The septal infiltrate was mostly composed of lymphocytes and few histiocytes, with vessels well seen and without vasculitis."
+    }
+}

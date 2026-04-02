@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit 37.4 (normal range 41.0-53.0 [men]); Hemoglobin 12.4 (normal range 13.5-17.5 [men]); White-cell count 9610 (normal range 4500-11,000); Differential: Neutrophils 74.1% (normal range 40-70%), Lymphocytes 12.4% (normal range 22-44%), Monocytes 13.0% (normal range 4-11%), Eosinophils 0.1% (normal range 0-8%), Basophils 0.1% (normal range 0-3%); Platelet count 139 (normal range 150,000-400,000).",
+            "changes_over_time": "Hematocrit: Decreased from 37.4% (admission) to 28.6% (Day 9). Hemoglobin: Decreased from 12.4 g/dL (admission) to 9.1 g/dL (Day 9). White-cell count: Increased from 9610 (admission) to 22,340 (Day 5) then decreased to 15,120 (Day 9). Neutrophils: Increased from 74.1% (admission) to 84.9% (Day 5) then decreased to 62% (Day 9). Lymphocytes: Decreased from 12.4% (admission) to 7.2% (Day 5) then decreased to 27% (Day 9). Monocytes: Decreased from 13.0% (admission) to 7.4% (Day 5) then decreased to 8% (Day 9)."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Sodium 136 (normal range 135-145); Potassium 4.0 (normal range 3.4-5.0); Chloride 99 (normal range 98-108); Carbon dioxide 26 (normal range 23-32).",
+            "changes_over_time": "Sodium: Decreased from 136 (admission) to 127 (Day 5) and then increased to 152 (Day 9). Chloride: Decreased from 99 (admission) to 87 (Day 5) and then increased to 120 (Day 9)."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis",
+            "date": "Not specified",
+            "findings": "Initial CSF contained 4 red cells and 188 white cells per cubic millimeter, with 88% lymphocytes, 5% segmented neutrophils, and 7% monocytes. Protein 58 mg/dL (normal range 5-55). Glucose 37 mg/dL (normal range 50-75).",
+            "changes_over_time": "On repeat lumbar puncture, showed an increased number of lymphocytes with admixed neutrophils, macrophages, and occasional plasma cells. Subsequent CSF on Day 9: white cells 129, lymphocytes 27%, protein 275 mg/dL, glucose 48 mg/dL, color yellow, with abundant polymorphonuclear neutrophils."
+        },
+        {
+            "procedure_name": "Repeat CSF Test",
+            "date": "Hospital Day 9",
+            "findings": "CSF revealed yellow color, elevated protein (275 mg/dL), and abundant polymorphonuclear neutrophils. White cells 129; lymphocytes 27%; glucose 48 mg/dL.",
+            "changes_over_time": "Compared with initial CSF: white cells decreased from 188 to 129; lymphocytes decreased from 88% to 27%; protein increased from 58 mg/dL to 275 mg/dL; glucose increased from 37 mg/dL to 48 mg/dL. CSF findings were also described as having progressed with increased white-cell count and dominance of neutrophils."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Small, bilateral pleural effusions, with no consolidation or pneumothorax.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the head",
+            "date": "Not specified",
+            "findings": "Normal for the patient’s age.",
+            "changes_over_time": "New, extensive hypoattenuation in the periventricular and subcortical white matter, sulcal effacement, and marked expansion of the corpus callosum occurred on contrast-enhanced CT performed 5 days later, indicating brain swelling and edema."
+        },
+        {
+            "procedure_name": "CT of the head",
+            "date": "Not specified",
+            "findings": "Interval progression of diffuse cerebral swelling, with new, diffuse hemispheric sulcal effacement and development of descending transtentorial herniation.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electroencephalography",
+            "date": "Not specified",
+            "findings": "Portable electroencephalography revealed generalized rhythmic delta activity and bifrontal triphasic waves, with diffuse irregular delta–theta slowing.",
+            "changes_over_time": "Improvement in generalized rhythmic delta activity was noted after administration of Lorazepam."
+        }
+    ]
+}

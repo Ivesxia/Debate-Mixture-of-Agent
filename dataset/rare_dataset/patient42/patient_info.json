@@ -1,0 +1,22 @@
+{
+    "Type": "genetic",
+    "Number": 42,
+    "Selected": "Yes",
+    "Final Name": "Familial cold urticaria",
+    "Case URL": 36765385,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 3-year-old boy from an unspecified geographic location.",
+        "Clinical Presentation": "The patient was first referred to the department in 2020 with complaints of recurrent fever with no apparent cause for more than 10 months. Each episode of fever generally lasted for about 1–5 days, with intervals of approximately 15 days between episodes. During fever episodes, the temperature was about 37.5ºC with occasional increases up to 39ºC, accompanied by bilateral conjunctival congestion and urticarial-like rash. The patient did not experience fatigue, headache, nasal congestion, runny nose, sore throat, cough, asthma, abdominal pain, vomiting, diarrhea, joint swelling, or pain.",
+        "Physical Examination": "No specific physical examination findings were reported in the given information.",
+        "Past Medical History": "No past medical history or family medical history was provided in the given information.",
+        "Initial Test Results": "Routine blood examination showed elevation in leukocyte count, neutrophil count, erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and serum amyloid protein (SAA) levels. Specific numerical values for these tests were not provided."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 3-year-old boy from an unspecified geographic location.",
+        "Clinical Presentation": "The patient was first referred to the department in 2020 with complaints of recurrent fever with no apparent cause for more than 10 months. Each episode of fever generally lasted for about 1–5 days, with intervals of approximately 15 days between episodes. During fever episodes, the temperature was about 37.5ºC with occasional increases up to 39ºC, accompanied by bilateral conjunctival congestion and urticarial-like rash. The patient did not experience fatigue, headache, nasal congestion, runny nose, sore throat, cough, asthma, abdominal pain, vomiting, diarrhea, joint swelling, or pain.",
+        "Physical Examination": "No specific physical examination findings were reported in the given information.",
+        "Past Medical History": "No past medical history or family medical history was provided in the given information.",
+        "Initial Test Results": "Routine blood examination showed elevation in leukocyte count, neutrophil count, erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and serum amyloid protein (SAA) levels. Specific numerical values for these tests were not provided.",
+        "Further Diagnostic Tests": "Whole exome sequencing identified a heterozygous variation of NLRP3 gene (c.784-786delinsTGG) in the coding region that resulted in amino acid substitution of arginine for tryptophan at codon 262 (p.R262W), which is a missense variation. The frequency of variation in this database is normal. Through family verification analysis, the parents of the subject had no variation at nucleotide locus 784 in the coding region, suggesting a spontaneous mutation. According to the ACMG guidelines, this mutation was preliminarily determined to be pathogenic. The mutation was validated using Sanger sequencing. Two software programs were used to verify gene function: 1. PolyPhen-2 predicted this variation to be probably damaging with a score of 1.000. 2. MutationTaster predicted this variation to be disease causing with a score of 0.999."
+    }
+}

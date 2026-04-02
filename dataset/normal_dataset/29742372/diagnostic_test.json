@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Test",
+            "date": "On presentation",
+            "findings": "White-cell count: 13450 (normal range 4500–11000) — Outside normal range. Differential count: neutrophils 79.9 (40–70) — Outside normal range; lymphocytes 13.8 (22–44) — Outside normal range; monocytes 5.5 (4–11) — Within normal range; basophils 0.2 (0–3) — Within normal range; eosinophils 0.2 (0–8) — Within normal range. Erythrocyte sedimentation rate: 55 (0–20) — Outside normal range. Prothrombin time: 14.8 (11.5–14.5) — Outside normal range. Sodium: 123 (135–145) — Outside normal range. Creatinine: 62 (normal range not specified; status not specified). Glucose: 133 (70–110) — Outside normal range. C-reactive protein: 202.4 (<8.0) — Outside normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Color: clear, yellow. Ketones: 2+. Leukocyte esterase: 2+. Specific gravity: 1.015. pH: 5.0. Microscopic findings: red cells per high-power field 0 to 2; white cells per high-power field 20 to 50; bacteria 1+.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PCR assay",
+            "date": "Not specified",
+            "findings": "Whole-blood assay positive for rickettsiae of the spotted fever group; serum assay negative. (Whole blood: Positive; serum: Negative.)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serology for Rickettsiae of the spotted fever group",
+            "date": "Second hospital day (16th day of illness)",
+            "findings": "IgG titer: 1:1024; positive for IgG antibodies to rickettsiae of the spotted fever group at a titer of 1:1024.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Posteroanterior and lateral chest radiographs",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Subacute spongiotic dermatitis with a sparse, superficial perivascular lymphocytic infiltrate and scattered neutrophils and mast cells. No evidence of vasculitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm, with sinus arrhythmia, poor R-wave progression, and minor, nonspecific ST-segment and T-wave abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

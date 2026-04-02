@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Gastric GIST pathology analysis",
+            "date": "Not specified",
+            "findings": "Two gastric GISTs measuring 110 mm and 23 mm with an epithelioid and mixed phenotype, showing 2 and 6 mitoses per 50 HPF, classified as high-risk due to rupturing during removal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathology of inflammatory fibroid polyps",
+            "date": "Not specified",
+            "findings": "Three gastric inflammatory fibroid polyps found measuring 19 mm, 14 mm, and 10 mm, composed of fibroblasts and inflammatory cells including numerous eosinophils.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histology and Immunohistochemistry",
+            "date": "Not specified",
+            "findings": "Numerous eosinophils and lack of evidence of tumor involvement deeper than submucosa for inflammatory fibroid polyps; positive for CD34 and variable PDGFRA positivity. Fibrous tumors were CD117− and DOG1−.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for PDGFRA mutation / Genetic Screening",
+            "date": "Not specified",
+            "findings": "Identification of a germline PDGFRA mutation (P653L); reported as a novel inherited PDGFRA mutation (P653L).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "12-cm lesion originating from the gastric wall.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Not specified",
+            "findings": "2-cm polyp in the gastric antrum and subcentimetric duodenal pseudopolyps.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "At age 37 years",
+            "findings": "Three antral polyps (4 mm, 4 mm, and 25 mm).",
+            "changes_over_time": "The larger lesion increased to 40 mm in 16 months."
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "At age 40 years",
+            "findings": "Three gastric antral (7 mm, 10 mm, and 15 mm) and two 10-mm duodenal polyps. In individual III-3, esophagogastroduodenoscopy revealed three gastric polyps measuring 7 mm, 10 mm, and 15 mm.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endoscopic ultrasound",
+            "date": "Not specified",
+            "findings": "Lesions confined to the superficial layers.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PET/CT-scan",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Follow-up imaging",
+            "date": "48 months post-surgery",
+            "findings": "No recurrence.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endoscopic Ultrasound-Guided Fine-Needle Tissue Acquisition",
+            "date": "Not specified",
+            "findings": "Biopsies consistent with inflammatory fibroid polyp in the two smaller lesions; yielded no diagnostic samples from the larger one.",
+            "changes_over_time": "The larger lesion increased to 40 mm in 16 months."
+        },
+        {
+            "procedure_name": "Partial Gastrectomy",
+            "date": "Not specified",
+            "findings": "Two gastric GISTs and three gastric inflammatory fibroid polyps were resected.",
+            "changes_over_time": "The patient was free of disease 48 months post-surgery."
+        }
+    ]
+}

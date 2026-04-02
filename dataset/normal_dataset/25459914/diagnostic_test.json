@@ -1,0 +1,79 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "0.6 mmol/L (normal range [NR], 3.0–5.4 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood glucose (second measurement)",
+            "date": "Not specified",
+            "findings": "1.4 mmol/L",
+            "changes_over_time": "Increased from 0.6 mmol/L to 1.4 mmol/L"
+        },
+        {
+            "procedure_name": "Cortisol",
+            "date": "Not specified",
+            "findings": "560 nmol/L (NR, 138–635 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cortisol (second measurement)",
+            "date": "Not specified",
+            "findings": "30 nmol/L (low cortisol levels)",
+            "changes_over_time": "Decreased from 560 nmol/L to 30 nmol/L"
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "Not specified",
+            "findings": "125 mmol/L (NR, 134–146 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "Not specified",
+            "findings": "4.7 mmol/L (NR, 3.4–5.0 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma ACTH",
+            "date": "Not specified",
+            "findings": "492 pmol/L (NR, 2.2–13.3 pmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma ACTH (second measurement)",
+            "date": "Not specified",
+            "findings": "517 pmol/L (NR, 2.0–10 pmol/L)",
+            "changes_over_time": "Increased from 492 pmol/L to 517 pmol/L"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Short Synacthen test",
+            "date": "Not specified",
+            "findings": "Baseline cortisol 38 nmol/L; 30-minute level 480 nmol/L; peak at 60 minutes 580 nmol/L (NR, 550 nmol/L). ACTH level was in normal range at 7.4 pmol/L.",
+            "changes_over_time": "At 8 months of age, a second short Synacthen test was undertaken; peak cortisol level of 130 nmol/L was attained at 60 minutes, consistent with adrenal insufficiency."
+        },
+        {
+            "procedure_name": "Short Synacthen test (second test)",
+            "date": "8 months of age",
+            "findings": "Peak cortisol level of 130 nmol/L at 60 minutes; ACTH at 517 pmol/L (NR, 2.0–10 pmol/L), consistent with adrenal insufficiency.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Whole Exome Sequencing",
+            "date": "Not specified",
+            "findings": "Identified a single, novel heterozygous variant (p.Arg71*) in nicotinamide nucleotide transhydrogenase (NNT) in both affected individuals.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "cDNA Analysis",
+            "date": "Not specified",
+            "findings": "Identified a 69-bp pseudoexon inclusion event in the proband and confirmed the presence of a 4-bp duplication responsible for its activation.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "17-hydroxyprogesterone",
+            "date": "Not specified",
+            "findings": "Patient 1, Age 8: 2.7 nmol/L (reference range 0.9–4.1); Patient 1, Age 10: 6.8 nmol/L (reference range 0.9–4.1); Patient 2, Age 14: 8 nmol/L (reference range not specified).",
+            "changes_over_time": "In Patient 1, 17OHP increased from 2.7 nmol/L at age 8 to 6.8 nmol/L at age 10."
+        },
+        {
+            "procedure_name": "Dehydroepiandrosterone sulfate (DHEAS)",
+            "date": "Not specified",
+            "findings": "Patient 1, Age 8: 4.6 μmol/L (reference range 0.3–2.6); Patient 1, Age 10: 8.4 μmol/L (reference range 3–10); Patient 2, Age 14: 7.3 μmol/L (reference range 0.3–1.5).",
+            "changes_over_time": "In Patient 1, DHEAS increased from 4.6 μmol/L at age 8 to 8.4 μmol/L at age 10."
+        },
+        {
+            "procedure_name": "Androstenedione",
+            "date": "Not specified",
+            "findings": "Patient 1, Age 8: 13.7 nmol/L (reference range 0.3–1.7); Patient 1, Age 10: 15.5 nmol/L (reference range 0.9–3.7); Patient 2, Age 14: 30.1 nmol/L (reference range 1.2–7.1).",
+            "changes_over_time": "In Patient 1, androstenedione increased from 13.7 nmol/L at age 8 to 15.5 nmol/L at age 10."
+        },
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "Patient 1, Age 8: 1.2 nmol/L (reference range not specified); Patient 1, Age 10: 6.0 nmol/L (reference range not specified); Patient 2, Age 14: 4.8 nmol/L (reference range 0.5–2.6).",
+            "changes_over_time": "In Patient 1, testosterone increased from 1.2 nmol/L at age 8 to 6.0 nmol/L at age 10."
+        },
+        {
+            "procedure_name": "11-Deoxycortisol",
+            "date": "Not specified",
+            "findings": "Patient 1, Age 8: 94.2 nmol/L (reference range 20.1); Patient 1, Age 10: 253.8 nmol/L (reference range 20.9); Patient 2, Age 14: 142.9 nmol/L (reference range 20.9).",
+            "changes_over_time": "In Patient 1, 11-deoxycortisol increased from 94.2 nmol/L at age 8 to 253.8 nmol/L at age 10."
+        },
+        {
+            "procedure_name": "Urinary steroid metabolite analysis by gas chromatography-mass spectrometry (GC/MS)",
+            "date": "Not specified",
+            "findings": "Biochemical findings including urinary steroid metabolite analysis by gas chromatography-mass spectrometry (GC/MS) were suggestive of 11OHD in all patients; diagnostic analysis revealed pathognomonic profiles for 11OHD upon confirmation with the detection of novel CYP11B1 mutations.",
+            "changes_over_time": "Subsequently, the concentrations of 11-deoxycortisol and androgens normalized."
+        },
+        {
+            "procedure_name": "Hormonal analysis",
+            "date": "Patient 1: Age 10 years; Patient 2: Age 14 years",
+            "findings": "Hormonal analysis revealed a mildly elevated 17OHP, elevated androstenedione, and significantly increased concentration of 11-deoxycortisol.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Molecular genetic analysis",
+            "date": "Not specified",
+            "findings": "CYP11B1 mutation analysis revealed compound heterozygosity in patient 1 and a homozygous mutation in patient 2.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fetal ultrasound",
+            "date": "Not specified",
+            "findings": "Demonstrated a male fetus with no evidence of congenital malformation.",
+            "changes_over_time": "Not specified. Ms. A expressed ambivalence about her prior request for a termination after the ultrasound examination. Ms. A became less fixated on the potentially teratogenic effects of venlafaxine and olanzapine."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Capacity Assessment",
+            "date": "Not specified",
+            "findings": "Ms. A lacked capacity to consent to a termination of pregnancy upon admission due to her major depressive disorder.",
+            "changes_over_time": "On the fifth day of hospitalization, after treatment, Ms. A's capacity to consent to an abortion was assessed to have been restored."
+        }
+    ]
+}

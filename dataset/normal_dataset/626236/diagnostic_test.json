@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemogram",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood chemistries",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "T3 uptake",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF examination",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Large spherical mass occupying the third ventricle and obstructing lateral ventricles, which were dilated; thought to be a colloid cyst rather than a tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skull X-ray",
+            "date": "Not specified",
+            "findings": "Abnormal, indicating a slowly progressive increase of intracranial pressure possibly due to a tumor or an early-acquired hydrocephalus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Isotope brain scan",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Occasional theta activity in right temporal leads, otherwise unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ventriculoperitoneal shunting",
+            "date": "Not specified",
+            "findings": "Procedure performed to relieve noncommunicating hydrocephalus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Craniotomy with excision of a colloid cyst",
+            "date": "Not specified",
+            "findings": "Colloid cyst of the third ventricle excised.",
+            "changes_over_time": "Three months after surgery, the patient was considered recovered; the surgical results were thought to be excellent."
+        }
+    ]
+}

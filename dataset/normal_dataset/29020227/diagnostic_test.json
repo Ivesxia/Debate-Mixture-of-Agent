@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "430 leukocytes (96% lymphocytes) per cubic millimeter, protein level of 133 mg per deciliter, glucose level of 43 mg per deciliter.",
+            "changes_over_time": "Mild improvement in the lymphocytic pleocytosis was observed in repeat lumbar punctures performed at the hospital."
+        },
+        {
+            "procedure_name": "Metagenomic sequencing",
+            "date": "Hospital day 8",
+            "findings": "Powassan virus detected in cerebrospinal fluid within 96 hours.",
+            "changes_over_time": "Initial rapid sequencing run completed on hospital day 11 confirmed Powassan virus in CSF among 2.4 million total sequencing reads; no other plausible pathogens detected."
+        },
+        {
+            "procedure_name": "Histopathology and immunohistochemistry",
+            "date": "Results returned on hospital day 18",
+            "findings": "Diffuse lymphoid infiltrates were noted with no evidence of vasculitis, infarction, or infection by spirochetes or common viral pathogens.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "T2-weighted hyperintensity of the bilateral thalami and cerebral cortex, and diffuse T2-weighted hyperintensity of the cerebellum; no ischemia or hemorrhage.",
+            "changes_over_time": "Repeat MRI on hospital day 4 showed increased symmetric hyperintensities of the cortex and cerebellum, associated leptomeningeal enhancement, new involvement of the midbrain, and partial effacement of the fourth ventricle without hydrocephalus."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Hospital day 4",
+            "findings": "Increased symmetric hyperintensities of the cortex and cerebellum, associated leptomeningeal enhancement, new involvement of the midbrain, and partial effacement of the fourth ventricle without hydrocephalus.",
+            "changes_over_time": "Evidence of disease progression noted compared to the initial imaging."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Continuous diffuse irregular delta waves, slowing of the background, and occasional right frontal broad sharp wave discharges, without seizures.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "Hospital day 11",
+            "findings": "Diffuse lymphoid infiltrates; no evidence of vasculitis, infarction, or infection by spirochetes and common viral pathogens.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

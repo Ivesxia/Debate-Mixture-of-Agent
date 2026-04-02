@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing",
+            "date": "Not specified",
+            "findings": "Confirmed hemizygosity for the EDA Y304C mutation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic testing",
+            "date": "Not specified (gestational week 26)",
+            "findings": "Confirmed hemizygosity for the EDA mutation c.924+1dupG (p.V309GfsX8).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cord-blood sampling",
+            "date": "Not specified",
+            "findings": "Fc-EDA was still detectable 7 days after administration, at concentrations of 62.4 and 932 ng/mL.",
+            "changes_over_time": "Fc-EDA levels in cord blood suggested continuous uptake from amniotic fluid."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Twin pregnancy (monochorionic, diamniotic) with two male fetuses, both lacking tooth germs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Confirmed the ultrasonographic findings and supported a diagnosis of XLHED in both twins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postnatal MRI and radiographic imaging",
+            "date": "Not specified",
+            "findings": "Presence of 10 and 8 tooth germs in the twins, respectively.",
+            "changes_over_time": "Compared with 3 teeth and 1 additional tooth germ in their untreated brother."
+        },
+        {
+            "procedure_name": "Radiographic imaging",
+            "date": "Not specified",
+            "findings": "Presence of 9 tooth germs in Patient 3.",
+            "changes_over_time": "Compared with only 2 tooth buds in his 2-year-old brother."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Amniocentesis and Fc-EDA administration",
+            "date": "February 2016 (gestational week 26)",
+            "findings": "Amniotic fluid withdrawn for genetic testing and injection of Fc-EDA; no Fc-EDA detectable in the maternal circulation.",
+            "changes_over_time": "At birth (gestational week 33), treated twins were able to sweat normally, with sustained sweating ability reported at 14 to 22 months of age."
+        },
+        {
+            "procedure_name": "Second Fc-EDA administration",
+            "date": "Not specified (gestational week 31)",
+            "findings": "Assays of Fc-EDA in amniotic fluid showed no detectable levels before injection.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Amniocentesis and Fc-EDA administration",
+            "date": "Not specified (gestational week 26)",
+            "findings": "Healthy prenatal progression after treatment.",
+            "changes_over_time": "The treated boy was born at gestational week 39 with normal sweat pore density and Apgar scores of 10."
+        }
+    ]
+}

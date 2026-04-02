@@ -1,0 +1,158 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinary C-peptide immunoreactivity excretion",
+            "date": "Before treatment",
+            "findings": "4.3 mcg/day (control: 29–167); also reported as 4.3 /H9262g/d. Also referred to as U-CPR.",
+            "changes_over_time": "Baseline below normal range; improvement observed during pyruvate therapy."
+        },
+        {
+            "procedure_name": "Urinary C-peptide immunoreactivity excretion",
+            "date": "After 1 day of pyruvate therapy",
+            "findings": "17.2 mcg/day; also reported as 17.2 /H9262g/d.",
+            "changes_over_time": "Improved from 4.3 to 17.2 mcg/day after 1 day of pyruvate therapy."
+        },
+        {
+            "procedure_name": "Urinary C-peptide immunoreactivity excretion",
+            "date": "After 6 months of pyruvate therapy",
+            "findings": "30.2 mcg/day; also reported as 30.2 /H9262g/d.",
+            "changes_over_time": "Improved to 30.2 mcg/day after 6 months of pyruvate therapy."
+        },
+        {
+            "procedure_name": "Urinary C-peptide immunoreactivity excretion",
+            "date": "After cessation of oral administration",
+            "findings": "4.0 mcg/day (below normal range).",
+            "changes_over_time": "Decreased to 4.0 mcg/day after cessation of oral administration."
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin (HbA1c)",
+            "date": "Before treatment",
+            "findings": "6.5%.",
+            "changes_over_time": "Baseline prior to pyruvate therapy."
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin (HbA1c)",
+            "date": "After 2 months of pyruvate therapy",
+            "findings": "5.6%.",
+            "changes_over_time": "Improved from 6.5% to 5.6% after 2 months of pyruvate therapy."
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin (HbA1c)",
+            "date": "After 6 months of pyruvate therapy",
+            "findings": "5.9%.",
+            "changes_over_time": "Levels were 5.9% at 6 months."
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin (HbA1c)",
+            "date": "After cessation of oral administration",
+            "findings": "Increased (value not specified).",
+            "changes_over_time": "Levels increased after cessation of oral administration."
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase (CK)",
+            "date": "Before treatment",
+            "findings": "440 U/L.",
+            "changes_over_time": "Baseline."
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase (CK)",
+            "date": "During therapy (post-treatment; timing not specified)",
+            "findings": "441 U/L.",
+            "changes_over_time": "Remained stable at 440 U/L pre-treatment and 441 U/L during therapy; no change noted with therapy."
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase (CK)",
+            "date": "At 1 month of therapy",
+            "findings": "713 U/L.",
+            "changes_over_time": "Increased to 713 U/L at 1 month but subsequently decreased."
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase (CK)",
+            "date": "At 4 months of therapy",
+            "findings": "570 U/L.",
+            "changes_over_time": "Decreased to 570 U/L at 4 months."
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase (CK)",
+            "date": "At 6 months of therapy",
+            "findings": "570 U/L.",
+            "changes_over_time": "Remained at 570 U/L at 6 months."
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase (CK)",
+            "date": "After cessation of oral administration",
+            "findings": "381 U/L.",
+            "changes_over_time": "Decreased to 381 U/L after cessation of oral administration."
+        },
+        {
+            "procedure_name": "Biochemical analysis of muscle specimen respiratory chain enzymes",
+            "date": "Not specified",
+            "findings": "Deficiencies of complexes III and IV; activities: complex III 104.9 nmol/min/mg (control: 197.2–366.6), complex IV 23.1 nmol/min/mg (control: 144.7–355.8).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Severe skeletal muscle atrophy and increased intra-muscular fat at 6 different levels (neck, upper arms, fore-arms, thighs, lower thighs, and paraspinal muscles).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Age 6",
+            "findings": "Mild variations in fiber size with ragged red fibers. Five percent of the muscle fibers had decreased cytochrome c oxidase staining.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Japanese Mitochondrial Disease Rating Scale (JMDRS)",
+            "date": "Before treatment",
+            "findings": "Score 23.",
+            "changes_over_time": "Baseline."
+        },
+        {
+            "procedure_name": "Japanese Mitochondrial Disease Rating Scale (JMDRS)",
+            "date": "After 2 months of therapy",
+            "findings": "Score 23.",
+            "changes_over_time": "Remained 23 after 2 months."
+        },
+        {
+            "procedure_name": "Japanese Mitochondrial Disease Rating Scale (JMDRS)",
+            "date": "After 6 months of therapy",
+            "findings": "Score 25.",
+            "changes_over_time": "Increased to 25 due to progression of muscle weakness."
+        },
+        {
+            "procedure_name": "Total daily insulin dose (TDD)",
+            "date": "Before treatment",
+            "findings": "33 U/day.",
+            "changes_over_time": "Baseline."
+        },
+        {
+            "procedure_name": "Total daily insulin dose (TDD)",
+            "date": "After 2 months of pyruvate therapy",
+            "findings": "29 U/day.",
+            "changes_over_time": "Decreased from 33 U/day to 29 U/day after 2 months of pyruvate therapy."
+        },
+        {
+            "procedure_name": "Total daily insulin dose (TDD)",
+            "date": "After 6 months of pyruvate therapy",
+            "findings": "20 U/day.",
+            "changes_over_time": "Decreased to 20 U/day after 6 months of pyruvate therapy."
+        },
+        {
+            "procedure_name": "Total daily insulin dose (TDD)",
+            "date": "After cessation of oral administration",
+            "findings": "Increased (value not specified).",
+            "changes_over_time": "Levels increased after cessation of oral administration."
+        }
+    ]
+}

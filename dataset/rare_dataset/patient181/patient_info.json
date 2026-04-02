@@ -1,0 +1,22 @@
+{
+    "Type": "embryogenesis",
+    "Number": 181,
+    "Selected": "Yes",
+    "Final Name": "Auriculocondylar syndrome",
+    "Case URL": 38618928,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 5-day-old male neonate, born at 39-week gestation by spontaneous vaginal delivery with normal Apgar scores. He is the third child of non-consanguineous parents.",
+        "Clinical Presentation": "The patient presented with core phenotypes of ARCND (auriculo-condylar syndrome), including decreased mouth opening, micrognathia, microstomia, prominent cheeks, glossoptosis, and postauricular tags. He suffered from respiratory distress within 4 days after birth, requiring referral to the hospital. The patient had poor feeding. At 17 days after birth, the patient underwent bilateral mandibular osteotomy and distraction osteogenesis. A second procedure was performed at 16 months old to improve mandibular growth. At 10 months old, his primary teeth erupted but were crowded with fragile enamel. At the age of 2 years, the patient had normal developmental milestones; however, his speech articulation difficulties persisted and required gesturing or pointing for communication.",
+        "Physical Examination": "Clinical examination showed normal heart and limb function. Hearing was normal in the patient.",
+        "Past Medical History": "The patient has an unremarkable family history.",
+        "Initial Test Results": "Bloodwork, liver/kidney function, electrolytes, cardiomyopathy markers, and urine/stool analysis were unremarkable."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 5-day-old male neonate, born at 39-week gestation by spontaneous vaginal delivery with normal Apgar scores. He is the third child of non-consanguineous parents.",
+        "Clinical Presentation": "The patient presented with core phenotypes of ARCND (auriculo-condylar syndrome), including decreased mouth opening, micrognathia, microstomia, prominent cheeks, glossoptosis, and postauricular tags. He suffered from respiratory distress within 4 days after birth, requiring referral to the hospital. The patient had poor feeding. At 17 days after birth, the patient underwent bilateral mandibular osteotomy and distraction osteogenesis. A second procedure was performed at 16 months old to improve mandibular growth. At 10 months old, his primary teeth erupted but were crowded with fragile enamel. At the age of 2 years, the patient had normal developmental milestones; however, his speech articulation difficulties persisted and required gesturing or pointing for communication.",
+        "Physical Examination": "Clinical examination showed normal heart and limb function. Hearing was normal in the patient.",
+        "Past Medical History": "The patient has an unremarkable family history.",
+        "Initial Test Results": "Bloodwork, liver/kidney function, electrolytes, cardiomyopathy markers, and urine/stool analysis were unremarkable.",
+        "Further Diagnostic Tests": "Computed tomography (CT) revealed a narrowed oropharynx airway and absent condylar fossae, shortened mandibular rami, and obtuse mandibular angles. Fibrobronchoscopy showed a sagging root tongue, enlarged lingual tubercle, and left bronchomalacia. Trio whole-exome sequencing (WES) was performed to identify the molecular etiology of the child's medical condition. Peripheral blood was collected from the child and his parents. Leukocyte DNA was extracted and sequenced using a MiSeq sequencer. The sequenced reads were aligned to the human reference genome. Candidate variants were verified by Sanger sequencing. Various online analysis tools were used to predict potentially harmful biological variants. Public SNP databases were searched for annotation of variants. The output was curated based on ACMG guidelines. Conservative analysis of the variant sites was conducted using GERP++, PhyloP, and PhastCons. The crystal structure of human PLCB4 was used to predict the structures of the wild-type and mutated PLCB4."
+    }
+}

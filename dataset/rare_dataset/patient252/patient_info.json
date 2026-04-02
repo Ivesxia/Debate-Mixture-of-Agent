@@ -1,0 +1,22 @@
+{
+    "Type": "otorhinolaryngological",
+    "Number": 252,
+    "Selected": "Yes",
+    "Final Name": "Cockayne syndrome type 1",
+    "Case URL": 38803843,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a female diagnosed with XXX at 1 year old. She lived with her family and passed away at the age of 8 years due to multiorgan failure.",
+        "Clinical Presentation": "The patient faced multiple challenges including profound bilateral sensorineural hearing loss (HL), congenital bilateral cataracts, developmental delay, and gastro-esophageal reflux. Her hearing loss was detected early, as she failed the newborn screening test. She received binaural hearing aids at 4 weeks old, but her benefit from them was limited. By age 4, she could communicate with simple vocalizations but struggled with behavioral audiometry due to cognitive issues. At age 5, she underwent a left cochlear implantation with a Cochlear CI512 device. Post-implantation, her family noticed positive changes as she responded to sounds, turned toward speech, and showed increased alertness and activity at school. Despite limitations in her ability to link sounds with visual rewards, she showed improved response to auditory stimuli, direction awareness, and appreciation for music with the implant.",
+        "Physical Examination": "Intraoperatively, her left cochlea was found to be grossly abnormal (rotated).",
+        "Past Medical History": "The patient was diagnosed with XXX at 1 year old. She had profound bilateral sensorineural hearing loss, congenital bilateral cataracts, developmental delay, and gastro-esophageal reflux.",
+        "Initial Test Results": "The patient failed the newborn hearing screening test. ABR testing revealed profound hearing loss. Follow-up assessments using visual reinforcement audiometry showed no discomfort, and the implant functioned correctly according to neutral response telemetry."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a female diagnosed with XXX at 1 year old. She lived with her family and passed away at the age of 8 years due to multiorgan failure.",
+        "Clinical Presentation": "The patient faced multiple challenges including profound bilateral sensorineural hearing loss (HL), congenital bilateral cataracts, developmental delay, and gastro-esophageal reflux. Her hearing loss was detected early, as she failed the newborn screening test. She received binaural hearing aids at 4 weeks old, but her benefit from them was limited. By age 4, she could communicate with simple vocalizations but struggled with behavioral audiometry due to cognitive issues. At age 5, she underwent a left cochlear implantation with a Cochlear CI512 device. Post-implantation, her family noticed positive changes as she responded to sounds, turned toward speech, and showed increased alertness and activity at school. Despite limitations in her ability to link sounds with visual rewards, she showed improved response to auditory stimuli, direction awareness, and appreciation for music with the implant.",
+        "Physical Examination": "Intraoperatively, her left cochlea was found to be grossly abnormal (rotated).",
+        "Past Medical History": "The patient was diagnosed with XXX at 1 year old. She had profound bilateral sensorineural hearing loss, congenital bilateral cataracts, developmental delay, and gastro-esophageal reflux.",
+        "Initial Test Results": "The patient failed the newborn hearing screening test. ABR testing revealed profound hearing loss. Follow-up assessments using visual reinforcement audiometry showed no discomfort, and the implant functioned correctly according to neutral response telemetry.",
+        "Further Diagnostic Tests": "An MRI head scan was performed at the age of 3, which demonstrated significant progression with loss of cerebral, cerebellar, and brain stem volume (ex vacuo dilatation of ventricles, thin corpus callosum, and abnormal white matter signal)."
+    }
+}

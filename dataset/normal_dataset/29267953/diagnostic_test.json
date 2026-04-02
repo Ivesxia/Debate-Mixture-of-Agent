@@ -1,0 +1,146 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Fasting serum triglycerides",
+            "date": "Not specified",
+            "findings": "At age 10, serum triglycerides were 1026 mg/dL; reduced to 118 mg/dL after 4 months of metreleptin therapy.",
+            "changes_over_time": "Marked lowering of fasting serum triglycerides from 1026 mg/dL to 118 mg/dL after therapy."
+        },
+        {
+            "procedure_name": "Oral glucose tolerance test",
+            "date": "Not specified",
+            "findings": "Revealed mild diabetes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fasting serum triglycerides",
+            "date": "At age 14",
+            "findings": "Serum triglycerides were 6640 mg/dL.",
+            "changes_over_time": "Worsening of diabetes with a hemoglobin A1c of 9.2%."
+        },
+        {
+            "procedure_name": "Fasting serum triglycerides",
+            "date": "At age 16",
+            "findings": "Fasting serum triglycerides were 1287 mg/dL.",
+            "changes_over_time": "Improved compliance to treatment."
+        },
+        {
+            "procedure_name": "Hemoglobin A1c",
+            "date": "At age 16",
+            "findings": "Hemoglobin A1c was 8.3%.",
+            "changes_over_time": "Decreased from initial levels."
+        },
+        {
+            "procedure_name": "Fasting serum triglycerides",
+            "date": "At age 13",
+            "findings": "S. Triglycerides declined from 2238 mg/dL to 112 mg/dL.",
+            "changes_over_time": "Marked improvement after one year of metreleptin therapy."
+        },
+        {
+            "procedure_name": "Serum triglycerides",
+            "date": "Age 9 years",
+            "findings": "Serum triglycerides of 10,623 mg/dL.",
+            "changes_over_time": "Developed acute pancreatitis; started metreleptin treatment."
+        },
+        {
+            "procedure_name": "Serum triglycerides and hemoglobin A1c",
+            "date": "Age 12 years",
+            "findings": "Serum triglycerides 2056 mg/dL; hemoglobin A1c 11.5%.",
+            "changes_over_time": "Severe despite treatment."
+        },
+        {
+            "procedure_name": "ALT",
+            "date": "Not specified",
+            "findings": "Levels of ALT were recorded: 70, 92, 11 and 31 IU/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "AST",
+            "date": "Not specified",
+            "findings": "Levels of AST were recorded: 35, 50, 22, and 31 IU/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Insulin",
+            "date": "Not specified",
+            "findings": "Insulin levels 55.7, 208, 8.7, and 15.6 mU/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Body fat percentage",
+            "date": "Not specified",
+            "findings": "Body fat percentages: 13.6, 14.4, 13.6, and 6.6%.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Normal cardiac function with mild mitral and aortic regurgitation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominal ultrasound",
+            "date": "Not specified",
+            "findings": "Hepatosplenomegaly with severe hepatic steatosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Age 13 years / Age 13 for patient 7.1",
+            "findings": "Possible noncompaction cardiomyopathy without valvular abnormalities.",
+            "changes_over_time": "Improved hemoglobin A1c from 10.4% to 5.7% after 1 year of metreleptin therapy."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Age 6 years",
+            "findings": "Revealed pulmonary hypertension with pulmonary artery pressure of 36 mm Hg.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominal imaging study",
+            "date": "Not specified",
+            "findings": "Revealed nephromegaly and bilateral kidney cysts.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Age 33 years",
+            "findings": "Left ventricular ejection fraction declined to 15%.",
+            "changes_over_time": "Received cardiac transplantation at age 33."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Age 14 for patient 6.1",
+            "findings": "Evidence of cardiomyopathy.",
+            "changes_over_time": "Patient required cardiac transplantation at age 33."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Severe steatohepatitis with mild inflammation and fibrosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Nerve conduction study",
+            "date": "Not specified",
+            "findings": "Mild motor neuropathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Performed at 12 years for patient 6.1",
+            "findings": "Focal segmental glomerulosclerosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "At age 12 years for patient 10.1",
+            "findings": "Steatohepatitis stage 3 with grade 1a fibrosis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

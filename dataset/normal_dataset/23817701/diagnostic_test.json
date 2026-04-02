@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "19 August 2012",
+            "findings": "Leukocyte count: 6.5 cells/L; Platelet count: 115 cells/L (decreased by 25% overnight); Hematocrit: 43.0%; Neutrophil count: 76% (left shift); Bilirubin level: 22.2 µmol/L (1.3 mg/dL); AST: 71 U/L; ALT: 73 U/L; Creatinine level: 106 µmol/L (1.2 mg/dL).",
+            "changes_over_time": "Leukocyte count: 20 August 2012 5.8 cells/L; 21 August 2012 4.9 cells/L; 22 August 2012 3.6 cells/L; 23 August 2012 4.5 cells/L; 24 August 2012 4.7 cells/L; 18 September 2012 11.3 cells/L. Platelet count: 20 August 2012 86 cells/L; 21 August 2012 58 cells/L; 22 August 2012 60 cells/L; 23 August 2012 76 cells/L; 24 August 2012 87 cells/L; 18 September 2012 166 cells/L. Hematocrit: 20 August 2012 39.1%; 21 August 2012 41.0%; 22 August 2012 36.7%; 23 August 2012 37.1%; 24 August 2012 39.6%; 18 September 2012 42.5%. AST: 20 August 2012 73 U/L; 21 August 2012 177 U/L; 22 August 2012 126 U/L; 23 August 2012 101 U/L; 24 August 2012 105 U/L; 18 September 2012 33 U/L. ALT: 20 August 2012 72 U/L; 21 August 2012 127 U/L; 22 August 2012 105 U/L; 23 August 2012 92 U/L; 24 August 2012 97 U/L; 18 September 2012 55 U/L."
+        },
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "21 June 2011",
+            "findings": "Leukocyte count: 3.9 cells/L; Platelet count: 117 cells/L; Hemoglobin: 125 g/L; AST: 126 U/L (elevated); ALT: 103 U/L (elevated); Creatinine: 112 µmol/L (1.27 mg/dL).",
+            "changes_over_time": "Leukocyte count: 22 June 2011 2.8 cells/L; 23 June 2011 3.3 cells/L. Platelet count: 22 June 2011 88 cells/L; 23 June 2011 99 cells/L. Hemoglobin: 22 June 2011 121 g/L; 23 June 2011 107 g/L. AST: 22 June 2011 234 U/L; 23 June 2011 141 U/L. ALT: 22 June 2011 181 U/L; 23 June 2011 159 U/L."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiography",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Polymerase Chain Reaction (PCR)",
+            "date": "Not specified",
+            "findings": "Detected Borrelia miyamotoi in the peripheral blood of both patients. No evidence of infection with other tickborne pathogens commonly diagnosed in the referral areas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serologic Testing",
+            "date": "Not specified",
+            "findings": "Negative for IgM, IgA, and IgG isotypes for B. burgdorferi in acute serum. Negative serology for A. phagocytophilum and E. chaffeensis. Convalescent tests were also negative for these pathogens.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Smears",
+            "date": "Not specified",
+            "findings": "Negative for B. microti or A. phagocytophilum.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

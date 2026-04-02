@@ -1,0 +1,12 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Dexamethasone suppression test",
+            "date": "Not specified",
+            "findings": "Baseline predexamethasone cortisol values were abnormally high with a lack of diurnal variation. After the first ECT, predexamethasone cortisol values were elevated and showed a reverse in the expected diurnal variation. Postdexamethasone cortisol levels remained elevated; some suppression was observed.",
+            "changes_over_time": "After 4 ECTs, postdexamethasone cortisol values showed suppression throughout the day, and a definite clinical improvement was observed. After 7 ECTs, predexamethasone cortisol values were normal with normal diurnal variation; postdexamethasone levels were elevated but decreased steadily throughout the day. After 9 ECTs, all postdexamethasone cortisol levels were normally suppressed, indicating normalization of the HPA dysfunction. The improvement in postdexamethasone cortisol suppression was highly correlated with behavioral ratings of depression, indicating progressive improvement."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

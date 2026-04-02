@@ -1,0 +1,22 @@
+{
+    "Type": "renal",
+    "Number": 106,
+    "Selected": "Yes",
+    "Final Name": "Idiopathic non-lupus full-house nephropathy",
+    "Case URL": 35527024,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 29-year-old Japanese woman.",
+        "Clinical Presentation": "The patient slowly developed foot edema, proteinuria (2.9 g/gCr) and hematuria (20-29/high-power field) at 28 years old. Her Crohn's disease was in remission at this time, without skin symptoms such as erythema nodosum or joint symptoms. No antibodies or symptoms of SLE, such as butterfly rash, were detected, and the patient had no history of infection. After diagnosis, the patient was started on oral steroids (prednisolone, 30 mg/day), after which her proteinuria improved to 0.6 g/gCr.",
+        "Physical Examination": "The patient presented with foot edema.",
+        "Past Medical History": "The patient was diagnosed with Crohn's disease at 19 years old. She had been treated with mesalazine and salazosulfapyridine for Crohn's disease. Since the age of 21, she had been treated with adalimumab (40 mg subcutaneously every 2 weeks). The patient had no personal or family history of renal disease.",
+        "Initial Test Results": "Initial tests revealed proteinuria (2.9 g/gCr) and hematuria (20-29/high-power field). C3 and C4 complement levels were not low. Serum creatinine was 0.8 mg/dL."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 29-year-old Japanese woman.",
+        "Clinical Presentation": "The patient slowly developed foot edema, proteinuria (2.9 g/gCr) and hematuria (20-29/high-power field) at 28 years old. Her Crohn's disease was in remission at this time, without skin symptoms such as erythema nodosum or joint symptoms. No antibodies or symptoms of SLE, such as butterfly rash, were detected, and the patient had no history of infection. After diagnosis, the patient was started on oral steroids (prednisolone, 30 mg/day), after which her proteinuria improved to 0.6 g/gCr.",
+        "Physical Examination": "The patient presented with foot edema.",
+        "Past Medical History": "The patient was diagnosed with Crohn's disease at 19 years old. She had been treated with mesalazine and salazosulfapyridine for Crohn's disease. Since the age of 21, she had been treated with adalimumab (40 mg subcutaneously every 2 weeks). The patient had no personal or family history of renal disease.",
+        "Initial Test Results": "Initial tests revealed proteinuria (2.9 g/gCr) and hematuria (20-29/high-power field). C3 and C4 complement levels were not low. Serum creatinine was 0.8 mg/dL.",
+        "Further Diagnostic Tests": "A kidney biopsy was performed. Light microscopy revealed 19 glomeruli, of which 5 exhibited global glomerulosclerosis, and 1 was a crescentic glomerulus. Approximately two-thirds of the glomeruli had mesangial proliferation and subendothelial deposits. In the interstitium, lymphocytic aggregation was found around the sclerotic glomeruli, and fibrosis was observed in approximately 40% of the interstitium. Immunofluorescence microscopy showed diffuse, global and granular staining of the glomerular tuft mesangial region with IgG, IgA, IgM, C1q and C3. Electron microscopy revealed electron-deposits in the mesangial region."
+    }
+}

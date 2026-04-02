@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Punch Biopsy / Biopsy",
+            "date": "Not specified",
+            "findings": "Diffuse proliferation of benign endothelial cells between collagen bundles throughout the dermis; cells were immunoreactive for CD31 and CD34 (CD31 positive, CD34 positive); negative for HHV-8 by in situ hybridization (HHV-8 negative); consistent with diffuse dermal angiomatosis (DDA).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography angiogram (CT Angiogram)",
+            "date": "Not specified",
+            "findings": "Severe short-segment proximal occlusion of the left subclavian artery and mild occlusion of the right subclavian artery; extensive chronic changes of Takayasu arteritis, including occlusion of arch vessels and diminutive lower-extremity runoff vessels; severe short-segment proximal occlusion of the left subclavian artery and mild occlusion of the right subclavian artery for patient 1.",
+            "changes_over_time": "Revascularization with stent placement resulted in resolution of pain and improvement in skin lesions; improvement after stenting, with resolution of pain and improvement in skin lesions."
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography (MRA) / Chest magnetic resonance angiography",
+            "date": "Not specified",
+            "findings": "Mild narrowing of the left subclavian artery; mild narrowing of the left subclavian artery for patient 3.",
+            "changes_over_time": "Not specified; No further intervention was pursued because the pain and lesions improved spontaneously."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Peripheral arterial studies",
+            "date": "Not specified",
+            "findings": "Normal results; normal results for patient 4.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transcutaneous oxygen tension (TcPO2) / Transcutaneous oxygen tension measurement",
+            "date": "Not specified",
+            "findings": "Slightly below normal on right breast; slightly below normal on the right breast for patient 5.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

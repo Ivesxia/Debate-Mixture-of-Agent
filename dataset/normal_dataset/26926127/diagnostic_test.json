@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urine drug abuse test",
+            "date": "2013",
+            "findings": "Negative for alcohol and benzodiazepines.",
+            "changes_over_time": "In the 2013 admission, urine drug test was negative despite prior alcohol consumption."
+        },
+        {
+            "procedure_name": "Urine drug abuse test",
+            "date": "Early 2014",
+            "findings": "Negative for alcohol.",
+            "changes_over_time": "In the early 2014 admission, urine drug test was again negative for alcohol, despite increased alcohol use reported by Mr. A."
+        },
+        {
+            "procedure_name": "Autopsy blood alcohol concentration test",
+            "date": "Not specified",
+            "findings": "Blood alcohol concentration of 0.133% (well over the 0.08% legal limit).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Testing for ketamine and norketamine",
+            "date": "Not specified",
+            "findings": "Tests for ketamine and norketamine were negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "ECT (Electroconvulsive Therapy)",
+            "date": "Summer 2012",
+            "findings": "Improved symptoms; Hamilton Depression Rating Scale score declined from 37 on admission to 8 at discharge.",
+            "changes_over_time": "Three additional ECT treatments prior to self-discontinuation."
+        },
+        {
+            "procedure_name": "Ketamine Treatment",
+            "date": "Not specified",
+            "findings": "Provided antidepressant benefit for 4-5 days after a single intravenous infusion.",
+            "changes_over_time": "Mr. A reported using intranasal ketamine beyond prescribed recommendations and increased dosage use."
+        }
+    ]
+}

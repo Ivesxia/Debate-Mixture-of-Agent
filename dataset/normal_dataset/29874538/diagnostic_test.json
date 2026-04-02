@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing",
+            "date": "Not specified",
+            "findings": "Variant of unknown significance in SCN5A (A109S).",
+            "changes_over_time": "The results were considered uninformative for familial screening."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cardiac MRI",
+            "date": "Not specified",
+            "findings": "Structurally normal heart",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic Angiography (CTA)",
+            "date": "Not specified",
+            "findings": "Severe stenosis of the superior vena cava with a large filling defect suggestive of thrombus; no filling defects noted in the pulmonary arterial tree; no mediastinal lymphadenopathy, masses, or cardiomegaly detected.",
+            "changes_over_time": "The patient was started on anticoagulation therapy but experienced persistent symptoms before undergoing stenting."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with coved-type ST-segment elevations in leads V1 and V2, consistent with type 1 Brugada pattern.",
+            "changes_over_time": "The ECG findings prompted ICD placement for primary prevention, although subsequent device interrogations showed no therapies delivered and no recorded arrhythmias."
+        },
+        {
+            "procedure_name": "ICD placement",
+            "date": "2010",
+            "findings": "Not specified",
+            "changes_over_time": "The procedure was complicated by lead dislodgment and later indicated no arrhythmias although the patient underwent lead replacement."
+        }
+    ]
+}

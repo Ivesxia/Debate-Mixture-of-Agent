@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hematocrit 23.1% (reference range 36.0–46.0); Hemoglobin 7.1 g/dL (12.0–16.0); White-cell count 6700/µL (4500–11,000); Mean corpuscular volume 70 fL (80–100); Mean corpuscular hemoglobin 22.1 pg (26.0–34.0); Mean corpuscular hemoglobin concentration 29.9 g/dL (31.0–37.0); Red-cell distribution width 17.8% (11.5–14.5); Transferrin saturation 3% (15–50); Ferritin 6 ng/mL (10–200); Iron 32 µg/dL (30–160); Iron-binding capacity 362 µg/dL (230–404).",
+            "changes_over_time": "Post transfusion: Hematocrit increased from 23.1% to 31.1%; Hemoglobin increased from 7.1 g/dL to 9.6 g/dL."
+        },
+        {
+            "procedure_name": "Serologic testing for HIV",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Intrinsically hyperdense mass (3.7 cm by 2.6 cm by 3.0 cm) in the medial aspect of the right frontal lobe and adjacent corpus callosum, with associated edema in the surrounding white matter and mild midline shift to the left.",
+            "changes_over_time": "On subsequent MRI, the mass showed better-defined homogeneous enhancement and more extensive vasogenic edema; no further changes specified."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified",
+            "findings": "Large enhancing mass in the medial aspect of the right frontal lobe and corpus callosum, with extensive vasogenic edema in the right frontoparietal white matter and mild midline shift to the left.",
+            "changes_over_time": "The mass had a reduction in size and local mass effect, with minimal residual enhancement within 3 months after treatment; improved resolution of abnormal enhancement over 16 weeks post-treatment; progressive resolution of abnormal enhancement in the corpus callosum and adjacent right frontal edema was observed after treatment."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "After the administration of gadolinium",
+            "findings": "A large, enhancing mass in the medial aspect of the right frontal lobe and corpus callosum was detected, along with extensive vasogenic edema.",
+            "changes_over_time": "Progressive resolution of abnormal enhancement in the corpus callosum and adjacent right frontal edema was observed after treatment."
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "No evidence of primary cancer.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PET-CT",
+            "date": "On the third day",
+            "findings": "Substantial 18F-fluorodeoxyglucose uptake in the enhancing mass in the region of the corpus callosum; no abnormal FDG uptake elsewhere in the body.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the whole spine",
+            "date": "Not specified",
+            "findings": "No evidence of abnormal vertebral or intrathecal enhancement.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Infiltration of the brain parenchyma by large atypical lymphoid cells, characterized by a diffuse and angiocentric pattern of involvement. Immunohistochemical staining confirmed B-cell characteristics.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Cerebrospinal fluid for cytopathological assessment was intended, but the procedure was not performed initially due to concerns of increased intracranial pressure.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Normal right and left ventricular function; estimated left ventricular ejection fraction 67%; trace regurgitation of the mitral valve; trace insufficiency of aortic, pulmonary, and tricuspid valves.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

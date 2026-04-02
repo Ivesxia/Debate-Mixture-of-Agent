@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Platelet count 295,000 per mm3 (reference range 150,000–400,000); white cell count 12,500 per mm3 (reference range 4,500–11,000); hemoglobin 12.4 g/dl (reference range 12.0–16.0); hematocrit 37.5% (reference range 36.0–46.0).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Kidney Function Tests",
+            "date": "Not specified",
+            "findings": "Creatinine 0.95 mg/dl (reference range 0.60–1.50); albumin 1.4 g/dl (reference range 3.3–5.0).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "D-dimer test",
+            "date": "Not specified",
+            "findings": "D-dimer >20 μg/ml (reference range 0.27–20).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Protein 3+ (detected); blood 1+ (detected); glucose negative (not detected).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-PLA2R Antibodies Testing",
+            "date": "Not specified",
+            "findings": "Serologic testing for anti-PLA2R antibodies: titer 424.5 RU/ml; status: Positive (≥20).",
+            "changes_over_time": "Five months later, testing was negative (<2 RU/ml) and seven months later, testing also remained negative (<2 RU/ml), indicating clearance of the anti-PLA2R antibodies after treatment."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT angiography of the chest",
+            "date": "Not specified",
+            "findings": "Calcified granuloma (measuring 3 mm in diameter) in the right upper lobe and multiple pulmonary emboli involving the main, lobar, segmental, and subsegmental pulmonary arteries bilaterally.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Nonocclusive thrombus in the right renal vein, wall thickening of the gastric antrum and proximal small bowel, multiple enlarged mesenteric lymph nodes, mild mesenteric edema, and evidence of small-volume ascites.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

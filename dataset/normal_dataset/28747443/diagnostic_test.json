@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "CSF pleiocytosis (30 cells/mm³)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lactate level in plasma",
+            "date": "At 29 months",
+            "findings": "High level of lactate (55.73 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lactate level in CSF",
+            "date": "At 29 months",
+            "findings": "High level of lactate (22.83 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic analysis (TPK1 mutation)",
+            "date": "Not specified",
+            "findings": "Heterozygous c.656A.G (p.Asn219Ser) mutation in exon 8; deletion of exons 3 and 4. RNA extracted from fibroblasts showed the presence of 2 alleles: 1 carrying the known point mutation in exon 8 and 1 with a deletion of exons 3 and 4.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral MRI",
+            "date": "Not specified",
+            "findings": "Bilateral signal abnormalities of putamina",
+            "changes_over_time": "At follow-up MRI after 1 month, findings were normal."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "At 3 years and 2 months of age",
+            "findings": "Bilateral signal abnormalities of putamina and dentate nuclei",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "At 3 years and 5 months",
+            "findings": "Mild hyperintensity of dentate nuclei during upper respiratory infection",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain and spinal cord MRI",
+            "date": "Not specified",
+            "findings": "Normal except for very mild hyperintensity of dentate nuclei",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Most recent MRI",
+            "date": "At 6 years and 1 month of age",
+            "findings": "Normal",
+            "changes_over_time": "The slight hyperintensity in the dentate nuclei from earlier imaging was resolved."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Not specified",
+            "findings": "Mitochondrial respiratory chain complexes and pyruvate dehydrogenase activities were normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

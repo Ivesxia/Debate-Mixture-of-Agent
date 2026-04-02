@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Peripheral blood smear",
+            "date": "February 2015",
+            "findings": "Positive for intra-erythrocytic inclusions consistent with Babesia and positive for B. microti DNA by PCR.",
+            "changes_over_time": "The patient had initial negative blood smears after treatment; however, one month later, he developed worsening hemolytic anemia with a Babesia parasitemia of 0.3%. Following re-initiation of treatment, there was increasing parasitemia up to 1% before further changes occurred with the four-drug regimen over time."
+        },
+        {
+            "procedure_name": "Peripheral blood smear",
+            "date": "June 2015",
+            "findings": "Positive for intra-erythrocytic inclusions consistent with Babesia and positive for B. microti DNA by PCR. Parasitemia was 0.3%.",
+            "changes_over_time": "One month later, developed worsening hemolytic anemia with a Babesia parasitemia of 0.3%. The patient had a total of 4 negative follow-up blood smears after the initial treatment, but showed increasing parasitemia (up to 1%) upon relapse."
+        },
+        {
+            "procedure_name": "Haptoglobin",
+            "date": "Not specified",
+            "findings": "Initially undetectable.",
+            "changes_over_time": "Normalized shortly before B. microti DNA was non-detectable by PCR."
+        },
+        {
+            "procedure_name": "B. microti PCR",
+            "date": "At conclusion of 6 weeks of ATV/AZ treatment",
+            "findings": "Detection of B. microti DNA.",
+            "changes_over_time": "B. microti DNA was detected at the conclusion of the 6-week ATV/AZ treatment. PCR was negative at 60 and 102 days after initiation of the four-drug regimen."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic sequencing",
+            "date": "October 2015",
+            "findings": "Emergence of point mutations in the cytb and rpl4 genes.",
+            "changes_over_time": "Wild-type cytb and rpl4 were observed at diagnosis, but resistance haplotypes were noted after the initial treatment course."
+        }
+    ]
+}

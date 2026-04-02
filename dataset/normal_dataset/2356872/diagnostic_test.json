@@ -1,0 +1,36 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Kellner Symptom Questionnaire",
+            "date": "Not specified",
+            "findings": "Initial hostility score of 15 (maximum = 23) at baseline; described as very high at initial evaluation.",
+            "changes_over_time": "Decreased from 15 to 0 after 2 months and remained 0 two months later; increased to 2 after five months of desipramine treatment."
+        },
+        {
+            "procedure_name": "Kellner Symptom Questionnaire",
+            "date": "Not specified",
+            "findings": "Hostility score was 16 at initial evaluation.",
+            "changes_over_time": "Improved to 6 after treatment and remained at 6 three months later."
+        },
+        {
+            "procedure_name": "Kellner Symptom Questionnaire",
+            "date": "Not specified",
+            "findings": "Hostility score was not specified, but episodes of anger attacks ceased with treatment.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Patient reported episodes of anger attacks accompanied by autonomic arousal symptoms (tachycardia, sweating, flushing).",
+            "changes_over_time": "Marked improvement in symptoms observed after treatment with clomipramine."
+        },
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Patient described episodes of anger that led to outbursts with autonomic symptoms.",
+            "changes_over_time": "After restarting clomipramine, the patient reported no anger attacks for the next four months."
+        }
+    ]
+}

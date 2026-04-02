@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum electrolytes",
+            "date": "Not specified",
+            "findings": "Sodium 140 mmol/L; potassium 5.2 mmol/L; chloride 105 mmol/L; bicarbonate 22 mmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood urea nitrogen (BUN) and creatinine",
+            "date": "Not specified",
+            "findings": "BUN 57 mg/dL; creatinine current 3.92 mg/dL; creatinine level one year earlier 1.12 mg/dL.",
+            "changes_over_time": "Increasing creatinine levels from 1.12 mg/dL to 3.92 mg/dL."
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "Not specified",
+            "findings": "Glucose 186 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prostate serum antigen",
+            "date": "Not specified",
+            "findings": "PSA 4.28 ng/mL (normal range, 0.00 to 4.00 ng/mL).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat creatinine",
+            "date": "8 weeks after initial presentation",
+            "findings": "Creatinine returned to baseline value.",
+            "changes_over_time": "Creatinine level returned to baseline after treatment."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head without contrast",
+            "date": "Not specified",
+            "findings": "Extensive hypodensities in the right temporal lobe, left frontal lobe with slight mass effect on the anterior falx, right frontal lobe, and right and left parietal lobes, suggestive of posterior reversible encephalopathy syndrome (PRES).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the head without contrast",
+            "date": "Not specified",
+            "findings": "Patchy and confluent areas of edema involving the supratentorial sub-cortical white matter in the bifrontal lobes, right and left temporal lobes, and indications of edema in the cortex; microhemorrhages and superficial siderosis observed.",
+            "changes_over_time": "At the 7-week follow-up, near-complete resolution of the extensive white-matter changes and microhemorrhages."
+        },
+        {
+            "procedure_name": "Contrast-enhanced MRI of the head and cervical, thoracic, and lumbar spine",
+            "date": "Not specified",
+            "findings": "No clinically significant stenosis or cord abnormality.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Clear cerebrospinal fluid with an opening pressure of 29 cm of water; cerebrospinal fluid analysis: glucose 87 mg/dL, protein 210.8 mg/dL; 70 red cells and 1 white cell in the first tube; 32 red cells and 1 white cell in the fourth tube.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urodynamic studies",
+            "date": "Not specified",
+            "findings": "Suggestive of obstruction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Trans-urethral resection of the prostate",
+            "date": "Not specified",
+            "findings": "Pathological diagnosis of benign prostatic hyperplasia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood pressure monitoring",
+            "date": "Various dates during hospital stay",
+            "findings": "Initial 203/102 mm Hg; post-treatment 180/100 mm Hg; normalized to below 140/80 mm Hg after treatment.",
+            "changes_over_time": "Blood pressure decreased significantly after treatment and normalization occurred."
+        }
+    ]
+}

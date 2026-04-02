@@ -1,0 +1,22 @@
+{
+    "Type": "endocrine",
+    "Number": 32,
+    "Selected": "Yes",
+    "Final Name": "Von Hippel-Lindau disease",
+    "Case URL": 35145668,
+    "Initial Presentation": {
+        "Basic Information": "45-year-old female patient.",
+        "Clinical Presentation": "The patient consulted the ophthalmology department for a change of optical correction and had a corrected visual acuity of 1.0/1.0. A confrontation visual field was normal. Fluorescein angiography confirmed the diagnosis by showing in the left eye a multiple retinal hemangioma visible in the mid-periphery facing the branches of the superior temporal arches. In the right eye, there was a single angioma over the inferior temporal arch branches.",
+        "Physical Examination": "The anterior segment was normal. Tonometry was within normal limits. A myosis fundus revealed a normal posterior pole with a suspect vascular lesion over a branch of the superior temporal vascular arch of the right eye. A funds examination after pupillary dilation showed an uncomplicated bilateral hemangioma with no other associated signs.",
+        "Past Medical History": "No particular pathological history.",
+        "Initial Test Results": "The anterior segment was normal. Tonometry was within normal limits. A confrontation visual field was normal. Renal ultrasound returned normal. A urinary vanylmandelic acid (VMA) assay was normal."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "45-year-old female patient.",
+        "Clinical Presentation": "The patient consulted the ophthalmology department for a change of optical correction and had a corrected visual acuity of 1.0/1.0. A confrontation visual field was normal. Fluorescein angiography confirmed the diagnosis by showing in the left eye a multiple retinal hemangioma visible in the mid-periphery facing the branches of the superior temporal arches. In the right eye, there was a single angioma over the inferior temporal arch branches.",
+        "Physical Examination": "The anterior segment was normal. Tonometry was within normal limits. A myosis fundus revealed a normal posterior pole with a suspect vascular lesion over a branch of the superior temporal vascular arch of the right eye. A funds examination after pupillary dilation showed an uncomplicated bilateral hemangioma with no other associated signs.",
+        "Past Medical History": "No particular pathological history.",
+        "Initial Test Results": "The anterior segment was normal. Tonometry was within normal limits. A confrontation visual field was normal. Renal ultrasound returned normal. A urinary vanylmandelic acid (VMA) assay was normal.",
+        "Further Diagnostic Tests": "Fluorescein angiography: left eye - multiple retinal hemangioma visible in the mid-periphery facing the branches of the superior temporal arches; right eye - single angioma over the inferior temporal arch branches. Brain MRI showed a multifocal hemangioblastoma in the posterior cerebral fossa. Genetic and familial investigation could not be performed due to lack of resources."
+    }
+}

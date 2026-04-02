@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Pulmonary-function testing",
+            "date": "Not specified",
+            "findings": "FEV1: 23% of the predicted value; FVC: 45% of the predicted value; FEV1/FVC ratio: 44%; total lung capacity: 108% of the predicted value; residual volume to total lung capacity: 65%; diffusing capacity: 26% of the predicted value.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic screening for connective-tissue disorder",
+            "date": "Not specified",
+            "findings": "No mutations were identified initially, but subsequent genetic panel showed a heterozygous mutation in FLNA.",
+            "changes_over_time": "Mutation was identified later, indicating progression in diagnostic testing capacity."
+        },
+        {
+            "procedure_name": "Genetic testing for FLNA mutation",
+            "date": "Not specified",
+            "findings": "Heterozygous FLNA mutation c.6830_6831delTT (p.Phe2277Ter).",
+            "changes_over_time": "No mutations were identified during the initial genetic screening at age 6; subsequent genetic panel showed a heterozygous mutation in FLNA; mutation was identified later, indicating progression in diagnostic testing capacity."
+        },
+        {
+            "procedure_name": "Genetic testing for Marfan's syndrome",
+            "date": "When the patient was 6 years of age",
+            "findings": "Reportedly negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Findings suggestive of congenital lobar emphysema of the right upper lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Contrast-enhanced computed tomography (CT) of the chest",
+            "date": "Not specified",
+            "findings": "Hyperinflation of the lungs with severe confluent emphysema and multiple apical bullae; bronchial wall thickening present; bronchiectasis absent; normal postsurgical findings including a stump from right upper lobectomy and a coil from embolization of a patent ductus arteriosus; enlarged main pulmonary artery measuring 3.8 cm in diameter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Dilatation of the right atrium, right ventricle, and inferior vena cava; estimated right ventricular systolic pressure of 65 mm Hg; aortic root not enlarged; aortic valve thickened and prolapsed; moderate aortic regurgitation.",
+            "changes_over_time": "Findings suggestive of constrictive pericarditis, including a septal bounce and respiratory variation across the mitral valve, were observed; aortic valve abnormality with moderate aortic regurgitation not present on past echocardiograms."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Right ventricular dilatation and hypertrophy, mild pulmonary arterial hypertension, and a small patent ductus arteriosus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy of the right middle lobe",
+            "date": "Not specified",
+            "findings": "Lobar emphysema characterized by fewer alveoli and hyperinflated existing alveoli; low number of bronchioles relative to pulmonary vessels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

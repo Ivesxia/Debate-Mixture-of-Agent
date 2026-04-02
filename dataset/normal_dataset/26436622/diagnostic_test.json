@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "Initial blood glucose was 180 mg/dL; repeated blood sugar was 170 mg/dL; subsequent low blood sugar was 40 mg/dL.",
+            "changes_over_time": "Blood glucose decreased from 180 mg/dL to 170 mg/dL, then dropped to 40 mg/dL before admission."
+        },
+        {
+            "procedure_name": "A1c",
+            "date": "Not specified",
+            "findings": "A1c was 8.5%; later noted to be 8%.",
+            "changes_over_time": "A1c remained stable at 8.5% for some time, then decreased slightly to 8%; A1c was unchanged at 8% after starting long-acting insulin."
+        },
+        {
+            "procedure_name": "Cholesterol",
+            "date": "Not specified",
+            "findings": "Total cholesterol was 220 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Creatinine level was 1.2 mg/dL upon admission; previous level was 0.9 mg/dL; increased to 2.0 mg/dL postoperatively.",
+            "changes_over_time": "Creatinine increased from 0.9 mg/dL to 1.2 mg/dL on admission, then further increased to 2.0 mg/dL postoperatively (after complications post-surgery)."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Broken hip",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Blood pressure measurement",
+            "date": "Not specified",
+            "findings": "Initial blood pressure was 150/96 mm Hg; systolic pressure remained in the 150–160 mm Hg range.",
+            "changes_over_time": "Blood pressure persisted in the 150–160 mm Hg range; recorded at 154/92 mm Hg before admission; both systolic and diastolic blood pressure dropped to 80 mm Hg and undetectable, respectively, before admission."
+        },
+        {
+            "procedure_name": "Cerebrovascular accident assessment",
+            "date": "Postoperative",
+            "findings": "Noted to have difficulty using his right hand and was not speaking clearly.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

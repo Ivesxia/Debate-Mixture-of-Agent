@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "White cell count 9600 per cubic millimeter; granulocytes 82%; lymphocytes 9%; monocytes 8%; eosinophils 1%; hemoglobin 14.4 g per deciliter; hematocrit 41.7%; platelet count 448000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "Not specified",
+            "findings": "Thyrotropin 10.5 mU per liter (reference range, 0.30 to 5.50); free thyroxine 0.85 ng per deciliter (11 pmol per liter; reference range, 0.76 to 1.70 ng per deciliter [10 to 22 pmol per liter]).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vitamin B12 level",
+            "date": "Not specified",
+            "findings": "Vitamin B12 817 pg per milliliter (reference range, 211 to 911 pg per milliliter [160 to 670 pmol per liter]).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "ESR 33 mm per hour (reference range, 0 to 20).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum protein electrophoresis with immunofixation",
+            "date": "Not specified",
+            "findings": "M-protein level 0.3 g per deciliter; IgG level 1000 mg per deciliter (reference range, 620 to 1520); IgA level 360 mg per deciliter (reference range, 40 to 350); IgM level 87 mg per deciliter (reference range, 50 to 370). Immunofixation identified an IgA lambda monoclonal gammopathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma VEGF level",
+            "date": "Not specified",
+            "findings": "VEGF 2023 pg per milliliter (reference range, 31 to 86).",
+            "changes_over_time": "Initial 2023 pg per milliliter; two months after transplant 133 pg per milliliter."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the spine",
+            "date": "Not specified",
+            "findings": "No evidence of a mass lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiography of the chest",
+            "date": "Not specified",
+            "findings": "Moderate cardiomegaly.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonography of the abdomen",
+            "date": "Not specified",
+            "findings": "Hepatomegaly, an enlarged spleen measuring 15 cm in length, and minimal ascites.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "No abnormality.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Opening pressure 25 cm of water; glucose 100 mg per deciliter; protein 127 mg per deciliter (reference range, 15 to 45); 127 red cells per cubic millimeter; 2 white cells per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Interstitial plasmacytosis consistent with a plasma-cell dyscrasia, with 4.8% lambda-restricted plasma cells; no evidence of amyloid.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nerve conduction studies",
+            "date": "Not specified",
+            "findings": "Sural nerve sensory responses absent; tibial motor responses absent; peroneal motor responses absent. Median nerve motor amplitudes: wrist 9.3 mV, elbow 8.5 mV. Ulnar nerve motor amplitudes: wrist 7.7 mV, below elbow 6.7 mV. Median F-response 44.3 msec; ulnar F-response 42.3 msec. Left arm showed normal sensory and motor amplitudes but reduced conduction velocities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography",
+            "date": "Not specified",
+            "findings": "Neurogenic motor-unit morphologic features and recruitment with abnormal spontaneous activity in distal muscles of lower extremities.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

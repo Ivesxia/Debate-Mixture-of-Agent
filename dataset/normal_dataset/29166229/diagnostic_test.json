@@ -1,0 +1,248 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Before motor vehicle accident",
+            "findings": "50% (normal range, 41–53).",
+            "changes_over_time": "Decreased to 36% two days after the accident, 18% on the day of admission to the other hospital, 17.6% on admission to this hospital, then increased to 21.7% by hospital day 3."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Two days after the accident",
+            "findings": "36% (normal range, 41–53).",
+            "changes_over_time": "Decreased from 50% prior to the accident; subsequently decreased to 18% and 17.6%, then increased to 21.7% by hospital day 3."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Day of admission to the other hospital",
+            "findings": "18%.",
+            "changes_over_time": "Further decreased from 36%; decreased to 17.6% on admission to this hospital, then increased to 21.7% by hospital day 3."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "On admission to this hospital",
+            "findings": "17.6%.",
+            "changes_over_time": "Decreased from 18% on the day of admission to the other hospital; increased to 21.7% by hospital day 3."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Hospital day 3",
+            "findings": "21.7%.",
+            "changes_over_time": "Increased from 17.6% on admission to this hospital after prior decreases from 50%."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Before motor vehicle accident",
+            "findings": "17 g/dL.",
+            "changes_over_time": "Decreased to 13 g/dL two days after the accident, 6 g/dL on the day of admission, 5.8 g/dL on admission to this hospital, then increased to 7.3 g/dL by hospital day 3."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Two days after the accident",
+            "findings": "13 g/dL.",
+            "changes_over_time": "Decreased from 17 g/dL; subsequently decreased to 6 g/dL and 5.8 g/dL, then increased to 7.3 g/dL by hospital day 3."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Day of admission",
+            "findings": "6 g/dL.",
+            "changes_over_time": "Decreased from 13 g/dL two days after the accident; decreased further to 5.8 g/dL on admission to this hospital, then increased to 7.3 g/dL by hospital day 3."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "On admission to this hospital",
+            "findings": "5.8 g/dL.",
+            "changes_over_time": "Decreased from 6 g/dL on the day of admission; increased to 7.3 g/dL by hospital day 3."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Hospital day 3",
+            "findings": "7.3 g/dL.",
+            "changes_over_time": "Increased from 5.8 g/dL on admission to this hospital after prior decreases from 17 g/dL."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Before motor vehicle accident",
+            "findings": "9.8 million/mm³.",
+            "changes_over_time": "Slight decrease over time to 8.4 million/mm³ two days after the accident, 9.2 million/mm³ on day of admission, 9 million/mm³ on admission to this hospital, and 7 million/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Two days after the accident",
+            "findings": "8.4 million/mm³.",
+            "changes_over_time": "Lower than the pre-accident value; values later were 9.2 million/mm³ on day of admission, 9 million/mm³ on admission to this hospital, and 7 million/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Day of admission",
+            "findings": "9.2 million/mm³.",
+            "changes_over_time": "Higher than two days after the accident; decreased to 9 million/mm³ on admission to this hospital and 7 million/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "On admission to this hospital",
+            "findings": "9 million/mm³.",
+            "changes_over_time": "Decreased from 9.2 million/mm³ on day of admission; decreased further to 7 million/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Hospital day 3",
+            "findings": "7 million/mm³.",
+            "changes_over_time": "Lower than prior measurements (9.8 million/mm³ before accident to 9 million/mm³ on admission to this hospital)."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Before motor vehicle accident",
+            "findings": "193,000/mm³.",
+            "changes_over_time": "Decreased to 22,000/mm³ two days after the accident, 13,000/mm³ on day of admission, 15,000/mm³ on admission to this hospital, and 17,000/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Two days after the accident",
+            "findings": "22,000/mm³.",
+            "changes_over_time": "Marked decrease from 193,000/mm³; decreased further to 13,000/mm³ on day of admission, then 15,000/mm³ on admission to this hospital, and 17,000/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Day of admission",
+            "findings": "13,000/mm³.",
+            "changes_over_time": "Decreased from 22,000/mm³ two days after the accident; increased to 15,000/mm³ on admission to this hospital and 17,000/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "On admission to this hospital",
+            "findings": "15,000/mm³.",
+            "changes_over_time": "Increased from 13,000/mm³ on day of admission; increased further to 17,000/mm³ by hospital day 3."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Hospital day 3",
+            "findings": "17,000/mm³.",
+            "changes_over_time": "Slight increase from 15,000/mm³ on admission to this hospital after prior decline from 193,000/mm³."
+        },
+        {
+            "procedure_name": "Reticulocyte count",
+            "date": "Initial evaluation (date not specified)",
+            "findings": "Normal range, NA at first.",
+            "changes_over_time": "Later increased to 6% post-accident and 16.2% on admission to the hospital."
+        },
+        {
+            "procedure_name": "Reticulocyte count",
+            "date": "Post-accident",
+            "findings": "6%.",
+            "changes_over_time": "Increased from NA at first; further increased to 16.2% on admission to the hospital."
+        },
+        {
+            "procedure_name": "Reticulocyte count",
+            "date": "On admission to the hospital",
+            "findings": "16.2%.",
+            "changes_over_time": "Increased from 6% noted post-accident."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "Prior to admission",
+            "findings": "711 U/L.",
+            "changes_over_time": "Increased during hospital stay to 1122 U/L and peaked at 1150 U/L."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "During hospital stay",
+            "findings": "1122 U/L.",
+            "changes_over_time": "Increased from 711 U/L prior to admission; later peaked at 1150 U/L."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "During hospital stay (peak)",
+            "findings": "Peaked at 1150 U/L.",
+            "changes_over_time": "Higher than 1122 U/L earlier during the hospital stay and 711 U/L prior to admission."
+        },
+        {
+            "procedure_name": "ADAMTS13 activity",
+            "date": "Before treatment",
+            "findings": "<5%, indicative of TTP.",
+            "changes_over_time": "Later increased to 62% after treatment and subsequently fell to undetectable levels."
+        },
+        {
+            "procedure_name": "ADAMTS13 activity",
+            "date": "After treatment",
+            "findings": "62%.",
+            "changes_over_time": "Increased from <5% prior to treatment; later fell to undetectable levels."
+        },
+        {
+            "procedure_name": "ADAMTS13 activity",
+            "date": "Later in course (date not specified)",
+            "findings": "Undetectable levels.",
+            "changes_over_time": "Declined from 62% after treatment."
+        },
+        {
+            "procedure_name": "ADAMTS13 inhibition",
+            "date": "Not specified",
+            "findings": "<0.4 inhibitor units (normal level); negative inhibition assay.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anti-ADAMTS13 antibodies",
+            "date": "Not specified",
+            "findings": "56 arbitrary units (normal level ≤18); positive anti-ADAMTS13 antibody assay.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "2+ blood and 2+ protein.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography (CT) of the head, cervical spine, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Stranding of the anterior abdominal wall, subcutaneous tissues of the left flank, and fat of the left retroperitoneum, consistent with soft-tissue contusion or hemorrhage.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "No renal or ureteral stones, solid renal masses, or ureteral or bladder filling defects. The stranding of the anterior abdominal wall, left flank, and left retroperitoneum appeared to have been stable since the previous study.",
+            "changes_over_time": "Stable since the previous study had been obtained, 3 days earlier."
+        },
+        {
+            "procedure_name": "CT angiography of the head and neck",
+            "date": "Not specified",
+            "findings": "Normal intracranial and neck vessels, no evidence of intracranial hemorrhage, acute infarction, or intracranial lesions.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Peripheral-blood smear",
+            "date": "Initial smear (date not specified)",
+            "findings": "Anisocytosis and polychromasia of red cells, occasional schistocytes, reduced platelet count, normal-appearing white cells.",
+            "changes_over_time": "The low number of schistocytes on the initial smear led to an impression of an infectious process."
+        },
+        {
+            "procedure_name": "Peripheral-blood smear",
+            "date": "Later smear (date not specified)",
+            "findings": "Increase in schistocytes to 2–3 per high-power field.",
+            "changes_over_time": "Compared with the initial smear, schistocytes increased."
+        },
+        {
+            "procedure_name": "Giemsa staining of blood smears",
+            "date": "Not specified",
+            "findings": "No intracellular organisms observed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma exchange",
+            "date": "Not specified",
+            "findings": "Significant improvement in neurologic deficits; normal platelet count was achieved.",
+            "changes_over_time": "Platelet count increased to 200,000 per cubic millimeter after a single session of plasma exchange post-relapse."
+        },
+        {
+            "procedure_name": "Gene sequencing for ADAMTS13",
+            "date": "Not specified",
+            "findings": "Two heterozygous pathogenic sequence variants indicative of inherited TTP.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Melatonin assay",
+            "date": "Not specified",
+            "findings": "Melatonin levels were unusually low compared to published normal values; low melatonin profiles were noted. There was a slight delay in the onset of melatonin secretion in the premenstrual phase compared to the follicular phase.",
+            "changes_over_time": "There was no significant difference in melatonin profiles between the baseline follicular and premenstrual phases; a slight delay in onset of melatonin secretion was observed in the premenstrual phase compared to the follicular phase."
+        },
+        {
+            "procedure_name": "TSH assay",
+            "date": "Not specified",
+            "findings": "TSH levels showed significant variation based on condition but were not significantly different between follicular and premenstrual phases.",
+            "changes_over_time": "There were significant main effects observed in conditions but no significant Time of Day by Condition interaction."
+        },
+        {
+            "procedure_name": "Prolactin assay",
+            "date": "Not specified",
+            "findings": "Prolactin was 19.05 ± 2.05 ng/ml during the follicular phase and 9.22 ± 3.54 ng/ml during the premenstrual phase.",
+            "changes_over_time": "Prolactin levels were significantly higher during the follicular phase than premenstrual phase."
+        },
+        {
+            "procedure_name": "Estradiol assay",
+            "date": "Not specified",
+            "findings": "Estradiol levels were obtained but specific results not detailed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Progesterone assay",
+            "date": "Not specified",
+            "findings": "Indicated ovulation with values > 5 ng/ml in the luteal phase.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Hamilton Rating Scale for Depression",
+            "date": "Not specified",
+            "findings": "Baseline Hamilton ratings during the premenstrual phase without treatment were 25 and 28. Specific cycle day ratings included: cycle day -9, rating 30; cycle day -1, rating 10; cycle day +1, rating 25; cycle day +5, rating 26; cycle day +8, rating 32. Scores improved to 10 after treatment with bright light.",
+            "changes_over_time": "Hamilton scores decreased from 30 to 10 after one week of bright light therapy (phototherapy), then increased to 26 with melatonin, and further increased to 32 during the placebo trial."
+        },
+        {
+            "procedure_name": "Propranolol treatment",
+            "date": "Not specified",
+            "findings": "Hamilton score decreased from 25 to 5 with 80 mg of propranolol; 40 mg also effectively reduced depressive symptoms (score changed from 37 to 15).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Atenolol treatment",
+            "date": "Not specified",
+            "findings": "Atenolol (50 mg/day) was effective, reducing the Hamilton score from 25 to 11.",
+            "changes_over_time": "During the placebo trial, the patient’s Hamilton score increased from 28 to 35 in the premenstrual period."
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "Type": "thoracicsurgical",
+    "Number": 136,
+    "Selected": "Yes",
+    "Final Name": "Congenital respiratory-biliary fistula (repeated)",
+    "Case URL": 34890585,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 9-year-old girl from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with a persistent wet cough that had begun immediately after birth. Three months prior to her visit to the respiratory outpatient clinic, she had received empirical treatment with antibiotics and antihistamines, but her symptoms did not improve. She was able to expectorate sputum on her own and noticed that it had a bright yellow, serous quality.",
+        "Physical Examination": "No specific physical examination findings were reported in the given information.",
+        "Past Medical History": "The patient had no history of trauma, and her past medical history was unremarkable.",
+        "Initial Test Results": "No initial test results were reported in the given information."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 9-year-old girl from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented with a persistent wet cough that had begun immediately after birth. Three months prior to her visit to the respiratory outpatient clinic, she had received empirical treatment with antibiotics and antihistamines, but her symptoms did not improve. She was able to expectorate sputum on her own and noticed that it had a bright yellow, serous quality.",
+        "Physical Examination": "No specific physical examination findings were reported in the given information.",
+        "Past Medical History": "The patient had no history of trauma, and her past medical history was unremarkable.",
+        "Initial Test Results": "No initial test results were reported in the given information.",
+        "Further Diagnostic Tests": "Chest computed tomography scan revealed abnormal bronchial bifurcation originating in the right main bronchus. Bronchoscopy showed yellow, serous secretions from an anomalous orifice in the medial side of the right intermediate bronchus. Fistulography revealed contrast material slowly proceeding to the hepatic region. An immediate follow-up computed tomography scan revealed a small amount of air and contrast material remaining in the liver. Technetium-99m scintigraphy showed that most of the radionuclide had accumulated in the normal biliary pathway and a small amount had accumulated in the fistula."
+    }
+}

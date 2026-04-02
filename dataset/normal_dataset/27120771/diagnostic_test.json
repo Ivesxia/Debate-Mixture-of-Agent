@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Electrolyte levels",
+            "date": "Not specified",
+            "findings": "Sodium 128 mmol/liter (normal 134-146); chloride 94 mmol/liter (normal 97-110); potassium 2.9 mmol/liter (normal 4-6.5).",
+            "changes_over_time": "Elevated renin 69 ng/ml/hr (normal 4-23) and aldosterone 1735 ng/dl (normal 25-213) levels noted."
+        },
+        {
+            "procedure_name": "Urinary Calcium:Creatinine Ratio",
+            "date": "Not specified",
+            "findings": "Ratio 5 (normal value <0.8).",
+            "changes_over_time": "Hypercalciuria normalized in parallel with resolution of renal salt and water losses."
+        },
+        {
+            "procedure_name": "Urinary Prostaglandin E2 (PGE2)",
+            "date": "Not specified",
+            "findings": "85 (normal value 4-27 ng/hr/1.73 m2).",
+            "changes_over_time": "Elevated PGE2 levels noted initially."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Amniotic Fluid Index",
+            "date": "Not specified",
+            "findings": "At diagnosis, severe polyhydramnios with an amniotic fluid index of 51 cm (19 weeks gestation) and 98 cm (at 19 weeks gestation). Ultrasonogram showed amniotic fluid index greater than 24 cm, indicating polyhydramnios. Initial severe polyhydramnios measured with an amniotic fluid index of greater than 24 cm, up to 98 cm observed.",
+            "changes_over_time": "The findings progressed from early-onset and severe polyhydramnios to preterm delivery. The onset of polyhydramnios occurred earlier in fetuses with MAGED2 mutations than known types of antenatal Bartter’s syndrome, with progressive resolution of symptoms in surviving infants. Changes over time were not specified in the ultrasonogram entry."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Whole-Exome Sequencing",
+            "date": "Not specified",
+            "findings": "Identified mutations in MAGED2 in each of the 13 infants with transient antenatal Bartter’s syndrome.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Clinical Follow-Up",
+            "date": "Follow-up occurred at 2 years of age for one patient",
+            "findings": "The patient had normal tubular and glomerular function.",
+            "changes_over_time": "Initial symptoms including progressive polyuria normalized within 1 week post-birth, and no clinical signs of renal salt loss were observed at 17 years of age."
+        }
+    ]
+}

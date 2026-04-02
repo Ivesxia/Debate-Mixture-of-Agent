@@ -1,0 +1,152 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "42.6% (normal range 41.0–53.0%)",
+            "changes_over_time": "Decreased from 42.6% to 39.0%"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "14.6 g/dL (normal range 13.5–17.5 g/dL)",
+            "changes_over_time": "Decreased from 14.6 g/dL to 13.5 g/dL"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "5900 per mm³ (normal range 4500–11,000 per mm³)",
+            "changes_over_time": "Increased from 5900 to 12,000 per mm³"
+        },
+        {
+            "procedure_name": "Neutrophils",
+            "date": "Not specified",
+            "findings": "69.5% (normal range 40–70%)",
+            "changes_over_time": "Increased from 69.5% to 73.8%"
+        },
+        {
+            "procedure_name": "Lymphocytes",
+            "date": "Not specified",
+            "findings": "17.0% (normal range 22–44%)",
+            "changes_over_time": "Decreased from 17.0% to 13.5%"
+        },
+        {
+            "procedure_name": "Monocytes",
+            "date": "Not specified",
+            "findings": "8.5% (normal range 4–11%)",
+            "changes_over_time": "Decreased from 8.5% to 8.4%"
+        },
+        {
+            "procedure_name": "Eosinophils",
+            "date": "Not specified",
+            "findings": "4.6% (normal range 0–8%)",
+            "changes_over_time": "Decreased from 4.6% to 3.6%"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "134,000 per mm³ (normal range 150,000–400,000 per mm³)",
+            "changes_over_time": "Increased from 134,000 to 192,000 per mm³"
+        },
+        {
+            "procedure_name": "Prothrombin time",
+            "date": "Not specified",
+            "findings": "14.2 sec (normal range 11.0–14.0 sec)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "0.97 mg/dL (normal range 0.60–1.50 mg/dL)",
+            "changes_over_time": "Increased from 0.97 mg/dL to 1.36 mg/dL"
+        },
+        {
+            "procedure_name": "Estimated glomerular filtration rate",
+            "date": "Not specified",
+            "findings": ">60 ml/min/1.73 m2",
+            "changes_over_time": "Decreased from >60 to 52 ml/min/1.73 m2"
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "Not specified",
+            "findings": "139 mg/dL (normal range 70–110 mg/dL)",
+            "changes_over_time": "Increased from 139 mg/dL to 290 mg/dL"
+        },
+        {
+            "procedure_name": "Magnesium",
+            "date": "Not specified",
+            "findings": "1.7 mg/dL (normal range 1.7–2.4 mg/dL)",
+            "changes_over_time": "Decreased from 1.7 mg/dL to 1.6 mg/dL"
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "<0.01 ng/ml (normal range <0.03 ng/ml)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "10 days before current admission",
+            "findings": "ICD pulse generator on the left side of the chest, with ICD lead tips projecting over the right atrium and right ventricle, clear and inflated lungs, mild enlargement of the cardiac silhouette, no pleural effusion or pneumothorax",
+            "changes_over_time": "Mild enlargement of the cardiac silhouette was stable compared with earlier radiographs"
+        },
+        {
+            "procedure_name": "Posteroanterior and lateral chest radiographs",
+            "date": "Current admission",
+            "findings": "New left pleural effusion, no other clinically significant changes, cardiomediastinal silhouette within normal limits, ICD leads in a position similar to previous radiograph",
+            "changes_over_time": "New left pleural effusion observed compared to the previous radiograph"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "On current admission (after presentation)",
+            "findings": "High-density left pleural effusion, ICD lead perforating the pericardium and adjacent fat",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cardiac stress test with radionuclide imaging",
+            "date": "Not specified",
+            "findings": "Left ventricular ejection fraction of 33% and a reversible anterolateral defect.",
+            "changes_over_time": "Worsened to 22% on echocardiography 7 months before current admission."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "7 months before current admission",
+            "findings": "Left ventricular ejection fraction of 22%, mild mitral and tricuspid regurgitation.",
+            "changes_over_time": "Decreased from 33% to 22%."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "11 weeks before current admission",
+            "findings": "Left ventricular ejection fraction of 23%, dilatation of left atrium and left ventricle, diffuse hypokinesis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Current admission",
+            "findings": "Sinus rhythm at a rate of 66 beats per minute, new ST-segment elevations in ECG leads II, III, aVF, V3, and V4.",
+            "changes_over_time": "New ST-segment elevations compared to an earlier tracing."
+        },
+        {
+            "procedure_name": "Cardiac ultrasonography",
+            "date": "Current admission",
+            "findings": "Trace pericardial effusion and decreased ventricular contractile function.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Device interrogation",
+            "date": "Morning after ICD implantation",
+            "findings": "All lead measurements were within normal limits.",
+            "changes_over_time": "Subsequent interrogation showed abnormal measurements, indicating lead migration."
+        },
+        {
+            "procedure_name": "Repeat device interrogation",
+            "date": "Current admission",
+            "findings": "Voltage of cardiac electrogram 1.5 mV (normal value >4 mV) with significant decrease; lead impedance 240 ohms (normal range 300–1200 ohms); failure to capture with pacing (output 10 V; pulse width 1.5 msec).",
+            "changes_over_time": "Voltage fell from 11.2 mV to 1.5 mV, lead impedance decreased from 640 ohms to 240 ohms, failed to capture compared to normal capture on previous tests."
+        }
+    ]
+}

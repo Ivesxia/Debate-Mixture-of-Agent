@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "3 Days before Presentation",
+            "findings": "Hematocrit 36.3%; Hemoglobin 12.7 g/dl; White-cell count 17,100 per mm3; Neutrophils 69.5%; Lymphocytes 9.2%; Monocytes 11.1%; Eosinophils 9.6%; Basophils 0.2%; Platelet count 380,000 per mm3.",
+            "changes_over_time": "On Presentation: Hematocrit decreased to 34.7; Hemoglobin decreased to 12.3 g/dl; White-cell count increased to 18,700 per mm3; Neutrophils increased to 76.6%; Lymphocytes decreased to 8.2%; Monocytes increased to 11.9%; Eosinophils decreased to 2.6%; Platelet count decreased to 363,000 per mm3."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "On Presentation",
+            "findings": "Alanine aminotransferase 57 U/liter; Aspartate aminotransferase 73 U/liter; Alkaline phosphatase 65 U/liter; Bilirubin: Total 0.5 mg/dl, Direct <0.2 mg/dl; Albumin 2.7 g/dl; Prothrombin time 17.0 sec; Prothrombin-time international normalized ratio 1.4.",
+            "changes_over_time": "Compared to 3 days before Presentation: Alanine aminotransferase increased from 20 to 57 U/liter; Aspartate aminotransferase increased from 19 to 73 U/liter; Albumin decreased from 3.3 to 2.7 g/dl."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "On Presentation",
+            "findings": "Blood 2+; Erythrocytes 10–20 per high-power field.",
+            "changes_over_time": "Erythrocytes increased from 5–10 per high-power field (3 Days before Presentation) to 10–20 per high-power field."
+        },
+        {
+            "procedure_name": "Additional Laboratory Tests",
+            "date": "During Admission",
+            "findings": "Hepatitis B virus core antibody: Positive; Hepatitis B virus surface antigen: Negative; Hepatitis C virus antibody: Negative; Antinuclear antibody: Positive at 1:40 and 1:160, speckled.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiography of the chest",
+            "date": "Not specified",
+            "findings": "Nodular opacity at the apex of the right lung, unchanged from previous studies and likely related to previous granulomatous disease; new ill-defined opacities at the lung bases that could reflect multifocal pneumonia.",
+            "changes_over_time": "Nodular opacity unchanged from previous studies."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest",
+            "date": "Not specified",
+            "findings": "Calcified granuloma at the right apex; evidence of bronchiectasis.",
+            "changes_over_time": "Plans were made for annual surveillance with CT."
+        },
+        {
+            "procedure_name": "Contrast-enhanced CT of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Mildly increased enhancement of the gallbladder wall; pericholecystic fluid; scattered subcentimeter hypodensities in the liver most likely representing simple cysts; bilateral small pleural effusions and trace peritoneal fluid.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Contrast-enhanced CT of the chest",
+            "date": "On fifth hospital day",
+            "findings": "Bilateral pleural effusions larger than on admission.",
+            "changes_over_time": "Pleural effusions increased in size compared to admission."
+        },
+        {
+            "procedure_name": "Gadolinium-enhanced MRI of the cervical, thoracic, and lumbar spine",
+            "date": "On fifth hospital day",
+            "findings": "No evidence of diskitis, osteomyelitis, or epidural abscesses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gadolinium-enhanced MRI of the liver",
+            "date": "On fifth hospital day",
+            "findings": "Scattered subcentimeter simple hepatic cysts.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography of the scrotum",
+            "date": "Not specified",
+            "findings": "Both testes had normal echotexture and normal Doppler flow, with no focal lesions; bilateral subcentimeter epididymal cysts were identified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Follow-up ultrasonography of the scrotum",
+            "date": "10 days after the first ultrasound",
+            "findings": "New engorgement of testicular vessels (more pronounced on the left; greater on the left side than the right); heterogeneous echotexture of both testes; suggestive of epididymo-orchitis.",
+            "changes_over_time": "Findings changed from the first ultrasound to indicate new engorgement; overall suggestive of epididymo-orchitis."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified",
+            "findings": "Hyperintensity predominantly in the posterior region of the brain; mild adjacent leptomeningeal enhancement.",
+            "changes_over_time": "Findings improved on subsequent MRI."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Temporal-artery biopsy",
+            "date": "Not specified",
+            "findings": "Dense inflammatory infiltrate in the adventitia of the arterial wall and disruption of elastic fibers in the vascular intima.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Epididymal biopsy",
+            "date": "Not specified",
+            "findings": "Prominent inflammation surrounding small arteries and full-thickness necrotizing vasculitis in the epididymis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Testicular biopsy",
+            "date": "Not specified",
+            "findings": "Necrotizing vasculitis of small-to-medium arteries of the testis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Results of cerebrospinal fluid analysis were normal.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

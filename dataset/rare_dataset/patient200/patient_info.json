@@ -1,0 +1,22 @@
+{
+    "Type": "gynaecologicalandobstetric",
+    "Number": 200,
+    "Selected": "Yes",
+    "Final Name": "Adenocarcinoma of ovary",
+    "Case URL": 38660551,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 46-year-old female born in 1968. She is married and has one daughter. Her geographic location is not specified.",
+        "Clinical Presentation": "The patient visited the hospital after a physical examination revealed a pelvic mass. She reported no discomfort or other symptoms. She got married at the age of 23 and gave birth to a daughter naturally. After giving birth, she used a birth control ring for contraception.",
+        "Physical Examination": "Pelvic examination revealed palpable masses in both bilateral adnexal areas, extending approximately 6 cm without tenderness.",
+        "Past Medical History": "The patient had no reported abnormalities in her past medical history. However, she had a significant family history of cancer. Her mother died of lung cancer at age 53, and her brother died of bowel cancer at age 45.",
+        "Initial Test Results": "The patient's carbohydrate antigen 125 (CA125) level was 239.9 U/mL. Chest CT detected no abnormalities. A biopsy of a gastroscopy specimen indicated mild chronic inflammation of the gastric mucosa. Colonoscopy detected no abnormalities."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 46-year-old female born in 1968. She is married and has one daughter. Her geographic location is not specified.",
+        "Clinical Presentation": "The patient visited the hospital after a physical examination revealed a pelvic mass. She reported no discomfort or other symptoms. She got married at the age of 23 and gave birth to a daughter naturally. After giving birth, she used a birth control ring for contraception.",
+        "Physical Examination": "Pelvic examination revealed palpable masses in both bilateral adnexal areas, extending approximately 6 cm without tenderness.",
+        "Past Medical History": "The patient had no reported abnormalities in her past medical history. However, she had a significant family history of cancer. Her mother died of lung cancer at age 53, and her brother died of bowel cancer at age 45.",
+        "Initial Test Results": "The patient's carbohydrate antigen 125 (CA125) level was 239.9 U/mL. Chest CT detected no abnormalities. A biopsy of a gastroscopy specimen indicated mild chronic inflammation of the gastric mucosa. Colonoscopy detected no abnormalities.",
+        "Further Diagnostic Tests": "Pelvic contrast-enhanced computed tomography (CT) showed multiple cystic masses on both ovaries, with the largest measuring 9.0 cm × 8.7 cm × 7.4 cm. The masses contained solid papillary nodules."
+    }
+}

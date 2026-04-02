@@ -1,0 +1,22 @@
+{
+    "Type": "cardiac",
+    "Number": 164,
+    "Selected": "Yes",
+    "Final Name": "Wild type ATTR amyloidosis",
+    "Case URL": 36540298,
+    "Initial Presentation": {
+        "Basic Information": "77-year-old Japanese male.",
+        "Clinical Presentation": "The patient had a past medical history of acute cardiac infarction and was diagnosed with right carotid artery stenosis which progressed over three years. The carotid plaque showed high signal intensity on the T1-weighted image, suggesting a vulnerable plaque with intraplaque hemorrhage. A digital subtraction angiogram revealed 93% internal carotid artery stenosis starting at the carotid bifurcation. Considering the surgical risks associated with the presumed vulnerable plaque, the patient elected for carotid endarterectomy rather than carotid artery stenting. During the presurgical assessment, an echocardiogram showed a decreased left ventricular ejection fraction accompanied by bright myocardium and left atrial dilatation, suspicious of cardiac amyloidosis. Myocardial pathological examination by a myocardial biopsy eventually diagnosed the patient with ATTRwt amyloidosis.",
+        "Physical Examination": "",
+        "Past Medical History": "Past medical history includes acute cardiac infarction.",
+        "Initial Test Results": "An echocardiogram showed a decreased left ventricular ejection fraction accompanied by bright myocardium and left atrial dilatation."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "77-year-old Japanese male.",
+        "Clinical Presentation": "The patient had a past medical history of acute cardiac infarction and was diagnosed with right carotid artery stenosis which progressed over three years. The carotid plaque showed high signal intensity on the T1-weighted image, suggesting a vulnerable plaque with intraplaque hemorrhage. A digital subtraction angiogram revealed 93% internal carotid artery stenosis starting at the carotid bifurcation. Considering the surgical risks associated with the presumed vulnerable plaque, the patient elected for carotid endarterectomy rather than carotid artery stenting. During the presurgical assessment, an echocardiogram showed a decreased left ventricular ejection fraction accompanied by bright myocardium and left atrial dilatation, suspicious of cardiac amyloidosis. Myocardial pathological examination by a myocardial biopsy eventually diagnosed the patient with ATTRwt amyloidosis.",
+        "Physical Examination": "",
+        "Past Medical History": "Past medical history includes acute cardiac infarction.",
+        "Initial Test Results": "An echocardiogram showed a decreased left ventricular ejection fraction accompanied by bright myocardium and left atrial dilatation.",
+        "Further Diagnostic Tests": "A T1-weighted image suggested a vulnerable plaque containing intraplaque hemorrhage. A digital subtraction angiogram showed 93% internal carotid artery stenosis. Myocardial biopsy confirmed the diagnosis of ATTRwt amyloidosis. Pathological findings from the hematoxylin and eosin-stained specimen of the carotid artery revealed carotid intima’s eccentric fibrosis, compatible with arteriosclerotic change. Masson’s trichrome staining showed that the plaque consisted of fibers surrounding scattered smooth muscle cells and neovascularization. Positive staining on potassium permanganate-DFS stain and apple-green birefringence confirmed non-AA amyloid deposition at the carotid artery."
+    }
+}

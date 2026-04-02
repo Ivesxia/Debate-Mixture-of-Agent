@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Panel",
+            "date": "Not specified",
+            "findings": "Hematocrit 44.4%; Hemoglobin 15.2 g/dl; Mean corpuscular volume 95.3 fl; White-cell count 7840 per mm3; Platelet count 192,000 per mm3; Sodium 142 mmol/liter; Potassium 4.3 mmol/liter; Chloride 94 mmol/liter; Carbon dioxide 33 mmol/liter; Urea nitrogen 17 mg/dl; Creatinine 0.73 mg/dl; Glucose 116 mg/dl; N-terminal pro–B-type natriuretic peptide 878 pg/ml; Troponin T <0.01 ng/ml; Thyrotropin 1.60 μIU/ml; Albumin 3.2 g/dl; Total Cholesterol 139 mg/dl; LDL 64 mg/dl; HDL 57 mg/dl; Triglycerides 91 mg/dl; ESR 29 mm/hr; CRP 11.1 mg/liter; Vitamin B12 446 pg/ml; Antitreponemal antibody Nonreactive; Acetaminophen <5.0 μg/ml; Salicylates <3.0 mg/dl; Ethanol Negative; Tricyclic antidepressants Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Comprehensive urine and serum toxicology screen",
+            "date": "Not specified",
+            "findings": "Negative for amphetamines, barbiturates, benzodiazepines, cannabinoids, cocaine, opiates, phenyclidine.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the head",
+            "date": "One year before this presentation",
+            "findings": "Evidence of remote infarcts of the right frontal and left parietal lobes, as well as diffuse white-matter disease.",
+            "changes_over_time": "Findings consistent with previous cerebral infarcts; diagnosis of new infarct made one month prior to the presentation."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "On presentation",
+            "findings": "Punctate lesion in the left thalamocapsular region, hyperintense on fluid-attenuated inversion recovery (FLAIR) images, consistent with acute infarction, and evidence of other bilateral remote cerebral infarctions.",
+            "changes_over_time": "Findings consistent with remote infarctions previously observed."
+        },
+        {
+            "procedure_name": "Computed tomographic angiography of the head and neck",
+            "date": "Not specified",
+            "findings": "Mild, partially calcified atherosclerotic plaque at the bifurcations of the bilateral common carotid arteries, no evidence of clinically significant stenosis or vasculitis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Left ventricular dilatation and dysfunction (ejection fraction 38%); right ventricular hypokinesis; biatrial dilatation; a patent foramen ovale with an interatrial septal aneurysm; aortic-valve sclerosis; mild mitral regurgitation; atrial flutter detected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiography",
+            "date": "Three months before this presentation",
+            "findings": "Moderate left ventricular systolic dysfunction, mild-to-moderate mitral regurgitation, a patent foramen ovale, and no evidence of thrombus in the left atrial appendage.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "One month before this presentation",
+            "findings": "Atrial flutter was detected.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

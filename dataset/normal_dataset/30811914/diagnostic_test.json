@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit: 29.1% (normal range: 36-46%); Hemoglobin: 9.4 g/dl (normal range: 12-16 g/dl); White-cell count: 17,900 per mm3 (normal range: 4500-11,000); Neutrophils: 26.1% (normal range: 40-70%); Lymphocytes: 68.7% (normal range: 22-44%); Monocytes: 2.6% (normal range: 4-11%); Eosinophils: 2.6% (normal range: 0-8%); Basophils: 0% (normal range: 0-3%); Platelet count: 163,000 per mm3 (normal range: 150,000-400,000); Red-cell count: 3,000,000 per mm3 (normal range: 4,000,000-5,200,000); Mean corpuscular volume (MCV): 97 fl (normal range: 80-100); Mean corpuscular hemoglobin (MCH): 31.3 pg (normal range: 26-34); Mean corpuscular hemoglobin concentration (MCHC): 32.3 g/dl (normal range: 31-37); Red-cell distribution width (RDW): 18.5% (normal range: 11.5-14.5); Bilirubin (Total): 1.8 mg/dl (normal range: 0.0-1.0).",
+            "changes_over_time": "Two months before this presentation, the patient had a white-cell count of 19,000 per cubic millimeter."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Specific gravity: 1.024 (normal range: 1.001-1.035); pH: 5.0 (normal range: 5.0-9.0); Blood: Negative; Ketones: Negative; Glucose: Negative; Protein: Negative; Nitrates: Negative; Urobilinogen: Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Culture",
+            "date": "Not specified",
+            "findings": "No growth.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Alkaline phosphatase: 92 U/liter (normal range: 45-115); Alanine aminotransferase (ALT): 24 U/liter (normal range: 7-33); Aspartate aminotransferase (AST): 34 U/liter (normal range: 9-32); Lactate dehydrogenase (LDH): 259 U/liter (normal range: 110-210).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "No consolidation or evidence of pulmonary edema.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Multiple enlarged mediastinal and hilar lymph nodes with dystrophic calcification; a nodule measuring 1 cm in diameter in the peripheral lung abutting the pleura; evidence of diverticulosis; unchanged compression fracture of the first lumbar vertebra; stable enlargement of the spleen measuring 24 cm in length; multiple enlarged right inguinal lymph nodes with internal heterogeneity.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "18F-fluorodeoxyglucose (FDG)–positron-emission tomography and CT (PET-CT)",
+            "date": "Not specified",
+            "findings": "Intense FDG uptake in the right inguinal lymph nodes, approximately three times the uptake in the liver, with central photopenia suggestive of necrosis in the dominant node; moderate FDG uptake in right external iliac and pelvic sidewall lymph nodes; mild FDG uptake in a subpleural nodule in the left upper lobe.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis (4 months later)",
+            "date": "Not specified",
+            "findings": "Progressive generalized lymphadenopathy and hepatosplenomegaly; the right pelvic sidewall lymph node had decreased in size.",
+            "changes_over_time": "Right pelvic sidewall lymph node decreased in size."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-Needle Aspiration and Core Biopsy",
+            "date": "Not specified",
+            "findings": "Dense monomorphic infiltrate of small mature lymphocytes with scant cytoplasm; evidence of necrosis; no evidence of large-cell transformation; monoclonal B cells characteristic of CLL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Excisional Biopsy of Right Inguinal Lymph Node",
+            "date": "Not specified",
+            "findings": "Evidence of diffuse involvement by CLL; increased number of paraimmunoblasts; prominent plasmacytic cells; areas of necrosis characteristic of HSV.",
+            "changes_over_time": "Right pelvic sidewall lymph node had decreased in size after treatment."
+        }
+    ]
+}

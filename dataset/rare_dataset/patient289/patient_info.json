@@ -1,0 +1,22 @@
+{
+    "Type": "thoracicsurgical",
+    "Number": 289,
+    "Selected": "Yes",
+    "Final Name": "Multisystemic smooth muscle dysfunction syndrome",
+    "Case URL": 38584446,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 14-month-old girl born at 35 weeks gestational age. She is from Korea.",
+        "Clinical Presentation": "The patient visited the hospital with fixed dilated pupils discovered during a neonatal ophthalmic examination. She could fix and follow an object with both eyes, and the Bruckner test was normal. Her pupils were 6 mm and nonreactive to light and 0.125% pilocarpine eye drops. Ophthalmologic examination showed the absence of an iris between the collarette and pupillary border, creating a scalloped pupillary margin. Fundus examination showed arteriolar tortuosity in both eyes. Anterior optical coherence tomography revealed undevelopment of insufficient growth of the iris sphincter and dilator muscles.",
+        "Physical Examination": "The patient's pupils were 6 mm and nonreactive to light and 0.125% pilocarpine eye drops. Ophthalmologic examination revealed the absence of an iris between the collarette and pupillary border, creating a scalloped pupillary margin. Fundus examination showed arteriolar tortuosity in both eyes.",
+        "Past Medical History": "The patient had an unremarkable antenatal history. Patent ductus arteriosus and ventricular septal defect were surgically repaired before the age of 1 year. She had a developmental delay due to a history of severe bronchopulmonary dysplasia.",
+        "Initial Test Results": "Anterior optical coherence tomography revealed undevelopment of insufficient growth of the iris sphincter and dilator muscles. Ultrasonography for the kidney showed normal size, shape, and echotexture of both kidneys."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 14-month-old girl born at 35 weeks gestational age. She is from Korea.",
+        "Clinical Presentation": "The patient visited the hospital with fixed dilated pupils discovered during a neonatal ophthalmic examination. She could fix and follow an object with both eyes, and the Bruckner test was normal. Her pupils were 6 mm and nonreactive to light and 0.125% pilocarpine eye drops. Ophthalmologic examination showed the absence of an iris between the collarette and pupillary border, creating a scalloped pupillary margin. Fundus examination showed arteriolar tortuosity in both eyes. Anterior optical coherence tomography revealed undevelopment of insufficient growth of the iris sphincter and dilator muscles.",
+        "Physical Examination": "The patient's pupils were 6 mm and nonreactive to light and 0.125% pilocarpine eye drops. Ophthalmologic examination revealed the absence of an iris between the collarette and pupillary border, creating a scalloped pupillary margin. Fundus examination showed arteriolar tortuosity in both eyes.",
+        "Past Medical History": "The patient had an unremarkable antenatal history. Patent ductus arteriosus and ventricular septal defect were surgically repaired before the age of 1 year. She had a developmental delay due to a history of severe bronchopulmonary dysplasia.",
+        "Initial Test Results": "Anterior optical coherence tomography revealed undevelopment of insufficient growth of the iris sphincter and dilator muscles. Ultrasonography for the kidney showed normal size, shape, and echotexture of both kidneys.",
+        "Further Diagnostic Tests": "Magnetic resonance imaging of the brain revealed periventricular white matter hyperintensities in T2 image and tortuous cortical veins. Magnetic resonance angiography showed dilatation of internal carotid arteries, stretches of proximal cerebral arteries, and peripheral diffuse stenosis of peripheral arteries. Genetic mutation analysis of the ACTA2 gene identified the c.535C>T, p.(Arg179Cys)(NM_001613.4), heterozygous mutation. The genetic test was conducted using target panel sequencing and confirmed through Sanger sequencing. Parental testing was performed, but no genetic abnormalities were found."
+    }
+}

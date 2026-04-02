@@ -1,0 +1,134 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified.",
+            "findings": "Alkaline phosphatase, lactate dehydrogenase, and serum glutamic oxaloacetic transaminase remained borderline or mildly elevated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum testosterone",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemogram",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Venereal Disease Research Laboratories test",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum B12",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "9-hour postprandial glucose",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Acid phosphatase",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cholesterol test",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Triglycerides test",
+            "date": "Not specified.",
+            "findings": "Elevated between 335 and 473 mg/100 ml.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "spine films",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intravenous pyelogram",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Right bundle branch block at discharge / Right bundle branch block.",
+            "changes_over_time": "Not specified / No changes over time specified."
+        },
+        {
+            "procedure_name": "ECG monitoring",
+            "date": "Not specified.",
+            "findings": "No abnormalities / showed right bundle branch block.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laboratory stress and 24-hour ECG monitoring",
+            "date": "Not specified",
+            "findings": "No abnormality",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cystoscopy",
+            "date": "Not specified.",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Psychotherapy",
+            "date": "Not specified",
+            "findings": "Psychogenic impotence responsive to psychotherapy.",
+            "changes_over_time": "No significant changes specified."
+        },
+        {
+            "procedure_name": "Chest pain evaluations",
+            "date": "Not specified",
+            "findings": "Chest pains diagnosed as musculoskeletal or pleuritic in origin.",
+            "changes_over_time": "No changes over time specified."
+        },
+        {
+            "procedure_name": "Nitrate administration",
+            "date": "January 1976",
+            "findings": "Relief of substernal chest pain and leg pain, first erections in 2½ years reported after administration.",
+            "changes_over_time": "Subsequent erections and increased penile sensitivity were noted after continued use."
+        },
+        {
+            "procedure_name": "Vascular examination",
+            "date": "Not specified",
+            "findings": "No evidence of vascular insufficiency; peripheral pulses remained full.",
+            "changes_over_time": "No changes over time specified."
+        }
+    ]
+}

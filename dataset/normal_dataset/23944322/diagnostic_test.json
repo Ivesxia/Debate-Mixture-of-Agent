@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Vitreous culture",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine culture",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "QuantiFERON-TB test",
+            "date": "Not specified",
+            "findings": "Negative for tuberculosis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Treponemal test",
+            "date": "Not specified",
+            "findings": "Negative for syphilis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Aqueous fluid PCR assay",
+            "date": "Not specified",
+            "findings": "Positive for T. gondii",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum toxoplasmosis titers",
+            "date": "Not specified",
+            "findings": "IgM- and IgG-positive",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Optical coherence tomography",
+            "date": "Not specified",
+            "findings": "Full-thickness loss of the normal retinal architecture with inflammatory infiltration consistent with primary retinitis.",
+            "changes_over_time": "Three months after treatment, the area of retinitis in the left eye had contracted into an area of retinal scarring."
+        },
+        {
+            "procedure_name": "Fluorescein angiography",
+            "date": "Not specified",
+            "findings": "Component of retinal vasculitis adjacent to the retinitis in early and late phases.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Diagnostic vitrectomy",
+            "date": "Not specified",
+            "findings": "Vitreous, blood, and urine cultures were negative; aqueous fluid from the right eye was positive for T. gondii on polymerase-chain-reaction assay, and serum toxoplasmosis titers were IgM- and IgG-positive.",
+            "changes_over_time": "Three months later, he had stable vision with retinal scarring."
+        }
+    ]
+}

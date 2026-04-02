@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "291 mg per deciliter (16.2 mmol per liter); outside normal range (70 to 110 mg per deciliter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin",
+            "date": "Not specified",
+            "findings": "11.8% (reference range, <5.7); outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "25 mm per hour (reference range, <30); within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Antibody Tests for Lyme Borrelia",
+            "date": "Not specified",
+            "findings": "ELISA reactive; IgM immunoblot negative; IgG immunoblot positive (9 of 10 specific bands)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the cervical, thoracic, and lumbar spine",
+            "date": "Not specified",
+            "findings": "No spinal cord compression, cord signal abnormality, or epidural collection. Multi-level degenerative changes of the spine, postsurgical changes related to remote L4–L5 decompression, without associated high-grade spinal-canal stenosis or nerve-root impingement.",
+            "changes_over_time": "Stable findings compared with the previous study."
+        },
+        {
+            "procedure_name": "MRI of the thoracic spine with contrast enhancement",
+            "date": "Not specified",
+            "findings": "No evidence of abnormal cord or meningeal enhancement.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "Not specified",
+            "findings": "No evidence of parenchymal opacity, pleural effusion, or lymphadenopathy. Hemidiaphragmatic movement present bilaterally.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the thoracic and lumbar spine without contrast enhancement",
+            "date": "Not specified",
+            "findings": "Stable findings compared with the previous study.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "CSF glucose: 115 mg per deciliter (6.4 mmol per liter; reference range, 50 to 75); outside normal range. CSF total protein: 128 mg per deciliter (reference range, 5 to 55); outside normal range. CSF nucleated-cell count: 46 per cubic millimeter (reference range, 0 to 5); outside normal range.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF antibody testing",
+            "date": "Not specified",
+            "findings": "IgM immunoblot: No bands; IgG immunoblot: 5 specific bands",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

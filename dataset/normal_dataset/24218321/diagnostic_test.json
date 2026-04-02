@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urine organic acids analysis",
+            "date": "Not specified",
+            "findings": "Massive excretion of 2-hydroxyglutaric acid (>1,000 mmol/mol creatinine).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing",
+            "date": "Not specified",
+            "findings": "Homozygous mutation in the L-2-hydroxyglutarate dehydrogenase gene (c.903T.G) resulting in substitution of tyrosine by a stop codon at position 301 (p.Tyr301X).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Extensive relatively symmetrical white matter hyperintensity involving mostly the subcortical white matter (WM). Sparing of the periventricular and perirolandic white matter. Abnormal signal in both the caudate and lentiform nuclei with sparing/relative sparing of the thalamus. Increased signal intensity in the dentate nuclei. Sparing of the corpus callosum and brainstem.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Alanine Aminotransferase",
+            "date": "Not specified",
+            "findings": "275 U per liter (normal range, 7 to 35)",
+            "changes_over_time": "Decreased to 19 U per liter"
+        },
+        {
+            "procedure_name": "Aspartate Aminotransferase",
+            "date": "Not specified",
+            "findings": "275 U per liter (normal range, 8 to 30)",
+            "changes_over_time": "Decreased to 26 U per liter"
+        },
+        {
+            "procedure_name": "Lactate Dehydrogenase",
+            "date": "Not specified",
+            "findings": "428 U per liter (normal range, 118 to 242)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-Cell Count",
+            "date": "Not specified",
+            "findings": "11,500 per cubic millimeter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Uric Acid",
+            "date": "Not specified",
+            "findings": "8.1 mg per deciliter (normal range, 2.5 to 6.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serologic Testing for Epstein–Barr Virus",
+            "date": "Not specified",
+            "findings": "Positive for IgM and IgG antibodies against viral capsid antigen; Negative for IgG antibodies against EBV nuclear antigen",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PCR Assay for EBV DNA",
+            "date": "Not specified",
+            "findings": "Quantitative viral load of 8372 genomes per 100,000 white cells",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "A well-defined, noncystic lesion, measuring 4.5 cm in diameter, originating from the inferomedial aspect of the right side of the liver.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A well-defined, noncystic lesion, measuring 4.5 cm in diameter, originating from the inferomedial aspect of the right side of the liver.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gadoxetate disodium–enhanced MRI",
+            "date": "Not specified",
+            "findings": "The lesion appeared as an exophytic mass that did not contain fat, did not enhance on arterial phase, and did not show delayed uptake of gadoxetate.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "18F-FDG-PET–CT scan",
+            "date": "Not specified",
+            "findings": "Diffuse, intensely hypermetabolic lymph nodes, but the hepatic mass was not hypermetabolic.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "99mTc-labeled, heat-damaged red-cell scan",
+            "date": "Not specified",
+            "findings": "Focal uptake in the inferior right hepatic lobe and the left upper abdomen, consistent with both intrahepatic splenosis and a residual splenule.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ultrasound-guided percutaneous biopsy",
+            "date": "Not specified",
+            "findings": "Preliminary pathological review showed hematopoietic elements and a number of CD45+ B cells, which raised concern about lymphoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Excisional biopsy of a left axillary lymph node",
+            "date": "Not specified",
+            "findings": "Showed architectural distortion due to an interfollicular expansion of reactive T cells, with preservation of follicular structures, and in situ hybridization positive for EBV-encoded small RNA, consistent with EBV infection.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

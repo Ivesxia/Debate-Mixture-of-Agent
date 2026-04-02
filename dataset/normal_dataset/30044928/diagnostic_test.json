@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "38 mg/dL (2.1 mmol/L; reference range, 70-110 mg/dL)",
+            "changes_over_time": "Ninety minutes after the initial blood glucose level, the glucose level was 20 mg/dL (1.1 mmol/L). After administration of a 20% dextrose solution, the glucose level rose to 257 mg/dL (14.3 mmol/L)."
+        },
+        {
+            "procedure_name": "C-Reactive Protein",
+            "date": "Not specified",
+            "findings": "48 mg/L (reference range, <8.0 mg/L)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "38 mm/hour (reference range, 0-20 mm/hour)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Supervised Fast Blood Glucose Level",
+            "date": "Not specified",
+            "findings": "At 6 hours, blood glucose level was 48 mg/dL (2.7 mmol/L); at 8 hours, blood glucose level was 29 mg/dL (1.6 mmol/L).",
+            "changes_over_time": "The patient reported weakness and fatigue at 8 hours. Following administration of orange juice and dextrose, the glucose level rose to 200 mg/dL (11.1 mmol/L) and the weakness and fatigue resolved."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A hypodense lesion in the pancreatic head on arterial phase imaging, not seen on portal venous phase imaging.",
+            "changes_over_time": "The lesion was difficult to identify on initial review due to its proximity to the duodenum."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Hypointense lesion on T1-weighted imaging, hyperintense on T2-weighted imaging, and hyperintense on diffusion-weighted imaging, but no lesion seen on images obtained after contrast administration.",
+            "changes_over_time": "No significant changes described over time."
+        },
+        {
+            "procedure_name": "Endoscopic ultrasonography",
+            "date": "Not specified",
+            "findings": "Revealed a hypoechoic, homogeneous, well-defined, nearly spherical lesion (1.6 cm) located in the head of the pancreas.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Cellular pattern with moderately cohesive clusters of relatively monomorphic tumor cells and approximately 2% of tumor cells stained positive for Ki-67, consistent with a grade 1 tumor.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

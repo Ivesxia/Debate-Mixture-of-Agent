@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Yellow, clear urine; specific gravity 1.011 (reference 1.001 to 1.035); pH 6.0 (reference 5.0 to 9.0); no evidence of leukocyte esterase or occult blood.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine cultures",
+            "date": "Not specified",
+            "findings": "All four mycobacterial cultures of the urine grew M. tuberculosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine cultures",
+            "date": "Not specified",
+            "findings": "Follow-up cultures obtained at 2 months of treatment were sterile.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine cultures",
+            "date": "Not specified",
+            "findings": "Urine cultures at the end of treatment were sterile.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Testicular ultrasonography",
+            "date": "Not specified",
+            "findings": "Marked asymmetric enlargement and hypervascularity of the right testicle; hypoechoic region in the mediastinum testis likely related to edema due to infection or inflammation; enlarged and hypervascular epididymis; associated complex hydrocele with septations and internal debris on the right side.",
+            "changes_over_time": "Right testicular volume increased from approximately 19 ml to approximately 33 ml over 6 weeks; hypoechoic region increased in size; multiple new nonspecific hypoechoic areas scattered throughout the remaining testicular parenchyma."
+        },
+        {
+            "procedure_name": "Repeat ultrasonography",
+            "date": "Not specified",
+            "findings": "Six weeks later, repeat ultrasonography revealed further enlargement of the right testicle (from approximately 19 ml to 33 ml); the hypoechoic region in the right mediastinum testis increased in size; multiple new nonspecific hypoechoic areas scattered throughout the remaining testicular parenchyma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "pelvic magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "No findings in the genitalia or pelvis that were consistent with lymphoma or other cancers.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Orchiectomy",
+            "date": "Not specified",
+            "findings": "Right orchiectomy specimen revealed an ill-defined tannish-yellow mass (3.6 cm) with granulomas in the testicle and epididymis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

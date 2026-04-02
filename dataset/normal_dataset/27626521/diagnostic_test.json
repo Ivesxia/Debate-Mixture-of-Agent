@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin Electrophoresis",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Levels of Thyrotropin and Prolactin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Testing for IgG Antibodies to Varicella and Rubella",
+            "date": "Not specified",
+            "findings": "Positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Testing for HIV, Hepatitis C, Syphilis, and Hepatitis B Surface Antigen",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Type and Antibody Screening",
+            "date": "Not specified",
+            "findings": "ABO blood type A, Rh positive, negative antibody screening.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Level of Luteinizing Hormone",
+            "date": "Day 3 of menstrual cycle, 23 days after earlier examination",
+            "findings": "4.6 U/L (reference range: 2.0 to 15.0 during follicular phase).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Level of Follicle-Stimulating Hormone",
+            "date": "Day 3 of menstrual cycle",
+            "findings": "3.8 U/L (reference range: 3.0 to 20.0 during follicular phase).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Level of Estradiol",
+            "date": "Day 3 of menstrual cycle",
+            "findings": "25 pg/mL (reference range: <20.0 to 145.0 pg/mL during follicular phase).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cultures from Menstrual Blood and Endometrial Biopsy",
+            "date": "Not specified",
+            "findings": "Both cultures positive for Mycobacterium tuberculosis complex.",
+            "changes_over_time": "Initial biopsy did not reveal granulomas; subsequent tests confirmed presence."
+        },
+        {
+            "procedure_name": "Menstrual fluid aspiration for culture",
+            "date": "Not specified",
+            "findings": "Culture and staining were negative for M. tuberculosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Hysterosalpingogram",
+            "date": "Not specified",
+            "findings": "Uterine cavity had normal volume, symmetric contours, and no mucosal irregularity or filling defects. The proximal fallopian tubes filled promptly and were of normal thin, regular caliber, but the distal ampullary and infundibular portions were abnormally dilated and had multiple filling defects. Diverticular outpouchings in the ampullary and infundibular portions of the fallopian tubes were also seen. Lack of free spillage of contrast material into the peritoneal cavity indicated bilateral tubal occlusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound-guided Antral Follicle Count",
+            "date": "Not specified",
+            "findings": "Multiple follicles (up to 15 mm in diameter) in each ovary and normal ovarian volume.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endometrial biopsy",
+            "date": "Not specified",
+            "findings": "Weakly proliferative endometrium with multiple compact, nonnecrotizing granulomas. No polarizing material was present and no evidence of organisms.",
+            "changes_over_time": "A second biopsy taken 1 month later revealed one well-formed nonnecrotizing granuloma, without necrosis."
+        },
+        {
+            "procedure_name": "Repeat endometrial biopsy",
+            "date": "Approximately 1 month after the first biopsy",
+            "findings": "Initial examination showed proliferative endometrium; deeper levels revealed a single, well-formed nonnecrotizing granuloma. Acid-fast staining was negative for bacteria.",
+            "changes_over_time": "Cultures confirmed positive for M. tuberculosis complex subsequently."
+        },
+        {
+            "procedure_name": "T-SPOT Test and Tuberculin Skin Test",
+            "date": "Not specified",
+            "findings": "Both tests positive for tuberculosis infection.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

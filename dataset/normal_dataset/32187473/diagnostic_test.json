@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit: 33.3% (low); Hemoglobin: 11.3 g/dl (low); White cell count: 10,180 per µl (within normal range); Neutrophils: 80.6% (high); Lymphocytes: 8.1% (low); Monocytes: 8.5% (within normal range); Eosinophils: 2.0% (within normal range); Basophils: 0.6% (within normal range); Platelet count: 320,000 per µl (within normal range); Red cell count: 3,750,000 per µl (low); Mean corpuscular volume: 90.1 fl (within normal range).",
+            "changes_over_time": "Hematocrit: 33.3% to 39.2% (increased); Hemoglobin: 11.3 g/dl to 13.9 g/dl (increased); White cell count: 10,180 to 6,490 (decreased); Neutrophils: 80.6% to 90.4% (increased); Lymphocytes: 8.1% to 7.0% (decreased); Monocytes: 8.5% to 2.6% (decreased); Eosinophils: 2.0% to 0% (decreased); Basophils: 0.6% to 0% (decreased); Platelet count: 320,000 to 292,000 (decreased); Red cell count: 3,750,000 to 4,730,000 (increased); Mean corpuscular volume: 90.1 to 82.9 (decreased)."
+        },
+        {
+            "procedure_name": "Renal and Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nucleic acid testing for viruses",
+            "date": "Not specified",
+            "findings": "Negative for influenza A and B, adenovirus, metapneumovirus, respiratory syncytial virus, parainfluenza virus types 1, 2, and 3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sputum culture and smear",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood tests for fungal markers",
+            "date": "18th hospital day",
+            "findings": "1,3-β-d-glucan: 191 pg/ml (elevated, normal <60).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cultures from lung biopsy",
+            "date": "Autopsy day",
+            "findings": "Aspergillus: Aspergillus flavus and Aspergillus terreus identified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Amorphous hypodensity in the left frontal lobe with associated mild local mass effect.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Not specified",
+            "findings": "Focal hyperintensity in the left frontal lobe, corresponding to a ring-enhancing lesion surrounded by edema.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Solid, noncalcified nodule in the right upper lung measuring 2.2 cm in diameter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "25 days after initiation of therapy",
+            "findings": "Low lung volumes, new diffuse interstitial opacities, and bilateral hilar fullness.",
+            "changes_over_time": "Findings were new relative to the baseline staging studies obtained 3 months earlier."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "Diffuse ground-glass opacities, interlobular septal thickening, and mild traction bronchiectasis.",
+            "changes_over_time": "Findings were new relative to the baseline staging studies obtained 3 months earlier."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CT-guided fine-needle aspiration",
+            "date": "Not specified",
+            "findings": "Malignant cells consistent with metastatic melanoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Erythematous, edematous, and purulent-appearing mucosa in the terminal ileum; discontinuous areas of patchy inflamed colonic mucosa; scattered clean-based ulcers, particularly severe on the right side of the colon and in the cecum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) analysis",
+            "date": "Not specified",
+            "findings": "Normal cell count, normal protein level, negative Gram staining and culture, negative cytologic examination.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography and nerve-conduction study",
+            "date": "Not specified",
+            "findings": "Motor axonal neuropathy affecting the arms and legs, with relative sparing of sensory function.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Bronchoalveolar lavage positive for Aspergillus flavus.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

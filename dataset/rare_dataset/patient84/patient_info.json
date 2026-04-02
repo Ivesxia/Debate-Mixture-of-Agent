@@ -1,0 +1,22 @@
+{
+    "Type": "neurological",
+    "Number": 84,
+    "Selected": "Yes",
+    "Final Name": "Giant axonal neuropathy",
+    "Case URL": 34889507,
+    "Initial Presentation": {
+        "Basic Information": "The patient is an 8-year-old girl from a family with consanguineous parents (father and mother are cousins). She has an older brother who had a similar condition and died at 16 years old, and a healthy 12-year-old sister.",
+        "Clinical Presentation": "The patient presented with weakness in both lower limbs lasting for more than 6 years. The disease course was slow and progressively worsening. She exhibited unstable walking, frequent falls, slow walking speed, inability to squat or get up independently, reluctance to climb stairs, and inability to run. The patient occasionally complained of abdominal pain, had difficulty controlling stool, and experienced occasional bedwetting. Her developmental milestones included raising her head at 3 months, sitting at 6 months, and walking at 1.5 years old. She was born to a mother with gravida 3 para 3, had unknown birth weight, and was fed with mixed feeding.",
+        "Physical Examination": "No specific physical examination findings were reported in the given information.",
+        "Past Medical History": "The patient's older brother had a similar history of weakness in both lower limbs that later progressed to general weakness. He died one year ago at the age of 16 years. No other past medical history was reported for the patient.",
+        "Initial Test Results": "No initial test results were reported in the given information."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is an 8-year-old girl from a family with consanguineous parents (father and mother are cousins). She has an older brother who had a similar condition and died at 16 years old, and a healthy 12-year-old sister.",
+        "Clinical Presentation": "The patient presented with weakness in both lower limbs lasting for more than 6 years. The disease course was slow and progressively worsening. She exhibited unstable walking, frequent falls, slow walking speed, inability to squat or get up independently, reluctance to climb stairs, and inability to run. The patient occasionally complained of abdominal pain, had difficulty controlling stool, and experienced occasional bedwetting. Her developmental milestones included raising her head at 3 months, sitting at 6 months, and walking at 1.5 years old. She was born to a mother with gravida 3 para 3, had unknown birth weight, and was fed with mixed feeding.",
+        "Physical Examination": "No specific physical examination findings were reported in the given information.",
+        "Past Medical History": "The patient's older brother had a similar history of weakness in both lower limbs that later progressed to general weakness. He died one year ago at the age of 16 years. No other past medical history was reported for the patient.",
+        "Initial Test Results": "No initial test results were reported in the given information.",
+        "Further Diagnostic Tests": "Genomic DNA was extracted from the peripheral blood using QIAamp DNA Mini Kit and quantified with Nanodrop 2000. A genomic DNA library was constructed using NEXTflex® Rapid DNA-Seq Kit. The libraries were captured by xGen Exome Research Panel v2 and sequenced by Novaseq 6000. Alignment was performed using Short Oligonucleotide Analysis Package (SOAP) aligner software. Snp_indel was called by GATK and annotated by ANNOVAR. Variants were filtered and evaluated according to the American College of Medical Genetics and Genomics (ACMG) guidelines. Total RNA was extracted from peripheral blood samples using TRIzol Reagent and reverse transcribed to cDNA. PCR was performed with specific primers designed upstream and downstream of gene c.1373+1G>A variation. PCR products were separated by 2% agarose gel electrophoresis and sequenced by ABI 3500. Brain MRI was performed on the patient at age 8 years. A muscle biopsy was also performed on the patient at age 8 years and processed with standard methods for histology and histochemistry."
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Cell Count",
+            "date": "Not specified",
+            "findings": "Normal white cell count of 7.4×10⁹/L (normal range 4–11×10⁹/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "Raised CRP concentration of 1086 nmol/L (normal range 0–38 nmol/L)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound scan",
+            "date": "Not specified",
+            "findings": "Large left pleural effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "May, 2012",
+            "findings": "Large soft tissue mass in the posterior mediastinum and lymphadenopathy.",
+            "changes_over_time": "Repeat CT scan at the end of August, 2012, showed resolution of the mediastinal lymphadenopathy and miliary nodules."
+        },
+        {
+            "procedure_name": "Chest CT scan",
+            "date": "End of August, 2012",
+            "findings": "Resolution of the mediastinal lymphadenopathy and miliary nodules.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pleural fluid analysis",
+            "date": "Not specified",
+            "findings": "No organisms on Gram stain and culture; acid-fast bacilli smear was negative; lactate dehydrogenase was raised at 29 μkat/L (serum range 4–8 μkat/L); protein concentration suggested an exudate at 50 g/L (exudates >29 g/L); triglyceride measurement was substantially raised at 12.71 mmol/L (<1.24 mmol/L).",
+            "changes_over_time": "The rate of fluid production diminished after 4 months, during which four aspirations were needed."
+        },
+        {
+            "procedure_name": "Clinical review",
+            "date": "May, 2013",
+            "findings": "Patient was symptom-free.",
+            "changes_over_time": "Lymph leakage stopped after successful anti-tuberculous therapy."
+        }
+    ]
+}

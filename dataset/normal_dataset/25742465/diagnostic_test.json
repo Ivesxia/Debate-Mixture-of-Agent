@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Real-time reverse transcription-polymerase chain reaction",
+            "date": "September 29, 2014",
+            "findings": "Vesicular stomatitis virus nucleoprotein: Positive; Ebola virus glycoprotein: Positive; Ebola virus nucleoprotein: Negative; Viral matrix protein 40: Negative. Also reported as transiently positive for the vesicular stomatitis virus nucleoprotein gene and Ebola virus glycoprotein gene, with consistent negativity for the Ebola virus nucleoprotein gene.",
+            "changes_over_time": "Results remained positive on days 3 and 4 for vesicular stomatitis virus nucleoprotein and Ebola virus glycoprotein, with threshold cycle values increasing from 37 (day 3) to 40 (day 4), indicating less viremia."
+        },
+        {
+            "procedure_name": "Complete blood count",
+            "date": "September 29, 2014",
+            "findings": "White blood cell count: 4000 /μL (leukopenia); Hemoglobin: 15.5 g/dL; Platelets: 133,000 /μL (thrombocytopenia); Lymphocytes: 610 /μL (absolute lymphopenia); D-dimer: 0.83 μg/mL (mildly elevated).",
+            "changes_over_time": "Day 2: lymphocytes 930 /μL (mild lymphopenia), plates 126,000 /μL, D-dimer 1.07 μg/mL. Day 5: lymphocytes 1830 /μL, plates 124,000 /μL."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Demonstrated sinus bradycardia (56 beats/min) and incomplete right bundle-branch block.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Postexposure vaccination",
+            "date": "September 28, 2014",
+            "findings": "Induced self-limited febrile syndrome with an increase in body temperature, malaise, and moderate to severe symptoms.",
+            "changes_over_time": "Symptoms diminished over 3 to 4 days."
+        }
+    ]
+}

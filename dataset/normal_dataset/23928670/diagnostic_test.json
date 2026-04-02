@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "IGF-1",
+            "date": "Not specified",
+            "findings": "At the start of GH treatment, IGF-1 was 223 ng/mL (1.8 SDS). After 2 years, IGF-1 was 642 ng/mL (4.0 SDS). IGF-1 fluctuated around 3 SDS during treatment.",
+            "changes_over_time": "Substantial increase during treatment; IGF-1 levels rose from 223 ng/mL to 642 ng/mL over 2 years."
+        },
+        {
+            "procedure_name": "IGFBP-3",
+            "date": "Not specified",
+            "findings": "At the start of GH treatment, IGFBP-3 was 2.1 mg/L (0 SDS). Levels remained within normal range during treatment.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Arginine stimulation test",
+            "date": "Not specified",
+            "findings": "Patient 1 had a maximum GH response of 13.5 µg/L (35 mU/L). Patient 2 had a maximum GH response of 21.5 µg/L (56 mU/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "TSH",
+            "date": "At age 13 years",
+            "findings": "For Patient 1, TSH levels increased to 9.7 mU/L; free T4 was normal (14.4 pmol/L [112 pg/dL]). Antithyroperoxidase antibodies and anti-thyroglobulin antibodies were negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "IgA, IgG, IgM",
+            "date": "At age 4 years for Patient 2",
+            "findings": "IgA was 0.2 g/L (normal 0.1-1.0 g/L), IgG 6.4 g/L (normal 3.3-11.6 g/L), and IgM 0.5 g/L (normal 0.4-1.7 g/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid Function Test",
+            "date": "Not specified",
+            "findings": "Normal thyroid function at the start of GH treatment.",
+            "changes_over_time": "TSH levels increased to 9.7 mU/L at 13 years of age for Patient 1."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "mediastinal mass, a B cell non-Hodgkin lymphoma",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone Age Assessment",
+            "date": "Not specified",
+            "findings": "Bone age was not delayed.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Normal karyotype (46, XX) and uniparental disomy 7 was not present.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "A homozygous mutation in the BLM gene c.2643G>A (p.Thr881X) confirmed Bloom syndrome.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mutation analysis of IGF1R gene",
+            "date": "Not specified",
+            "findings": "No mutations found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Biopsies",
+            "date": "Not specified",
+            "findings": "Showed characteristics in line with cutaneous lupus erythematosus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Clinical Genetic Examination",
+            "date": "At age 7 for Patient 2",
+            "findings": "Hypertelorism, mild down slant, somewhat pointed nose with a wide base, full lips, clinodactyly of the hands and feet.",
+            "changes_over_time": "The dysmorphic features became more prominent over time."
+        }
+    ]
+}

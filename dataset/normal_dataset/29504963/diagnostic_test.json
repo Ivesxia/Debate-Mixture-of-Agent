@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Mass spectrometry Tg measurement",
+            "date": "Not specified",
+            "findings": "Came back negative for thyroglobulin.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Whole-body 131I scan",
+            "date": "Not specified",
+            "findings": "New mild diffuse bilateral lung base uptake, concerning for metastases.",
+            "changes_over_time": "Resolution of lung uptake was confirmed on a second whole-body 131I scan 6 months later."
+        },
+        {
+            "procedure_name": "Repeat whole-body 131I scan",
+            "date": "6 months later",
+            "findings": "Resolution of lung uptake and spontaneous involution of the benign thyroid remnant.",
+            "changes_over_time": "Confirmed resolution of lung uptake."
+        },
+        {
+            "procedure_name": "High-resolution CT of the thorax",
+            "date": "Not specified",
+            "findings": "Negative for metastatic disease.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Metacholine challenge test",
+            "date": "Not specified",
+            "findings": "Confirmed asthma.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

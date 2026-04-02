@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "RTVue Optical Coherence Tomography (OCT)",
+            "date": "Not specified",
+            "findings": "Recurrent deposits involved the anterior corneal stroma (80–150 /H9262m; also reported as 80–150 μm) and were mainly within 8 mm around/from the corneal center. Morphologic changes included disorganized stromal fibers, decreased density and disordered arrangement of nerve fibers, and inconspicuous keratocyte nuclei; occasionally accompanied by decreased keratocyte density and endothelial cell density. The average depth of recurrent disease after PTK was 119.2 /H1100621.9 /H9262m for band keratopathy, 143.8/H110066.2/H9262m for MCD, 100.0 /H1100611.8/H9262m for ABMD, 118.5 /H1100611.3/H9262m for granular dystrophy, and 114.8 /H1100616.6/H9262m for lattice dystrophy; also described as 119.2 micrometers for band keratopathy and 143.8 micrometers for MCD.",
+            "changes_over_time": "The depth and extension of recurrences tended to worsen over time. Recurrence occurred at varying intervals: 7.8 months for band keratopathy, 12.4 months for anterior basement membrane dystrophy (ABMD), 13.5 months for macular corneal dystrophy (MCD), 19.7 months for lattice dystrophy, and 23.7 months for granular dystrophy. The depth of recurrent deposits increased over time across different conditions (e.g., 119.2 micrometers for band keratopathy, 143.8 micrometers for MCD), indicating progressive worsening."
+        },
+        {
+            "procedure_name": "Confocal Microscopy",
+            "date": "Not specified",
+            "findings": "Evaluated the cellular alterations associated with recurrent corneal disease. Morphologic changes included epithelial basement defects, disorganized stroma fibers, decreased density, disordered arrangement of nerve fibers, and occasional inconspicuous keratocyte nuclei; variations in keratocyte nuclei visibility; decreased keratocyte density; and irregular morphology of the corneal endothelium.",
+            "changes_over_time": "Not specified. No specific changes over time were detailed, but signs of altered cellular morphology frequently increased with recurrent disease."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Phototherapeutic Keratectomy (PTK)",
+            "date": "Not specified",
+            "findings": "The mean follow-up was 95 months, significant recurrence of band keratopathy, ABMD, MCD, lattice dystrophy, and granular dystrophy was identified at intervals of 7.8, 12.4, 13.5, 19.7, and 23.7 months after PTK, respectively. RTVue OCT showed recurrent deposits in the anterior corneal stroma, and confocal microscopy revealed disorganized stromal fibers, decreased density and disordered arrangement of nerve fibers, and inconspicuous keratocyte nuclei.",
+            "changes_over_time": "The recurrence of corneal opacities tended to become more severe over time, with the depth and number of deposits increasing."
+        }
+    ]
+}

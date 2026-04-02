@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Stool occult blood test",
+            "date": "Not specified",
+            "findings": "Positive for occult blood",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood test for hemoglobin and lead",
+            "date": "1 year health supervision visit",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete blood count and differential count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathological Examination",
+            "date": "Not specified",
+            "findings": "Marked circumferential thickening of the wall with luminal narrowing and effacement of normal architecture of submucosa and muscularis mucosae, with evidence of disorganization and fibrosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Upper gastrointestinal series",
+            "date": "Not specified",
+            "findings": "Focal narrowing of a short segment of the distal thoracic esophagus; delayed passage of contrast material beyond this narrowing; intraesophageal reflux observed proximal to the narrowing; poststenotic dilatation distal to the narrowing; normal position of the duodenojejunal junction; subtle vertical striations consistent with gastric folds in a sliding hiatal hernia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Upper gastrointestinal imaging with contrast enhancement",
+            "date": "Postoperative day 4",
+            "findings": "No anastomotic leak observed.",
+            "changes_over_time": "Not applicable as this was a postoperative follow-up."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Upper Endoscopy",
+            "date": "Not specified",
+            "findings": "A stenosis was encountered 18 cm from the incisors; mucosa was normal in this area; stricture measured approximately 1 cm in length with normal appearance of distal esophagus; dilation attempted with an 8-mm balloon resulted in mild improvement in the stricture without mucosal disruption.",
+            "changes_over_time": "Mild improvement in stricture observed after dilation with an 8-mm balloon; however, no complete dilatation was achieved."
+        }
+    ]
+}

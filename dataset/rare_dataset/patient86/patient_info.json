@@ -1,0 +1,22 @@
+{
+    "Type": "neurological",
+    "Number": 86,
+    "Selected": "Yes",
+    "Final Name": "Autosomal recessive ataxia, Beauce type",
+    "Case URL": 33651373,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 54-year-old male from an unspecified geographic location. He was conceived in a twin pregnancy, but the other twin died in utero.",
+        "Clinical Presentation": "The patient presented with a slowly evolving pure cerebellar ataxia that began when he was 30 years old, with a 24-year evolution. He did not present dementia but had executive dysfunction as estimated on the MOCA (Montreal Cognitive Assessment) test, scoring 23/30. He had severe dysarthria with scanning speech and severe cerebellar ataxia that required a walker to move. His evaluation on the SARA scale (scale for the assessment and rating of ataxia) demonstrated 30 points out of a total of 40.",
+        "Physical Examination": "Neurological examination revealed severe dysarthria with scanning speech and severe cerebellar ataxia requiring a walker for mobility. The patient did not present dementia but had executive dysfunction.",
+        "Past Medical History": "The patient had a previous history of nephrolithiasis. There was no family history of neurological illness. His parents were deceased and were non-consanguineous according to the patient's report. He had a brother who died of cardiovascular disease and 3 other healthy siblings.",
+        "Initial Test Results": "MRI of the brain showed severe cerebellar atrophy."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 54-year-old male from an unspecified geographic location. He was conceived in a twin pregnancy, but the other twin died in utero.",
+        "Clinical Presentation": "The patient presented with a slowly evolving pure cerebellar ataxia that began when he was 30 years old, with a 24-year evolution. He did not present dementia but had executive dysfunction as estimated on the MOCA (Montreal Cognitive Assessment) test, scoring 23/30. He had severe dysarthria with scanning speech and severe cerebellar ataxia that required a walker to move. His evaluation on the SARA scale (scale for the assessment and rating of ataxia) demonstrated 30 points out of a total of 40.",
+        "Physical Examination": "Neurological examination revealed severe dysarthria with scanning speech and severe cerebellar ataxia requiring a walker for mobility. The patient did not present dementia but had executive dysfunction.",
+        "Past Medical History": "The patient had a previous history of nephrolithiasis. There was no family history of neurological illness. His parents were deceased and were non-consanguineous according to the patient's report. He had a brother who died of cardiovascular disease and 3 other healthy siblings.",
+        "Initial Test Results": "MRI of the brain showed severe cerebellar atrophy.",
+        "Further Diagnostic Tests": "The patient underwent a work-up including an NGS panel and copy number analysis of 536 genes associated with ataxia/episodic ataxia, performed on an Illumina instrument using Agilent Sure Select capture reagent. A study of mitochondrial DNA was added, which consisted of sequencing and copy number variant assessment of an mtDNA PCR product of approximately 16,476 base pairs encompassing all known pathogenic variants in the mtDNA. Analysis of triplet expansion of Friedreich's ataxia was also performed. The analysis detected a homozygous likely pathogenic variant in the SYNE1 gene: NM_182961.4(SYNE1): c.9625A > T (p.Lys3209Ter), Chr6:152690632, reference GRCh37. This variant generates a substitution of a thymine for an adenine at nucleotide position 9625, which is predicted to result in the change of a lysine at position 3209 to a stop codon. There is no information available on whether this variant was confirmed by Sanger sequencing or not."
+    }
+}

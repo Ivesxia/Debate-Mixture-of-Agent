@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Valproate Serum Level",
+            "date": "Hospital Day 2",
+            "findings": "71.4 mg/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Valproate Serum Level",
+            "date": "Hospital Day 5",
+            "findings": "63.2 mg/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Mildly elevated",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lithium Serum Level",
+            "date": "Admission",
+            "findings": "1.36 meq/liter",
+            "changes_over_time": "Decreased to 0.41 meq/liter after 1 week (after medication withdrawal). Delirium symptoms persisted despite decrease in lithium levels, improving as treatment was managed more effectively."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Clinical Institute Withdrawal Assessment",
+            "date": "Not specified",
+            "findings": "Initial score of 16, dropped to 0 within 72 hours after treatment.",
+            "changes_over_time": "Significant reduction in withdrawal symptoms noted."
+        },
+        {
+            "procedure_name": "Yale-Brown Obsessive Compulsive Scale",
+            "date": "Not specified",
+            "findings": "Total score was 23 at admission; during initial treatment, score averaged 27.",
+            "changes_over_time": "Score improved from 27 to 15 after increasing dose to 300mg/day, indicating a 44% improvement. Time spent on obsessions decreased by 87.5%."
+        }
+    ]
+}

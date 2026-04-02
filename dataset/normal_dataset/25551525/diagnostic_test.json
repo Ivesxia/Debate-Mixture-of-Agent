@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Leptin measurement",
+            "date": "Not specified",
+            "findings": "Leptin levels were high at 42.6 ng/ml.",
+            "changes_over_time": "Week -120: Leptin levels: 32.5 ng/ml; Week -25: Leptin levels: 42.6 ng/ml; Week 0: Leptin levels: 48.7 ng/ml; Week 1: Leptin levels: 59.6 ng/ml; Week 3: Leptin levels: 32.8 ng/ml; Week 9: Leptin levels: 20.0 ng/ml; Week 18: Leptin levels: 14.5 ng/ml"
+        },
+        {
+            "procedure_name": "Insulin measurement",
+            "date": "Not specified",
+            "findings": "Insulin levels were 19.2 mU/l when first measured.",
+            "changes_over_time": "Week 0: Insulin levels: 19.2 mU/l; Week 1: Insulin levels: 10.6 mU/l; Week 3: Insulin levels: 9.7 mU/l; Week 9: Insulin levels: 10.8 mU/l; Week 18: Insulin levels: 4.8 mU/l"
+        },
+        {
+            "procedure_name": "C-peptide measurement",
+            "date": "Not specified",
+            "findings": "C-peptide levels were 3.7 ng/ml when first measured.",
+            "changes_over_time": "Week 0: C-peptide levels: 3.7 ng/ml; Week 1: C-peptide levels: 3.0 ng/ml; Week 3: C-peptide levels: 2.9 ng/ml; Week 9: C-peptide levels: 2.7 ng/ml; Week 18: C-peptide levels: 1.7 ng/ml"
+        },
+        {
+            "procedure_name": "Triglycerides measurement",
+            "date": "Not specified",
+            "findings": "Triglyceride levels were 2.0 mmol/l in Week -25.",
+            "changes_over_time": "Week -25: Triglycerides: 2.0 mmol/l; Week 9: Triglycerides: 0.7 mmol/l; Week 18: Triglycerides: 0.4 mmol/l"
+        },
+        {
+            "procedure_name": "IGF-1 measurement",
+            "date": "Not specified",
+            "findings": "IGF-1 levels were <25 ng/ml when first measured.",
+            "changes_over_time": "Week -25: IGF-1 levels: <25 ng/ml; Week 0: IGF-1 levels: 36 ng/ml; Week 9: IGF-1 levels: 47 ng/ml; Week 18: IGF-1 levels: 57 ng/ml"
+        },
+        {
+            "procedure_name": "IGFBP-3 measurement",
+            "date": "Not specified",
+            "findings": "IGFBP-3 levels were 1600 ng/ml when first measured.",
+            "changes_over_time": "Week -25: IGFBP-3 levels: 1600 ng/ml; Week 0: IGFBP-3 levels: 2360 ng/ml; Week 9: IGFBP-3 levels: 3050 ng/ml; Week 18: IGFBP-3 levels: 2530 ng/ml"
+        },
+        {
+            "procedure_name": "Luteinizing hormone measurement",
+            "date": "Not specified",
+            "findings": "Luteinizing hormone levels were <0.10 U/l when first measured.",
+            "changes_over_time": "Week -25: Luteinizing hormone: <0.10 U/l; Week 0: Luteinizing hormone: <0.10 U/l; Week 9: Luteinizing hormone: 0.14 U/l"
+        },
+        {
+            "procedure_name": "Follicle-stimulating hormone measurement",
+            "date": "Not specified",
+            "findings": "Follicle-stimulating hormone levels were 0.93 U/l when first measured.",
+            "changes_over_time": "Week -25: Follicle-stimulating hormone: 0.93 U/l; Week 0: Follicle-stimulating hormone: 0.79 U/l; Week 9: Follicle-stimulating hormone: 1.39 U/l"
+        },
+        {
+            "procedure_name": "Aspartate aminotransferase measurement",
+            "date": "Not specified",
+            "findings": "Aspartate aminotransferase levels were 70 U/l when first measured.",
+            "changes_over_time": "Week -25: Aspartate aminotransferase: 70 U/l; Week 0: Aspartate aminotransferase: 110 U/l; Week 9: Aspartate aminotransferase: 43 U/l"
+        },
+        {
+            "procedure_name": "Alanine aminotransferase measurement",
+            "date": "Not specified",
+            "findings": "Alanine aminotransferase levels were 107 U/l when first measured.",
+            "changes_over_time": "Week -25: Alanine aminotransferase: 107 U/l; Week 0: Alanine aminotransferase: 130 U/l; Week 9: Alanine aminotransferase: 148 U/l; Week 18: Alanine aminotransferase: 36 U/l"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "DNA Sequencing",
+            "date": "Not specified",
+            "findings": "A novel homozygous transversion (c.298G→T) in exon 3 of LEP leading to an change from aspartic acid to tyrosine at position 100 (p.D100Y).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western Blot Analysis",
+            "date": "Not specified",
+            "findings": "The D100Y mutant leptin failed to induce the phosphorylation of Stat3, indicating that it is nonfunctional.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

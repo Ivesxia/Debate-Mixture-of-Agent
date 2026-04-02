@@ -1,0 +1,22 @@
+{
+    "Type": "urogenital",
+    "Number": 149,
+    "Selected": "Yes",
+    "Final Name": "Campomelic dysplasia",
+    "Case URL": 36467484,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 4-year-old individual assigned female at birth. The patient's parents are non-consanguineous.",
+        "Clinical Presentation": "The patient visited the genetic outpatient clinic for ambiguous genitalia and skeletal dysplasia. The patient was born via cesarean delivery and had a cleft palate, which was corrected at 4 months. The patient exhibited moderate developmental delay, characterized by being able to stand at 1 year of age and walk at 3 years of age after constant physiotherapy. At birth, the physicians described the appearance of external female genitalia. The patient had moderate conductive bilateral hearing loss, which was corrected with hearing aids.",
+        "Physical Examination": "Physical examination of the head revealed trigonocephaly, a protruding frontal region, almond-shaped eyes with antimongoloid deviation, a flat nasal bridge, a long philtrum, retromicrognathia, and a short neck. Limb malformations were observed, including prominent hips, shortening of the right lower limb, valgus knees, and rhizomelic arms.",
+        "Past Medical History": "The patient had a cleft palate, which was corrected at 4 months of age. The patient underwent constant physiotherapy for developmental delay.",
+        "Initial Test Results": "Radiography of the head revealed a vertebral fusion between C5 and C6. Radiography of the limbs revealed femur bowing, an underdeveloped acetabulum, and a femoral head. Abdominal ultrasonography revealed ovaries, a small uterus, and shortened vagina. Hormone analysis showed increased testosterone, luteinizing hormone, and follicle-stimulating hormone levels. A peripheral blood karyotype reported a 46XY with a positive SRY gene."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 4-year-old individual assigned female at birth. The patient's parents are non-consanguineous.",
+        "Clinical Presentation": "The patient visited the genetic outpatient clinic for ambiguous genitalia and skeletal dysplasia. The patient was born via cesarean delivery and had a cleft palate, which was corrected at 4 months. The patient exhibited moderate developmental delay, characterized by being able to stand at 1 year of age and walk at 3 years of age after constant physiotherapy. At birth, the physicians described the appearance of external female genitalia. The patient had moderate conductive bilateral hearing loss, which was corrected with hearing aids.",
+        "Physical Examination": "Physical examination of the head revealed trigonocephaly, a protruding frontal region, almond-shaped eyes with antimongoloid deviation, a flat nasal bridge, a long philtrum, retromicrognathia, and a short neck. Limb malformations were observed, including prominent hips, shortening of the right lower limb, valgus knees, and rhizomelic arms.",
+        "Past Medical History": "The patient had a cleft palate, which was corrected at 4 months of age. The patient underwent constant physiotherapy for developmental delay.",
+        "Initial Test Results": "Radiography of the head revealed a vertebral fusion between C5 and C6. Radiography of the limbs revealed femur bowing, an underdeveloped acetabulum, and a femoral head. Abdominal ultrasonography revealed ovaries, a small uterus, and shortened vagina. Hormone analysis showed increased testosterone, luteinizing hormone, and follicle-stimulating hormone levels. A peripheral blood karyotype reported a 46XY with a positive SRY gene.",
+        "Further Diagnostic Tests": "Brain magnetic resonance imaging showed Arnold–Chiari malformation type 1. Whole Exome Sequencing (WES) was performed on the mother, father, and patient. The sequencing identified 1,582 variants causing non-synonymous, stop-gain, and frameshift changes. After filtering, one nonsense heterozygote variant in the SOX9 gene of the patient was detected. The pathogenic variant was caused by a guanine to adenine change at the 344 bp (c.G344A), resulting in a tryptophan to a premature stop codon change at position 115 (p.Trp115*) of the HMG domain. The frequency of this variant was 0 in the Genome Aggregation Database and Exome Aggregation Consortium databases and was not reported in the Ensembl genome and ClinVar databases. The parents did not have the nonsense variant and were homozygous for the reference allele (G)."
+    }
+}

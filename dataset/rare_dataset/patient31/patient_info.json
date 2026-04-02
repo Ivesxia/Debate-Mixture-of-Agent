@@ -1,0 +1,22 @@
+{
+    "Type": "endocrine",
+    "Number": 31,
+    "Selected": "Yes",
+    "Final Name": "X-linked hypophosphatemia",
+    "Case URL": 36011303,
+    "Initial Presentation": {
+        "Basic Information": "The cases involve two siblings, a girl (Case 1) and a boy (Case 2), referred to the Genetics Department of a hospital in Oradea, Romania. The patients are from a family with young, unrelated parents.",
+        "Clinical Presentation": "Both siblings were referred for short stature and severe lower limb deformities. Case 1, a girl, was born at 40 weeks with a birth weight of 3000 g and birth length of 48 cm. Case 2, a boy, was born at 38 weeks with a birth weight of 4200 g and birth length of 50 cm. Both pregnancies had physiological evolution and vaginal delivery.",
+        "Physical Examination": "",
+        "Past Medical History": "The mother's maternal grandfather had disharmonic dwarfism, excruciating bone pain, waddling gait, and moderate genu varum deformity of the lower limbs.",
+        "Initial Test Results": "Laboratory tests were focused on the assessment of phosphorus, alkaline phosphatase, PTH and 1.25 (OH)2 vitamin D at periodic intervals of 3, 6 and 12 months, according to the protocol established by the Endocrinology Commission of the Romanian Health Ministry."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The cases involve two siblings, a girl (Case 1) and a boy (Case 2), referred to the Genetics Department of a hospital in Oradea, Romania. The patients are from a family with young, unrelated parents.",
+        "Clinical Presentation": "Both siblings were referred for short stature and severe lower limb deformities. Case 1, a girl, was born at 40 weeks with a birth weight of 3000 g and birth length of 48 cm. Case 2, a boy, was born at 38 weeks with a birth weight of 4200 g and birth length of 50 cm. Both pregnancies had physiological evolution and vaginal delivery.",
+        "Physical Examination": "",
+        "Past Medical History": "The mother's maternal grandfather had disharmonic dwarfism, excruciating bone pain, waddling gait, and moderate genu varum deformity of the lower limbs.",
+        "Initial Test Results": "Laboratory tests were focused on the assessment of phosphorus, alkaline phosphatase, PTH and 1.25 (OH)2 vitamin D at periodic intervals of 3, 6 and 12 months, according to the protocol established by the Endocrinology Commission of the Romanian Health Ministry.",
+        "Further Diagnostic Tests": "Molecular investigations were performed using next-generation sequencing (NGS) with a multi-gene panel of 13 genes selected based on associations with hypophosphatemia. The genes included in the panel were ALPL, CLCN5, CYP2R1, mCYP27B1, DMP1, ENPP1, FAH, FAM20C, FGF23, FGFR1, PHEX, SLC34A3, and VDR. Genomic DNA was extracted from peripheral blood lymphocytes using a bead-based method. The sequencing library was prepared by ligating sequencing adapters to both ends of DNA fragments and size-selected using the bead-based method. Regions of interest (exons and intronic targets) were targeted using a hybridization-based target capture method. The sequencing libraries were sequenced by Illumina's sequencing-by-synthesis method, using paired-end sequencing. Sequence alterations were confirmed using bi-directional Sanger sequencing. A heterozygous variant of PHEX was identified: c.565C > T, p.(Gln189 *), and classified as pathogenic."
+    }
+}

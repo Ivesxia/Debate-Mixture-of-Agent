@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White-cell count",
+            "date": "3 days before admission",
+            "findings": "5710 per mm3 (normal range: 4500–11,000)",
+            "changes_over_time": "Increased from 6490 (7 days before admission) to 8450 (5 days before admission) and then decreased to 5710 on admission."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "On admission",
+            "findings": "93,000 per mm3 (normal range: 150,000–400,000)",
+            "changes_over_time": "Decreased from 166,000 (3 days before admission) to 93,000 on admission."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "3 days before admission",
+            "findings": "424 U/liter (normal range: 120–246)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "On admission",
+            "findings": "5 mm/hr (normal range: 0–20)",
+            "changes_over_time": "Increased from 1 (7 days before admission) and 4 (3 days before admission) to 5 on admission."
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "3 days before admission",
+            "findings": "47.3 mg/liter (normal range: 0–8.0)",
+            "changes_over_time": "Increased from 6.0 (7 days before admission) to 48.5 (5 days before admission) and then decreased to 47.3 on admission."
+        },
+        {
+            "procedure_name": "Cerebrospinal fluid analysis",
+            "date": "On admission",
+            "findings": "63 white cells per mm3, with 18% segmented neutrophils, 64% lymphocytes, and 18% macrophages; glucose 45 mg/dl (normal range: 40–70), total protein 190 mg/dl (normal range: 15–45). Xanthochromia present.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood sodium level",
+            "date": "On admission",
+            "findings": "133 mmol per liter (normal range: 135–145)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "No evidence of an acute intracranial process; finding suggestive of an inferior basal ganglia cyst unchanged from previous imaging.",
+            "changes_over_time": "The finding of the inferior basal ganglia cyst was unchanged from the CT performed 5 years earlier."
+        },
+        {
+            "procedure_name": "MRI and magnetic resonance arteriography",
+            "date": "Not specified",
+            "findings": "Stable, scattered demyelinating plaques; no active demyelinating lesions; no evidence of venous sinus thrombosis or cavernous sinus thrombosis.",
+            "changes_over_time": "No changes over time; findings were stable."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified (performed on admission to the hospital)",
+            "findings": "Subtle leptomeningeal enhancement in the posterior fossa; T2-weighted FLAIR imaging showed signal hyperintensity in the sulci of the temporal and occipital lobes, and in the right posterior periatrial region corresponding to a punctate focus of restricted diffusion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Follow-up MRI of the head",
+            "date": "Not specified (10 days after admission)",
+            "findings": "New hydrocephalus; progressive and extensive leptomeningeal enhancement; abnormal enhancement in the choroid plexus and ependyma of the lateral ventricles; extensive periventricular signal hyperintensity throughout both cerebral hemispheres; areas of restricted diffusion.",
+            "changes_over_time": "Progression noted with new hydrocephalus and enhanced leptomeningeal pathology compared to previous MRI."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Opening pressure 28 cm of water. CSF: clear with slight turbidity; glucose 107 mg/dl; total protein 572 mg/dl; red cell count 68; white cell count 298. Differential count: segmented neutrophils 0, lymphocytes 64, macrophages 18. Xanthochromia present.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Diffuse theta slowing in the background, with no epileptiform activity.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lumbar puncture (repeat)",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Autopsy",
+            "date": "Not specified",
+            "findings": "Brain weight 1260 g. Leptomeningeal vessels: congestion with mild focal gray opacification. Corpus callosum: friable and necrotic. Lesions: sharply demarcated gray lesions in periventricular and deep white matter consistent with demyelinating plaques. Inflammation: extensive mononuclear inflammation with microglial nodules.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

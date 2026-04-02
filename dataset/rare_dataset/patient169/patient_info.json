@@ -1,0 +1,22 @@
+{
+    "Type": "cardiacmalformation",
+    "Number": 169,
+    "Selected": "Yes",
+    "Final Name": "Aortic arch interruption",
+    "Case URL": 38681957,
+    "Initial Presentation": {
+        "Basic Information": "A 28-year-old male patient from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to the hospital outpatient department with complaints of cough, chest pain, and upper respiratory tract symptoms including runny nose and sore throat. He has been taking three antihypertensive medications for his blood pressure: almondine 10 mg daily, hydrochlorothiazide 25, and enalapril 10 mg BID. Upon re-evaluation, a significant discrepancy in blood pressure was observed between the upper and lower extremities. The upper extremities registered a blood pressure of 150/100 mmHg, while the lower extremities registered 90/65 mmHg. The pulses in the lower extremities at the popliteal arteries and dorsalis pedis were feeble compared to the pulses felt in the bilateral radial arteries. After being informed about his condition and treatment options, the patient decided to defer surgery and continue with conservative medical treatment.",
+        "Physical Examination": "Blood pressure measurements were taken from both upper and lower extremities. Pulse examination was conducted on bilateral radial arteries, popliteal arteries, and dorsalis pedis.",
+        "Past Medical History": "The patient has had systemic hypertension for the past 13 years, being followed at different healthcare facilities.",
+        "Initial Test Results": "A complete blood count (CBC) was performed, which showed lymphocytosis. A chest X-ray (CXR) was also conducted, which revealed normal lung fields with no signs of pneumonia. However, examination of the osseous structures in the chest showed multiple subtle irregularities involving the bilateral inferior ribs, suggestive of inferior rib notching."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "A 28-year-old male patient from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to the hospital outpatient department with complaints of cough, chest pain, and upper respiratory tract symptoms including runny nose and sore throat. He has been taking three antihypertensive medications for his blood pressure: almondine 10 mg daily, hydrochlorothiazide 25, and enalapril 10 mg BID. Upon re-evaluation, a significant discrepancy in blood pressure was observed between the upper and lower extremities. The upper extremities registered a blood pressure of 150/100 mmHg, while the lower extremities registered 90/65 mmHg. The pulses in the lower extremities at the popliteal arteries and dorsalis pedis were feeble compared to the pulses felt in the bilateral radial arteries. After being informed about his condition and treatment options, the patient decided to defer surgery and continue with conservative medical treatment.",
+        "Physical Examination": "Blood pressure measurements were taken from both upper and lower extremities. Pulse examination was conducted on bilateral radial arteries, popliteal arteries, and dorsalis pedis.",
+        "Past Medical History": "The patient has had systemic hypertension for the past 13 years, being followed at different healthcare facilities.",
+        "Initial Test Results": "A complete blood count (CBC) was performed, which showed lymphocytosis. A chest X-ray (CXR) was also conducted, which revealed normal lung fields with no signs of pneumonia. However, examination of the osseous structures in the chest showed multiple subtle irregularities involving the bilateral inferior ribs, suggestive of inferior rib notching.",
+        "Further Diagnostic Tests": "A computed tomography angiography (CT-A) was performed. The CT-A revealed large collateral vessels all over the chest wall with tortuously dilated internal mammary arteries, posterior and anterior intercostal arteries, and large paravertebral and parascapular collateral vessels. Sagittal reconstructed images showed a complete discontinuity between the aortic arch and descending thoracic aorta, with a 1.5 cm gap. A 3D reconstruction displayed the distinct outline of the aorta interruption, with only collateral vessels supplying flow to the distal segment."
+    }
+}

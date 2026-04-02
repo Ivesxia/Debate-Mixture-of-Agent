@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit 31.7% (normal 37–47); Hemoglobin 10.4 g/dl (normal 12–16); White-cell count 1,800 per mm3 (normal 4,500–10,900); Platelet count 302,000 per mm3 (normal 130,000–400,000); Red-cell count 3,660,000 per mm3 (normal 4,200,000–5,400,000); Red-cell distribution width 15.8% (normal 11.5–14.5); Mean corpuscular volume 86.6 fl (normal 81–99); Mean corpuscular hemoglobin 28.4 pg (normal 27–31); Mean corpuscular hemoglobin concentration 32.8 g/dl (normal 33–37).",
+            "changes_over_time": "Hemoglobin decreased from 10.4 g/dl to 9.9 g/dl at admission; White-cell count increased from 1,800 per mm3 to 3,960 per mm3 at admission; Hematocrit changed from 31.7% to 31% at admission."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis",
+            "date": "Not specified",
+            "findings": "Color clear; Turbidity clear; Total nucleated cells 15 (predominantly neutrophils); White-cell differential: Neutrophils 96%, Lymphocytes 0%, Monocytes 4%; Glucose 47 mg/dl (normal 50–75); Protein 45 mg/dl (normal 5–55). Sample obtained via lumbar puncture.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear Antibodies",
+            "date": "Not specified",
+            "findings": "Positive at titer 1:40 with speckled pattern.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vitamin B12 Level",
+            "date": "Not specified",
+            "findings": "Result 378 (normal range >250).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Copper Level",
+            "date": "Not specified",
+            "findings": "Result 0.12 (normal range 0.75 to 1.45).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Zinc Level",
+            "date": "Not specified",
+            "findings": "Result 1.32 (normal range 0.66 to 1.10).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Mild abnormalities in the periventricular white matter consistent with a chronic small-vessel ischemic process.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the cervical, thoracic, and lumbar spine",
+            "date": "Not specified",
+            "findings": "Mild scattered degenerative changes of the spine, with no evidence of cord compression, nerve-root impingement, or a demyelinating process.",
+            "changes_over_time": "Hypoesthesia and weakness in the arms and legs did not improve, and the neurologic examination was unchanged from admission."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography and Nerve-Conduction Studies",
+            "date": "8 months before this admission",
+            "findings": "Presumptive diagnosis of chronic inflammatory demyelinating polyneuropathy (CIDP) was made; transient improvement in sensation and strength in her legs and hands was noted.",
+            "changes_over_time": "Hypoesthesia and weakness progressed to involve both arms."
+        },
+        {
+            "procedure_name": "Nerve-Conduction Studies and Needle Electromyography",
+            "date": "Not specified",
+            "findings": "Normal sensory responses except for mildly reduced amplitude of the right ulnar nerve; marked attenuation in motor responses, with severely reduced responses in fibular motor and posterior tibial muscles. Scattered fibrillation potentials were noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Somatosensory Evoked Potentials",
+            "date": "On the fifth hospital day",
+            "findings": "Right median somatosensory evoked potential was normal; absent P37 scalp waveform in the right tibial somatosensory evoked potential suggested disruption of central conduction.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

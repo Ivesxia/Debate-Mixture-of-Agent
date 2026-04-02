@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Whole-exome sequencing",
+            "date": "Not specified",
+            "findings": "Novely heterozygous variants in ACAN identified in affected individuals; Family 1 had a frameshift mutation (c.272delA), Family 2 had a splice donor site variant (c.2026G>A), and Family 3 had a missense variant (c.7064T>C). ACAN encodes aggrecan; these variants are associated with short stature, advanced bone age, and premature growth cessation.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "Chronologic age 5 years 2 months",
+            "findings": "In Family 1, markedly advanced bone age at 9.0 years for a chronologic age of 5 years 2 months.",
+            "changes_over_time": "Bone age has remained advanced approximately 4 years above chronologic age on repeat bone age assessments."
+        },
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "At 7 years and 5 months of age",
+            "findings": "Normal with no signs of skeletal dysplasia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "At age 11 years and 7 months",
+            "findings": "Advanced bone age of 13 years and 0 months (Family 3).",
+            "changes_over_time": "Repeat bone age assessments during GnRH analog treatment at chronologic age 12 years 5 months and at 13 years 5 months were read as 13 years and 0 months, confirming that GnRH agonist treatment successfully blocked bone age advancement."
+        },
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "At age 12 years 7 months",
+            "findings": "Bone age was advanced at 14 years and 0 months.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "Detected multiple osteochondral lesions along the weight-bearing parts of the medial femoral condyles consistent with osteochondritis dissecans.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone mineral density assessment using Dual X-ray Absorptiometry",
+            "date": "Not specified",
+            "findings": "Bone mineral densities in the normal range.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endocrine evaluation",
+            "date": "Not specified",
+            "findings": "Normal with no indications of GH deficiency, hypothyroidism, early puberty, or increased sex steroid production.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

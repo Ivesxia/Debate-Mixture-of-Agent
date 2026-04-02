@@ -1,0 +1,103 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Absolute eosinophil count: 10.9 × 10^9/L (normal range: 0.5 × 10^9/L); Total WBC count: 21.5 × 10^9/L.",
+            "changes_over_time": "Two years prior, the eosinophil count was 0.09 × 10^9/L."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Absolute eosinophil count: 5.2 × 10^9/L; WBC count: 12.4 × 10^9/L.",
+            "changes_over_time": "Two years prior, she had a normal CBC."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Absolute eosinophil count: 0.9 × 10^9/L; WBC count: 9.7 × 10^9/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Absolute eosinophil count: 0.5 × 10^9/L; WBC count: 6.6 × 10^9/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Two years prior",
+            "findings": "Eosinophil count was 0.09 × 10^9/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "40 days after onset of symptoms",
+            "findings": "Absolute eosinophil count: 4.7 × 10^9/L; WBC count: 9.4 × 10^9/L.",
+            "changes_over_time": "Three years prior, the eosinophil count was 0.1 × 10^9/L."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "Not specified",
+            "findings": "No bacterial pathogens and no parasites.",
+            "changes_over_time": "Case 5 returned 3 days later for CBC and fixed stool collection 40 days after onset of symptoms, where the absolute eosinophil count was 4.7 × 10⁹/L and revealed E. nana and large numbers of D. fragilis."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "Not specified",
+            "findings": "High numbers of D. fragilis, along with B. hominis and E. nana.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "Not specified",
+            "findings": "6 stool specimens did not reveal any parasites.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "Not specified",
+            "findings": "Stool microscopy revealed only D. fragilis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "40 days after onset of symptoms",
+            "findings": "E. nana and large numbers of D. fragilis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "12 months after completion of treatment",
+            "findings": "All cases remained symptom free and the absolute eosinophil count had returned to normal in all cases.",
+            "changes_over_time": "All eosinophil counts had normalized to 0.2 × 10⁹/L."
+        },
+        {
+            "procedure_name": "Stool Microscopy",
+            "date": "Not specified",
+            "findings": "High numbers of D. fragilis identified in cases 1, 2, and 5. Case 4 had negative stool microscopy.",
+            "changes_over_time": "Case 1: Revealed D. fragilis; 40 days after treatment, case 5 showed D. fragilis presence; case 4 remained asymptomatic despite positive PCR."
+        },
+        {
+            "procedure_name": "PCR",
+            "date": "Not specified",
+            "findings": "Confirmed positive for D. fragilis on pretreatment specimens.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Real-Time Polymerase Chain Reaction (PCR)",
+            "date": "Not specified",
+            "findings": "All patients with gastrointestinal symptoms or eosinophilia confirmed positive for D. fragilis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "Excluded malignancy.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

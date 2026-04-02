@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Identified several heterozygous variants in CTNNA1, deemed 'probably damaging' or 'disease-causing'.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Short-wavelength autofluorescence (SW-AF)",
+            "date": "Not specified",
+            "findings": "Macular pigmentary changes, linear pigmentary changes, subtle macular pigmentary changes, and peripheral scalloped atrophic areas.",
+            "changes_over_time": "Increased SW-AF abnormalities slightly more evident than at first visit after four years."
+        },
+        {
+            "procedure_name": "Near infrared (NIR) reflectance",
+            "date": "Not specified",
+            "findings": "Hyperpigmented lines radiating from fovea, macular atrophy.",
+            "changes_over_time": "Eighteen years later, visual acuities decreased with marked macular atrophy."
+        },
+        {
+            "procedure_name": "Optical coherence tomography (OCT)",
+            "date": "Not specified",
+            "findings": "Macular pattern dystrophy.",
+            "changes_over_time": "Visual acuities unchanged after 21 months."
+        },
+        {
+            "procedure_name": "Color fundus imaging",
+            "date": "Not specified",
+            "findings": "Foveal atrophy and pigmentary mottling of the macula.",
+            "changes_over_time": "Visual acuities recorded as 20/80 (right) and 20/200 (left) at the latest visit aged 79."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initially 20/20 (right) and 20/17 (left). Five months later, recorded acuity was 20/30 bilaterally.",
+            "changes_over_time": "Decreased visual acuity over five months."
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initially 20/40 bilaterally. Three months later, recorded visual acuity was 20/30 bilaterally.",
+            "changes_over_time": "Improved visual acuity over three months."
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initial acuity of 20/17 bilaterally; unchanged 11 months later.",
+            "changes_over_time": "No change in visual acuity."
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initially 20/20 bilaterally; unchanged after 21 months.",
+            "changes_over_time": "No change in visual acuity."
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initially 20/30 (right) and 20/17 (left); unchanged 10 months later.",
+            "changes_over_time": "No change in visual acuity."
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initially 20/20; after four years, visual acuity was 20/17 bilaterally.",
+            "changes_over_time": "Slight improvement in visual acuity over four years."
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Initially 20/125 (right) and 20/30 (left); at latest visit aged 79, visual acuities were 20/80 (right) and 20/200 (left).",
+            "changes_over_time": "Decreased visual acuity over several years."
+        },
+        {
+            "procedure_name": "Electrophysiology",
+            "date": "Not specified",
+            "findings": "Normal generalised rod and cone system function, but a high incidence of generalised RPE dysfunction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Visual acuities varied among patients: 20/20, 20/30, 20/40, etc., reflecting different levels of visual disturbance.",
+            "changes_over_time": "Some patients showed changes over time, for instance, visual acuity of one patient decreased from 20/20 to 20/60 over eighteen years."
+        },
+        {
+            "procedure_name": "Fundus Examination",
+            "date": "Not specified",
+            "findings": "Noted abnormalities such as macular pigmentary changes and hyperpigmented lines.",
+            "changes_over_time": "Some abnormalities remained unchanged over time, while others showed progression, e.g., marked macular atrophy noted in one case."
+        }
+    ]
+}

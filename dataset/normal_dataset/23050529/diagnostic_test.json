@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Cell Count",
+            "date": "Not specified",
+            "findings": "8600 per cubic millimeter, with 80% granulocytes, 14% lymphocytes, and 6% monocytes (normal range)",
+            "changes_over_time": "Increased to 10,900 per cubic millimeter with 85% neutrophils, 9% lymphocytes, and 6% monocytes."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis",
+            "date": "Not specified",
+            "findings": "Tube 1 appeared bloody with gradual clearing; Tube 1: white-cell count 9 per cubic millimeter, red-cell count 10,000 per cubic millimeter, protein level 58 mg per deciliter, glucose level 62 mg per deciliter. Tube 4: white-cell count 1 per cubic millimeter, red-cell count 54 per cubic millimeter. No organisms were seen on Gram’s staining.",
+            "changes_over_time": "CSF analysis showed a decrease in white-cell count from tube 1 to tube 4."
+        },
+        {
+            "procedure_name": "Lipid Panel",
+            "date": "After angiography",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Metabolic Panel",
+            "date": "After angiography",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Coagulation and Hypercoagulability Studies",
+            "date": "After angiography",
+            "findings": "Normal results, except for a positive lupus anticoagulant test.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Hyperdense basilar-artery sign.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT angiography (CTA)",
+            "date": "Not specified",
+            "findings": "Occlusive thrombus extending from the midportion to the distal portion of the basilar artery.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Abnormal signal changes in the brain stem; early ischemic changes involving basis pontis bilaterally; small areas of restricted diffusion in left thalamus and left midbrain.",
+            "changes_over_time": "Postprocedural MRI showed findings similar to those seen on MRI at the other hospital; some regression of the lesion of the basis pontis, mostly on its ventral aspect; no new areas of infarcts."
+        },
+        {
+            "procedure_name": "Cerebral angiography",
+            "date": "Not specified",
+            "findings": "Complete occlusion of the basilar artery just above the origin of the anterior inferior cerebellar artery with a small amount of collateral flow from the territory of the anterior inferior cerebellar artery to the territory of the superior cerebellar artery.",
+            "changes_over_time": "Complete reperfusion of the posterior circulation vessels and no residual thrombus observed after the procedure."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transthoracic and transesophageal echocardiography",
+            "date": "After angiography",
+            "findings": "Small patent foramen ovale with left-to-right shunting at rest and right-to-left shunting during Valsalva maneuver.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "After angiography",
+            "findings": "No atrial fibrillation, occasional premature ventricular contractions, and premature atrial contractions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specifically mentioned in the extracted text.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

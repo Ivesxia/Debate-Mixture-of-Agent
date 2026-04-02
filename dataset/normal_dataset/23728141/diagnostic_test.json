@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White blood cell count: 3000 cells/mm3 (42% neutrophils, 10% lymphocytes, 1% monocytes, 44% eosinophils, 2% bands); hemoglobin: 12.7 g/dL; platelet count: 117 × 10^9/L; CD4 T cell count: 141 cells/mm3; CD4/CD8 ratio: 0.99; lymphocyte distribution: 98% T cells (normal 60%-80%), with B and NK cell lymphopenia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cell Count (2007)",
+            "date": "August 2007",
+            "findings": "Lymphocyte count: 270 cells/mm3 (lymphocytopenia); monocyte count: 27 cells/mm3 (monocytopenia); absolute neutrophil count: 64 cells/mm3 (neutropenia).",
+            "changes_over_time": "Developed neutropenia two months later that responded well to treatment with granulocyte colony-stimulating factor."
+        },
+        {
+            "procedure_name": "Serum Testing",
+            "date": "Not specified",
+            "findings": "Immunoglobulin levels within normal range; bacterial culture negative; serum cryptococcal antigen negative; serum galactomannan negative; urine histoplasma antigen negative; Coccidioides immitis negative; Histoplasma capsulatum negative; serum immunoglobulin M negative; serum immunoglobulin G negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Synovial Fluid Analysis",
+            "date": "Not specified",
+            "findings": "White cell count: 1600 cells/mm3 with neutrophil predominance; bacterial culture negative; fungal culture negative; AFB culture negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Heterozygous mutation in GATA2 (c.1186C > T; p.R396W).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) of the Chest",
+            "date": "Not specified",
+            "findings": "Patchy and nodular pulmonary infiltrates within the right middle, left upper, and left lower lobes with associated mediastinal lymphadenopathy measuring up to 1.2 cm in diameter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) of the Abdomen",
+            "date": "Not specified",
+            "findings": "Multiple enhancing hypervascular lesions throughout the liver measuring up to 1.2 cm and a 2.3-cm heterogeneous mass with nodular enhancement in the right lobe of the liver.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Hypocellularity with granulocytic hypoplasia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Panniculitis consistent with erythema nodosum.",
+            "changes_over_time": "Negative bacterial, fungal, and AFB cultures."
+        },
+        {
+            "procedure_name": "Percutaneous fine-needle aspiration biopsy",
+            "date": "Not specified",
+            "findings": "EBV-associated smooth muscle tumor.",
+            "changes_over_time": "Negative bacterial, fungal, and AFB cultures."
+        },
+        {
+            "procedure_name": "Transbronchial biopsy",
+            "date": "Not specified",
+            "findings": "Nonnecrotizing granulomas.",
+            "changes_over_time": "Negative fungal and AFB stains."
+        }
+    ]
+}

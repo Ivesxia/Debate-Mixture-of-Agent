@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count 11,800 per cubic millimeter; hemoglobin level 11.2 g per deciliter; mean corpuscular volume 99.6 fl; platelet count 450,000 per cubic millimeter.",
+            "changes_over_time": "White-cell count increased to 32,000 per cubic millimeter, then to 34,700 per cubic millimeter in 5 hours. Platelet count decreased to 122,000 per cubic millimeter, then to 136,000 per cubic millimeter."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Alanine aminotransferase 68 U per liter (normal range, 12 to 60); aspartate aminotransferase 84 U per liter (normal range, 17 to 42); alkaline phosphatase 313 U per liter (normal range, 31 to 95); total bilirubin 8.2 mg per deciliter (normal range, 0.2 to 1.3); direct bilirubin 4.6 mg per deciliter (normal level, <0.8); INR 1.1; albumin 3.6 g per deciliter.",
+            "changes_over_time": "The alkaline phosphatase level shows a history of elevation that may reflect biliary stricture but no specific recent changes mentioned."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "1+ protein, 4+ blood, 2 red cells per high-power field, and 7 white cells per high-power field.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Peripheral-blood smear",
+            "date": "Not specified",
+            "findings": "Vacuolated neutrophils with toxic granulations and Döhle bodies, polychromasia, anemia, and mild thrombocytopenia. No schistocytes, spherocytes, bite cells, or intracellular organisms.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gram's staining of blood cultures",
+            "date": "Not specified",
+            "findings": "Revealed gram-positive rods.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography of the right upper quadrant",
+            "date": "Not specified",
+            "findings": "3-cm complex cystic lesion in the right hepatic lobe; no biliary dilatation, ascites, portal-vein or hepatic-vein thrombosis, or radiographic evidence of cirrhosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis without contrast enhancement",
+            "date": "Not specified",
+            "findings": "3.6-cm air-containing cavity in the posterior right hepatic lobe consistent with a hepatic abscess; no biliary dilatation, hepatic-vein or portal-vein thrombosis, ascites, or radiographic evidence of cirrhosis.",
+            "changes_over_time": "White-cell count increased from 32,000 to 34,700 per cubic millimeter; platelet count increased to 136,000 per cubic millimeter; INR increased to 1.5."
+        },
+        {
+            "procedure_name": "CT scan of the head without contrast enhancement",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

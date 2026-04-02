@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Whole exome sequencing",
+            "date": "Not specified",
+            "findings": "The proband was homozygous for SLC18A3 c.1078G.C, p.Gly360Arg, which is not reported in world populations but has a carrier frequency of 1:30 in healthy Yemeni Jews. Homozygosity of SLC18A3 c.1078G.C, p.Gly360Arg was revealed in the affected brothers but not in other family members.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western Blot Analysis",
+            "date": "Not specified",
+            "findings": "Undetectable levels of the mutant VAChT protein in the stably transfected lines.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Delayed myelination with normal size and structure of ventricles and corpus callosum. Normal kidneys, thymus, liver, spleen, and pancreas were visualized.",
+            "changes_over_time": "At 3 months, brain atrophy was first noticed in head ultrasound and CT."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "Illustrates the endotracheal tube and widespread opacities in both lungs.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Head ultrasound",
+            "date": "First 3 months of life; 3 months of age",
+            "findings": "Normal head ultrasounds were observed at the first 3 months of life. Normal at first; brain atrophy was first noted at 3 months.",
+            "changes_over_time": "Normal at 1, 2, and 3 months; at 3 months, brain atrophy was first noticed; structural changes noted as brain atrophy progressed over time."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Brainstem Evoked Response Audiometry",
+            "date": "Not specified",
+            "findings": "Hearing threshold of 60 dB in the right ear and 80 dB in the left ear, with prolonged absolute latencies and interpeak interval latencies for waves I to VI.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

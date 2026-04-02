@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Fecal Calprotectin",
+            "date": "7 months before current presentation",
+            "findings": "243 μg per gram (reference range, <50)",
+            "changes_over_time": "Increased to 2144 μg per gram two months before current admission, then more than 3000 μg per gram 7 weeks before current admission"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "7 months before current presentation",
+            "findings": "36.3% (reference range, 36–46)",
+            "changes_over_time": "Decreased to 32.7% 7 weeks before current presentation, then to 31% on current presentation"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "7 months before current presentation",
+            "findings": "11.4 g/dL (reference range, 12–16)",
+            "changes_over_time": "Decreased to 10.6 g/dL 7 weeks before current presentation, then to 9.5 g/dL on current presentation"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "7 months before current presentation",
+            "findings": "6270 per mm3 (reference range, 4500–11,000)",
+            "changes_over_time": "Increased to 9390 per mm3 7 weeks before current presentation, then decreased to 9030 per mm3 on current presentation"
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "7 months before current presentation",
+            "findings": "33.4 mg/L (reference range, <8)",
+            "changes_over_time": "Increased to 120 mg/L 7 weeks before current presentation, then to 141.6 mg/L on current presentation"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "7 months before current presentation",
+            "findings": "32 mm/hr (reference range, 0–20)",
+            "changes_over_time": "Increased to 66 mm/hr 7 weeks before current presentation, then decreased to 57 mm/hr on current presentation"
+        },
+        {
+            "procedure_name": "Interferon-γ Release Assay",
+            "date": "Not specified",
+            "findings": "Negative for Mycobacterium tuberculosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Mild dilatation and fecalization of the distal small intestine.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT with small-bowel enterography",
+            "date": "One month later (Not an exact date provided)",
+            "findings": "Mild circumferential wall thickening of the proximal ascending colon and distal ileum and prominent lymph nodes in the right lower quadrant.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance enterography",
+            "date": "3 months before current admission (Not an exact date provided)",
+            "findings": "Thickening and edema of the ascending colon, cecum, and terminal ileum, with surrounding changes consistent with inflammation and marked contrast enhancement.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "On current presentation (Not an exact date provided)",
+            "findings": "Diffuse thickening and enhancement of the ascending colon, cecum, and terminal ileum, with surrounding changes consistent with inflammation, minimal free peritoneal fluid, and multiple enlarged mesenteric lymph nodes.",
+            "changes_over_time": "Persistent, contiguous thickening of the terminal ileum, cecum, and ascending colon. Findings were noted to have progressive worsening in follow-up imaging leading to surgery."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "Linear scarring in the right apex, small pulmonary nodules in the right upper lobe, nonenlarged mediastinal lymph nodes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Seven months before current presentation",
+            "findings": "Normal terminal ileum; inflammation primarily in the cecum.",
+            "changes_over_time": "The inflammation was later observed to have deep ulcerations in the right side of the colon upon follow-up."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Erythematous, granular, hemorrhagic, ulcerated mucosa in the proximal ascending colon and cecum, findings consistent with severe active colitis.",
+            "changes_over_time": "Progressive worsening of clinical symptoms and progressive mucosal inflammation were noted."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy specimens of the ileum and ascending colon showed normal mucosa; a biopsy specimen of the cecum showed evidence of active chronic colitis consistent with Crohn’s disease.",
+            "changes_over_time": "The findings changed to show severe active colitis with marked ulceration in subsequent examinations."
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Not specified",
+            "findings": "Normal results, but gastric biopsy specimens showed evidence of Helicobacter pylori gastritis.",
+            "changes_over_time": "The gastritis showed near resolution after treatment for H. pylori."
+        },
+        {
+            "procedure_name": "Bronchoscopy with Bronchoalveolar Lavage",
+            "date": "Not specified",
+            "findings": "Examination of smears for acid-fast bacilli was negative; cultures of a paratracheal lymph node grew Mycobacterium tuberculosis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

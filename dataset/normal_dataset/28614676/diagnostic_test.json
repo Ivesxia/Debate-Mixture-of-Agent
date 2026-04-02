@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Specific gravity higher than 1.030, pH of 6.0, 4+ ketones, and 1+ protein by dipstick.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Laboratory Data",
+            "date": "On Admission",
+            "findings": "White-cell count 9200 per mm3 (normal range: 4500–13,500); Neutrophils 74.8% (normal range: 40–59); Lymphocytes 18.7% (normal range: 33–48); Monocytes 5.5% (normal range: 4–11); Eosinophils 0.4% (normal range: 0–8); Basophils 0.4% (normal range: 0–3); Sodium 136 mmol/liter (normal range: 135–145); Potassium 5.2 mmol/liter (normal range: 3.4–4.8); Chloride 100 mmol/liter (normal range: 100–108); Carbon dioxide 21.0 mmol/liter (normal range: 23.0–31.9); Plasma anion gap 15 mmol/liter (normal range: 3–15); Albumin 5.5 g/dl (normal range: 3.3–5.0); Phosphorus 4.4 mg/dl (normal range: 4.5–5.5).",
+            "changes_over_time": "Mild hyperkalemia was initially noted but was likely a laboratory error (hemolysis), as a second sample revealed a normal potassium level."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Videofluoroscopic swallowing study",
+            "date": "Not specified",
+            "findings": "No clinical signs of oropharyngeal dysphagia were observed; however, the patient exhibited diminished oral motor skills.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Barium swallow examination",
+            "date": "Not specified",
+            "findings": "Assessment was deferred due to no concerns about esophageal issues.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia at a rate of 110 beats per minute, PR interval of 116 msec, corrected QT interval of 422 msec, and evidence of incomplete right bundle-branch block.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Speech Pathology Evaluation",
+            "date": "Not specified",
+            "findings": "Normal functioning in oral anatomy, observed diminished oral motor skills with anterior tongue position during swallowing, and signs of behavioral dysphagia.",
+            "changes_over_time": "Improvement in oral motor coordination was reported after verbal and visual instructions and practice with boluses of applesauce."
+        }
+    ]
+}

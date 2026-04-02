@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lipid Panel",
+            "date": "1/15/14",
+            "findings": "Total cholesterol 200 mg/dL; HDL cholesterol 45 mg/dL; systolic BP 160 mm Hg; smoker: Yes; 10-year ASCVD risk 19.0%.",
+            "changes_over_time": "10-year ASCVD risk decreased from 19.0% at the first visit to 8.5% at the second visit on 3/15/14, and further decreased to 7.8% at the third visit on 9/15/14."
+        },
+        {
+            "procedure_name": "Lipid Panel",
+            "date": "3/15/14",
+            "findings": "Total cholesterol 190 mg/dL; HDL cholesterol 47 mg/dL; systolic BP 140 mm Hg; smoker: No; 10-year ASCVD risk 8.5%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lipid Panel",
+            "date": "9/15/14",
+            "findings": "Total cholesterol 185 mg/dL; HDL cholesterol 48 mg/dL; systolic BP 130 mm Hg; smoker: No; 10-year ASCVD risk 7.8%.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "ASCVD Risk Calculation",
+            "date": "1/15/2014",
+            "findings": "10-year ASCVD risk calculated to be 19.0%.",
+            "changes_over_time": "Risk score reduced to 8.5% at 3/15/2014 and further to 7.8% at 9/15/2014."
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "Type": "endocrine",
+    "Number": 182,
+    "Selected": "Yes",
+    "Final Name": "Carcinoid syndrome",
+    "Case URL": 38455854,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 66-year-old woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to the emergency department with complaints of daily watery diarrhea for the previous 18 months. The diarrhea episodes were progressively becoming more frequent over time (up to 15 times a day, even during the night) and did not improve with fasting. She also reported anorexia, unquantified weight loss and night sweats, but denied episodes of flushing. The patient was started on ocreotide LAR with marked symptom improvement and stability of the lesions on 68-Ga DOTATOC PET/CT scan. However, she eventually developed progression of the disease with liver failure and passed away after 2 years of follow-up.",
+        "Physical Examination": "On admission, the patient was described as dehydrated, hypertensive (BP 190/90 mmHg) and tachycardic (HR 110 bpm). A palpable painful hepatomegaly and marked confluent telangiectasias of the nose and malar regions were also evident.",
+        "Past Medical History": "The patient had a history of smoking and uncontrolled hypertension.",
+        "Initial Test Results": "Initial laboratory tests revealed elevated inflammatory markers, mild hyponatremia and hypokalemia with normal kidney function, hypoalbuminemia, direct hyperbilirubinemia, and elevated cholestatic liver enzymes. Abdominal ultrasonography confirmed hepatomegaly with multiple space-occupying lesions consistent with diffuse liver metastasis. A transthoracic echocardiogram exhibited thickening and retraction of the tricuspid valve leaflets, as well as moderate to severe regurgitation, coherent with carcinoid heart disease."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 66-year-old woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to the emergency department with complaints of daily watery diarrhea for the previous 18 months. The diarrhea episodes were progressively becoming more frequent over time (up to 15 times a day, even during the night) and did not improve with fasting. She also reported anorexia, unquantified weight loss and night sweats, but denied episodes of flushing. The patient was started on ocreotide LAR with marked symptom improvement and stability of the lesions on 68-Ga DOTATOC PET/CT scan. However, she eventually developed progression of the disease with liver failure and passed away after 2 years of follow-up.",
+        "Physical Examination": "On admission, the patient was described as dehydrated, hypertensive (BP 190/90 mmHg) and tachycardic (HR 110 bpm). A palpable painful hepatomegaly and marked confluent telangiectasias of the nose and malar regions were also evident.",
+        "Past Medical History": "The patient had a history of smoking and uncontrolled hypertension.",
+        "Initial Test Results": "Initial laboratory tests revealed elevated inflammatory markers, mild hyponatremia and hypokalemia with normal kidney function, hypoalbuminemia, direct hyperbilirubinemia, and elevated cholestatic liver enzymes. Abdominal ultrasonography confirmed hepatomegaly with multiple space-occupying lesions consistent with diffuse liver metastasis. A transthoracic echocardiogram exhibited thickening and retraction of the tricuspid valve leaflets, as well as moderate to severe regurgitation, coherent with carcinoid heart disease.",
+        "Further Diagnostic Tests": "Computed tomography scan of the chest, abdomen and pelvis was remarkable for a hypervascular intraluminal mass in the terminal ileum, hepatomegaly (207 mm) with more than 10 solid hypervascular lesions with necrotic/cystic areas, the largest measuring 108 mm, as well as bilateral ovarian metastatic nodules. Further laboratory tests documented high blood levels of chromogranin A (441.7 ng/mL) and elevated 24-h urinary 5-hydrocyindoleacetic acid (5-HIAA) concentration (>75 mg/day). A liver biopsy was performed, establishing the diagnosis of well differentiated NET G1. Staging was completed with a 68-Ga DOTATOC PET/CT scan, which also revealed previously undetected vertebral metastatic focus."
+    }
+}

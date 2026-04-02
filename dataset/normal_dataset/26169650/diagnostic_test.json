@@ -1,0 +1,24 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Suggestive of severe mitral regurgitation; images were technically suboptimal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiogram",
+            "date": "6 months after the accident",
+            "findings": "Intact mitral leaflets with no evidence of endocarditis or paravalvular abscess. Marked disruption and fistulization of the anterior mitral annulus with a 9 × 7 mm irregularly shaped opening located at the base of the A2/A3 mitral valve scallops. Systolic left ventricular-to-left atrial flow through the fistula with Doppler signal characteristic of mitral regurgitation. Biventricular cavity size, systolic function, and estimated pulmonary artery systolic pressure were within normal limits.",
+            "changes_over_time": "Demonstrated an acquired left ventricular to left atrial fistula as a result of rapid deceleration injury from a fall."
+        },
+        {
+            "procedure_name": "Screening transthoracic echocardiogram",
+            "date": "5 years before the accident",
+            "findings": "Normal, without evidence of valvular pathology.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

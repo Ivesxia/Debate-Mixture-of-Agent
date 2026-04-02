@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemogram",
+            "date": "Not specified",
+            "findings": "Mild thrombocytopenia of 90,000 platelets/μL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid studies",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "A depressed serum thyroid-stimulating hormone at <0.01 mIU/L and an elevated free thyroxine level at 4.3 ng/mL were later observed."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Severe global left ventricular systolic dysfunction with a left ventricular ejection fraction of 10% and mild left ventricular dilatation with an end-diastolic internal diameter of 5.4 cm. Mild mitral, tricuspid, and aortic valvular insufficiency, as well as mild left atrial dilatation (diameter 4.2 cm).",
+            "changes_over_time": "Recovery of systolic function, with left ventricular ejection fraction of 60% recorded on repeat echocardiogram 1 month after initial presentation; left ventricular ejection fraction of 60% one month after restoration of sinus rhythm."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram (repeat)",
+            "date": "1 month after initial presentation / 1 month after restoration of sinus rhythm",
+            "findings": "Recovery of systolic function, with a left ventricular ejection fraction of 60%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiography",
+            "date": "Not specified",
+            "findings": "Corroborated findings of severe left ventricular systolic dysfunction and excluded intracardiac thrombus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "The absence of delayed enhancement may suggest potential reversibility of left ventricular dysfunction.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation (AF) with an average ventricular rate of 123 bpm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardioversion",
+            "date": "Not specified",
+            "findings": "Restoration of sinus rhythm.",
+            "changes_over_time": "Patient remained free of cardiac symptoms for >2 years, but presented with recurrent rapid AF within 1 week."
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "3 months after cardioversion",
+            "findings": "No evidence of recurrent atrial fibrillation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "12 months after cardioversion",
+            "findings": "No evidence of recurrent atrial fibrillation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrophysiological study",
+            "date": "Not specified",
+            "findings": "Revealed typical atrial flutter.",
+            "changes_over_time": "Radiofrequency ablation was performed along the cavotricuspid isthmus, with resultant restoration of sinus rhythm."
+        }
+    ]
+}

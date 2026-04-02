@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Posteroanterior Chest Radiograph",
+            "date": "Not specified",
+            "findings": "3 round metallic objects projecting over the upper esophagus; presence of 3 round metallic objects in the esophagus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lateral Neck Radiograph",
+            "date": "3 days later",
+            "findings": "Retropharyngeal soft tissue thickening and emphysema (retropharyngeal gas observed on follow-up radiographic imaging 3 days after initial imaging).",
+            "changes_over_time": "Airway displacement anteriorly but otherwise normal in appearance."
+        },
+        {
+            "procedure_name": "Contrast Esophagram",
+            "date": "3 days after initial procedure",
+            "findings": "Leakage confirmed in the esophagus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Esophagoscopy",
+            "date": "Not specified",
+            "findings": "Endoscopic evaluation showed a large, irregular foreign body comprised of metal and plastic; plastic portions were not visible on prior radiograph; no mucosal injury was revealed.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "8 days before this admission",
+            "findings": "Hematocrit: 42.9% (Normal range: 41.0–53.0) - Normal; Hemoglobin: 13.6 g/dL (Normal range: 13.5–17.5) - Normal; White-cell count: 9300 per mm3 (Normal range: 4500–11,000) - Normal; Neutrophils: 86% (Normal range: 40-70) - High; Lymphocytes: 9% (Normal range: 22-44) - Low; Monocytes: 4% (Normal range: 4-11) - Normal; Eosinophils: 1% (Normal range: 0-8) - Normal; Mean corpuscular volume: 87 μm3 (Normal range: 80-100) - Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "on admission",
+            "findings": "Hematocrit: 38.0% (Normal range: 41.0–53.0) - Low; Hemoglobin: 12.3 g/dL (Normal range: 13.5–17.5) - Low; White-cell count: 7500 per mm3 (Normal range: 4500–11,000) - Normal; Neutrophils: 96.4% (Normal range: 40-70) - High; Lymphocytes: 2.8% (Normal range: 22-44) - Low; Monocytes: 0.7% (Normal range: 4-11) - Low; Eosinophils: 0% (Normal range: 0-8) - Normal; Mean corpuscular volume: 84 μm3 (Normal range: 80-100) - Normal",
+            "changes_over_time": "Lymphocytes decreased from 9% to 2.8% and Hemoglobin decreased from 13.6 g/dL to 12.3 g/dL"
+        },
+        {
+            "procedure_name": "B-type natriuretic peptide (BNP)",
+            "date": "8 days before this admission",
+            "findings": "988.5 pg/ml (Normal range: 0–300) - High",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "1,3-β-D-glucan assay",
+            "date": "on the first hospital day",
+            "findings": "370 pg per milliliter (Reference range: <60) - High; Positive at 370 pg per milliliter (reference range <60)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HIV testing",
+            "date": "on the first hospital day",
+            "findings": "Positive - HIV infection confirmed",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4+ T-cell count",
+            "date": "on the first hospital day",
+            "findings": "5 per milliliter (4.1%) - Very low (CD4 count indicating AIDS)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HIV RNA (viral load)",
+            "date": "on the first hospital day",
+            "findings": "200,000 copies per milliliter - High",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "5 months before admission",
+            "findings": "Moderately severe centrilobular emphysema with bilateral lower-lobe basilar opacities, which may represent mild atelectasis, aspiration, or pneumonia. The main pulmonary artery was dilated.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Approximately 7 weeks before admission",
+            "findings": "Emphysema with bronchial-wall thickening and new tree-in-bud and small nodular and reticular opacities in the lower lobes, right middle lobe, and lingula. A new irregular nodular opacity in the right lower lobe measured 1.8 cm by 1.4 cm, considered to represent aspiration or pneumonia. No evidence of pulmonary emboli.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Posteroanterior and lateral chest radiographs",
+            "date": "Not specified",
+            "findings": "New hazy opacities in both lungs, most prominently in the right middle lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Bilateral ground-glass opacities, more severe in the right middle lobe, right lower lobe, and superior segment of left lower lobe; less severe in the upper lobes. Tree-in-bud and nodular opacities from the previous CT had resolved, consistent with resolved pneumonia. No evidence of mediastinal or hilar lymphadenopathy or pleural effusions. No traction bronchiectasis or honeycombing.",
+            "changes_over_time": "The previously noted tree-in-bud and nodular opacities had resolved."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Stress Echocardiogram",
+            "date": "Three months before admission",
+            "findings": "Fair-to-poor exercise capacity consistent with deconditioning, left ventricular ejection fraction of 65%, diastolic dysfunction, estimated pulmonary-artery pressure of 45 mm Hg",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "On arrival at the hospital",
+            "findings": "Sinus rhythm at a rate of 91 beats per minute, with occasional premature ventricular complexes and possible premature atrial complexes with aberrant conduction",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Induced Sputum Testing",
+            "date": "First hospital day",
+            "findings": "Positive immunofluorescence assay for Pneumocystis jirovecii",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Catheterization",
+            "date": "One day before admission",
+            "findings": "Normal coronary arteries, mean pulmonary-capillary wedge pressure of 13 mm Hg, pulmonary-artery pressure of 39/20 mm Hg (mean, 28), no evidence of left-to-right shunting",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

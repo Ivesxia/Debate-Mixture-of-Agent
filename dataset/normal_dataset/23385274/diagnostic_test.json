@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Free Testosterone Level",
+            "date": "Not specified",
+            "findings": "Nearly undetectable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prolactin Level",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyrotropin Level",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Estradiol Level",
+            "date": "Not specified",
+            "findings": "66 pg/mL (reference range for adult men: 8-43 pg/mL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total Cholesterol",
+            "date": "Not specified",
+            "findings": "117 mg/dL (3.03 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Low-Density Lipoprotein Cholesterol",
+            "date": "Not specified",
+            "findings": "51 mg/dL (1.32 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "High-Density Lipoprotein Cholesterol",
+            "date": "Not specified",
+            "findings": "51 mg/dL (1.32 mmol/L)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Hormone Therapy",
+            "date": "Not specified",
+            "findings": "With estrogen therapy, her free testosterone level is nearly undetectable, prolactin and thyrotropin levels are within normal limits, and estradiol level is 66 pg/mL (reference range for adult men, 8-43 pg/mL). Total cholesterol is 117 mg/dL, low-density lipoprotein cholesterol is 51 mg/dL, and high-density lipoprotein cholesterol is 51 mg/dL.",
+            "changes_over_time": "Ms L began with spironolactone without estrogen, which caused a lack of drive or energy. After starting estrogen, she reported a significant improvement in her mood and feelings."
+        },
+        {
+            "procedure_name": "Psychological Evaluation",
+            "date": "Not specified",
+            "findings": "Ms L participated in 3 years of psychotherapy, which facilitated her physical and social transition.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

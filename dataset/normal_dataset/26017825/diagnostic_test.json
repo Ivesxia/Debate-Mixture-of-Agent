@@ -1,0 +1,164 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Alanine aminotransferase (ALT)",
+            "date": "Not specified",
+            "findings": "59 U per liter (reference range, 7 to 30) - outside normal range.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Aspartate aminotransferase (AST)",
+            "date": "Not specified",
+            "findings": "33 U per liter (reference range, 9 to 32) - outside normal range.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete blood count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alkaline phosphatase",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total bilirubin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total protein",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Albumin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Globulin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coagulation tests",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal function tests",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing of tumor tissue (EGFR)",
+            "date": "Not specified",
+            "findings": "Deletion of 15 bp in exon 19 of the epidermal growth factor receptor gene (EGFR).",
+            "changes_over_time": "Subsequent genetic testing of pleural fluid revealed an additional point mutation (EGFR T790M) known to confer resistance to tyrosine kinase inhibitors."
+        },
+        {
+            "procedure_name": "Genetic testing of pleural fluid (EGFR T790M)",
+            "date": "Not specified",
+            "findings": "Point mutation resulting in amino acid substitution of methionine for threonine at position 790 in exon 20.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Findings suggestive of pneumonia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Nine months before evaluation",
+            "findings": "An irregular mass (3.5 cm by 3.7 cm by 5.0 cm) in the anterior right upper lobe, multiple pleural nodules (most <1 cm), mediastinal and right hilar lymphadenopathy (nodes ≤12 mm).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Three months after starting erlotinib therapy",
+            "findings": "Decrease in size of pulmonary nodules and up to eight new mixed lytic and sclerotic vertebral lesions.",
+            "changes_over_time": "Reportedly revealed a decrease in size and number of pulmonary nodules."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "18 days before the evaluation",
+            "findings": "Enlargement of the dominant mass in the right upper lobe and a new pleural effusion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Twelve months after initial presentation",
+            "findings": "Enlargement of the dominant mass in the right upper lobe and right pleural effusion, new lung nodules.",
+            "changes_over_time": "Findings consistent with disease progression."
+        },
+        {
+            "procedure_name": "CT of the chest and abdomen",
+            "date": "Eighteen months after initial presentation",
+            "findings": "New mediastinal lymphadenopathy and a new heterogeneously enhancing liver metastasis.",
+            "changes_over_time": "Findings consistent with progression of diffuse osseous metastatic disease."
+        },
+        {
+            "procedure_name": "MRI of the thoracic spine",
+            "date": "Two days after initial evaluation",
+            "findings": "Multiple enhancing lesions in the thoracic vertebrae, consistent with osseous metastatic disease.",
+            "changes_over_time": "Findings consistent with progression of diffuse osseous metastatic disease."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy of pretracheal lymph node",
+            "date": "Not specified",
+            "findings": "Multiple lymph-node fragments had been almost completely replaced by metastatic tumor deposits consistent with poorly differentiated adenocarcinoma. Immunohistochemical staining for thyroid transcription factor 1 was positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracentesis of pleural effusion",
+            "date": "Not specified",
+            "findings": "Pleural fluid contained cells consistent with known adenocarcinoma.",
+            "changes_over_time": "Only a small amount of fluid could be removed; the procedure caused worsening pain."
+        },
+        {
+            "procedure_name": "Intrathecal drug delivery trial",
+            "date": "Not specified",
+            "findings": "Provided effective analgesia initially.",
+            "changes_over_time": "Pain began to escalate after several weeks, requiring readmission."
+        },
+        {
+            "procedure_name": "Palliative sedation initiation",
+            "date": "Not specified",
+            "findings": "Patient did not report any pain for the first 24 hours.",
+            "changes_over_time": "After 24 hours, patient awoke in severe pain despite increases in sedation medication, leading to an adjustment in the regimen."
+        }
+    ]
+}

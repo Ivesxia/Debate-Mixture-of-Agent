@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit (%): 33.0 (normal range 41–53); Hemoglobin (g/dl): 11.2 (normal range 13.5–17.5); White-cell count (per mm3): 1150 (normal range 4000–11,000); Differential count (%): Neutrophils 31.2 (normal range 54–62), Lymphocytes 60.9 (25–33), Monocytes 7.0 (4.7–12), Eosinophils 0.0 (0–3), Band forms 0.3 (0–7), Basophils 0.9 (0–3); Platelet count (per mm3): 37000 (normal range 150,000–450,000); Red-cell count (per mm3): 3620000 (normal range 4,000,000–5,900,000); Mean corpuscular volume (fl): 91.2 (normal range 80–100); Red-cell distribution width (%): 15.9 (normal range 11.5–14.5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Alkaline phosphatase (U/liter): 77 (normal range 32–100); Bilirubin (mg/dl) — Total: 0.7 (normal range 0–1.2), Direct: 0.2 (normal range 0–0.2); Alanine aminotransferase (U/liter): 25 (normal range 10–50); Aspartate aminotransferase (U/liter): 33 (normal range 15–41).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Examination of peripheral-blood smear",
+            "date": "Not specified",
+            "findings": "Evidence of anisocytosis, hypochromia, and a few large platelets; no evidence of blasts or hemolysis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Enlarged subcarinal, right hilar, and diaphragmatic pericaval lymph nodes; enlarged spleen measuring 18.3 cm; retroperitoneal lymphadenopathy including a portacaval lymph node measuring 3.2 cm, an aortocaval lymph node measuring 1.2 cm, and a superior pancreatic lymph node measuring 2.9 cm",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the right humerus and forearm",
+            "date": "Not specified",
+            "findings": "Rim-enhancing fluid collection measuring 3.1 cm in the extensor compartment of the mid-forearm; overlying skin thickening and subcutaneous edema along the dorsal forearm; no evidence of acute fracture or dislocation",
+            "changes_over_time": "Fluid collection was aspirated the day after admission"
+        },
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "Fluid collection in the right forearm",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ultrasonographic guided fluid aspiration",
+            "date": "Not specified",
+            "findings": "Fluid collection in the right forearm was identified and subsequently aspirated.",
+            "changes_over_time": "Fluid aspirated grew methicillin-susceptible Staphylococcus aureus."
+        },
+        {
+            "procedure_name": "Bone marrow aspiration and biopsy",
+            "date": "Not specified",
+            "findings": "Results: Dry tap. Hypercellular marrow with an interstitial infiltrate of atypical small lymphoid cells. Biopsy remark: Hypercellular marrow with atypical lymphoid cells suggestive of hairy-cell leukemia.",
+            "changes_over_time": "Initial aspiration yielded a ‘dry tap’."
+        }
+    ]
+}

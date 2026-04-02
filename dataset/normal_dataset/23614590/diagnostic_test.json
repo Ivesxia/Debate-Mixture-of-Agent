@@ -1,0 +1,176 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "1 yr prior",
+            "findings": "Reference range 35.0–45.0%; result 35.6%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "6 mo prior",
+            "findings": "Reference range 35.0–45.0%; result 34.9%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "3 mo prior",
+            "findings": "Reference range 35.0–45.0%; result 33.1%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "on admission",
+            "findings": "Reference range 35.0–45.0%; result 30.9%.",
+            "changes_over_time": "Decreased from 35.6% to 30.9% over the course of 1 year"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "1 yr prior",
+            "findings": "Reference range 11.5–15.5 g/dL; result 12.0 g/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "6 mo prior",
+            "findings": "Reference range 11.5–15.5 g/dL; result 11.5 g/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "3 mo prior",
+            "findings": "Reference range 11.5–15.5 g/dL; result 11.5 g/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "on admission",
+            "findings": "Reference range 11.5–15.5 g/dL; result 10.6 g/dL.",
+            "changes_over_time": "Decreased from 12.0 g/dL to 10.6 g/dL over the course of 1 year"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "1 yr prior",
+            "findings": "Reference range 5000–14,500 per mm3; result 12,000 per mm3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "6 mo prior",
+            "findings": "Reference range 5000–14,500 per mm3; result 14,600 per mm3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "3 mo prior",
+            "findings": "Reference range 5000–14,500 per mm3; result 8800 per mm3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "on admission",
+            "findings": "Reference range 5000–14,500 per mm3; result 7800 per mm3.",
+            "changes_over_time": "Decreased from 14,600 to 7800 over the course of 1 year"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "1 yr prior",
+            "findings": "Reference range 0–17 mm/hr; result 41 mm/hr.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "6 mo prior",
+            "findings": "Reference range 0–17 mm/hr; result 66 mm/hr.",
+            "changes_over_time": "Increased from 41 to 66 mm/hr over the course of 1 year"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "3 mo prior",
+            "findings": "Reference range 0–17 mm/hr; result 60 mm/hr.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "Reference range 0–17 mm/hr; elevated levels were noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "on admission",
+            "findings": "Reference threshold >3.0 mg/dL; result 8.3 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "on admission",
+            "findings": "Reference range 110–210 U/liter; result 517 U/liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ferritin",
+            "date": "on admission",
+            "findings": "Reference range 10–200 ng/ml; result 470 ng/ml.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs of the left forearm",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiograph of the right knee",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Not specified",
+            "findings": "Multiple subcentimeter left axillary lymph nodes; mixed lytic and sclerotic lesions involving multiple vertebral bodies and the sternum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the abdomen",
+            "date": "Not specified",
+            "findings": "Multiple hypodense lesions in the liver; enlarged kidneys with multiple bilateral hypodense lesions; a large abdominal mass measuring 10.8 cm by 8.3 cm by 12.2 cm; a small amount of ascites; retroperitoneal lymphadenopathy up to 2.5 cm in diameter; mottled lytic-sclerotic appearance of the skeleton without pathologic fractures.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "Not specified",
+            "findings": "Moderate radiotracer uptake in the abdominal mass, multiple lymph nodes, intense uptake in multiple bones.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "A diffuse proliferation of monotonous cells consistent with primitive hematopoietic cells; positive for B-cell marker PAX5 and markers of lymphoid blasts (TdT and CD10).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow aspiration",
+            "date": "Not specified",
+            "findings": "Extensive involvement by the same population of lymphoid blasts.",
+            "changes_over_time": "At the end of four weeks of therapy, there were 4% leukemic blasts remaining in the bone marrow."
+        },
+        {
+            "procedure_name": "Flow cytometric analysis",
+            "date": "Not specified",
+            "findings": "Positive for B-cell marker CD19, CD10, TdT; weakly positive for CD45; negative for mature B-cell marker CD20 and primordial stem-cell marker CD34.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "To establish whether central nervous system disease is present.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

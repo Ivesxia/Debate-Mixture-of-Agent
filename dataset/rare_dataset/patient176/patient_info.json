@@ -1,0 +1,22 @@
+{
+    "Type": "embryogenesis",
+    "Number": 176,
+    "Selected": "Yes",
+    "Final Name": "Non-immune hydrops fetalis",
+    "Case URL": 38149215,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 23-year-old pregnant woman referred to a fetal medicine center due to fetal hydrops. The gestational age at the time of examination was 22 weeks.",
+        "Clinical Presentation": "The patient was referred to the fetal medicine center due to fetal hydrops. Ultrasound examination at 22 weeks of gestation revealed generalized skin edema, bilateral pleural effusions, and peritoneal effusions in the fetus. The patient had a previous pregnancy at 20 weeks with a fetus showing nonimmune fetal hydrops. In the current pregnancy, after genetic testing revealed the cause, the parents opted to terminate the pregnancy at 27 weeks and 4 days.",
+        "Physical Examination": "A thorough systematic ultrasound examination of the fetus was performed at 22 weeks of gestation. The examination revealed generalized skin edema, bilateral pleural effusions, and peritoneal effusions in the fetus. A normal Doppler, normal placenta, and amniotic fluid were found, without any structural anomalies or signs of fetal anemia.",
+        "Past Medical History": "The patient had a previous pregnancy with a fetus showing nonimmune fetal hydrops at 20 weeks of gestation. Amniocentesis sampling of the first fetus demonstrated a normal male karyotype and no alterations in the copy number variations (CNVs) test. Whole Exome Sequencing (WES) was not performed during the first pregnancy.",
+        "Initial Test Results": "TORCH screening, blood routine examinations, hepatorenal function tests, and maternal serum indirect Coombs test showed no abnormal changes. Amniocentesis was performed, which indicated no abnormalities in chromosome karyotype analysis or in copy number variations (CNVs)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 23-year-old pregnant woman referred to a fetal medicine center due to fetal hydrops. The gestational age at the time of examination was 22 weeks.",
+        "Clinical Presentation": "The patient was referred to the fetal medicine center due to fetal hydrops. Ultrasound examination at 22 weeks of gestation revealed generalized skin edema, bilateral pleural effusions, and peritoneal effusions in the fetus. The patient had a previous pregnancy at 20 weeks with a fetus showing nonimmune fetal hydrops. In the current pregnancy, after genetic testing revealed the cause, the parents opted to terminate the pregnancy at 27 weeks and 4 days.",
+        "Physical Examination": "A thorough systematic ultrasound examination of the fetus was performed at 22 weeks of gestation. The examination revealed generalized skin edema, bilateral pleural effusions, and peritoneal effusions in the fetus. A normal Doppler, normal placenta, and amniotic fluid were found, without any structural anomalies or signs of fetal anemia.",
+        "Past Medical History": "The patient had a previous pregnancy with a fetus showing nonimmune fetal hydrops at 20 weeks of gestation. Amniocentesis sampling of the first fetus demonstrated a normal male karyotype and no alterations in the copy number variations (CNVs) test. Whole Exome Sequencing (WES) was not performed during the first pregnancy.",
+        "Initial Test Results": "TORCH screening, blood routine examinations, hepatorenal function tests, and maternal serum indirect Coombs test showed no abnormal changes. Amniocentesis was performed, which indicated no abnormalities in chromosome karyotype analysis or in copy number variations (CNVs).",
+        "Further Diagnostic Tests": "A trio-based Whole Exome Sequencing (WES) targeted to the fetal hydrops phenotype was performed. DNA samples were collected from the amniotic fluid and the peripheral blood of the pregnant patient. The WES revealed two homozygous variants in the GUSB gene and one in the CHD7 gene. Further analysis identified a homozygous missense variant c.1324G > A in exon 8 of the GUSB gene on chromosome 7, causing a single amino acid substitution (p. Ala442Thr). This variant was not included in the HGMD, Clinvar, ExAC, gnomAD, or the 1000 Genomes database. Bioinformatics analysis predicted the variant to be deleterious. Both parents were found to be heterozygous carriers of this GUSB gene variant. Sanger sequencing of DNA from the previous edema fetus also revealed the presence of this mutation."
+    }
+}

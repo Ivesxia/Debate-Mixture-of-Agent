@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "No pathological entities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "No pathological entities.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "High ICP (38 mm Hg) during initial measurement.",
+            "changes_over_time": "Four months later, another lumbar puncture revealed very high ICP (29 mm Hg). High ICP recorded during two separate lumbar punctures with no noted improvement over time."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Very high ICP (29 mm Hg) on subsequent measurement.",
+            "changes_over_time": "Performed four months after the initial lumbar puncture; no noted improvement over time between the two lumbar punctures."
+        },
+        {
+            "procedure_name": "Neurovent-P-tel sensor implantation",
+            "date": "Not specified",
+            "findings": "Initially recorded very high ICP over 15 mm Hg before surgery. Initially monitored for 11 months; showed good correlation and reliability during long-term monitoring with minimal zero drift after 11 months.",
+            "changes_over_time": "After bariatric (gastric bypass) surgery, normal ICP values were recorded and ICP returned to normal physiological levels; the patient’s visual fields improved."
+        },
+        {
+            "procedure_name": "Codman Microsensor ICP transducer implantation",
+            "date": "Not specified",
+            "findings": "ICP measurements confirmed that both sensors recorded values within the reference range at every time point and showed reliable data.",
+            "changes_over_time": "No significant changes in registration correlated between ICP readings and the patient's headaches. A correlation was observed between the recordings, with changes when Valsalva maneuvers were performed."
+        },
+        {
+            "procedure_name": "Visual field campimetry",
+            "date": "Not specified",
+            "findings": "Indicated increasing visual impairment.",
+            "changes_over_time": "Minimal visual improvement noted post-surgery."
+        },
+        {
+            "procedure_name": "Fundoscopy",
+            "date": "Not specified",
+            "findings": "Optic nerve edema observed.",
+            "changes_over_time": "Resolution of the optic nerve edema after gastric bypass surgery."
+        }
+    ]
+}

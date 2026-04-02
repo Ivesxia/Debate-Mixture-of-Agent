@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood C-reactive protein",
+            "date": "Not specified",
+            "findings": "2.0 mg per deciliter (reference range, 0 to 0.9)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "30 mm per hour (reference range, <10)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antistreptolysin O titer",
+            "date": "Not specified",
+            "findings": "400 IU per milliliter (reference range, 0 to 200)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Clear, yellow urine, specific gravity of 1.014, pH of 5.5 with no glucose, ketones, bilirubin, protein, blood, or nitrates by dipstick; sediment examination revealed no red cells, white cells, bacteria, or casts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete blood count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes, glucose, creatine kinase, C3, and C4 tests",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tests for hepatitis B and C virus, and HIV",
+            "date": "Not specified",
+            "findings": "All tests negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Normal cardiac silhouette; no consolidations or pleural effusions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the tibia, fibula, and foot",
+            "date": "Not specified",
+            "findings": "Normal osseous structures without fractures or cortical erosions; diffuse nonspecific edema of the soft tissues of the ankle and proximal dorsal foot without abscesses or deep fascial thickening.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Leukocytoclastic vasculitis confirmed by hematoxylin and eosin staining. Hematoxylin and eosin staining revealed a superficial and mid-dermal perivascular and interstitial inflammatory infiltrate consisting predominantly of neutrophils, with prominent leukocytoclasis, neutrophil nuclear dust, erythrocyte extravasation, and focal fibrinoid necrosis of the vessel walls. Direct immunofluorescence staining revealed positive granular perivascular immunoreactivity for IgA, C3, and fibrin.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

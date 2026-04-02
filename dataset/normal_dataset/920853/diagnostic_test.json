@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Phenytoin Level",
+            "date": "Not specified",
+            "findings": "Trace",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skull X-rays",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computerized Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG (Waking and Sleeping)",
+            "date": "Not specified",
+            "findings": "Waking EEG: Unremarkable. Sleeping EEG: Unremarkable. Normal EEG findings were reported.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neurological examination",
+            "date": "Not specified",
+            "findings": "Neurological examination was unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Psychiatric evaluation",
+            "date": "Not specified",
+            "findings": "Several attacks that seemed to confirm the diagnosis of hysteria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up visit",
+            "date": "Not specified",
+            "findings": "Number of attacks decreased strikingly from three or more severe attacks a day to three severe episodes.",
+            "changes_over_time": "This change was observed after resuming diphenylhydantoin."
+        }
+    ]
+}

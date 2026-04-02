@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathologic examination",
+            "date": "Not specified",
+            "findings": "Identified the tumor as a myxoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic examination",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "March 2012",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "August 2012",
+            "findings": "Left ventricular tumor affecting the mitral annulus.",
+            "changes_over_time": "New intracardiac tumor formation identified."
+        },
+        {
+            "procedure_name": "Transesophageal echocardiography",
+            "date": "August 2012",
+            "findings": "Left-ventricular tumor.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "New intracardiac tumor formation in the left ventricle affecting the mitral annulus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

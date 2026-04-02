@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count was 5800 per cubic millimeter (reference range, 4500 to 11,000). 73% neutrophils (reference range, 40 to 70), 14% lymphocytes (reference range, 22 to 44), 6% monocytes (reference range, 4 to 11), and 7% eosinophils (reference range, 0 to 8).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "Blood level of C-reactive protein was 9.7 mg per liter (reference range, <8.0, negative for inflammation).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiotensin-Converting Enzyme (ACE) Test",
+            "date": "Not specified",
+            "findings": "Blood level of ACE was 55 U per liter (reference range, 8 to 53).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hepatitis B Surface Antigen Test",
+            "date": "Not specified",
+            "findings": "Hepatitis B virus surface antigen negative; hepatitis B virus surface antibodies positive.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography of the abdomen",
+            "date": "Not specified",
+            "findings": "Multiple rounded, hypoechoic areas in the spleen, which was not enlarged; no evidence of cholelithiasis or cholecystitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Numerous ill-defined, hypoattenuating lesions, 1 to 2 cm in diameter, in the spleen; bilateral, dependent atelectasis in the lungs; a hypoattenuating lesion in the liver, measuring less than 1 cm in diameter; small, nonspecific retroperitoneal and mesenteric lymph nodes.",
+            "changes_over_time": "The hypoattenuating lesion in the liver was slightly increased in size from a study 8 years earlier."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Ill-defined opacity in the left apex, overlying the end of the first rib, and a rounded opacity in the left hilar region.",
+            "changes_over_time": "A follow-up chest radiograph obtained a year after the initial presentation showed resolution of the opacities in the left upper lobe and persistent mild hilar lymphadenopathy."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "2 days after discharge",
+            "findings": "Mediastinal lymphadenopathy, bilateral hilar lymphadenopathy, enlarged anterior diaphragmatic lymph node (1.2 cm in diameter), clustered nodular opacities within the lung in a perilymphatic distribution, multiple splenic lesions, a hypervascular lesion in the posterior right lobe of the liver, and a hypodense lesion (0.6 cm) in the left lobe of the liver thought to represent a hepatic cyst.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "One year after initial presentation",
+            "findings": "Resolution of opacities in the left upper lobe and persistent mild hilar lymphadenopathy.",
+            "changes_over_time": "One year after initial presentation showed resolution of opacities."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm, with a borderline early-repolarization abnormality and T-wave inversions in leads V1 and V2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy with endobronchial ultrasound-guided needle biopsies",
+            "date": "Not specified",
+            "findings": "Revealed faint mucosal granularity in the right-sided airways, particularly the posterior right bronchus intermedius and right-lower-lobe bronchus. Biopsies showed non-necrotizing granulomas.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

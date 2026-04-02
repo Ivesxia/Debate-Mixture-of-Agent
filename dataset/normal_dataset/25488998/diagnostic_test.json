@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase (CK)",
+            "date": "At age 56 years",
+            "findings": "Elevated CK levels (800 – 2,600 U/L)",
+            "changes_over_time": "Persistently elevated CK levels"
+        },
+        {
+            "procedure_name": "Creatine Kinase (CK)",
+            "date": "Not specified",
+            "findings": "CK value was elevated at 1,421 U/L (normal <336).",
+            "changes_over_time": "CK remained persistently elevated (800 – 2,600 U/L) from age 56 years to diagnosis."
+        },
+        {
+            "procedure_name": "Creatine Kinase (CK)",
+            "date": "Not specified",
+            "findings": "CK value was elevated at 1,100 U/L (normal <336).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatine Kinase (CK)",
+            "date": "Not specified",
+            "findings": "CK value was elevated at 534 U/L (normal <336).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic Testing for SBMA",
+            "date": "Not specified",
+            "findings": "Increased trinucleotide CAG repeats (43, normal #36 repeats)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Nerve Conduction Studies (NCS)",
+            "date": "Not specified",
+            "findings": "Reduced or absent sensory nerve action potential (SNAP) amplitudes of the upper and lower limb sensory nerves.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Diffuse neurogenic changes in the cranial, cervico-thoracic, and lumbosacral segments with fibrillation potentials.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Muscle Biopsy (quadriceps)",
+            "date": "Not specified",
+            "findings": "Chronic neurogenic changes with mild myopathic changes (few necrotic fibers, rare regenerating fibers, increased internalized nuclei, fiber splitting) in quadriceps muscle.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Muscle Biopsy (pectoralis major)",
+            "date": "Not specified",
+            "findings": "Chronic neurogenic changes, mild myopathic changes, small collections of perimysial inflammatory cells.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

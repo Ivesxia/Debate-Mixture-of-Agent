@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hydatidosis serology by indirect hemagglutination",
+            "date": "Not specified",
+            "findings": "Positive (1:128)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the lumbar spine",
+            "date": "Not specified",
+            "findings": "A multicystic intradural extramedullary mass extending from L3 till the sacrococcyx and a paravertebral multivesicular cystic mass with extension toward the iliac fossa, suggestive of a multivesicular hydatid cyst.",
+            "changes_over_time": "Control MRI 1 month later showed significant improvement of the intradural component; MRI after 10 months of treatment showed further reduction of lesion size and disappearance of the daughter cysts but no cyst calcification."
+        },
+        {
+            "procedure_name": "Computed tomography scan",
+            "date": "Not specified",
+            "findings": "No cystic lesions in lungs, liver, or brain.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Histology",
+            "date": "Not specified",
+            "findings": "Cyst sheathed with a fibrous capsule, outer layer with multi-nucleated giant cells and chronic inflammatory cells. Laminated hyaline and acellular membrane with a germinal layer where brood capsules were identified.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

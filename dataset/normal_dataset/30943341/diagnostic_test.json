@@ -1,0 +1,67 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Leukocyte count 6200 cells per microliter; hemoglobin level 14.4 g per deciliter; hematocrit 41.7%; platelet count 76,000 cells per microliter.",
+            "changes_over_time": "Platelet count decreased from 131,000 cells per microliter 3 weeks previously."
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "N-terminal pro–brain natriuretic peptide",
+            "date": "Not specified",
+            "findings": "278 pg per deciliter (normal range, 0 to 900).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "< 0.01 ng per milliliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial Blood Gas Analysis",
+            "date": "Not specified",
+            "findings": "pH 7.48; PaCO2 28 mm Hg; PaO2 54 mm Hg.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Operative resection of the tricuspid-valve mass and closure of patent foramen ovale",
+            "date": "Not specified",
+            "findings": "A poorly organized thrombus with extensive calcification was found on microscopic examination.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiography",
+            "date": "Not specified",
+            "findings": "Moderate scoliosis; normal heart size; clear lung fields; an indwelling port catheter with the tip positioned in the right atrium.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic Angiography (CTA) of the chest",
+            "date": "Not specified",
+            "findings": "Several small segmental and subsegmental pulmonary emboli on the right side, which were slightly decreased in size from the previous study.",
+            "changes_over_time": "Slightly decreased in size from the previous study."
+        },
+        {
+            "procedure_name": "Transthoracic Echocardiogram",
+            "date": "Not specified",
+            "findings": "Normal biventricular function; a large pedunculated mass on the atrial side of the tricuspid valve; moderate tricuspid regurgitation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiographic Study with Agitated Saline",
+            "date": "Not specified",
+            "findings": "Early microbubble appearance on the left side of the heart, consistent with interatrial shunting/indicating intra-cardiac shunting.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

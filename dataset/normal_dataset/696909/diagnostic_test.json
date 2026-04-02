@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum calcium",
+            "date": "Not specified",
+            "findings": "10.8 mg/dl (upper limit of normal 8.8-11.0 mg/dl)",
+            "changes_over_time": "3 years before admission: 9.7 mg/dl; 2 years before: 10.6 mg/dl; 1 year before: 11.3 mg/dl; at time of asterixis: 12.0 mg/dl; after discharge: 10.5 mg/dl."
+        },
+        {
+            "procedure_name": "Parathyroid hormone (PTH) level",
+            "date": "2 weeks after the 10th ECT",
+            "findings": "44 pEq/ml, elevated.",
+            "changes_over_time": "Repeat PTH level 1 month after discharge was 35 pEq/ml, which is still consistent with primary hyperparathyroidism."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skull films",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain scan",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Showed generalized slowing, a pattern consistent with the presence of a metabolic encephalopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electroconvulsive Therapy (ECT)",
+            "date": "Not specified",
+            "findings": "After the third ECT, the patient showed increased interest in her appearance and activities. Bilateral upper limb asterixis developed after the 7th and 10th ECTs.",
+            "changes_over_time": "Depression improved with each ECT, and asterixis suggested a metabolic encephalopathy leading to the diagnosis of primary hyperparathyroidism. Follow-up calcium levels remained above normal and phosphorus levels continued to be below normal."
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Anemia and thrombocytopenia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolyte Panel",
+            "date": "Not specified",
+            "findings": "Hyponatremia and other electrolyte disturbances.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Not specified",
+            "findings": "Positive for methicillin-sensitive Staphylococcus aureus for 1 week after admission.",
+            "changes_over_time": "Remained positive despite appropriate antibiotic therapy."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Elevated liver function tests.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Synovial Fluid Analysis",
+            "date": "Not specified",
+            "findings": "Synovial fluid grew MRSA.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Left pleural effusion",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest computed tomography",
+            "date": "Not specified",
+            "findings": "Septic pulmonary emboli and cavitations",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal Echocardiography (TEE)",
+            "date": "Not specified",
+            "findings": "2 vegetations on the anterior leaflet of the tricuspid valve, the larger measuring 2.0 × 1.8 cm.",
+            "changes_over_time": "Repeat TEE after several weeks of antibiotic therapy showed resolution of vegetations on the tricuspid valve."
+        },
+        {
+            "procedure_name": "Transesophageal Echocardiography (TEE)",
+            "date": "Not specified",
+            "findings": "Multiple vegetations on the tricuspid leaflets, the largest 2.5 cm × 1.5 cm, likely perforating the leaflet",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Pericarditis with ST segment changes present.",
+            "changes_over_time": "Repeat ECG after intravenous antibiotic treatment showed resolution of the ST segment changes seen on initial presentation."
+        }
+    ]
+}

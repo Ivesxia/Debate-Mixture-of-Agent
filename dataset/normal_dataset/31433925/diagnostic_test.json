@@ -1,0 +1,128 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count & Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urea Nitrogen",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lactate",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bilirubin",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Albumin",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Aspartate Aminotransferase (AST)",
+            "date": "Not specified",
+            "findings": "162 U per liter (reference range, 9 to 32) - Out of normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "Not specified",
+            "findings": "52 U per liter (reference range, 7 to 33) - Out of normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ethanol",
+            "date": "Not specified",
+            "findings": "Not detected in the blood",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Human Chorionic Gonadotropin",
+            "date": "Not specified",
+            "findings": "Not detected in the urine",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Toxicology Screen",
+            "date": "Not specified",
+            "findings": "Positive for opioids and cocaine metabolites",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiography of the Neck, Chest, and Abdomen",
+            "date": "Not specified",
+            "findings": "Normal, without a visible radiopaque foreign body",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Gallbladder wall thickening and trace perihepatic fluid - Consistent with acute hepatitis; no evidence of pneumoperitoneum or foreign body; no evidence of a radiopaque foreign body.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lateral image of the right elbow",
+            "date": "Not specified",
+            "findings": "Posterior dislocation of the elbow with impaction of the olecranon process of the ulna into the distal humerus outside the olecranon fossa.",
+            "changes_over_time": "Subsequent images confirmed normal alignment after closed reduction and splinting."
+        },
+        {
+            "procedure_name": "Anteroposterior image of the right elbow",
+            "date": "Not specified",
+            "findings": "Dislocation of the elbow with malalignment of the ulnotrochlear and radiocapitellar joints.",
+            "changes_over_time": "Subsequent images confirmed normal alignment after closed reduction and splinting."
+        },
+        {
+            "procedure_name": "Lateral and Anteroposterior Images of the Right Elbow after Closed Reduction",
+            "date": "Not specified",
+            "findings": "Normal alignment of the ulnotrochlear and radiocapitellar joints.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lateral image of the left elbow",
+            "date": "Not specified",
+            "findings": "Posterior dislocation of the left elbow with a fragment from a displaced fracture of the trochlea.",
+            "changes_over_time": "Initial findings showed dislocation, later reduced and casted."
+        },
+        {
+            "procedure_name": "Lateral Image of the Left Elbow after Reduction and Casting",
+            "date": "Not specified",
+            "findings": "Normal alignment with the presence of a cast. Reduction achieved and a long-arm circumferential fiberglass cast was placed.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Unchanged from a tracing obtained 10 years earlier."
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "Hb 4.3 mmol/l, MCV 57.4 fl, ferritin 1 ug/l",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Iron supplementation",
+            "date": "Three months later",
+            "findings": "Anaemia completely resolved, ferritin level normalised",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Iron supplementation",
+            "date": "Follow-up visit",
+            "findings": "Anaemia resolved, ferritin levels remained low",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Iron supplementation",
+            "date": "Not specified",
+            "findings": "Hb, MCV, and ferritin-level normalised",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Video Capsule Endoscopy (VCE)",
+            "date": "Not specified",
+            "findings": "Normal results; excluded focal gastrointestinal blood loss, coeliac disease, infection with Helicobacter pylori, and inflammatory bowel disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastroscopy",
+            "date": "Not specified",
+            "findings": "No abnormalities; gastric biopsies negative for H. pylori; no signs of villous atrophy or infection with Giardia lamblia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

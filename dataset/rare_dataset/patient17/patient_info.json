@@ -1,0 +1,22 @@
+{
+    "Type": "Cardiacmalformation",
+    "Number": 17,
+    "Selected": "Yes",
+    "Final Name": "Congenital mitral stenosis",
+    "Case URL": 35799201,
+    "Initial Presentation": {
+        "Basic Information": "A 31-year-old pregnant woman (gravida 1, para 0) referred at 25 weeks’ gestation. Geographic location: Chicago, IL, USA. Race: Not specified. Gender: Female.",
+        "Clinical Presentation": "The patient was referred for fetal echocardiography at 25 weeks’ gestation. Echocardiographic examination showed fetal PMV associated with coarctation of the aorta (CoA). In the four-chamber view, the mobility of the mitral valve leaflets was limited without thickening, and the shape of the mitral valve leaflets and some chordae resembled the 'Ω' symbol in diastole. Further examination showed all chordae inserted into the posteromedial PM. The short-axis view detected the posteromedial PM but did not identify the anterolateral PM. These findings led to a diagnosis of PMV. A systematic scan revealed CoA and a small left ventricle. Multidisciplinary consultation with a pediatric cardiac surgeon resulted in the parents deciding to terminate the pregnancy at 30 weeks’ gestation due to high surgical risks and difficulties associated with reoperation. Autopsy of the fetal heart and copy number variation sequencing were performed with parental consent.",
+        "Physical Examination": "Not applicable.",
+        "Past Medical History": "No specific details provided on the past medical history of the patient or the family.",
+        "Initial Test Results": "Echocardiography at 25 weeks’ gestation revealed limited mobility of mitral valve leaflets in a four-chamber view and all chordae inserted into the posteromedial PM. Short-axis view detected the posteromedial PM but not the anterolateral PM. Systematic scan detected CoA and a small left ventricle (aortic isthmus, Z score -3.47; left ventricular end-diastolic dimension, Z score -2.41; left ventricular inlet length, Z score -1.82)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "A 31-year-old pregnant woman (gravida 1, para 0) referred at 25 weeks’ gestation. Geographic location: Chicago, IL, USA. Race: Not specified. Gender: Female.",
+        "Clinical Presentation": "The patient was referred for fetal echocardiography at 25 weeks’ gestation. Echocardiographic examination showed fetal PMV associated with coarctation of the aorta (CoA). In the four-chamber view, the mobility of the mitral valve leaflets was limited without thickening, and the shape of the mitral valve leaflets and some chordae resembled the 'Ω' symbol in diastole. Further examination showed all chordae inserted into the posteromedial PM. The short-axis view detected the posteromedial PM but did not identify the anterolateral PM. These findings led to a diagnosis of PMV. A systematic scan revealed CoA and a small left ventricle. Multidisciplinary consultation with a pediatric cardiac surgeon resulted in the parents deciding to terminate the pregnancy at 30 weeks’ gestation due to high surgical risks and difficulties associated with reoperation. Autopsy of the fetal heart and copy number variation sequencing were performed with parental consent.",
+        "Physical Examination": "Not applicable.",
+        "Past Medical History": "No specific details provided on the past medical history of the patient or the family.",
+        "Initial Test Results": "Echocardiography at 25 weeks’ gestation revealed limited mobility of mitral valve leaflets in a four-chamber view and all chordae inserted into the posteromedial PM. Short-axis view detected the posteromedial PM but not the anterolateral PM. Systematic scan detected CoA and a small left ventricle (aortic isthmus, Z score -3.47; left ventricular end-diastolic dimension, Z score -2.41; left ventricular inlet length, Z score -1.82).",
+        "Further Diagnostic Tests": "Autopsy revealed all chordae connected to elongated posteromedial PM with narrowing of interchordal spaces and decreased diameter at mitral valve opening. The anterolateral PM was attached to the ventricular wall for its entire length with its tip near the mitral valve annulus. CoA was confirmed. The copy number variation sequencing showed normal results."
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "First Hospital, 13 Yr 0 Mo of Age",
+            "findings": "Hematocrit: 32.0% (ref 40.0–59.0); Hemoglobin: 11.0 g/dL (ref 13.5–18.0); White-cell count: 6600 (ref 4500–11,000); Platelet count: 145,000 (ref 150,000–450,000).",
+            "changes_over_time": "Increased Platelet Count to 175,000 (14 Yr 0.5 Mo of Age) then decreased to 93,000 (14 Yr 8.5 Mo of Age)."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Bilirubin — Total: 1.8 mg/dL (ref 0.1–1.0), Direct: 0.3 mg/dL (ref 0.0–0.4); Alkaline phosphatase: 561 U/L (ref 74–390); Aspartate aminotransferase: 60 U/L (ref 15–46); Alanine aminotransferase: 45 U/L (ref 13–69).",
+            "changes_over_time": "Elevated levels noted over various tests."
+        },
+        {
+            "procedure_name": "Flow cytometry",
+            "date": "14 years old",
+            "findings": "945 CD3+ T cells per cubic millimeter (normal range: 1000 to 2200); normal absolute numbers of CD4+, CD8+, CD19+ B cells and natural killer cells.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the head",
+            "date": "10 years old",
+            "findings": "Numerous nonspecific focal lesions (≤8 mm in diameter) throughout the periventricular and corona radiata white matter; lesions did not show enhancement after gadolinium administration.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasound (right hepatic lobe)",
+            "date": "14 years old",
+            "findings": "Heterogeneously hypoechoic parenchymal nodules (≤1 cm in diameter) with no dominant mass; appearance reminiscent of macronodular cirrhosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Doppler ultrasonography",
+            "date": "14 years old",
+            "findings": "Patent portal vein with normal waveforms and flow velocity.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the abdomen",
+            "date": "14 years old",
+            "findings": "Heterogeneous hepatic parenchymal enhancement; confirmed splenomegaly without evidence of varices or ascites; bile ducts not dilated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasound of the spleen",
+            "date": "Not specified",
+            "findings": "Splenomegaly with no evidence of varices.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "14 years 8 months",
+            "findings": "Histology: Nodular regenerative hyperplasia, minimal fibrosis; nodular regenerative hyperplasia with minimal fibrosis ruled out cirrhosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tongue biopsy",
+            "date": "12 years old",
+            "findings": "Parakeratotic squamous mucosa with underlying lichenoid inflammation, no evidence of dysplasia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "14 years 8 months",
+            "findings": "Normocellular marrow with adequate megakaryocytes, mildly increased myeloid-to-erythroid ratio, no evidence of lymphoma or dysplasia.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

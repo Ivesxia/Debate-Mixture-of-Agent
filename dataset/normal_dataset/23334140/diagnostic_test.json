@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Laboratory analysis (hematological, biochemical, and cerebrospinal fluid)",
+            "date": "Not specified",
+            "findings": "Values within normal limits.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral perfusion SPECT with 99mTc-HMPAO",
+            "date": "Not specified",
+            "findings": "Decreased 99mTc-HMPAO activity in the left parieto-occipital cortex during the aura phase, with right-sided weakness; consistent with transient neurological symptoms.",
+            "changes_over_time": "A second SPECT performed 4 days later, when no neurological symptoms were observed, showed normal regional cerebral blood flow."
+        },
+        {
+            "procedure_name": "Cerebral perfusion SPECT with 99mTc-HMPAO",
+            "date": "4 days later",
+            "findings": "Normal regional cerebral blood flow when no neurological symptoms were observed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT brain",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI brain",
+            "date": "5 days after admission",
+            "findings": "No significant findings.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

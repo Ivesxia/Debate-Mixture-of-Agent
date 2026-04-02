@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count was 3300 per cubic millimeter (reference range, 4500 to 11,000); remainder of the CBC was normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coagulation Tests",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Tests",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Blood levels were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "Blood levels were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Beta subunit of human chorionic gonadotropin (β-hCG)",
+            "date": "Not specified",
+            "findings": "Levels were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alpha-fetoprotein",
+            "date": "Not specified",
+            "findings": "Levels were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Flow cytometry",
+            "date": "Not specified",
+            "findings": "Polytopic B cells and T cells with no immunophenotypic abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemical staining for kappa and lambda immunoglobulin light chains",
+            "date": "Not specified",
+            "findings": "Plasma cells were polytypic.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography of the scrotum",
+            "date": "Not specified",
+            "findings": "Normal testes and epididymides; no change in size of solid retroperitoneal mass.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Doppler ultrasonography",
+            "date": "Not specified",
+            "findings": "Heterogeneous, well-circumscribed mass anterior to the right common iliac artery with prominent internal vascularity. Normal testes and scrotum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Well-circumscribed, solid retroperitoneal mass (2.8 cm by 3.3 cm by 4.6 cm) at the level of the pelvic inlet on the right side, anterior and medial to the psoas muscle. 4-mm indeterminate nodule at the base of the right lung.",
+            "changes_over_time": "Subsequent CT confirmed the presence of the mass; no evidence of other pathologic conditions or abnormal FDG uptake in the lung nodule."
+        },
+        {
+            "procedure_name": "FDG PET scan",
+            "date": "Not specified",
+            "findings": "FDG avidity within physiologic limits with no evidence of pathologic uptake.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of the abdomen and pelvis",
+            "date": "Every 6 to 12 months (follow up for approximately 2 years)",
+            "findings": "No evidence of recurrence.",
+            "changes_over_time": "No evidence of a recurrence after 2 years; follow-up MRI of the chest showed no change in the size of the pulmonary nodule."
+        },
+        {
+            "procedure_name": "MRI of the chest",
+            "date": "6 months post-surgery",
+            "findings": "No change in the size of the pulmonary nodule.",
+            "changes_over_time": "Follow-up MRI did not show any change in the size of the pulmonary nodule."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical resection",
+            "date": "Not specified",
+            "findings": "Resection of the well-circumscribed right retroperitoneal mass (7 cm in largest dimension).",
+            "changes_over_time": "Follow-up for approximately 2 years, with no evidence of recurrence."
+        }
+    ]
+}

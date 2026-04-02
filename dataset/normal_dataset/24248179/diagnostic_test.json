@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "Not specified",
+            "findings": "TSH level 275 mU/L (normal range: 1.5–4.5 mU/L); T4 level 0.45 µg/dL (normal range: 4.5–12.5 µg/dL).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Thyroid ultrasound",
+            "date": "At age 7 years",
+            "findings": "Heterogeneous structures with cystic malformations; hypoplastic thyroid gland with 22 mm and 19 mm structures on both sides of the trachea.",
+            "changes_over_time": "Confirmed thyroid hypoplasia, heterogeneous structures with cystic malformations in follow-up ultrasound examinations. Confirmed thyroid hypoplasia at age 12 years."
+        },
+        {
+            "procedure_name": "Thyroid scintigraphy",
+            "date": "At age 12 years",
+            "findings": "Uptake: No uptake detected. TSH level 218 mU/L (normal range: 1.5–4.5 mU/L); T4 level 1.93 µg/dL (normal range: 5.1–14.1 µg/dL); fT4 level 0.23 ng/dL (normal range: 0.93–1.7 ng/dL).",
+            "changes_over_time": "Structural integrity was affected by the age of 7 years; no iodine accumulation occurred observed by age 12. Indicates potential structural defect in thyroid cells developed before that time point."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Hearing Test",
+            "date": "At age 18 years",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

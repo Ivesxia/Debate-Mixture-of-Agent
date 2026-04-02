@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Tests",
+            "date": "9 days before presentation",
+            "findings": "Sodium 142 mmol/L (normal range, 135–145); potassium 3.7 mmol/L (normal range, 3.4–5.0); chloride 101 mmol/L (normal range, 100–108); carbon dioxide 23 mmol/L (normal range, 23–32); urea nitrogen 13 mg/dL (normal range, 8–25); creatinine 0.73 mg/dL (normal range, 0.60–1.50); glucose 66 mg/dL (normal range, 70–110); phosphorus 3.2 mg/dL (normal range, 2.6–4.5); calcium 9.6 mg/dL (normal range, 8.5–10.5); total protein 7.4 g/dL (normal range, 6.0–8.3); albumin 4.4 g/dL (normal range, 3.3–5.0); globulin 3.1 g/dL (normal range, 1.9–4.1); aspartate aminotransferase 27 U/L (normal range, 9–32); alanine aminotransferase 16 U/L (normal range, 7–33); alkaline phosphatase 69 U/L (normal range, 30–100); total bilirubin 0.3 mg/dL (normal range, 0–1.0); thyrotropin 1.18 μIU/ml (normal range, 0.40–5.00); IgG 873 mg/dL (normal range, 614–1295); IgA 191 mg/dL (normal range, 69–309); IgM 114 mg/dL (normal range, 53–334); cholesterol 215 mg/dL (normal range, 0–200); LDL 134 mg/dL (normal range, 40–130); HDL 60 mg/dL (normal range, 35–100); triglycerides 103 mg/dL (normal range, 0–150).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Two months before current presentation",
+            "findings": "CSF protein level 54 mg/dL (reference range, 5 to 55); total nucleated-cell count 16 per cubic mm with 66% lymphocytes; opening pressure not measured; infectious tests negative; no abnormal cell populations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat lumbar puncture",
+            "date": "Current presentation",
+            "findings": "Opening pressure 45 cm of water (normal range, 10 to 25); normal CSF analysis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the head",
+            "date": "21 months before current presentation",
+            "findings": "Hyperintensity in the right thalamocapsular region and right midbrain, with patchy enhancement of the right midbrain.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified.",
+            "findings": "Resolution of the hyperintensity that had been seen previously. Hyperintensity of the optic-nerve heads and prominence of the CSF space surrounding the optic nerves.",
+            "changes_over_time": "Showed resolution of previous findings."
+        },
+        {
+            "procedure_name": "CT venography",
+            "date": "Not specified.",
+            "findings": "Dominant right transverse sinus, with narrowing of the distal transverse sinuses bilaterally.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Evidence of leukocytoclastic vasculitis.",
+            "changes_over_time": "Lesions improved with immunosuppressive therapy but recurred upon tapering."
+        },
+        {
+            "procedure_name": "Ophthalmologic examination",
+            "date": "Current presentation",
+            "findings": "Extensive bilateral optic-disk edema (grade 4 on the Frisén scale) with associated subretinal fluid and multiple hemorrhages.",
+            "changes_over_time": "Papilledema decreased to Frisén grade 3 at follow-up."
+        }
+    ]
+}

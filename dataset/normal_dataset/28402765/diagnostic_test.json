@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit 33.8% (reference range, 36.0 to 46.0); hemoglobin 11.3 g/dL (reference range, 12.0 to 16.0); white cell count normal; differential count normal; platelet count normal.",
+            "changes_over_time": "Stable"
+        },
+        {
+            "procedure_name": "D-dimer",
+            "date": "Not specified",
+            "findings": "2079 ng/mL (reference range, <500)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Reticulocyte Count",
+            "date": "Three days after initial presentation",
+            "findings": "2.6% (reference range, 0.5 to 2.5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Uric Acid Level",
+            "date": "Three days after initial presentation",
+            "findings": "7.1 mg/dL (reference range, 2.3 to 6.6 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Reactive transitional cells and neutrophils, no malignant cells.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "A right apical soft-tissue lesion (4.0 cm), enlarged bilateral axillary lymph nodes (up to 1.8 cm), and a large retroperitoneal soft-tissue mass extending into both kidneys with hydronephrosis of the right kidney.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis",
+            "date": "Three days after initial presentation",
+            "findings": "A massive conglomerate of enlarged lymph nodes from the level of the celiac axis to below the aortic bifurcation; marked attenuation of renal vessels; hydronephrosis of the right kidney; infiltration of soft tissue into the left kidney; and extension into the small-bowel mesentery.",
+            "changes_over_time": "Unchanged results on repeat CT two weeks after initial presentation."
+        },
+        {
+            "procedure_name": "Repeat CT scan of the abdomen and pelvis",
+            "date": "Two weeks after initial presentation",
+            "findings": "Unchanged results from previous studies.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan at the end of the initial treatment course",
+            "date": "Not specified",
+            "findings": "Complete resolution of the retroperitoneal mass.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the thighs",
+            "date": "4.5 years after initial presentation",
+            "findings": "A subcutaneous nodule in the thigh.",
+            "changes_over_time": "Evidence of an increase in the size of a nodule in the apical lung three months after the initial treatment."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus rhythm with nonspecific ST-segment and T-wave abnormalities more marked than those seen on an electrocardiogram obtained 8 months earlier.",
+            "changes_over_time": "Marked changes compared to previous ECG; increased ST-segment and T-wave abnormalities compared to the previous ECG."
+        },
+        {
+            "procedure_name": "Core Biopsy",
+            "date": "Not specified",
+            "findings": "Low-grade (grade 1–2 of 3) follicular lymphoma with a follicular pattern; tissue composed of small irregular lymphoid cells consistent with centrocytes and infrequent larger cells indicating centroblasts.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Imaging-guided Aspiration",
+            "date": "Not specified",
+            "findings": "Evidence of grade 1–2 follicular lymphoma in the lung.",
+            "changes_over_time": "Confirmed persistent grade 1–2 follicular lymphoma."
+        }
+    ]
+}

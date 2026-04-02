@@ -1,0 +1,22 @@
+{
+    "Type": "neurological",
+    "Number": 89,
+    "Selected": "Yes",
+    "Final Name": "Dravet syndrome",
+    "Case URL": 36176564,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a female named Taliah. Her current age is not specified, but she is described as being in adulthood.",
+        "Clinical Presentation": "Taliah had her first prolonged generalized tonic clonic seizure (GTCS) at 2 months of age, 12 hours after her first immunization. At 3 months, she experienced another prolonged GTCS following her second immunization. Shortly after, she began experiencing habitual, unprovoked seizures including myoclonic jerks, unclassified unresponsive episodes (possibly absence or atypical absence seizures), and GTCS. Her seizures were drug-resistant, and she experienced several episodes of status epilepticus. At 4 years of age, Taliah experienced a severe and prolonged GTCS which led to developmental regression and subsequent intellectual disability. Currently, as an adult, she continues to have clusters of GTCS occurring every 1-2 months. Taliah has also been diagnosed with Autism Spectrum Disorder (ASD).",
+        "Physical Examination": "Taliah has thoracolumbar scoliosis, which was surgically corrected at 13 years of age.",
+        "Past Medical History": "Taliah was born following an uneventful pregnancy. Her early development was normal until the age of 4 when she experienced developmental regression following a severe and prolonged GTCS. At 10 years of age, Taliah was diagnosed following genetic testing which identified a pathogenic stopgain variant in SCN1A (NM_001353948:c.G3991T:p.E1331*).",
+        "Initial Test Results": ""
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a female named Taliah. Her current age is not specified, but she is described as being in adulthood.",
+        "Clinical Presentation": "Taliah had her first prolonged generalized tonic clonic seizure (GTCS) at 2 months of age, 12 hours after her first immunization. At 3 months, she experienced another prolonged GTCS following her second immunization. Shortly after, she began experiencing habitual, unprovoked seizures including myoclonic jerks, unclassified unresponsive episodes (possibly absence or atypical absence seizures), and GTCS. Her seizures were drug-resistant, and she experienced several episodes of status epilepticus. At 4 years of age, Taliah experienced a severe and prolonged GTCS which led to developmental regression and subsequent intellectual disability. Currently, as an adult, she continues to have clusters of GTCS occurring every 1-2 months. Taliah has also been diagnosed with Autism Spectrum Disorder (ASD).",
+        "Physical Examination": "Taliah has thoracolumbar scoliosis, which was surgically corrected at 13 years of age.",
+        "Past Medical History": "Taliah was born following an uneventful pregnancy. Her early development was normal until the age of 4 when she experienced developmental regression following a severe and prolonged GTCS. At 10 years of age, Taliah was diagnosed following genetic testing which identified a pathogenic stopgain variant in SCN1A (NM_001353948:c.G3991T:p.E1331*).",
+        "Initial Test Results": "",
+        "Further Diagnostic Tests": "Genetic testing was performed at 10 years of age, which identified a pathogenic stopgain variant in SCN1A (NM_001353948:c.G3991T:p.E1331*)."
+    }
+}

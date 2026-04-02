@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-hour urine catecholamine profile",
+            "date": "Not specified",
+            "findings": "Normal metanephrine and normetanephrine concentrations.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-hour urine analysis",
+            "date": "Not specified",
+            "findings": "No increase of serum normetanephrine, metanephrine, or 3-methoxytyramine concentrations was detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma catecholamine metabolite levels",
+            "date": "Not specified",
+            "findings": "Remained normal.",
+            "changes_over_time": "Attributed to stable disease over five years."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the neck",
+            "date": "Not specified",
+            "findings": "Normal, showed an 8-mm HNPGL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the head and neck",
+            "date": "Not specified",
+            "findings": "Normal results at initial diagnosis.",
+            "changes_over_time": "Follow-up MRI scans did not reveal residual disease until 8 years after surgery."
+        },
+        {
+            "procedure_name": "CT of the abdomen",
+            "date": "7 years after first diagnosis",
+            "findings": "Revealed an incidental adrenal tumor with a maximum diameter of 14 cm.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "18F-FDG PET/CT imaging",
+            "date": "4 months postoperatively",
+            "findings": "Metabolically active enlarged mediastinal and infrahilar lymph nodes, suspected for metastatic disease.",
+            "changes_over_time": "The thoracic lesions remained stable for 3 years."
+        },
+        {
+            "procedure_name": "68Ga-DOTA0-Tyr3-octreotate scan",
+            "date": "Not specified",
+            "findings": "Showed multiple bone metastases in the ribs, spine, and pelvis, confirmed by biopsy.",
+            "changes_over_time": "No increase detected in serum catecholamine metabolites."
+        },
+        {
+            "procedure_name": "MRI of the head and neck",
+            "date": "8 years after surgery",
+            "findings": "Showed two lesions: one suggestive of local recurrence and one identified as a vagal PGL; showed slight growth of both HNPGLs.",
+            "changes_over_time": "No residual disease initially; later, two lesions were found, with slight growth of both HNPGLs over time."
+        },
+        {
+            "procedure_name": "MRI of the spine",
+            "date": "5 years after diagnosis of metastatic disease",
+            "findings": "Showed stable disease.",
+            "changes_over_time": "18F-FDG PET showed a significant decrease in metabolic activity of multiple metastatic lesions and a complete response at the level of L5."
+        },
+        {
+            "procedure_name": "Actual imaging for general complaints",
+            "date": "Not specified",
+            "findings": "Multiple lesions in the liver and lungs, suggestive of metastatic disease.",
+            "changes_over_time": "Confirmed with a liver biopsy."
+        },
+        {
+            "procedure_name": "18F-FDG PET",
+            "date": "Not specified",
+            "findings": "Showed increased metabolic activity in all tumor locations and an additional detected sclerotic bone lesion in the L5 vertebra.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "18F-DOPA PET",
+            "date": "Not specified",
+            "findings": "Did not identify additional lesions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "18F-FDG PET/CT scans",
+            "date": "5 years after diagnosis of metastatic disease",
+            "findings": "Showed a significant decrease in metabolic activity of multiple metastatic lesions and complete response at the level of L5.",
+            "changes_over_time": "Indicated stabilization and response to treatment."
+        },
+        {
+            "procedure_name": "Follow-up MRI",
+            "date": "2 years after recurrence",
+            "findings": "Slight growth of both HNPGLs.",
+            "changes_over_time": "Stable disease observed in subsequent imaging."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Blood pressure was normal, no symptoms reported.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cytological analyses",
+            "date": "Not specified",
+            "findings": "Supported the recurrence of PHEO.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Confirmed the diagnosis of metastatic PGL.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White-cell count",
+            "date": "2 days before this admission",
+            "findings": "16,400 per mm3 (normal range: 4,500–11,000 per mm3)",
+            "changes_over_time": "Increased to 21,000 per mm3 on 1 day before admission and to 17,500 per mm3 on admission."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "1 day before this admission",
+            "findings": "21,000 per mm3 (normal range: 4,500–11,000 per mm3)",
+            "changes_over_time": "Increased from 16,400 per mm3 2 days before this admission; decreased to 17,500 per mm3 on admission."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "On admission",
+            "findings": "17,500 per mm3 (normal range: 4,500–11,000 per mm3)",
+            "changes_over_time": "Decreased from 21,000 per mm3 1 day before this admission."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "2 days before this admission",
+            "findings": "37.4% (normal range: 41.0–53.0%)",
+            "changes_over_time": "Decreased from 43.3% to 37.4% over time."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "2 days before this admission",
+            "findings": "14.0 g/dl (normal range: 13.5–17.5 g/dl)",
+            "changes_over_time": "Decreased to 12.5 g/dl on admission."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "On admission",
+            "findings": "12.5 g/dl (normal range: 13.5–17.5 g/dl)",
+            "changes_over_time": "Decreased from 14.0 g/dl 2 days before this admission."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "2 days before this admission",
+            "findings": "302,000 per mm3 (normal range: 150,000–400,000 per mm3)",
+            "changes_over_time": "Decreased to 240,000 per mm3 on admission."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "On admission",
+            "findings": "240,000 per mm3 (normal range: 150,000–400,000 per mm3)",
+            "changes_over_time": "Decreased from 302,000 per mm3 2 days before this admission."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "1 day before this admission",
+            "findings": "91 mm/hr (normal range: 0–13 mm/hr)",
+            "changes_over_time": "Increased from 90 mm/hr."
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "2 days before this admission",
+            "findings": "236 mg/liter (normal range: <8.0 mg/liter)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "1 day before this admission",
+            "findings": "131 mmol/liter (normal range: 135–145 mmol/liter)",
+            "changes_over_time": "Decreased from 137 mmol/liter."
+        },
+        {
+            "procedure_name": "Liver-function test",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Renal-function test",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Not specified",
+            "findings": "Remained sterile.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Ulceration and an underlying dense inflammatory infiltrate. Small-vessel vasculitis seen in a background of neutrophils, histiocytes, and lymphocytes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Acute folliculitis with inflammatory infiltrate and small-vessel vasculitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with nonspecific T-wave abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

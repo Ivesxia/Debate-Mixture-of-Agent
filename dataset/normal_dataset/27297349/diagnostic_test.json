@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "Elevated troponin T level of 0.04 ng/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rheumatologic Laboratory Tests",
+            "date": "Not specified",
+            "findings": "Antinuclear antibodies: Positive at 1:640; Anti–cardiolipin IgM: 16 MPL units (normal 0-15); Anti–cardiolipin IgG: 16 MPL units (normal 0-15); Anti–β2-glycoprotein 1 IgM: >150 Units (normal 0-20); Anti–β2-glycoprotein 1 IgG: 4 Units (normal 0-20); Erythrocyte sedimentation rate: 3 mm/h (normal 0-18); C-reactive protein: 0.7 mg/L (normal 0-3)",
+            "changes_over_time": "Positive results consistent with previous tests."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Coronary Angiography",
+            "date": "Not specified",
+            "findings": "99% occlusion of the left circumflex artery (LCx); 40% proximal focal stenosis in the right coronary artery; patent prior stent in LCx distal to 3 serial 90% stenoses; overall appearance suggestive of 'beads on a string'.",
+            "changes_over_time": "40% proximal right coronary artery stenosis unchanged from previous angiogram and unchanged from 1 year previously; unchanged appearance of proximal LCx stenoses on repeat angiography, including after high-dose immunosuppressive therapy."
+        },
+        {
+            "procedure_name": "Optical Coherence Tomography (OCT)",
+            "date": "Not specified",
+            "findings": "Multiple homogeneous concentric stenoses in the proximal LCx with hyperreflective, thickened intima and isolated areas of hypoattenuation, suggesting a fibroproliferative and primary inflammatory process.",
+            "changes_over_time": "On repeat angiography, OCT revealed no evidence of dissection, thrombosis, or atherosclerosis within the segments, confirming prior findings."
+        },
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Resting perfusion defect in the basal to mid inferior and inferolateral walls, matching regions of hypokinesis, without evidence of late gadolinium enhancement.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fluorodeoxyglucose Positron Emission Tomography–Computed Tomography (FDG-PET/CT)",
+            "date": "Not specified",
+            "findings": "No evidence of large-vessel vasculitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Repeat Coronary Angiography",
+            "date": "Not specified",
+            "findings": "Unchanged appearance of proximal LCx stenoses; no dissection, thrombosis, or atherosclerosis; mild in-stent restenosis without inflammatory changes.",
+            "changes_over_time": "Patent LCx stents without evidence of restenosis or new inflammatory disease at 6 months after discharge."
+        },
+        {
+            "procedure_name": "Repeat Coronary Angiography",
+            "date": "6 months after discharge",
+            "findings": "Patent LCx stents without evidence of restenosis or new inflammatory disease.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "1- to 2-mm ST-segment depressions in leads I, aVL, and V3 through V6.",
+            "changes_over_time": "The S4 had been present since her previous event."
+        }
+    ]
+}

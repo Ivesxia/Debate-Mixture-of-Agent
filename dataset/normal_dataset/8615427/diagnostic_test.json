@@ -1,0 +1,30 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lithium Blood Level",
+            "date": "Not specified",
+            "findings": "0.6 meq/liter (normal range not specified)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Valproic Acid Blood Level",
+            "date": "Not specified",
+            "findings": "76 µg/ml (normal range not specified)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Carbamazepine Serum Level",
+            "date": "Not specified",
+            "findings": "Consistently 7.0–8.3 µg/ml prior to nefazodone introduction; elevated to 10.8 µg/ml after initiating nefazodone.",
+            "changes_over_time": "After reducing carbamazepine dose by 200 mg, the serum level decreased to 10.2 µg/ml one week later; further dose reduction led to a final level of 7.4 µg/ml."
+        },
+        {
+            "procedure_name": "Carbamazepine Serum Level",
+            "date": "Not specified",
+            "findings": "Initially ranged between 5.2–6.2 µg/ml; elevated to 15.1 µg/ml 14 days after starting nefazodone.",
+            "changes_over_time": "After reducing carbamazepine dose to 200 mg t.i.d., the serum level fell to 5.8 µg/ml within 5 days."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

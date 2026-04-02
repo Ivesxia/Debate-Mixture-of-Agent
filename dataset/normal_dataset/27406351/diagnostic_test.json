@@ -1,0 +1,91 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Basic blood chemical studies and renal- and liver-function tests",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "Not specified",
+            "findings": "180 U per liter (normal range: 135 to 214)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "31 mm per hour (normal range: 1 to 20)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "9900 per cubic millimeter, 75.8% neutrophils, 19% lymphocytes, 3% monocytes, 2% eosinophils",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit level",
+            "date": "Not specified",
+            "findings": "37.6%",
+            "changes_over_time": "Stable during treatment"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "356,000 per cubic millimeter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin time",
+            "date": "Not specified",
+            "findings": "12 seconds; INR: 1",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Activated partial-thromboplastin time (aPTT)",
+            "date": "Not specified",
+            "findings": "85 seconds (normal: <36)",
+            "changes_over_time": "Significantly elevated"
+        },
+        {
+            "procedure_name": "Mixing study",
+            "date": "Not specified",
+            "findings": "1:1 mix of the patient’s plasma with control plasma yielded an aPTT of 55 seconds, which rose to 64 seconds after incubation.",
+            "changes_over_time": "Indicates presence of an inhibitor"
+        },
+        {
+            "procedure_name": "Factor VIII activity",
+            "date": "Not specified",
+            "findings": "Below the lower limit of the assay (<1%; normal range: 50 to 150); inhibitor level: 23 Bethesda units",
+            "changes_over_time": "Confirmed as acquired factor VIII inhibitor"
+        },
+        {
+            "procedure_name": "Lupus anticoagulant screening test",
+            "date": "Not specified",
+            "findings": "Initially positive, but the addition of phospholipid in the confirmatory assay did not appreciably shorten the aPTT.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bethesda assay",
+            "date": "Not specified",
+            "findings": "Inhibitor level of 23 Bethesda units indicating the presence of an acquired factor VIII inhibitor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Re-evaluation of aPTT",
+            "date": "Eight weeks later",
+            "findings": "aPTT was 35 seconds; level of factor VIII activity was 54%.",
+            "changes_over_time": "Initial aPTT was elevated; improvement noted at follow-up."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Long-term follow-up assessment",
+            "date": "Two years after initial presentation",
+            "findings": "No further bleeding episodes; aPTT remains mildly elevated at 39 seconds and factor VIII level is 50 to 60% of normal.",
+            "changes_over_time": "Persistence of mildly elevated aPTT and low-to-normal level of factor VIII activity."
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Electrolyte, Calcium, Phosphorus, and Parathyroid Hormone Levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Routine Laboratory Studies including CSF Examination and Determination of Serum Calcium and Phosphorus Levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Calcium and Phosphorus Levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolyte Levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endocrine and Calcium Metabolism Workup",
+            "date": "Not specified",
+            "findings": "No abnormalities",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat Endocrine and Metabolic Evaluations",
+            "date": "Not specified",
+            "findings": "No meaningful abnormalities",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skull X-rays",
+            "date": "Not specified",
+            "findings": "Dense calcification of the basal ganglia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computerized axial tomography (CAT) scan",
+            "date": "Not specified",
+            "findings": "Dense calcification involving basal ganglia and periventricular gray matter structures.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CAT scan",
+            "date": "Not specified",
+            "findings": "Calcification in the basal ganglia, primarily involving the putamen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skull X-rays and CAT Scan",
+            "date": "Not specified",
+            "findings": "Calcification in the putamen, caudate, pulvinar, deep sulci of the frontal cortex, and dentate nuclei.",
+            "changes_over_time": "Progressive intellectual decline was noted; IQ decreased from 167 to 120."
+        },
+        {
+            "procedure_name": "CAT scan",
+            "date": "Not specified",
+            "findings": "Extensive calcification of the basal ganglia, caudate nuclei, thalami, and dentate nuclei of the cerebellum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CAT scan",
+            "date": "Following the robbery attempt",
+            "findings": "Massive intracranial calcification involving the basal ganglia, cerebellum, and areas of the cerebral white matter.",
+            "changes_over_time": "Recurrence of severe dysarthria and emotional lability one year after the robbery attempt; emergence of parkinsonian features."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Neuropsychological evaluation",
+            "date": "Not specified",
+            "findings": "Verbal IQ of 80, performance IQ of 74, full-scale IQ of 77; profound motoric and cognitive slowing.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neuropsychological testing",
+            "date": "Not specified",
+            "findings": "Full-scale IQ score of 102 suggested a decline from his previous level of function.",
+            "changes_over_time": "Suggested a decline from previous level of function."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

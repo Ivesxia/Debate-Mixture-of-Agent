@@ -1,0 +1,22 @@
+{
+    "Type": "haematological",
+    "Number": 53,
+    "Selected": "Yes",
+    "Final Name": "Jacobsen Syndrome ",
+    "Case URL": 35707598,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 10-year-old female. She was born by cesarean section at term with a weight of 3,500 g (50th–75th centile). At the age of 10 years, her height was 132 cm (10th–25th centile), and weight was 27 kg (10th–25th centile). The patient is from an unspecified geographic location.",
+        "Clinical Presentation": "The patient was referred to the clinic with congenital heart disease, dextrocardia, and coarse facial appearance. She had a history of growth retardation. At 3 days old, computed tomography showed dextrocardia. She underwent a cardiac operation for ventricular septal defect at 5 months old. At the neonatal period, she had physiological jaundice. Developmental milestones were normal; she started walking and talking at the age of 1 year. A mucopolysaccharidosis test was performed at another center previously, and the result was normal.",
+        "Physical Examination": "The patient had a coarse facial appearance. Abdominal ultrasonography showed that liver, spleen, and stomach had no pathologies, and they were located in correct anatomical positions.",
+        "Past Medical History": "The patient had a cardiac operation for ventricular septal defect at 5 months old. She had no bleeding problem up to the age of 10 years.",
+        "Initial Test Results": "The patient had a platelet count of 312,000. Brain MRI results taken at the age of 3 years were normal. Chromosome analysis was performed on cells from a heparinized peripheral blood sample. A total of 50 metaphases were evaluated, and a deletion in the long arm (q24q25) of chromosome 11 was detected: 46,XX,del(11)(q24q25)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 10-year-old female. She was born by cesarean section at term with a weight of 3,500 g (50th–75th centile). At the age of 10 years, her height was 132 cm (10th–25th centile), and weight was 27 kg (10th–25th centile). The patient is from an unspecified geographic location.",
+        "Clinical Presentation": "The patient was referred to the clinic with congenital heart disease, dextrocardia, and coarse facial appearance. She had a history of growth retardation. At 3 days old, computed tomography showed dextrocardia. She underwent a cardiac operation for ventricular septal defect at 5 months old. At the neonatal period, she had physiological jaundice. Developmental milestones were normal; she started walking and talking at the age of 1 year. A mucopolysaccharidosis test was performed at another center previously, and the result was normal.",
+        "Physical Examination": "The patient had a coarse facial appearance. Abdominal ultrasonography showed that liver, spleen, and stomach had no pathologies, and they were located in correct anatomical positions.",
+        "Past Medical History": "The patient had a cardiac operation for ventricular septal defect at 5 months old. She had no bleeding problem up to the age of 10 years.",
+        "Initial Test Results": "The patient had a platelet count of 312,000. Brain MRI results taken at the age of 3 years were normal. Chromosome analysis was performed on cells from a heparinized peripheral blood sample. A total of 50 metaphases were evaluated, and a deletion in the long arm (q24q25) of chromosome 11 was detected: 46,XX,del(11)(q24q25).",
+        "Further Diagnostic Tests": "Array-CGH was performed using 4 × 180K CGH+SNP oligoarray. A 9-Mb deletion of 11q24.2q25 was detected: arr[hg19] 11q24.2q25(125,852,593_134,934,196)×1. The outputs of the study were analyzed with Agilent Cytogenomics v4.0.3 program. Losses (deletion) covering chromosome region 11q24.2q25 were found. Segregation analysis showed that the deletion was de novo."
+    }
+}

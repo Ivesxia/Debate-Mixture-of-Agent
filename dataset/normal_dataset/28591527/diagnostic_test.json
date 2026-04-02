@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Initial Laboratory Studies",
+            "date": "Not specified",
+            "findings": "Calcium 5.4 mg/dL; phosphorus 10.6 mg/dL; alanine aminotransferase, aspartate aminotransferase, amylase, and lipase within normal limits; parathyroid hormone elevated at 310 pg/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laboratory Tests During ICU Stay",
+            "date": "1 Hr after Initial Testing",
+            "findings": "Sodium 136 mmol/L; potassium 4.0 mmol/L; chloride 94 mmol/L; carbon dioxide 25.9 mmol/L; anion gap 16 mmol/L; urea nitrogen 10 mg/dL; creatinine 0.7 mg/dL; glucose 82 mg/dL; ionic calcium 0.57 mmol/L; magnesium 1.9 mg/dL; alkaline phosphatase 325 U/L; total bilirubin 1.2 mg/dL; thyrotropin 7.69 μU/mL; free thyroxine 1.4 ng/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laboratory Tests During ICU Stay",
+            "date": "3 Hr after Initial Testing",
+            "findings": "Sodium 139 mmol/L; potassium 3.4 mmol/L; chloride 98 mmol/L; carbon dioxide 24.4 mmol/L; anion gap 17 mmol/L; urea nitrogen 10 mg/dL; creatinine 0.65 mg/dL; glucose 81 mg/dL; ionic calcium: Not specified; magnesium 1.8 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Alkaline Phosphatase Level",
+            "date": "During treatment",
+            "findings": "Alkaline phosphatase progressively normalized with therapy.",
+            "changes_over_time": "Initial level was elevated."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with no acute ischemic changes; mildly prolonged corrected QT interval at 471 msec.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chvostek's sign test",
+            "date": "Not specified",
+            "findings": "Mildly positive Chvostek’s sign on the left side.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

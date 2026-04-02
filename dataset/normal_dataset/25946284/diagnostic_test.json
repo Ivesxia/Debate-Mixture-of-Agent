@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Chemistry",
+            "date": "Not specified",
+            "findings": "Sodium 133 mmol/L; chloride 97 mmol/L; creatinine 1.4 mg/dL (124 μmol/L); total bilirubin 1.4 mg/dL (24 μmol/L); white cell count 22,500 per cubic mm, with 87% neutrophils and 5% lymphocytes; hematocrit 44.8%; platelet count 200,000 per cubic mm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Day 1 of hospitalization",
+            "findings": "Initial culture: Gram-negative rods in a single anaerobic bottle. Subsequent culture: No growth by day 8.",
+            "changes_over_time": "The organism from blood culture was identified as Pseudomonas luteola on day 6."
+        },
+        {
+            "procedure_name": "Serum Chemistry",
+            "date": "Not specified (on or after transfer to another hospital)",
+            "findings": "Creatinine 0.7 mg/dL (62 μmol/L); total bilirubin 0.7 mg/dL (12 μmol/L); white cell count 21,600 per cubic mm; hematocrit 35.0%; platelet count 381,000 per cubic mm.",
+            "changes_over_time": "Creatinine levels decreased from 1.4 mg/dL to 0.7 mg/dL; bilirubin levels decreased from 1.4 mg/dL to 0.7 mg/dL."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "An infiltrate in the right lower lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Hospital day 6",
+            "findings": "Progression to diffuse air-space opacities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Hospital day 8",
+            "findings": "Single-view chest radiography revealed worsening bilateral opacities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest",
+            "date": "Day 2 of hospitalization",
+            "findings": "Bilateral ground-glass opacities, bilateral small effusions, and right hilar and subcarinal lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest",
+            "date": "Hospital day 14",
+            "findings": "Progression of previous areas of ground-glass opacity into areas of dense consolidation, with worsening bilateral effusions.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy with bronchoalveolar lavage",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Polymerase chain reaction testing",
+            "date": "Hospital day 10",
+            "findings": "Confirmed that the isolate initially identified as P. luteola was consistent with Y. pestis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

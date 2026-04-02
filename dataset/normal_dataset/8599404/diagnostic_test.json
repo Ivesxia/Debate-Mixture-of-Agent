@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Lyme Disease Test",
+            "date": "Not specified",
+            "findings": "Markedly positive serum titers for Borrelia burgdorferi; titer optical density was 0.393 with a negative cutoff of 0.103.",
+            "changes_over_time": "Repeat Lyme serologies indicated higher than normal titers (0.478; 0.117 negative cutoff) after 4 weeks of antibiotic therapy."
+        },
+        {
+            "procedure_name": "CSF Analysis",
+            "date": "Not specified",
+            "findings": "Normal protein and glucose content; absence of white cells and organisms initially; positive CSF LISA screen for Lyme disease.",
+            "changes_over_time": "Initially negative for IgM but showed presence after 1 month of antibiotic therapy, consistent with acute Borrelia infection."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Scattered punctate foci of signal abnormality (1–2 mm) in the subcortical white matter, predominantly in the frontal lobes; no ventricular enlargement; no abnormal parenchymal or leptomeningeal enhancement.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Single-photon emission computed tomography (SPECT)",
+            "date": "Not specified",
+            "findings": "Lower than normal blood flow in the frontotemporal regions bilaterally; no ischemic areas noted; suggestive of an obliterative process in the midsized blood vessels.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Intermittent asymmetry with posterior right-hemisphere background slowing; considered artifact.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Neuropsychological testing",
+            "date": "Not specified",
+            "findings": "Inconsistent pattern of mild right-hemisphere brain dysfunction; mild impairment in nonverbal information processing and problem solving.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Polysomnogram (Multiple Sleep Latency Test)",
+            "date": "Not specified",
+            "findings": "Short sleep latency in a series of five naps and REM sleep in three of the five naps.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hypnotic induction",
+            "date": "Not specified",
+            "findings": "Patient recalled an apparent molestation while under hypnosis; memory remains disputed.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

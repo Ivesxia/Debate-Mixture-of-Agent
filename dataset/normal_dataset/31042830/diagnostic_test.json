@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cell count 11,800 per cubic millimeter; hemoglobin 12.9 g per deciliter; mean corpuscular volume 97.1 fl; platelet count 289,000 per cubic millimeter.",
+            "changes_over_time": "White cell count decreased from 11,800 to 7,350 per cubic millimeter; hemoglobin decreased from 12.9 to 11.9 g per deciliter; platelet count increased from 289,000 to 291,000 per cubic millimeter."
+        },
+        {
+            "procedure_name": "Serum Chemistry Panel",
+            "date": "Not specified",
+            "findings": "Sodium 143 mmol per liter; potassium 4.1 mmol per liter; chloride 104 mmol per liter; bicarbonate 28 mmol per liter; blood urea nitrogen 20 mg per deciliter; creatinine 0.7 mg per deciliter; calcium 8.8 mg per deciliter; magnesium 2.1 mg per deciliter; phosphorus 3.3 mg per deciliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Aspartate aminotransferase 36 U per liter; alanine aminotransferase 36 U per liter; total bilirubin 1.0 mg per deciliter; direct bilirubin 0.3 mg per deciliter; alkaline phosphatase 270 U per liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "Erythrocyte sedimentation rate 77 mm per hour (normal range 0 to 15 mm per hour).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "C-reactive protein 0.94 mg per deciliter (normal range 0 to 0.75 mg per deciliter).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Bibasilar infiltrates and ground-glass opacities, with mild proximal esophageal dilatation. No lymphadenopathy or masses were detected.",
+            "changes_over_time": "Repeat chest CT 9 days later showed a reduction in infiltrates and ground-glass opacities after treatment."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal head, brain stem, and neck.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Laryngoscopic swallow study",
+            "date": "Not specified",
+            "findings": "Pooling of secretions and severe oropharyngeal weakness; swallowing of blue-dyed liquid triggered frank aspiration with minimal epiglottic movement.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Not specified",
+            "findings": "Normal esophagus and mild, diffuse, chronic gastritis; chronic inflammatory changes and intestinal metaplasia in biopsies from the stomach and duodenum; distal esophagus appeared inflamed without histologic abnormality.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Sessile, 4-mm adenomatous sigmoid polyp.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy and bronchoalveolar lavage",
+            "date": "Not specified",
+            "findings": "Normal airways; hazy, colorless fluid containing neutrophils. Bronchoalveolar lavage differential: neutrophils 83%, monocytes 12%, lymphocytes 4%, eosinophils 1%; Gram staining negative; routine culture: rare amounts of methicillin-sensitive Staphylococcus aureus and Candida albicans.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Diffuse, spontaneous activity with myotonic discharges; involved muscles: right triceps, biceps, and tibialis anterior.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

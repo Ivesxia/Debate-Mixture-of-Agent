@@ -1,0 +1,22 @@
+{
+    "Type": "respiratory",
+    "Number": 113,
+    "Selected": "Yes",
+    "Final Name": "Nasopharyngeal carcinoma",
+    "Case URL": 36345713,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 36-year-old man.",
+        "Clinical Presentation": "The patient presented with a right neck level-V mass measuring 1 × 1 cm for 1 week with mild tenderness. He also reported bilateral aural fullness for months.",
+        "Physical Examination": "A right neck level-V mass measuring 1 × 1 cm was noted.",
+        "Past Medical History": "The patient had no significant medical or family history.",
+        "Initial Test Results": "No initial test results were reported in the given information."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 36-year-old man.",
+        "Clinical Presentation": "The patient presented with a right neck level-V mass measuring 1 × 1 cm for 1 week with mild tenderness. He also reported bilateral aural fullness for months.",
+        "Physical Examination": "A right neck level-V mass measuring 1 × 1 cm was noted.",
+        "Past Medical History": "The patient had no significant medical or family history.",
+        "Initial Test Results": "No initial test results were reported in the given information.",
+        "Further Diagnostic Tests": "Computed tomography (CT) scan revealed ill-defined enhancing mass lesions at the right nasopharyngeal roof, causing Rosenmuller fossa obliteration and nasopharyngeal narrowing. Enlarged lymph nodes at the right jugular chain were also noted. A biopsy was performed for microscopic evaluation. Microscopically, the tumor was composed of two components: non-keratinizing squamous cell carcinoma (SCC) and large cell neuroendocrine carcinoma (LCNEC). LCNEC showed a nested and trabecular pattern in the background of the desmoplastic stroma. Focal rosette formation was observed. Tumor cells had a moderate amount of cytoplasm, large pleomorphic nuclei, and 1–2 conspicuous nucleoli. Immunohistochemical studies were performed. The SCC part was positive for p63 and negative for neuroendocrine markers (synaptophysin, chromogranin-A, CD56, and insulinoma-associated protein 1 [INSM1]). The LCNEC part was focally reactive with synaptophysin, CD56, and INSM1, but negative for p63 and chromogranin-A. Both SCC and LCNEC parts were diffusely positive for Epstein–Barr encoding region in-situ hybridization."
+    }
+}

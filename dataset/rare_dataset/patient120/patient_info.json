@@ -1,0 +1,22 @@
+{
+    "Type": "rhumatological",
+    "Number": 120,
+    "Selected": "Yes",
+    "Final Name": "Polymyalgia rheumatica",
+    "Case URL": 35265557,
+    "Initial Presentation": {
+        "Basic Information": "The patient is a 61-year-old Caucasian woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to her family physician with generalized fatigue, pain and stiffness around both hips and shoulders. She had difficulty standing from a seated position and raising her arms above her shoulders. She denied fever or visual impairment but reported some headaches. The patient was prescribed a 7-day course of prednisone 20 mg daily. Her symptoms significantly improved thereafter but she deteriorated after stopping steroids. As the clinical presentation was suspicious, prednisone was restarted and a temporal artery biopsy was performed, with the results confirming the diagnosis. Steroids were gradually tapered and the patient was prescribed the steroid-sparing medication tocilizumab which has controlled her symptoms very well.",
+        "Physical Examination": "Upon initial evaluation, she was haemodynamically stable and afebrile and was saturating well on ambient air. Her physical examination was significant for proximal myopathy involving both upper and lower extremities. The temporal artery was not palpable. Sensation, coordination and reflexes were intact during neurological examination.",
+        "Past Medical History": "The patient was without a significant medical history. She had never smoked cigarettes, drank alcohol occasionally and had no history of illicit drug use.",
+        "Initial Test Results": "Extensive work-up was done including a complete blood count (CBC), complete metabolic panel (CMP), creatine kinase (CK), antinuclear antibodies (ANA), antineutrophil cytoplasmic antibodies (ANCA) and rheumatoid factor (RF); results were all unremarkable. Inflammatory markers showed CRP of 6.0 mg/l (normal range 0–10 mg/l) and ESR of 30 mm/hr (normal range 0–30 mm/hr). The platelet count was normal at 325 K/μl (normal range 130–430 K/μl)."
+    },
+    "Follow-up Presentation": {
+        "Basic Information": "The patient is a 61-year-old Caucasian woman from an unspecified geographic location.",
+        "Clinical Presentation": "The patient presented to her family physician with generalized fatigue, pain and stiffness around both hips and shoulders. She had difficulty standing from a seated position and raising her arms above her shoulders. She denied fever or visual impairment but reported some headaches. The patient was prescribed a 7-day course of prednisone 20 mg daily. Her symptoms significantly improved thereafter but she deteriorated after stopping steroids. As the clinical presentation was suspicious, prednisone was restarted and a temporal artery biopsy was performed, with the results confirming the diagnosis. Steroids were gradually tapered and the patient was prescribed the steroid-sparing medication tocilizumab which has controlled her symptoms very well.",
+        "Physical Examination": "Upon initial evaluation, she was haemodynamically stable and afebrile and was saturating well on ambient air. Her physical examination was significant for proximal myopathy involving both upper and lower extremities. The temporal artery was not palpable. Sensation, coordination and reflexes were intact during neurological examination.",
+        "Past Medical History": "The patient was without a significant medical history. She had never smoked cigarettes, drank alcohol occasionally and had no history of illicit drug use.",
+        "Initial Test Results": "Extensive work-up was done including a complete blood count (CBC), complete metabolic panel (CMP), creatine kinase (CK), antinuclear antibodies (ANA), antineutrophil cytoplasmic antibodies (ANCA) and rheumatoid factor (RF); results were all unremarkable. Inflammatory markers showed CRP of 6.0 mg/l (normal range 0–10 mg/l) and ESR of 30 mm/hr (normal range 0–30 mm/hr). The platelet count was normal at 325 K/μl (normal range 130–430 K/μl).",
+        "Further Diagnostic Tests": "A temporal artery biopsy was performed, with the results confirming the diagnosis."
+    }
+}

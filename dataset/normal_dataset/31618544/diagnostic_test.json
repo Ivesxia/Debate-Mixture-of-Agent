@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "General laboratory tests",
+            "date": "Not specified",
+            "findings": "White-cell count, hematocrit, hemoglobin level, blood levels of electrolytes, glucose, and thyrotropin were normal. Kidney-function and liver-function tests were normal; a test for Lyme disease was negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear antibody test",
+            "date": "Not specified",
+            "findings": "Antinuclear antibodies were present at a titer of 1:40 with a speckled pattern.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal fluid analysis",
+            "date": "Not specified",
+            "findings": "Glucose: 66 mg/dL, Total protein: 33 mg/dL, Total nucleated cells: 1 per mm3 (59% lymphocytes, 41% monocytes). Color was colorless, turbidity was clear, and xanthochromia was not present.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Paraneoplastic antibody testing (blood and CSF)",
+            "date": "Not specified",
+            "findings": "Tests for paraneoplastic antibodies in the blood and CSF were negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF total tau measurement",
+            "date": "Not specified",
+            "findings": "Total tau level was greater than 4000 pg/mL (reference range, 0 to 1149).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF 14-3-3 protein assay",
+            "date": "Not specified",
+            "findings": "CSF 14-3-3 protein assay was positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RT-QuIC assay",
+            "date": "Not specified",
+            "findings": "Positive for Creutzfeldt–Jakob disease.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "4 weeks before admission",
+            "findings": "Minimal, confluent periventricular signal hyperintensity and scattered focal subcortical signal hyperintensity in both cerebral hemispheres, with mild ventricular prominence.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "At the time of the first admission",
+            "findings": "Retrospectively, MRI of the head performed at the time of the first admission showed subtle signal hyperintensity in the striatum and thalami on T2-weighted FLAIR images as well as on diffusion-weighted images.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "During the second admission (three weeks after the first)",
+            "findings": "Imaging showed mild signal hyperintensity in the bilateral basal ganglia and thalami, especially in the caudate nuclei.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Combined positron-emission tomography and computed tomography (PET-CT)",
+            "date": "Not specified",
+            "findings": "No abnormal FDG uptake.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "A single sharp wave in the left parietal region but otherwise normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Autopsy",
+            "date": "At the time of death",
+            "findings": "Marked spongiform degeneration in the basal ganglia, thalamus, and cerebellum; gliosis and neuronal dropout present; no kuru plaques identified.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

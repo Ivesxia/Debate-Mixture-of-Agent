@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Culture",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Culture",
+            "date": "At 40 days of life",
+            "findings": ">100 000 CFU/mL of ESBL-producing E. coli, resistant to multiple antibiotics",
+            "changes_over_time": "Returned with malodorous urine and blood 10 days later, grew >100 000 CFU/mL of E. coli again, with changing susceptibility pattern"
+        },
+        {
+            "procedure_name": "Urine Culture",
+            "date": "3 weeks after initial",
+            "findings": ">100 000 CFU/mL of E. coli with a susceptibility pattern resembling that of the previous isolate",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Culture",
+            "date": "At 6 weeks after initial",
+            "findings": ">100 000 CFU/mL of E. coli with the same susceptibility pattern as the initial isolate",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surveillance Urine Culture",
+            "date": "9 days after third antibiotic course",
+            "findings": ">100 000 CFU/mL of E. coli with the same susceptibility profile as previous urine isolates",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine culture",
+            "date": "Not specified",
+            "findings": ">100,000 CFU/mL of extended-spectrum β-lactamase (ESBL) –producing E. coli",
+            "changes_over_time": "The susceptibility pattern showed that the trimethoprim-sulfamethoxazole (TMP-SMX) result became susceptible (MIC ≤0.5/9.5 mg/L), whereas cefepime MIC increased to 16 mg/L (resistant)."
+        },
+        {
+            "procedure_name": "Immunodeficiency Evaluation",
+            "date": "Not specified",
+            "findings": "Normal (quantitative immunoglobulin levels, complete blood count with peripheral smear, and HIV testing)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Renal ultrasonography",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat renal ultrasonography",
+            "date": "After 3 days of meropenem therapy",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonography of the kidneys and spinal cord",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Voiding cystourethrography",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dimercaptosuccinic acid renal scan",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fecal sample collection",
+            "date": "Sampled at 10 and 19 weeks after the initial sampling",
+            "findings": "Identified 8 different E. coli pulsotypes (strains); ST131 strain 903 was the most shared and persistent.",
+            "changes_over_time": "Strain 903 was consistently detected across all three sampling points."
+        }
+    ]
+}

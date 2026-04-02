@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "2010",
+            "findings": "Norepinephrine 2770 mg/24 h (nl 0 to 140 mg/24 h), dopamine 3083 mg/24 h (nl 65 to 610 mg/24 h), epinephrine 7 mg/24 h (nl 0 to 32 mg/24 h)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for SDHC mutation",
+            "date": "Not specified",
+            "findings": "Positive for a heterozygous SDHC c.43C.T (p.Arg15X) mutation.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "2005",
+            "findings": "4.4-cm retroperitoneal mass.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of abdomen/pelvis",
+            "date": "2010",
+            "findings": "Lytic lesions in the first lumbar vertebral body and right iliac crest, new retroperitoneal para-aortic and paravena caval lymphadenopathy.",
+            "changes_over_time": "Development of new lesions and lymphadenopathy compared to the previous CT scan."
+        },
+        {
+            "procedure_name": "CT scan of head, neck, and chest",
+            "date": "2010",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Iodine-123-meta-iodobenzylguanidine (123I-MIBG) scan",
+            "date": "2010",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Octreoscan (111In pentetreotide)",
+            "date": "2010",
+            "findings": "Foci of radiotracer activity within the first lumbar vertebral body and right iliac crest.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Immunohistochemistry (IHC) for SDHB",
+            "date": "Not specified",
+            "findings": "Most tumor cells show weakly diffuse cytoplasm staining; few areas contain positive cells with granular cytoplasmic signal, strong granular staining in tumor vascular network",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

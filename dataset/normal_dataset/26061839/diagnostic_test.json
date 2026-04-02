@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete blood count",
+            "date": "Not specified",
+            "findings": "Hematocrit, hemoglobin level, white-cell count, differential count, and platelet count were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Metabolic panel",
+            "date": "Not specified",
+            "findings": "Blood levels of electrolytes, calcium, phosphorus, magnesium, glucose, C-reactive protein, angiotensin-converting enzyme, and immunoglobulins (IgG, IgA, and IgM) were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "1+ ketones, trace occult blood, and protein by dipstick, with 0 to 2 red cells, very few renal tubular cells, few squamous cells, and mucin per low-power field.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antibody testing",
+            "date": "Not specified",
+            "findings": "Positive for anti-Ro antibodies (63.37; reference range, 0 to 19.99) and antinuclear antibodies (at 1:40 and 1:160 dilutions, in a homogeneous pattern); negative for antineutrophil cytoplasmic antibodies (anti-PR3 and anti-MPO), anti-La antibodies, and anti-double-stranded DNA antibodies.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "No evidence of hemorrhage, mass, mass effect, or other intracranial abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT and CT angiography of the head and neck",
+            "date": "Not specified",
+            "findings": "Mucosal thickening in the ethmoid sinuses and the left sphenoid sinus, air–liquid levels in the maxillary sinuses bilaterally.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the head",
+            "date": "Not specified",
+            "findings": "Changes consistent with sinusitis but otherwise normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat MRI of the head",
+            "date": "Three days before admission",
+            "findings": "Abnormal soft tissue along the anterior and lateral walls of the left sphenoid sinus, left orbital apex, extending posteriorly into the left cavernous sinus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the orbits",
+            "date": "Third day after admission",
+            "findings": "Bone between the abnormal soft tissue in the left sphenoid sinus and the abnormal soft tissue in the left orbital apex is largely intact.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture with cerebrospinal fluid analysis",
+            "date": "Not specified",
+            "findings": "Opening pressure of 17.5 cm of water; analysis showed very few mononuclear cells and no white or red cells. Levels of glucose, total protein, and angiotensin-converting enzyme were normal; Gram’s staining revealed no organisms. No oligoclonal bands or malignant cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of left posterior ethmoid and sphenoid sinuses",
+            "date": "Not specified",
+            "findings": "Sinonasal mucosa with underlying dense lymphoid infiltrate in a background of fibrosis. Large lymphoid cells positive for CD20, confirming diffuse large B-cell lymphoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Urea Nitrogen (BUN)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Carcinoembryonic Antigen (CEA)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "T2-isointense to T2-hyperintense, enhancing soft-tissue mass (1.4 cm by 2.6 cm by 3.3 cm) involving the right posterolateral wall of the lower rectum and upper anal canal; lymphadenopathy involving the right pelvic sidewall, with the largest node measuring 11 mm in short-axis diameter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Enhancing soft-tissue mass and lymphadenopathy involving the right pelvic sidewall; no evidence of distant metastases.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "The biopsy specimen of the rectal tumor showed that the mucosa was replaced by a monomorphous proliferation of large cells with abundant eosinophilic cytoplasm and oval vesicular nuclei with nucleoli.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Flexible sigmoidoscopy",
+            "date": "Not specified",
+            "findings": "Revealed a bulky lower rectal mass on the right side.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Thirteen days after flexible sigmoidoscopy",
+            "findings": "Revealed a firm, sessile cecal polyp (1 cm in diameter), which was excised, and moderate diverticulosis on the left side.",
+            "changes_over_time": "Confirmed the presence of a bulky, malignant-appearing lower rectal mass."
+        },
+        {
+            "procedure_name": "Intensity-modulated radiation therapy",
+            "date": "Not specified",
+            "findings": "Used to limit exposure specifically to the urethra and the bowel.",
+            "changes_over_time": "The patient completed chemoradiation and has no evidence of recurrence of his anal cancer 8 years after treatment."
+        }
+    ]
+}

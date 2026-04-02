@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Laboratory tests (Thyroid function, kidney function, liver function, electrolytes, complete blood count)",
+            "date": "Not specified",
+            "findings": "All results normal.",
+            "changes_over_time": "None specified."
+        },
+        {
+            "procedure_name": "Urinalysis and urine toxicologic testing",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "None specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Trans-thoracic echocardiography",
+            "date": "18 months before presentation",
+            "findings": "Left atrial and left ventricular dilatation, low-normal left ventricular ejection fraction, mild left ventricular hypertrophy, no clinically significant valvular disease.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "New atrial fibrillation with a rapid ventricular response; QTc interval 466 msec.",
+            "changes_over_time": "ECG showed normal sinus rhythm with slightly prolonged QTc interval measuring 466 msec four weeks later."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation with a rapid ventricular response and nonspecific ST-segment changes.",
+            "changes_over_time": "Nonspecific ST-segment changes noted during an admission for near syncope."
+        },
+        {
+            "procedure_name": "12-lead ECG",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation with occasional premature ventricular contractions, ventricular rate of 90 beats per minute.",
+            "changes_over_time": "None specified."
+        },
+        {
+            "procedure_name": "Electrocardiogram (Telemetry monitoring)",
+            "date": "Not specified",
+            "findings": "Two episodes of near syncope correlated with sinus pauses of 6 seconds and 7 seconds.",
+            "changes_over_time": "None specified."
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "Not specified",
+            "findings": "Average heart rate of 65 beats per minute, maximum heart rate of 84 beats per minute, no episodes of atrial fibrillation detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrograms from pacemaker interrogation",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation correlated with symptoms reported by the patient; during an episode of atrial fibrillation the average atrial heart rate was 368 beats per minute and the average ventricular heart rate was 179 beats per minute.",
+            "changes_over_time": "Indicated a close temporal correlation between reported episodes of anxiety and atrial fibrillation; a reduction in frequency and duration of atrial fibrillation episodes was confirmed after the initiation of sotalol."
+        }
+    ]
+}

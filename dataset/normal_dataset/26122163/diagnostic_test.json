@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bacterial cultures",
+            "date": "Not specified",
+            "findings": "Grew Staphylococcus aureus; mycobacterial and fungal investigations negative",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain CT",
+            "date": "Not specified",
+            "findings": "Extensive erosion of the left mastoid with bilateral lymphadenitis and a collection in the left parapharyngeal space, suggestive of lymphadenopathy with necrosis and suppuration due to tuberculosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Confirmed meningitis with polymorphs 28 cells per mm³, lymphocytes 136 cells per mm³, total protein 0.46 g/L, glucose 2.6 mmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histology samples showed sheets of histiocytes with collections of microabscesses, within which large numbers of Donovan bodies were highlighted on Giemsa and Warthin starry stains.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Prolactin level test",
+            "date": "Not specified",
+            "findings": "55 ng/ml; fluctuated between 30 and 50 ng/ml previously.",
+            "changes_over_time": "Increased from fluctuating levels to 55 ng/ml before switching medications. After switching to aripiprazole, prolactin levels were normalized within one week."
+        },
+        {
+            "procedure_name": "Lipid profile test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood glucose test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid hormone levels test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Imaging",
+            "date": "Not specified",
+            "findings": "Pituitary tumor was ruled out by imaging.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Physical examination",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Medication review",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

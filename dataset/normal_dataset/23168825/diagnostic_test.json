@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain computed tomography (CT scan)",
+            "date": "Not specified",
+            "findings": "Showed white matter changes and bilateral and frontotemporal atrophy.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "2004",
+            "findings": "Scored 29 out of 30 points (normal cognition score). Scored 29 of 30 points (normal cognition).",
+            "changes_over_time": "Declined by 8 points (MMSE, 21/30) by 2010. Declined by 8 points to a score of 21/30 by 2010."
+        },
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "2010",
+            "findings": "Scored 21/30.",
+            "changes_over_time": "Declined by 8 points compared to prior MMSE (2004 score 29/30)."
+        },
+        {
+            "procedure_name": "Neuropsychological Testing",
+            "date": "Not specified",
+            "findings": "Major impairments in executive function, verbal and spatial memory, word-finding ability, and recall.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Audiology Evaluation",
+            "date": "Not specified",
+            "findings": "Hearing aids adjusted; Mr P has not had any further auditory hallucinations. Hearing aids adjusted, no further auditory hallucinations reported.",
+            "changes_over_time": "Had auditory hallucinations that improved after hearing aid adjustment. Resolved auditory hallucinations after adjustment of hearing aids."
+        }
+    ]
+}

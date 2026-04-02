@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood and urine studies",
+            "date": "Not specified",
+            "findings": "Revealed no signs of catecholamine or dopamine production.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Soft-tissue mass associated with the right carotid artery.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic scan with contrast",
+            "date": "Not specified",
+            "findings": "Large, intensely enhancing mass measuring 2.6 × 2.6 × 4.6 cm at the level of the right carotid bifurcation and a slightly smaller mass measuring 2.0 × 2.5 × 3.9 cm in the left side of the neck, consistent with bilateral carotid body tumors.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiography",
+            "date": "Not specified",
+            "findings": "Nearly complete devascularization of the left carotid body tumor post-embolization.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiography",
+            "date": "Not specified",
+            "findings": "Nearly complete devascularization with only a small residual inferior tumor not amenable to embolization in the right carotid body.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Did not show any signs of cardiac ischemia or primary heart blockage.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Telemetry monitoring",
+            "date": "Not specified",
+            "findings": "Heart rate dropped from approximately 60 bpm to approximately 30 bpm; noted hypotension with systolic blood pressure in the 70s to 80s.",
+            "changes_over_time": "Episodes of bradycardia and hypotension noted during the night, but resolved spontaneously."
+        },
+        {
+            "procedure_name": "Preoperative Embolization",
+            "date": "Not specified",
+            "findings": "Mild hemodynamic instability suggestive of carotid sinus hypersensitivity (CSH) occurred after the second embolization.",
+            "changes_over_time": "The patient experienced transient episodes of bradycardia and hypotension during the night after the second embolization, which resolved with medical management."
+        },
+        {
+            "procedure_name": "Temporary cardiac pacing",
+            "date": "Not specified",
+            "findings": "The patient became asystolic during surgery and required resuscitation, leading to the placement of a temporary pacemaker.",
+            "changes_over_time": "Following the implantation of the pacemaker, the patient remained stable and did not have further episodes of bradycardia."
+        }
+    ]
+}

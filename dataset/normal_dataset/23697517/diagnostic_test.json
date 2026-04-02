@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "4.5 Mo before Evaluation",
+            "findings": "Hematocrit 35.3% (reference 35.0–45.0); Hemoglobin 11.9 g/dl (reference 11.5–15.5); White-cell count 3600 per mm3 (reference 4500–13,500); Differential count: Neutrophils 39.1%, Lymphocytes 45.9%, Monocytes 9.9%, Eosinophils 4.5%, Basophils 0.6%, Atypical lymphocytes 2%; Erythrocyte sedimentation rate 3 mm/hr; Heterophile negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Chemical Panel",
+            "date": "Not specified",
+            "findings": "Free thyroxine 0.9 ng/dl (reference 0.9–1.4); Thyrotropin 3.43 μU/ml.",
+            "changes_over_time": "Thyrotropin increased to 9.64 and then 6.820."
+        },
+        {
+            "procedure_name": "Blood Chemical Panel",
+            "date": "6 Wk after Evaluation",
+            "findings": "Sodium 126 mmol/liter; Potassium 5.55 mmol/liter; Chloride 94 mmol/liter; Carbon dioxide 23 mmol/liter; Urea nitrogen 18 mg/dl; Creatinine 0.5 mg/dl; Calcium Not specified; Alkaline phosphatase 209 U/liter; Aspartate aminotransferase 58 U/liter (hemolyzed specimen).",
+            "changes_over_time": "Sodium was decreased from 133 to 126. Potassium increased from 5.2 to 5.55."
+        },
+        {
+            "procedure_name": "Adrenal Function Tests (including cosyntropin stimulation test)",
+            "date": "Not specified",
+            "findings": "Plasma cortisol < 0.3 μg/dL (reference 5.0–25.0 μg/dL); Plasma corticotropin 2069 pg/mL (reference ≤ 46 pg/mL; high); Anti–21-hydroxylase antibodies 684.2 U/mL (reference ≤ 1.0; elevated); Plasma renin activity 5633 ng/dL/hr (reference 50–330).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus rhythm at 100 beats per minute, with a normal axis, a prolonged QT interval corrected for heart rate of 505 msec, a T-wave inversion in lead III, and biphasic T waves in lead V3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Subtotal villous atrophy and crypt hyperplasia; more than 40 intraepithelial lymphocytes per 100 enterocytes; associated enterocyte injury.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

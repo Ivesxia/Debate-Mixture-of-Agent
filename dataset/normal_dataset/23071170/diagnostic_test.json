@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Sequencing of CACNA1A gene revealed a previously undescribed non-sense mutation at arginine 1346 (i.e., R1346X, corresponding to nucleotide C4036T).",
+            "changes_over_time": "The patient was restarted on acetazolamide with titration up to 750 mg/day. He has had only 1 episode of ataxia over the next year and his headache has not recurred."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

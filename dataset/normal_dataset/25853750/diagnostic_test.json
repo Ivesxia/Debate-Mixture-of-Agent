@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cell count 15,000 (reference range: 4,500–11,000); neutrophils 93.2% (reference range: 40–70); lymphocytes 4.1% (reference range: 22–44); platelet count 90,000 (reference range: 150,000–400,000).",
+            "changes_over_time": "After 11 hours: white cell count 29,900; neutrophils 86.1%; platelet count 101,000."
+        },
+        {
+            "procedure_name": "Electrolytes and Renal Function Tests",
+            "date": "Not specified",
+            "findings": "Sodium 134 mmol/l (reference range: 135–145); potassium 2.8 mmol/l (reference range: 3.4–4.8); calcium normal; magnesium 1.5 mg/dl (reference range: 1.7–2.4); phosphorus 1.5 mg/dl (reference range: 2.6–4.5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Appearance: yellow, slightly cloudy; ketones: trace; bilirubin: 1+; occult blood: 1+; albumin: 1+; urobilinogen: present; white cells: 3 to 5 per high-power field; red cells: 5 to 10 per high-power field.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Not specified",
+            "findings": "Positive for Neisseria meningitidis; Gram's stain revealed intracellular and extracellular gram-negative diplococci.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "D-Dimer Test",
+            "date": "Not specified",
+            "findings": "D-dimer 785 ng/ml (reference range: <500).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complement Activity Tests",
+            "date": "Not specified",
+            "findings": "CH50 <3 U/ml (reference range: 63–145); AH50 12% of normal (reference range: 75–170).",
+            "changes_over_time": "C8 level was identified as low (13 U/ml; reference range: 33–58) suggesting a deficiency."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture with cerebrospinal fluid (CSF) analysis",
+            "date": "Not specified",
+            "findings": "CSF was colorless and clear. Total nucleated cell count 217 per mm3 (reference range: 0–5) with 100% neutrophils. Protein 39 mg/dl (reference range: 5–55). Glucose 67 mg/dl (reference range: 50–75). Gram's stain showed abundant polymorphonuclear leukocytes with no organisms seen (no microorganisms seen). Presence of numerous neutrophils noted. CSF culture negative.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}
