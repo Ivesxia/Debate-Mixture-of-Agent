@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum allergic reaction test (UniCAP /C210 specific-IgE)",
+            "date": "Not specified",
+            "findings": "Strongly positive reaction to orchardgrass (67.5 UA/ml, normal range <0.34 UA/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum IgE concentration",
+            "date": "Not specified",
+            "findings": "Elevated at the time of admission",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Eosinophil count",
+            "date": "18 March 2002",
+            "findings": "7590/µl",
+            "changes_over_time": "Decreased to 2800/µl on 26 March, and further to 400/µl on 8 April"
+        },
+        {
+            "procedure_name": "Total serum IgE level",
+            "date": "18 March 2002",
+            "findings": "590 IU/ml",
+            "changes_over_time": "Decreased to 350 IU/ml on 8 April"
+        },
+        {
+            "procedure_name": "Serum and urine EDN levels",
+            "date": "18 March 2002",
+            "findings": "Serum EDN 265 ng/ml; Urine EDN 790.2 µg/mmol Cr",
+            "changes_over_time": "Decreased to Serum EDN 260 ng/ml; Urine EDN 309.4 µg/mmol Cr on 26 March; Further decreased to Serum EDN 48 ng/ml; Urine EDN 98.9 µg/mmol Cr on 8 April"
+        },
+        {
+            "procedure_name": "Serum ECP level",
+            "date": "18 March 2002",
+            "findings": "3.3 ng/ml",
+            "changes_over_time": "Decreased to 2.75 ng/ml on 26 March; Further decreased to 1.1 ng/ml on 8 April"
+        },
+        {
+            "procedure_name": "Urine ECP level",
+            "date": "Not specified",
+            "findings": "Not detectable throughout the study",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "lateral tracheal X-ray",
+            "date": "Not specified",
+            "findings": "mild edema on the anterior surface of the trachea, similar to the findings for croup",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "normal lungs",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Laryngeal Fiberscope Examination",
+            "date": "Not specified",
+            "findings": "Slight vocal cord and tracheal edema.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Prick Test (SPT)",
+            "date": "Not specified",
+            "findings": "Positive for wheat (10 · 5 mm) and negative for rye, barley, corn, and rice.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Provocation Test",
+            "date": "Not specified",
+            "findings": "Positive at 40 min after eating four spoonfuls of baby food, presenting trunk urticaria, eyelid angioedema, cough, wheezing, and vomiting, resolved with dexchlorpheniramine injection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histamine Provocation Test",
+            "date": "Not specified",
+            "findings": "Showed bronchial hyperreactivity (PC 20 = 2.16 mg/ml).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Patch Test for Ceftiofur",
+            "date": "Not specified",
+            "findings": "Strong cutaneous reaction to ceftiofur.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

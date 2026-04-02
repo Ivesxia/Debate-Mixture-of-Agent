@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit 38.4% (low; reference range: 41.0 to 53.0); Hemoglobin 13.4 g/dL (low; reference range: 13.5 to 17.5); White cell count normal; Platelet count normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes, Glucose, Protein, Albumin, Globulin, and Bilirubin tests",
+            "date": "Not specified",
+            "findings": "All results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Epidermal Growth Factor Receptor (EGFR) sequencing",
+            "date": "Not specified",
+            "findings": "Frameshift deletion in exon 19 (2235_2249del.).",
+            "changes_over_time": "T790M mutation was identified at the time of recurrence."
+        },
+        {
+            "procedure_name": "Repeat CT and Genetic Testing",
+            "date": "Not specified",
+            "findings": "EGFR mutations: E746_A750del and T790M (conferring resistance to available tyrosine kinase inhibitors). Tumor suppressor gene: TP53 mutation.",
+            "changes_over_time": "Resistance mutation T790M developed at the time of acquired drug resistance."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Partially cystic mass (1.5 cm in diameter) in the right thalamus and upper midbrain.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Mass measuring 4.8 cm by 3.2 cm in the lower lobe of the right lung; no hilar or mediastinal lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Positron-emission tomography (PET)",
+            "date": "Not specified",
+            "findings": "Intense 18F-fluorodeoxyglucose (FDG) avidity in the right lower lobe, corresponding to the mass seen on CT.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain (repeat)",
+            "date": "Not specified",
+            "findings": "After contrast: rim-enhancing lesion, 2.6 cm in diameter, in the right thalamus with surrounding mass effect; smaller enhancing lesion in the left cerebral hemisphere.",
+            "changes_over_time": "Follow-up MRI showed a hypointense lesion in the right thalamus that appears hyperintense on T2-weighted imaging."
+        },
+        {
+            "procedure_name": "Chest CT (after chemotherapy)",
+            "date": "Nine months after right lower lobectomy",
+            "findings": "New nodule, 1.3 cm, in the middle lobe of the right lung, and multiple bilateral lung nodules, consistent with recurrent NSCLC.",
+            "changes_over_time": "Disease in the lung was stable after chemotherapy, but new metastatic disease developed nine months later."
+        },
+        {
+            "procedure_name": "Follow-up chest CT",
+            "date": "2 months after initiation of erlotinib treatment",
+            "findings": "Complete resolution of the lung nodules; no evidence of mediastinal lymphadenopathy or metastatic disease outside the chest.",
+            "changes_over_time": "No progression of intrathoracic disease."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT-guided fine-needle aspiration",
+            "date": "Not specified",
+            "findings": "Cytologic examination revealed poorly differentiated adenocarcinoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

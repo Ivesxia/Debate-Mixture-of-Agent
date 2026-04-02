@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Cell Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glucose Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Noteworthy for a 2 /H110034-mm hypodense region in the left frontal white matter, likely representing an old lacunar infarct. A 2.1 x 1.1 cm hypodense region in the left frontal white matter, likely representing an old lacunar infarct. Noteworthy for a 2.5 mm hypodense region in the left frontal white matter, likely representing an old lacunar infarct.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with no diagnostic abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gabapentin therapy",
+            "date": "Not specified",
+            "findings": "Initial dosage of 300 mg at bedtime was prescribed for pain control.",
+            "changes_over_time": "Plan to gradually increase the dosage to 600 mg three times a day as tolerated."
+        }
+    ]
+}

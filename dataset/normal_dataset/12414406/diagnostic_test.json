@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Impression Cytology",
+            "date": "Not specified",
+            "findings": "Conjunctival goblet cells were identified on the corneal surface, confirming conjunctivalization.",
+            "changes_over_time": "Not specified in some reports; the impression cytology diagnosis remained consistent as the disease progressed."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Fluorescein Staining",
+            "date": "Not specified",
+            "findings": "Positive late fluorescein staining in all patients, indicating conjunctivalization; observed over the vascularized corneal regions.",
+            "changes_over_time": "Bilateral peripheral vascularization gradually progressed on the corneal surface in four patients but remained stationary in the remaining three patients; the conjunctivalization and related staining patterns were consistent with disease progression; Not specified in one report."
+        },
+        {
+            "procedure_name": "Slit-lamp Examination",
+            "date": "Not specified",
+            "findings": "Bilateral limbal and peripheral corneal scarring and vascularization; irregular scalloped epithelial appearance; irregular hazy epithelium; loss of limbal palisades of Vogt; superficial vascularization observed predominantly in the superior quadrant; notable superficial vascularization of peripheral cornea.",
+            "changes_over_time": "During a mean follow-up of 6.1 years, peripheral vascularization advanced to the corneal surface in four patients and remained stable in three; Not specified in one report."
+        },
+        {
+            "procedure_name": "Cochet–Bonnet Esthesiometry",
+            "date": "Not specified",
+            "findings": "Normal sensitivity in corneas, lid margins, and conjunctiva.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

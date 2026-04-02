@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Coronary angiography",
+            "date": "Not specified",
+            "findings": "Multivessel coronary artery disease was found.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrophysiology testing",
+            "date": "Not specified",
+            "findings": "Atrial flutter was easily induced and then degenerated to atrial fibrillation, requiring electrical cardioversion. Linear radiofrequency lesions were delivered in the area from which the flutter originated.",
+            "changes_over_time": "Neither atrial flutter nor supraventricular tachycardia could be reinduced after ablation."
+        },
+        {
+            "procedure_name": "Implantable cardioverter-defibrillator (ICD) interrogation",
+            "date": "Not specified",
+            "findings": "The patient developed supraventricular tachycardia shortly after his wife began yelling, which then degenerated to atrial fibrillation with a rapid ventricular response.",
+            "changes_over_time": "Following electrophysiology testing and ablation, neither atrial flutter nor supraventricular tachycardia could be reinduced and the patient has remained free of atrial tachyarrhythmias for almost 4 years."
+        },
+        {
+            "procedure_name": "Recovery and Follow-up",
+            "date": "Almost 2 years post-event",
+            "findings": "Patient has normal left ventricular function.",
+            "changes_over_time": "Patient has not had any recurrent cardiac events."
+        }
+    ]
+}

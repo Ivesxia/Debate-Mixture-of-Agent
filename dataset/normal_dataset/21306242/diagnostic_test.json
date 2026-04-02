@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit 31.1%; Hemoglobin 11.5 g/dL; White-cell count 8300 per mm3; Neutrophils 67%; Lymphocytes 26%; Monocytes 5%; Eosinophils 1%; Basophils 1%; Platelet count 264,000 per mm3; Mean corpuscular volume 75 μm3; Erythrocyte sedimentation rate 49 mm/hr.",
+            "changes_over_time": "3rd_day: White-cell count 4300 per mm3; Hematocrit 25%; Note: Small number of circulating lymphoblasts observed."
+        },
+        {
+            "procedure_name": "Serum Calcium Level",
+            "date": "Not specified",
+            "findings": "Calcium 15.5 mg/dL; Ionized calcium 1.63 mmol/L.",
+            "changes_over_time": "1st_day: 15.5 mg/dL; 3rd_day: 12.4 mg/dL; 5th_day: 11.5 mg/dL; Note: Calcium level normalized by the 3rd day of induction therapy."
+        },
+        {
+            "procedure_name": "Spot Urine Sample",
+            "date": "Not specified",
+            "findings": "Urine Calcium 27.7 mg/dL; Creatinine 0.15 mg/mL; Calcium:Creatinine ratio 1.85.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph of the hips",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographs of the chest",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal radiograph",
+            "date": "Not specified",
+            "findings": "A large amount of feces in the rectum; no other abnormalities noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the lumbar spine",
+            "date": "Not specified",
+            "findings": "Considered normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographs of the lumbosacral spine",
+            "date": "Not specified",
+            "findings": "Diffuse osteopenia, slight anterior wedging of the 11th thoracic and 1st lumbar vertebral bodies, and mild loss of height in the 4th lumbar vertebral body.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Interpreted as normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the spine and pelvis",
+            "date": "Not specified",
+            "findings": "Diffuse T1-weighted hypointensity of the vertebral bodies throughout the spine and superimposed compressive deformities of several mid-to-lower vertebral bodies of the thoracic and lumbar spine.",
+            "changes_over_time": "These changes had been present on earlier studies."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone marrow aspiration",
+            "date": "Day 5",
+            "findings": "Morphologic examination revealed a predominant population of small-to-medium-size cells consistent with blasts. Flow-cytometry showed blasts positive for CD19, CD10, and terminal deoxynucleotidyl transferase, consistent with a precursor B-cell phenotype.",
+            "changes_over_time": "The complete blood count on Day 5 showed a decline in white blood cells from 8300 to 4300 per mm3, with a small number of circulating lymphoblasts noted."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "One day after diagnosis confirmation",
+            "findings": "Cerebrospinal fluid did not show evidence of leukemic cells.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

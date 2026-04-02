@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC) and differential",
+            "date": "Not specified",
+            "findings": "Normal complete blood count and differential.",
+            "changes_over_time": "Absolute neutrophil count increased during a febrile episode."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "Elevated at 50 mm/h (upper limit of normal is 10) during febrile episode.",
+            "changes_over_time": "Increased during fever episodes; return to normal levels between febrile episodes."
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "Elevated at 21.9 mg/dl (upper limit of normal: <1.0) during the febrile episode.",
+            "changes_over_time": "Increased during fever episodes; return to normal levels between febrile episodes."
+        },
+        {
+            "procedure_name": "Immunoglobulin levels",
+            "date": "Not specified",
+            "findings": "Normal IgA, IgG, IgM, and IgE; IgD level at 3 mg/dl (normal range: 0–14).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Throat swab for Group A Streptococcus",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis and urine culture",
+            "date": "Not specified",
+            "findings": "Normal urinalysis and negative urine culture.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Prednisone trial",
+            "date": "During the next febrile episode after one week from the initial examination",
+            "findings": "Dramatic resolution of fever and symptoms 4 hours after administration.",
+            "changes_over_time": "Continued improvement observed with subsequent doses during episodes."
+        }
+    ]
+}

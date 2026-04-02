@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Not specified",
+            "findings": "Blood culture remained negative after 7 days.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin Level",
+            "date": "Not specified",
+            "findings": "Hemoglobin level was 11 g/dL.",
+            "changes_over_time": "Decreased to 11.3 g/dL two weeks later."
+        },
+        {
+            "procedure_name": "White Blood Cell (WBC) Count",
+            "date": "Not specified",
+            "findings": "WBC was 14,720 cells/mm3.",
+            "changes_over_time": "Increased to 17,600 cells/mm3 two weeks later."
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "CRP was 4 mg/dL.",
+            "changes_over_time": "Decreased to 1 mg/dL two weeks later."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "ESR was 7 mm/h.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Viral Cultures",
+            "date": "Not specified",
+            "findings": "Enterovirus grew convincingly from cardiac tissues on LLC-MK2 cell line culture.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Real-time RT-PCR",
+            "date": "Not specified",
+            "findings": "Enteroviral RNA was detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Viral Culture",
+            "date": "Day 6 post third surgery",
+            "findings": "Enterovirus (Coxsackie B2) grew from a culture of cardiac tissue fragment.",
+            "changes_over_time": "Initially no enterovirus detected in other samples; however, it was later confirmed in cardiac tissues several days after surgical intervention."
+        },
+        {
+            "procedure_name": "Real-time RT-PCR Assay",
+            "date": "Day 6 post third surgery",
+            "findings": "Enteroviral RNA detected from removed material.",
+            "changes_over_time": "Persistent detection of enterovirus RNA was confirmed from the cardiac patches and also found in respiratory and stool samples later."
+        },
+        {
+            "procedure_name": "Histological Examination",
+            "date": "Not specified",
+            "findings": "Histological examination of removed tissues was compatible with subacute infective endocarditis.",
+            "changes_over_time": "No specific pathogens were demonstrated in the histological analysis at various points during follow-up."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Presence of VSD with significant bidirectional shunt. New patch dehiscence next to the atrio-ventricular valves, causing intracardiac shunt with significant pulmonary hypertension.",
+            "changes_over_time": "Repeated echocardiography showed a small residual VSD (,2 mm) without noticeable shunt."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical Intervention",
+            "date": "Not specified",
+            "findings": "Partial dehiscence of the prosthetic patch confirmed by physical examination and echocardiography.",
+            "changes_over_time": "The patient experienced a new patch dehiscence and signs of severe heart failure two weeks after the initial surgery."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "18.7%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "17,000",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "631,000",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "1.3 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "International Normalized Ratio (INR)",
+            "date": "Not specified",
+            "findings": "1.2",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Partial Thromboplastin Time (PTT)",
+            "date": "Not specified",
+            "findings": "34.9 seconds",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abscess Culture",
+            "date": "Not specified",
+            "findings": "Grew Candida albicans",
+            "changes_over_time": "Treated with 2 months of fluconazole"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "mild bilateral infiltrates",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "computed tomography scan",
+            "date": "Not specified",
+            "findings": "left pleural effusion",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography Scan",
+            "date": "Hospital day 6",
+            "findings": "Demonstrated left pleural effusion",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "upper gastrointestinal series",
+            "date": "Not specified",
+            "findings": "contrast flowing from the gastro-esophageal junction into the left pleural space through the hiatus",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Nonbloody bilious secretions in the airways bilaterally",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Esophagogastroduodenoscopy",
+            "date": "Not specified",
+            "findings": "Mallory-Weiss tears and an esophageal ulcer",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Tests and Urinalysis",
+            "date": "Not specified",
+            "findings": "Negative results for infections; negative results for infection.",
+            "changes_over_time": "The hip pain had decreased to 6/10; hip pain decreased to 6/10 after using crutches and reducing weight-bearing activity."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Conventional Radiographs of Hips and Pelvis",
+            "date": "Not specified",
+            "findings": "Osteopenia of the right proximal femur and acetabulum. No evidence of fracture or avascular necrosis.",
+            "changes_over_time": "Follow-up radiograph taken approximately 13 weeks later revealed normal mineralization of the right femur and acetabulum."
+        },
+        {
+            "procedure_name": "Follow-Up Conventional Radiographs",
+            "date": "Approximately 13 weeks after the initial radiograph",
+            "findings": "Normal mineralization of the right femur and acetabulum.",
+            "changes_over_time": "Significantly increased degree of bone density in the proximal femur and acetabulum."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Bone marrow edema of the right femoral head, neck, and intertrochanteric region. Possible early avascular necrosis, likely transient osteoporosis.",
+            "changes_over_time": "Follow-up MRI approximately 15 weeks postpartum showed slight residual high-signal intensity indicating marked reduction of bone marrow edema; follow-up MRI indicated slight residual high-signal intensity in the right femoral head and acetabulum, marking a reduction of previous bone marrow edema."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) - Follow-Up",
+            "date": "Approximately 15 weeks postpartum",
+            "findings": "Slight residual high-signal intensity in the right femoral head and acetabulum, indicating marked reduction of bone marrow edema.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

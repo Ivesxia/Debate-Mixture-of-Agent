@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cell count: 19,400 (elevated, normal range: 6,000–17,500); Neutrophils: 78% (elevated, normal range: 17–49%); Lymphocytes: 19% (decreased, normal range: 67–77%); Monocytes: 2% (decreased, normal range: 4–11%); Eosinophils: 1% (normal, normal range: 0–8%); Platelet count: 483,000 (normal, normal range: 150,000–450,000).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolyte Panel",
+            "date": "Not specified",
+            "findings": "Sodium: 138 mmol/L (normal, normal range: 135–145); Potassium: 5.2 mmol/L (slightly elevated, normal range: 3.4–4.8); Chloride: 102 mmol/L (normal, normal range: 98–106); Carbon dioxide: 21.4 mmol/L (slightly low, normal range: 22.0–27.0).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Urea nitrogen: 11 mg/dL (normal, normal range: 5–20); Creatinine: 0.28 mg/dL (slightly low, normal range: 0.30–1.00); Calcium: 10.9 mg/dL (elevated, normal range: 8.5–10.5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Specific gravity: 1.020 (normal, normal range: 1.001–1.035); White cells: 1+ (abnormal); Ketones: 1+ (abnormal); Albumin: trace (abnormal); Transitional cells: rare (normal); Mucin: present (normal).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Toxicology Screening",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the head",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal radiography",
+            "date": "Not specified",
+            "findings": "Decreased air in the right colon with a masslike lesion surrounded by radiolucent fat (target sign) suggestive of intussusception.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "Confirmed the diagnosis of ileocolonic intussusception.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalography",
+            "date": "Not specified",
+            "findings": "No evidence of seizure activity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Results pending.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Therapeutic enema",
+            "date": "Not specified",
+            "findings": "Successful reduction of the intussusception.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

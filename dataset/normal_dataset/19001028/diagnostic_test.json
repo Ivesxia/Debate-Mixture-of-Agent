@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Transthoracic Echocardiogram",
+            "date": "Not specified",
+            "findings": "Left atrial mass measuring 4.0 x 3.7 cm attached to the posterior wall of the left atrium and superior portion of the interatrial septum (also described as attached to the atrial septum).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (Chest/Cardiac)",
+            "date": "Not specified",
+            "findings": "Left atrial mass measuring 3.8 x 3.9 x 4.3 cm with numerous calcifications; nearly obstructs the inflow of the right upper/middle lobe and right lower lobe pulmonary veins; nearly obstructing the inflow of the right pulmonary veins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intraoperative Transesophageal Echocardiogram",
+            "date": "Not specified",
+            "findings": "Large and hard mass between the right superior and inferior pulmonary veins, involving the posterior and superior left atrial walls, atrial septum, and right atrial wall.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal Echocardiogram (TEE), real-time 3-dimensional (6-month follow-up)",
+            "date": "6-month follow-up",
+            "findings": "No significant change in the fibroma size; broad base attachment to the superior limbus of the atrial septum with independent motion; multiple calcific foci noted within the mass.",
+            "changes_over_time": "No significant change in fibroma size over 6 months."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Echo-guided biopsy",
+            "date": "Not specified",
+            "findings": "Confirmed the mass to be a benign cardiac fibroma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

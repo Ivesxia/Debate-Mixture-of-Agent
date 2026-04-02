@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis",
+            "date": "At age 20 years 1 month",
+            "findings": "Opening pressure 11 cm of water (reference range, 6 to 20); colorless; clear turbidity; xanthochromia none; red cells: tube 1 = 0, tube 4 = 0; white cells: tube 1 = 3, tube 4 = 2; differential count: neutrophils 0%, lymphocytes 68%, monocytes 4%; protein 47 mg/dL; glucose 73 mg/dL; venereal disease test nonreactive; gram stain: no organisms; cultures: no growth; noted as 'normal lymphocytes'.",
+            "changes_over_time": "Six months later, opening pressure increased to 25 cm of water; follow-up CSF analysis at 21 years 1 month showed colorless, clear turbidity, normal lymphocytes, protein 32 mg/dL, and glucose 69 mg/dL."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis (follow-up)",
+            "date": "At age 21 years 1 month",
+            "findings": "Opening pressure 25 cm of water; colorless; clear turbidity; xanthochromia none; red cells: tube 1 = 1667, tube 4 = 1244; white cells: tube 1 = 1, tube 4 = 0; differential count: neutrophils 28%, lymphocytes 72%, monocytes 28%; protein 32 mg/dL; glucose 69 mg/dL; venereal disease test nonreactive; gram stain: no organisms; cultures: no growth; noted as 'normal lymphocytes'.",
+            "changes_over_time": "Increased opening pressure from 11 cm of water to 25 cm of water."
+        },
+        {
+            "procedure_name": "Serum Prolactin Level",
+            "date": "Not specified",
+            "findings": "25.6 ng/mL (reference range, 0.0 to 15.0).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC) and Serum Levels",
+            "date": "Not specified",
+            "findings": "Normal levels of electrolytes, magnesium, free thyroxine, thyrotropin, prolactin, insulin-like growth factor 1, norepinephrine, dopamine, epinephrine, normetanephrine, metanephrine, and 5-hydroxyindoleacetic acid.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the brain",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography (MRA)",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomographic angiography (CTA)",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) and magnetic resonance venography (MRV) of the brain",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the head",
+            "date": "Not specified",
+            "findings": "No evidence of hemorrhage.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the spine",
+            "date": "Not specified",
+            "findings": "Hyperintense extradural mass compressing the sacral nerve roots.",
+            "changes_over_time": "Increased mass effect on the sacral nerve roots observed postoperatively."
+        },
+        {
+            "procedure_name": "CT myelogram",
+            "date": "Not specified",
+            "findings": "Absence of visible injected contrast material in most of the lesion.",
+            "changes_over_time": "Confirms some communication present."
+        },
+        {
+            "procedure_name": "Sagittal T2-weighted MRI of the lumbar spine",
+            "date": "Not specified",
+            "findings": "Increased mass effect on the sacral nerve roots due to fluid collection.",
+            "changes_over_time": "Mass effect resolved on later imaging."
+        },
+        {
+            "procedure_name": "Axial T2-weighted image through the orbits",
+            "date": "3 months postoperatively",
+            "findings": "Marked expansion of the optic-nerve sheaths and kinking of the optic nerves.",
+            "changes_over_time": "Reflecting increased intracranial pressure."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the spine (ordered but not performed)",
+            "date": "Not specified",
+            "findings": "MRI of the spine was ordered but not performed.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Continuous focal slowing in the right hemisphere over the posterior regions; mild, diffuse background slowing and superimposed intermittent posterior slowing with right-sided predominance; no epileptic activity or seizure activity noted.",
+            "changes_over_time": "EEG showed mild, diffuse background slowing and superimposed intermittent posterior slowing, with right-sided predominance and no seizure activity."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Opening pressure was 11 cm of water.",
+            "changes_over_time": "Six months later, opening pressure was increased to 25 cm of water."
+        }
+    ]
+}

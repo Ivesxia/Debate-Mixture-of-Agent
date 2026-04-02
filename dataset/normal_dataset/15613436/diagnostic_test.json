@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "Total serum calcium was 15.1 mg/dl (3.78 mmol/liter), with a reference range of 8.2–10.2 mg/dl.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Phosphate",
+            "date": "Not specified",
+            "findings": "Serum phosphate was 1.4 mg/dl (0.47 mmol/liter), normal range not specified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Parathyroid Hormone (PTH)",
+            "date": "Not specified",
+            "findings": "PTH was 1110.51 pg/ml (111.05 pmol/liter), normal range 9 to 55 pg/ml.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Calcium Excretion",
+            "date": "Not specified",
+            "findings": "Urinary calcium excretion was elevated to 940 mg/d (23.5 mmol/d); normal range is <300 mg/d.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative Serum Calcium and PTH",
+            "date": "3 months after operation",
+            "findings": "Serum calcium and parathyroid hormone levels reverted to normal range.",
+            "changes_over_time": "Levels normalized after 3 months post-surgery."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the neck",
+            "date": "Not specified",
+            "findings": "Hypodense mass in the right neck (1.9 x 2.0 x 3.0 cm)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Oral pantography",
+            "date": "Not specified",
+            "findings": "Circumscribed radiolucency in the body of the mandible",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the jaw",
+            "date": "Not specified",
+            "findings": "Effacement of the left mandible",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "RT-PCR and sequencing",
+            "date": "Not specified",
+            "findings": "Generated alternative splicing errors leading to the formation of two different transcripts, one with exon 3 deleted, the other lacking the first 23 bp of exon 3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histological examination",
+            "date": "Not specified",
+            "findings": "Fibrous cellular tissue with a giant cell reparative granuloma in the jaw tumor.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Fecal Occult Blood Testing (FOBT)",
+            "date": "Not specified",
+            "findings": "Results have always been negative; Test results have always been negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone Densitometry",
+            "date": "Not specified",
+            "findings": "Found to have osteoporosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Allergy Testing",
+            "date": "Not specified",
+            "findings": "Revealed an allergy to epinephrine and all members of the “caine” family except carbocaine.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

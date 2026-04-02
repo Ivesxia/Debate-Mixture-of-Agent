@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum IgG antibodies to desmoglein 1",
+            "date": "Not specified",
+            "findings": "180.7 U (reference range, <14.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum IgG antibodies to desmoglein 3",
+            "date": "Not specified",
+            "findings": "154.6 U (reference range, <9.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum sodium",
+            "date": "Two weeks after initiation of prednisone",
+            "findings": "131 mmol per liter (reference range, 135 to 145)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum chloride",
+            "date": "Two weeks after initiation of prednisone",
+            "findings": "97 mmol per liter (reference range, 100 to 108)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum glucose",
+            "date": "Two weeks after initiation of prednisone",
+            "findings": "213 mg per deciliter (11.8 mmol per liter) (reference range, 70 to 110 mg per deciliter [3.9 to 6.1 mmol per liter])",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Two weeks after initiation of prednisone",
+            "findings": "Glucose 2+ (300 to 500 mg per deciliter [16.7 to 27.8 mmol per liter]); otherwise normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Five months after onset of symptoms",
+            "findings": "11,900 per cubic millimeter (88% neutrophils)",
+            "changes_over_time": "Increased from 5200 per cubic millimeter (90% neutrophils) reported 17 days prior"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Five months after onset of symptoms",
+            "findings": "Glucose greater than 1000 mg per deciliter (55.5 mmol per liter); trace amounts of blood and white blood cells",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete blood count",
+            "date": "Not specified",
+            "findings": "White-cell count of 9800 per cubic millimeter; other values normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum electrolyte levels",
+            "date": "Not specified",
+            "findings": "134 mmol of sodium per liter, 5.4 mmol of potassium per liter (reference range, 3.4 to 4.8), 95 mmol of chloride per liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum cryptococcal-antigen test",
+            "date": "Not specified",
+            "findings": "1:4096",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Glucosuria (glucose level greater than 1000 mg per deciliter), trace amounts of blood, and presence of red cells, bacteria and epithelial cells.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Multiple ill-defined coalescing pulmonary nodules, bilaterally but primarily in the peripheral right lower lobe. The lesions are of varying sizes, up to approximately 3 cm in diameter, with air bronchograms and no evidence of calcification or cavitation.",
+            "changes_over_time": "At follow-up CT scan 2 months after antifungal therapy, the nodular lesions had not resolved."
+        },
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "Not specified",
+            "findings": "Marked FDG avidity of the nodules in both lower lobes and increased metabolic activity of the pleura of the right lung.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Intraepidermal blistering consistent with pemphigus vulgaris.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lung Biopsy",
+            "date": "Not specified",
+            "findings": "Granulomatous inflammation with multinucleated giant cells and numerous yeast-form microorganisms characteristic of cryptococcal infection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar Puncture",
+            "date": "Not specified",
+            "findings": "CSF total protein level of 56 mg per deciliter, glucose level of 95 mg per deciliter, 13 white cells predominantly lymphocytes, and CSF cryptococcal-antigen test positive at 1:1024.",
+            "changes_over_time": "Repeat CSF examination after treatment showed decreased white-cell count and sterile culture."
+        },
+        {
+            "procedure_name": "Flexible Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Performed as part of lung evaluation; specific findings not detailed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fiberoptic Laryngoscopic Examination",
+            "date": "Not specified",
+            "findings": "Involvement of the vocal cords with pemphigus.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

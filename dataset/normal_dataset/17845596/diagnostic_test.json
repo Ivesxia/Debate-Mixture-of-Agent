@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Basophil histamine release test",
+            "date": "Not specified",
+            "findings": "Histamine release from basophils was 54% for the patient and 0% for the control. Histamine-releasing autoantibodies detected in patient serum. HR was 22%, 10%, and 7% for salbutamol, terbutaline, and formoterol respectively; negative with prednisolone and ipratropium.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin prick tests (SPTs)",
+            "date": "Not specified",
+            "findings": "Positive for house dust mite and birch; positive for salbutamol, terbutaline, and pirbuterol; negative for formoterol, salmeterol, bambuterol, ipratropium, and methylprednisolone.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Forced expiratory volume in 1 second (FEV1)",
+            "date": "Day 5",
+            "findings": "FEV1 was 3.22 L (85% predicted); a drop to 2.41 L after salbutamol inhalation indicated a 25% drop.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchial provocation challenge",
+            "date": "Not specified",
+            "findings": "Symptomatic decrease in FEV1 from 3.15 to 1.94 L (38% drop) after inhalation of terbutaline dry powder.",
+            "changes_over_time": "At 3-year follow-up, asthma is controlled with specific medications."
+        }
+    ]
+}

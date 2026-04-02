@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Pancreatic Secretory Trypsin Inhibitor (PSTI)",
+            "date": "Not specified",
+            "findings": "High serum PSTI levels of 98 ng/mL (normal range, 4.6 to 12.2 ng/mL) before onset of symptoms; decreased to 39 ng/mL one month after liver transplantation.",
+            "changes_over_time": "PSTI levels decreased from 98 ng/mL before symptoms to 39 ng/mL one month after liver transplantation."
+        },
+        {
+            "procedure_name": "Amino Acid Analysis",
+            "date": "Not specified",
+            "findings": "Extremely high concentration of plasma citrulline at 415 nmol/mL (normal range, 23 to 51 nmol/mL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Ammonia Level",
+            "date": "Not specified",
+            "findings": "Moderately high serum ammonia levels at 221 mg/dL (normal range, 12 to 66 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Triglycerides",
+            "date": "Not specified",
+            "findings": "Serum triglycerides were 579 mg/dL (normal range, 130 to 220 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal except for moderate anemia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes, Blood Urea Nitrogen, Creatinine, Blood Gases",
+            "date": "Not specified",
+            "findings": "All within normal range.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT Scan of the Head",
+            "date": "Not specified",
+            "findings": "Unremarkable initially.",
+            "changes_over_time": "Repeat CT scan after 4 days showed subtle decreased attenuation of the basal ganglia."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Bilateral hyperintensity in the globus pallidus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI - Diffusion Weighted Imaging (DWI)",
+            "date": "Day 5 after admission",
+            "findings": "Hyperintense signal of the basal ganglia, hippocampus, and cerebral cortex bilaterally; also described as bilateral hyperintense signal of hippocampus, cortex of the temporal lobe, and caudate and lenticular nucleus. Hyperintense signal was noted more than on fluid-attenuated inversion recovery and T2-weighted sequences.",
+            "changes_over_time": "Repeat CT scan after 4 days showed subtle decreased attenuation of the basal ganglia; on day 5, there was hyperintense signal in the basal ganglia, hippocampus, and cerebral cortex bilaterally."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Bilateral diffuse slowing of the delta range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Argininosuccinate synthetase activity was extremely low (3.6% of control).",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

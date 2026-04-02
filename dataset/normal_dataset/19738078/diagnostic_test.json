@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemoglobin A1C",
+            "date": "Not specified",
+            "findings": "7.6% at the time of diabetes diagnosis and currently 8.8%.",
+            "changes_over_time": "Increased from 7.6% to 8.8%."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Mild reduction in sural sensory response amplitudes bilaterally with normal conduction velocities; consistent with mild distal axonal sensorimotor polyneuropathy.",
+            "changes_over_time": "Not specified; symptoms of neuropathy have worsened over the years."
+        }
+    ]
+}

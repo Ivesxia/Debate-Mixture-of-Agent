@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Laboratory Testing for Metabolic Abnormalities",
+            "date": "Not specified",
+            "findings": "No evidence of metabolic abnormalities or hypothyroidism",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Patient Health Questionnaire (PHQ-2)",
+            "date": "Not specified",
+            "findings": "Positive for major depressive disorder based on reported symptoms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cognitive-Behavioral Therapy",
+            "date": "Not specified",
+            "findings": "Reported symptoms improved with previous use of bupropion.",
+            "changes_over_time": "Symptoms worsened in winter months."
+        }
+    ]
+}

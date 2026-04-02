@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid-stimulating hormone (TSH) level",
+            "date": "Not specified",
+            "findings": "Elevated thyroid-stimulating hormone level of greater than 150 mIU/L (normal range 0.7–6.4 mIU/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroxine level",
+            "date": "Not specified",
+            "findings": "Decreased thyroxine level of 0.5 µg/dL (normal range 4.5–12.5 µg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prolactin level",
+            "date": "Not specified",
+            "findings": "Slightly elevated prolactin level of 45 ng/ml (normal range 1.4–24 ng/ml)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging of the brain",
+            "date": "Not specified",
+            "findings": "A large homogeneously enhancing sellar lesion with suprasellar extension that compressed the optic chiasm. The superior margin of the mass had a pointed configuration.",
+            "changes_over_time": "Nearly complete neuroimaging resolution of the mass, with normalization of the pituitary gland, observed after 1 month of treatment. Rapid regression of the pituitary mass occurred within weeks following the initiation of treatment, contrary to previous reports of months."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging of the brain",
+            "date": "1 month after initial visit",
+            "findings": "Interval regression in the size of the pituitary lesion. The pituitary gland has an upward convex margin along the infundibulum, with no mass effect displacing the chiasm. The enhancement pattern is homogeneous with no evidence to suggest underlying adenoma.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thyroid Replacement Therapy",
+            "date": "Not specified",
+            "findings": "Patient showed symptoms of primary hypothyroidism and a suprasellar mass.",
+            "changes_over_time": "Nearly complete neuroimaging resolution of the mass within one month of treatment."
+        }
+    ]
+}

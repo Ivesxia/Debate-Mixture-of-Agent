@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Pathological Examination",
+            "date": "Not specified",
+            "findings": "Pathological studies revealed a neoplasm composed of large epithelial cells with large nuclei and prominent nucleoli, consistent with malignant melanoma. Neoplastic cells reacted positively for HMB-45 and S100 protein.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computerized Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Large posterior fossa mass with hydrocephalus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Large enhancing mass measuring 5 cm in the posterior fossa, sharply circumscribed and consistent with malignant melanoma; significant hydrocephalus with transependymal flow.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Emergency External Ventricular Drain Placement",
+            "date": "Not specified",
+            "findings": "Placement indicated due to hydrocephalus from a posterior fossa mass.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ventriculoperitoneal Shunt Placement",
+            "date": "Not specified",
+            "findings": "Required due to persistent hydrocephalus.",
+            "changes_over_time": "Revision was needed for proximal failure."
+        },
+        {
+            "procedure_name": "Additional Resection",
+            "date": "15 months after initial resection",
+            "findings": "Residual posterior fossa tumor was resected, revealing lumbar drop metastases.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

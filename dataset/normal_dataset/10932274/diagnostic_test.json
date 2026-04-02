@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Biochemical examination",
+            "date": "Not specified",
+            "findings": "CSF Analysis: Increased protein levels (Patient 1: 114 mg/dL; Patient 2: 73 mg/dL; Patient 3: 110 mg/dL). Serum immunoglobulins: Patient 2—IgM 379 mg/dL, IgG 2440 mg/dL; Patient 3—IgM 274 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sural nerve pathology",
+            "date": "Not specified",
+            "findings": "Severe fiber loss and irregular myelin folding. Large myelinated fiber density: Patient 1—560/mm2; Patient 2—444/mm2; Patient 3—738/mm2. Small myelinated fiber density: Patient 1—106/mm2; Patient 2—597/mm2; Patient 3—513/mm2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Study",
+            "date": "Not specified",
+            "findings": "No linkage to MPZ, PMP22, Cx32, or EGR2 genes. Possible linkage to chromosome 11q23 suggested.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Nerve conduction studies",
+            "date": "Not specified",
+            "findings": "Marked slowing and absence of evoked response of both motor and sensory nerves (median motor conduction velocity of 21 m/sec; ulnar motor conduction velocity of 19 m/sec; peroneal motor nerve not evoked; median sensory and sural nerve evoked responses absent). Detailed patient findings: Patient 1—median motor conduction velocity 21 m/s; ulnar motor conduction velocity 19 m/s; peroneal motor response not evoked; median sensory response absent; sural nerve response absent. Patient 2—median motor conduction velocity 19 m/s; ulnar motor conduction velocity 18 m/s; peroneal motor response not evoked; median sensory response absent; sural nerve response not evoked. Patient 3—median motor response not evoked; ulnar motor conduction velocity 18 m/s; peroneal motor response not evoked; median sensory response not evoked; sural nerve response not evoked.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Needle Electromyography",
+            "date": "Not specified",
+            "findings": "Fasciculation potentials, giant potentials, and reduced recruitment pattern of motor unit potentials found in the gastrocnemius muscles.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

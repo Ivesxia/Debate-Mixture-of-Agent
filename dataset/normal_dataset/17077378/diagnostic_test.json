@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified.",
+            "findings": "Normocytic anemia with a hematocrit of 29%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes and Liver Function Test",
+            "date": "Not specified.",
+            "findings": "Within normal limits.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest X-ray",
+            "date": "spring 2005",
+            "findings": "small opacity in the right mid lung",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Multiple bilateral lung nodules and small mediastinal lymphadenopathy with nodular septal thickening; consistent with sarcoidosis.",
+            "changes_over_time": "Not specified; Noted to be without change from 6 months prior."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "6 months prior to recent CT scan",
+            "findings": "small mediastinal lymphadenopathy with nodular septal thickening and nodules along the bronchovascular bundles and interlobular septa consistent with sarcoidosis",
+            "changes_over_time": "without change from 6 months prior"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "recent",
+            "findings": "small mediastinal lymphadenopathy with nodular septal thickening and nodules along the bronchovascular bundles and interlobular septa consistent with sarcoidosis",
+            "changes_over_time": "without change from 6 months prior"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Non-necrotizing granulomas, acid-fast bacilli negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "spirometry and diffusing capacity test",
+            "date": "Not specified",
+            "findings": "Within normal limits.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

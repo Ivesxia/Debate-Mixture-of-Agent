@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Small fragments of poorly differentiated invasive adenocarcinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Deleterious BRCA1 mutation, c.427 G>T, resulting in E143X.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "A 5·7 cm mass in the posterior wall of the rectosigmoid, with perirectal fat infiltration and involvement of lymph nodes. Narrowing of the rectosigmoid lumen was seen, but the tumour seemed to be growing by extension into the perirectal fat rather than into the intestinal lumen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endoscopic ultrasonography",
+            "date": "Not specified",
+            "findings": "Confirmed MRI findings of mass lesion and infiltration; confirmed the findings of MRI regarding the mass in the posterior wall of the rectosigmoid.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "May, 2006",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Current colonoscopy showed an area of firm bulging with oedematous mucosa in the upper rectum."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "An area of firm bulging with oedematous mucosa in the upper rectum.",
+            "changes_over_time": "Biopsy showed small fragments of poorly differentiated invasive adenocarcinoma."
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "Hematocrit was 41.2 percent.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "White Cell Count",
+            "date": "Not specified",
+            "findings": "White-cell count was 7800 per cubic millimeter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "Platelet count was 250,000 per cubic millimeter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Erythrocyte sedimentation rate was 11 mm per hour.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Prothrombin Time and Partial-Thromboplastin Time",
+            "date": "Not specified",
+            "findings": "Both prothrombin and partial-thromboplastin times were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Protein Electrophoresis",
+            "date": "Not specified",
+            "findings": "Two very-low-concentration bands in the slow gamma region; immunofixation revealed IgG lambda M components.",
+            "changes_over_time": "Follow-up study in about three months was recommended."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Multiple round, low-attenuation lesions within the subcortical white matter, the largest within the left centrum semiovale. Normal ventricles, sulci, cisterns, orbits, and paranasal sinuses. No evidence of intraparenchymal or extra-axial hemorrhage or infarct.",
+            "changes_over_time": "A subsequent CT scan was unchanged."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Multiple nodular and ring-enhancing lesions in the deep white matter of both cerebral hemispheres. Chains of small nodules with larger ring-enhancing components. Lesions believed to be typical signs of infection.",
+            "changes_over_time": "Follow-up imaging showed dramatic resolution of the ring-enhancing lesions and minimal remaining white-matter abnormalities."
+        },
+        {
+            "procedure_name": "MRI (Follow-up)",
+            "date": "Three months after discharge",
+            "findings": "Dramatic resolution of the ring-enhancing lesions and minimal remaining white-matter abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "35 months earlier than the current dates in the report",
+            "findings": "Normal.",
+            "changes_over_time": "Similar to the current findings."
+        },
+        {
+            "procedure_name": "Abdominal and pelvic CT scan",
+            "date": "Not specified",
+            "findings": "Well-circumscribed, low-density, non-enhancing lesions in the left and right hepatic lobes, consistent with cysts. Left kidney absent, other solid organs normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Not specified",
+            "findings": "Several low-attenuation lesions within the thyroid gland, consistent with thyroid cysts or small goiter. No supraclavicular or axillary lymphadenopathy detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic cardiac ultrasonographic examination",
+            "date": "Not specified",
+            "findings": "Slight dilatation of the aortic root (41 mm). No evidence of valvular vegetations or significant regurgitation. Size and systolic function of the left ventricle normal. No pericardial effusion.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus bradycardia at a rate of 57 and delayed R-wave progression; otherwise similar to a previous tracing from seven years earlier.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture and cerebrospinal fluid analysis",
+            "date": "Not specified",
+            "findings": "Clear, colorless cerebrospinal fluid contained no red cells and eight white cells per cubic millimeter (80% lymphocytes and 20% monocytes). Glucose level was 64 mg per deciliter, total protein level 75 mg per deciliter, albumin level 57.1 mg per deciliter (elevated), and IgG level 8.1 mg per deciliter (slightly elevated).",
+            "changes_over_time": "After lumbar puncture, the patient began to shiver, and temperature rose to 38.7°C; later, he was fully oriented again, but had some cognitive difficulties. After the lumbar puncture, the patient showed confusion and neurologic symptoms such as word-finding difficulties and right-side neglect."
+        },
+        {
+            "procedure_name": "Stereotactic needle biopsy",
+            "date": "Not specified",
+            "findings": "Chronic perivascular inflammation, loss of normal white matter architecture, numerous macrophages, and moderately well-demarcated areas of myelin loss with relative preservation of axons.",
+            "changes_over_time": "Biopsy findings confirmed a diagnosis of acute demyelinating encephalomyelitis (ADEM); follow-up revealed improved speech fluency and reduction of neurologic deficits."
+        }
+    ]
+}

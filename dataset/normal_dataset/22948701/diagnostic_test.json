@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Routine laboratory tests",
+            "date": "Not specified",
+            "findings": "Normal levels of electrolytes, vitamin B12, folate, thyroid function, and blood counts.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroconvulsive Therapy (ECT)",
+            "date": "Summer 2002",
+            "findings": "8 ECT treatments were conducted, resulting in a partial response in depression with better appetite and interest in daily activities.",
+            "changes_over_time": "Despite the partial response, Mrs. B remained depressed."
+        },
+        {
+            "procedure_name": "Electroconvulsive Therapy (ECT)",
+            "date": "December 2002",
+            "findings": "Received 12 treatments at 2- to 3-day intervals. Reported some short-term memory loss between treatments but cognitive testing revealed no significant long-term memory changes.",
+            "changes_over_time": "Over the next 4 weeks, her mood, appetite, and activity level gradually improved. Over the next 9 months, her depression completely resolved and she was able to resume complete self-care. Eventually, she was able to return home and live independently."
+        }
+    ]
+}

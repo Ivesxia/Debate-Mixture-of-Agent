@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemoglobin concentration",
+            "date": "Not specified",
+            "findings": "68 g/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mean Corpuscular Volume (MCV)",
+            "date": "Not specified",
+            "findings": "51 fL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Reticulocyte count",
+            "date": "Not specified",
+            "findings": "1%",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "May, 2009",
+            "findings": "Mass in the right lower lobe",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Contrast-enhanced CT",
+            "date": "May, 2009",
+            "findings": "Multiple pulmonary arteriovenous malformations",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest CT",
+            "date": "November, 2009",
+            "findings": "No reperfusion of his arteriovenous malformations.",
+            "changes_over_time": "Remained asymptomatic; Patient remained asymptomatic."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endonasal coagulation",
+            "date": "Not specified",
+            "findings": "Used to treat epistaxis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for HHT",
+            "date": "Not specified",
+            "findings": "No known causal mutations were identified.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

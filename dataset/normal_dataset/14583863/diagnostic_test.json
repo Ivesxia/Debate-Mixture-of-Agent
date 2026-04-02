@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Indirect immunofluorescence (IIF)",
+            "date": "Approximately day 50",
+            "findings": "Initial serum Balamuthia antibody titer of 1:128.",
+            "changes_over_time": "Later serum samples yielded titers of 1:64 (approximately day 260) and 1:32 (after ~5 years)."
+        },
+        {
+            "procedure_name": "CSF examination",
+            "date": "Not specified",
+            "findings": "Pleocytosis with WBC count 162 cells/mm³ (65% neutrophils, 27% lymphocytes, 8% monocytes); RBC count 2 cells/mm³; glucose level 73 mg/dL; protein level 41 mg/dL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Low-density left parietal lobe brain lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Initial presentation",
+            "findings": "Edema in the left temporal/parietal area of the brain; 2 ring-enhancing lesions, one in the left parietal region and one in the right occipital lobe.",
+            "changes_over_time": "Follow-up MRI performed 19 days later demonstrated 2 large ring-enhancing lesions surrounded by edema; a subsequent MRI performed ∼22 days after initial presentation showed increased size of the parietal and occipital lesions and several additional lesions."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "19 days after initial presentation",
+            "findings": "2 large (3.0 and 3.5 cm) distinct ring-enhancing lesions surrounded by edema.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "∼22 days after initial presentation",
+            "findings": "Increased size of the parietal and occipital lesions, and several additional lesions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "After 2 weeks of treatment",
+            "findings": "Multiple new enhancing lesions in the right and cerebellar hemispheres.",
+            "changes_over_time": "Several MRIs showed no change in the number and size of lesions over the next ∼3 months."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Approximately day 70",
+            "findings": "Persistence of 2 ring-enhancing lesions that decreased in size from 3.5 and 3.0 cm to 2.4 and 2.7 cm, respectively; distinct encapsulated lesion in the left parietal lobe that enhances with surrounding edema; resolution of surrounding edema with partial calcification.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Approximately day 180",
+            "findings": "Increasing CNS lesions (in number and size).",
+            "changes_over_time": "Gradual resolution of the surrounding edema but persistence of 2 ring-enhancing lesions, decreasing in size from 3.5 and 3.0 cm to 2.4 and 2.7 cm, respectively."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Years 4-5",
+            "findings": "No new lesions; slight decrease in size of existing lesions.",
+            "changes_over_time": "Continued decrease in the size and enhancement of the numerous lesions over time."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Chronic inflammation with multinucleated giant cells; diagnosis of chronic inflammatory nodule with foreign body reaction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "Day 7",
+            "findings": "Intense inflammatory vasculitis surrounding vessels and multinucleated giant cells compatible with granulomatous vasculitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Day 38",
+            "findings": "Acute suppurative and necrotizing inflammation and structures consistent with amoebas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy (skin and brain)",
+            "date": "Not specified",
+            "findings": "Acute suppurative and necrotizing inflammation with structures consistent with amoebas; Balamuthia identified in brain biopsy by IIF.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Abnormal EEG findings with focal changes in the left temporal lobe.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

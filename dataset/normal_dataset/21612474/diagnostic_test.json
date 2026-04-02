@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum PSA Testing",
+            "date": "3 months after prostatectomy",
+            "findings": "PSA was undetectable (<0.5 ng/ml).",
+            "changes_over_time": "18 months after prostatectomy, PSA level was elevated at 17.2 ng/ml."
+        },
+        {
+            "procedure_name": "Serum PSA Testing",
+            "date": "18 months after prostatectomy",
+            "findings": "PSA level was elevated at 17.2 ng/ml.",
+            "changes_over_time": "PSA level increased from undetectable (<0.5 ng/ml) to 17.2 ng/ml over 18 months."
+        },
+        {
+            "procedure_name": "Serum PSA Testing",
+            "date": "At last follow-up (13 years after diagnosis)",
+            "findings": "Serum PSA level was 50.6 ng/ml.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone mineral density (DXA)",
+            "date": "Not specified",
+            "findings": "Femoral neck BMD 0.72 g/cm² (T score -1.6); total hip BMD 0.94 g/cm² (T score -0.6).",
+            "changes_over_time": "Femoral neck decreased to 0.65 g/cm² (T score -2.1) and total hip to 0.84 g/cm² (T score -1.2) over 3 years."
+        },
+        {
+            "procedure_name": "Bone mineral density (DXA)",
+            "date": "After 3 years of ADT",
+            "findings": "Femoral neck BMD 0.65 g/cm² (T score -2.1); total hip BMD 0.84 g/cm² (T score -1.2).",
+            "changes_over_time": "Compared with earlier values: femoral neck declined from 0.72 g/cm² (T score -1.6) and total hip from 0.94 g/cm² (T score -0.6)."
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "Marked right thoracic spinal scoliosis and nonspecific focal uptake of technetium-99m-labeled methylene diphosphonate within the right iliac crest and left distal radius, consistent with degenerative joint disease.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "Extensive skeletal uptake of technetium-99m-labeled methylene diphosphonate, consistent with widespread bone metastases.",
+            "changes_over_time": "Showed new bone metastases two years after the patient resumed androgen deprivation therapy."
+        },
+        {
+            "procedure_name": "Pelvic radiograph",
+            "date": "Not specified",
+            "findings": "No evidence of recurrent or metastatic carcinoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "No evidence of recurrent or metastatic carcinoma.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Needle Biopsy",
+            "date": "Not specified",
+            "findings": "Adenocarcinoma was identified in all four cores, occupying 25 to 65% of the tissue. Gleason score was 7 (3 plus 4).",
+            "changes_over_time": "The Gleason score on subsequent radical prostatectomy was upgraded to 8 (4 plus 4), indicating tumor grade had been underestimated due to sampling error."
+        },
+        {
+            "procedure_name": "Radical Prostatectomy",
+            "date": "Not specified",
+            "findings": "Extent of cancer with Gleason score of 8 (4 plus 4) indicated capsular penetration; the pathological stage was pT3N0.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

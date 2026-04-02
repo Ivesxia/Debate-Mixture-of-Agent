@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma fasting gastrointestinal hormones",
+            "date": "Not specified",
+            "findings": "Normal plasma fasting gastrointestinal hormones.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma prolactin",
+            "date": "Not specified",
+            "findings": "3676 mU/liter (normal range in females, 60–620 mU/liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma calcium",
+            "date": "Not specified",
+            "findings": "10.56 mg/dL (2.64 mmol/L), mild hypercalcemia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma PTH",
+            "date": "Not specified",
+            "findings": "Normal plasma PTH concentrations.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the abdomen",
+            "date": "Not specified",
+            "findings": "Presence of pancreatic tumors. A less than 2-cm mass in the neck of the pancreas consistent with a pancreatic neuroendocrine tumor (PET). At age 14, a pancreatic tumor was found to be less than 2 cm.",
+            "changes_over_time": "Two years later, the pancreatic tumor grew to 2.0–2.1 cm in size, followed by surgery."
+        },
+        {
+            "procedure_name": "MRI of the abdomen",
+            "date": "Not specified",
+            "findings": "A 3.8-cm mass likely located in the distal body of the pancreas. At age 12, another tumor was found to be 3.8 cm in size.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Tumor resection",
+            "date": "Not specified",
+            "findings": "Nonfunctioning pancreatic neuroendocrine tumors that were more than 2 cm in size; chromogranin A and synaptophysin present; loss of menin expression.",
+            "changes_over_time": "The pancreatic tumor in a 14-year-old girl grew from less than 2 cm to 2.1 cm over two years before undergoing surgery."
+        },
+        {
+            "procedure_name": "Histological analysis",
+            "date": "Not specified",
+            "findings": "Well-differentiated pancreatic neuroendocrine tumors with uncertain malignant potential; loss of menin expression.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemical testing",
+            "date": "Not specified",
+            "findings": "Tumors did not have significant expression of gastrointestinal hormones; absent immunostaining for gastrin and insulin; strong immunostaining for chromogranin A and synaptophysin.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

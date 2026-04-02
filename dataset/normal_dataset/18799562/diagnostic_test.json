@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "34.9% on admission to another hospital; 37.6% at the second hospital; 33.6% at the fifth hospital day; 35.8% on the 15th hospital day; 32.0% on the 22nd hospital day",
+            "changes_over_time": "Decreased from 34.9% to 32.0% over the course of hospitalization"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "14.4 g/dL on admission to another hospital; 12.7 g/dL at the second hospital; 13.6 g/dL at the fifth hospital day; 12.6 g/dL on the 15th hospital day; 11.4 g/dL on the 22nd hospital day",
+            "changes_over_time": "Decreased from 14.4 g/dL to 11.4 g/dL over the course of hospitalization"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "4,600 per mm³ on admission; 3,100 on the fifth hospital day; 2,400 on the 22nd hospital day; 3,400 on the 46th hospital day",
+            "changes_over_time": "Decreased from 4,600 to 2,400 then increased to 3,400 over the course of hospitalization"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "149,000 on the fifth hospital day; 217,000 on the 15th hospital day; 308,000 on the 22nd hospital day; 234,000 on the 46th hospital day",
+            "changes_over_time": "Increased from 149,000 to 308,000 over the course of hospitalization"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "0.8 mg/dL on admission to another hospital; 0.8 mg/dL at the second hospital; 1.0 mg/dL at the fifth hospital day; 0.8 mg/dL on the 22nd hospital day; 0.7 mg/dL on the 46th hospital day",
+            "changes_over_time": "Stable values over the course of hospitalization"
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Sodium 142 mmol/L on admission; Potassium 4.4 mmol/L at the second hospital; Phosphorus 5.2 mg/dL at the fifth hospital day; Calcium 7.2 mg/dL on admission; increased to 9.9 mg/dL by the 46th hospital day",
+            "changes_over_time": "Fluctuated with significant changes noted, particularly in phosphorus and calcium levels"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal radiographs",
+            "date": "Not specified",
+            "findings": "Fecal material throughout the colon; distention of the small bowel; gaseous distention of the stomach; no air–fluid levels; abundant stool throughout the colon and small bowel, suggestive of fecal impaction",
+            "changes_over_time": "On follow-up, abdominal radiographs showed resolution of gastric and small-bowel dilatation after disimpaction"
+        },
+        {
+            "procedure_name": "Abdominal radiograph",
+            "date": "Three days after initial admission",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Massive dilatation of the stomach and distal small bowel, abundant stool without any transition point, minimal ascites.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiograph of the left hand",
+            "date": "Two weeks after admission",
+            "findings": "Bone age of 15 years 6 months, indicating delayed skeletal maturation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Normal pituitary gland; mildly prominent ventricles and sulci suggesting loss of cerebral volume; prominence of the ventricles and sulci, suggesting diffuse loss of cerebral volume.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fluoroscopic upper gastrointestinal examination",
+            "date": "Not specified",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus bradycardia and nonspecific T-wave changes",
+            "changes_over_time": "Bradycardia and orthostatic hypotension slowly improved"
+        },
+        {
+            "procedure_name": "Bone densitometry",
+            "date": "At age 16 years 8 months",
+            "findings": "Z-scores below -1 at the lumbar spine and hip, indicating low bone density",
+            "changes_over_time": "Declining bone-density measures over the preceding 2.5 years"
+        }
+    ]
+}

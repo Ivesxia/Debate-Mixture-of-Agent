@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Histopathologic examination showed follicular BCC.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Histopathologic examination showed pigmented, keratotic, and cystic BCCs.",
+            "changes_over_time": "At 3-year follow-up, there were only a few small tumors on the skin."
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Skin biopsy specimen of a papule was consistent with follicular BCC.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Skin biopsy specimens of all 'skin tag'–like growths showed follicular BCC.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Skin biopsy specimen of one papule showed nodular BCC.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Basal cell carcinomas (BCCs) were found in each biopsy specimen.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Prominence of the ventricular system with no abnormal calcification, and cavum septum pellucidum observed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Unremarkable radiographic survey of the facial bones, skull, and cervical spine.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Panorex radiography",
+            "date": "Not specified",
+            "findings": "Did not show any cystic lesions.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Mildly abnormal findings due to background slowing.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

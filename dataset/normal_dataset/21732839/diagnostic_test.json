@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "White cell count 10,800 per cubic millimeter; hematocrit 27.6%; hemoglobin 8.8 mg per deciliter; platelet count 892,000 per cubic millimeter; mean corpuscular volume 85 μm3; red cell distribution width 13.5%; differential count: neutrophils 70%, band forms 0%, lymphocytes 21%, monocytes 5%, eosinophils 4%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes and Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Sodium 138 mmol per liter; potassium 5.3 mmol per liter; chloride 103 mmol per liter; bicarbonate 26 mmol per liter; blood urea nitrogen 16 mg per deciliter; creatinine 0.8 mg per deciliter; alanine aminotransferase 107 U per liter; aspartate aminotransferase 82 U per liter; alkaline phosphatase 567 U per liter; total bilirubin 0.3 mg per deciliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Erythrocyte sedimentation rate >140 mm per hour.",
+            "changes_over_time": "Increased from earlier measurements; extreme elevation indicates an acute-phase reaction"
+        },
+        {
+            "procedure_name": "C-reactive Protein Level",
+            "date": "Not specified",
+            "findings": "C-reactive protein 200 mg per liter (normal range: 0 to 7.9).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Iron Studies",
+            "date": "Not specified",
+            "findings": "Iron level 17 μg per deciliter; ferritin 618 μg per liter; haptoglobin 566 mg per deciliter (normal range: 30 to 200); reticulocyte count 1.7%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Leukocytes 0 to 2 per high-power field; erythrocytes 3 to 5 per high-power field; bacteria rare.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cultures and Stool Cultures",
+            "date": "Not specified",
+            "findings": "Blood cultures negative; stool cultures negative; C. difficile toxin negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Normal chest radiograph.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Abnormal intimal thickening of the thoracic and abdominal aorta, extending into the superior mesenteric artery and the proximal left common iliac artery; liver and spleen normal; no small-bowel dilatation, ascites, free air, or bowel-wall thickening.",
+            "changes_over_time": "Follow-up imaging showed resolution of the thickening and enhancement in the aorta four months later."
+        },
+        {
+            "procedure_name": "MRI scan of the chest and upper abdomen",
+            "date": "Not specified",
+            "findings": "Diffuse intimal thickening and enhancement in the wall of the thoracic and abdominal aorta; moderate-to-severe narrowing at the origin of the left subclavian artery and mild narrowing at the origins of the celiac and superior mesenteric arteries.",
+            "changes_over_time": "Follow-up imaging showed resolution of edema after treatment."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Temporal artery biopsy",
+            "date": "Not specified",
+            "findings": "Dense inflammatory infiltrates, including polymorphonuclear leukocytes, lymphocytes, macrophages, and eosinophils, extending into the media, with fragmentation of the internal elastic lamina.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

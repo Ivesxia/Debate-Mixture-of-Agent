@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Ophthalmological examination",
+            "date": "1998",
+            "findings": "Normal except for a slightly elevated ocular tension at 19 torr bilaterally.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Visual field examination",
+            "date": "2002",
+            "findings": "Discrete bilateral nasal step noticed.",
+            "changes_over_time": "Progressed to binasal hemianopia by 2006."
+        },
+        {
+            "procedure_name": "Ophthalmological follow-up",
+            "date": "2006",
+            "findings": "Binasal hemianopia with normal visual acuity and ocular tension.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Postoperative ophthalmological examination",
+            "date": "4 months after surgery",
+            "findings": "Normal visual fields according to Humphrey testing, normal macula and optic disks, stable visual acuity and ocular tension.",
+            "changes_over_time": "Patient's visual field deficits improved within the first 48 hours after surgery."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral MR imaging",
+            "date": "Not specified",
+            "findings": "Right proximal ACA revealed a vascular loop compressing the optic chiasm, especially on the right side, and displacing it inferiorly. The left ACA appeared normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Microvascular Decompression (MVD)",
+            "date": "Not specified",
+            "findings": "Right anterior cerebral artery (ACA) was larger than usual and tortuous, making an indentation in the optic chiasm.",
+            "changes_over_time": "Within the first 48 hours after surgery, the patient’s visual field deficits improved. Four months after surgery, a follow-up examination revealed normal visual fields."
+        }
+    ]
+}

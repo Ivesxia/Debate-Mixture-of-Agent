@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CD4 Cell Count",
+            "date": "Not specified",
+            "findings": "100 cells/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Viral Load",
+            "date": "Not specified",
+            "findings": "309,000 copies/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "WBC Count",
+            "date": "Not specified",
+            "findings": "8200 cells/mm3 (83% neutrophils)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin Level",
+            "date": "Not specified",
+            "findings": "7.6 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "53,000 platelets/mm3",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Urea Nitrogen",
+            "date": "Not specified",
+            "findings": "46 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "5.7 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bilirubin Level",
+            "date": "Not specified",
+            "findings": "6.1 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Samples for Cryptococcus Antigen",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Not specified",
+            "findings": "Cultures grew germ tube–producing yeast.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fluorescent in situ hybridization assay",
+            "date": "Not specified",
+            "findings": "The yeast isolates were not Candida albicans.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Drug-susceptibility studies",
+            "date": "Not specified",
+            "findings": "Isolates were susceptible to fluconazole (MIC, 0.5 mg/mL).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "No new valvular vegetations.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Autopsy",
+            "date": "Not specified",
+            "findings": "Confirmed disseminated C. dubliniensis infection with hepatic, renal, peritoneal, and bone marrow involvement.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

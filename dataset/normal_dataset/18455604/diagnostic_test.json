@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histologic analysis of aortic tissue",
+            "date": "Not specified",
+            "findings": "Showed cystic medionecrosis of the aortic tissue.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Identified a distinctive Arg487Gln mutation in exon 9 of TGFBR1, not present in any of the genotyped unaffected relatives.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiogram",
+            "date": "Not specified",
+            "findings": "Widened mediastinum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Dilatation of the proximal aorta with a luminal flap; cardiac structure and function were otherwise normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic Angiogram",
+            "date": "Not specified",
+            "findings": "Demonstrated extensive aortic root dissection, extending from the sinotubular junction to the brachiocephalic trunk, sparing the coronary sinuses and arch branches.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative Magnetic Resonance Angiography",
+            "date": "Not specified",
+            "findings": "Demonstrated the rest of the aorta to be of normal size, but showed diffuse arterial elongations and tortuosities, most apparent in the carotid, vertebral, and basilar territories.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus rhythm with 75 beats/min without abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

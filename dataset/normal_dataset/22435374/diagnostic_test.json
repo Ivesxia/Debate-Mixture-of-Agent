@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Prostate-Specific Antigen (PSA) Testing",
+            "date": "Not specified",
+            "findings": "Serial PSA measurements prior to evaluation: 7.5 yr before evaluation: 4.4 ng/mL (reference range 0.0–3.5). 7.1 yr before evaluation (7 weeks after first biopsy): 7.4 ng/mL (reference range 0.0–3.5). 6 yr before evaluation: 4.6 ng/mL (reference range 0.0–4.5). 3.25 yr before evaluation: 8.8 ng/mL (reference range 0.1–4.5). 2 yr before evaluation: 12.4 ng/mL (reference range 0.1–4.5). 18 months before evaluation: 18.0 ng/mL (reference range 0.1–4.5). 9 months before evaluation: 18.7 ng/mL (reference range 0.1–4.5). 3.5 months before evaluation: 19.8 ng/mL (reference range 0.1–4.5). 3 months before evaluation (12 days after fifth biopsy): 20.0 ng/mL (reference range 0.1–4.5). 2 weeks before evaluation (after initiation of hormone treatment): 5.8 ng/mL (reference range 0.1–4.5).",
+            "changes_over_time": "PSA levels have consistently risen over time, peaking at 20.0 ng/ml three months prior to evaluation."
+        },
+        {
+            "procedure_name": "Blood tests including Platelet count, Blood Urea Nitrogen, and Immunoglobulins",
+            "date": "Not specified",
+            "findings": "Platelet count: 112000 (reference range 150000 to 450000). Blood Urea Nitrogen (BUN): 26 mg/dL (reference range 8 to 24). Immunoglobulin M (IgM): 29 mg/dL (reference range 50 to 200). Other tests: Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone scan",
+            "date": "Two weeks later from initial evaluation",
+            "findings": "Uptake in a rib posteriorly on the right side, uptake in the left side of the skull, and uptake in the maxilla on the left side; questionable lesions in the lumbar spine; all findings indeterminate for cancer. These findings were thought to possibly indicate dental disease.",
+            "changes_over_time": "A follow-up bone scan showed no changes or new uptake since the previous study."
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "Focus of intense uptake in the left lateral frontoparietal region of the skull, with multiple foci of additional uptake unchanged from the previous study.",
+            "changes_over_time": "No change and no new uptake since the previous study."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Hyperdense lesions in the left acetabulum, sacrum, third lumbar vertebral body on the left, and the 9th and 10th ribs on the right posteriorly.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "No evidence of metastatic disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographs of the ribs and lumbosacral spine",
+            "date": "Two months before this evaluation",
+            "findings": "No evidence of metastases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the lumbar spine",
+            "date": "Three weeks before this evaluation",
+            "findings": "No enhancement of the lesion in the L3 vertebral body. Probable bone island at the pedicle of the third lumbar vertebra. Hemangioma at the second lumbar vertebra. Noted potential benign features.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Prostate biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination revealed no evidence of tumor in several biopsies. A fifth biopsy showed a tiny focus of adenocarcinoma (Gleason score 6 out of 10).",
+            "changes_over_time": "No significant changes until the last biopsy, which revealed the presence of a low-grade adenocarcinoma."
+        },
+        {
+            "procedure_name": "Transperineal Template-Guided Mapping Biopsy (TTMB)",
+            "date": "Three months after the initial evaluation",
+            "findings": "Adenocarcinoma with a Gleason score of 7 in anterior prostate cores (reported as involvement of 3 cores or all cores). A focus of adenocarcinoma in one core from the left lateral prostate. A minute focus of adenocarcinoma with Gleason score 6 also found.",
+            "changes_over_time": "The latest biopsy indicated a larger tumor volume (Gleason score 7) compared to earlier findings with only minimal cancer."
+        },
+        {
+            "procedure_name": "Radical prostatectomy",
+            "date": "Six months after the initial evaluation",
+            "findings": "A 2-cm focus of adenocarcinoma confined to the prostate with a Gleason score of 7. Resection margins were negative.",
+            "changes_over_time": "The carcinoma was diagnosed after the elevated PSA levels and TTMB findings; no prior significant findings of cancer."
+        }
+    ]
+}

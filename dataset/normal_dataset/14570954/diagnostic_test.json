@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid-stimulating hormone test",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "International normalized ratio (INR) check",
+            "date": "Not specified",
+            "findings": "Goal range is 2.0 to 3.0",
+            "changes_over_time": "Maintained in target range without bleeding problems"
+        },
+        {
+            "procedure_name": "Total cholesterol test",
+            "date": "Not specified",
+            "findings": "291 mg/dL (high-density lipoprotein cholesterol, 75 mg/dL; ratio, 2.9) (high)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Mildly enlarged left atrium, otherwise normal.",
+            "changes_over_time": "Progression from paroxysmal AF to persistent AF. (Another report: Not specified)"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Holter monitor",
+            "date": "Not specified",
+            "findings": "Nonsustained runs of atrial tachycardia, but no AF.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Loop recorder",
+            "date": "Not specified",
+            "findings": "Of 9 symptomatic episodes, 5 were AF.",
+            "changes_over_time": "Increased frequency of episodes leading to persistent AF."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "November 2002",
+            "findings": "Atrial fibrillation with a ventricular rate of approximately 100/min; nonspecific ST-T wave changes.",
+            "changes_over_time": "Progression from paroxysmal AF to persistent AF. (Another report: Not specified)"
+        }
+    ]
+}

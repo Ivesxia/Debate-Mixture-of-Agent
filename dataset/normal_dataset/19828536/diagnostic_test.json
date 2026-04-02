@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit was 54.7% (reference range for men, 41.0 to 53.0) and erythrocyte count was 6,570,000 per cubic millimeter (reference range, 4,500,000 to 5,900,000).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet-aggregation studies",
+            "date": "Not specified",
+            "findings": "Appreciably impaired platelet function; primary aggregation response was present, but full secondary aggregation was absent.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial blood gas analysis",
+            "date": "Not specified",
+            "findings": "pH: 7.41, Partial pressure of carbon dioxide: 44 mm Hg (reference range, 35 to 50), Partial pressure of oxygen: 205 mm Hg (reference range, 40 to 90 while breathing ambient air).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Coarse reticular nodular opacities bilaterally and decreased lung volumes consistent with lung fibrosis and bronchiectasis, with no evidence of pleural effusions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph on admission",
+            "date": "Not specified",
+            "findings": "Reduced lung volumes, diffuse parenchymal opacity, traction bronchiectasis in the upper zones, and bilateral hilar lymphadenopathy.",
+            "changes_over_time": "Unchanged from previous chest radiographs."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Small lung volumes, diffuse ground-glass opacification, bronchiectasis, and architectural distortion in the upper lobes with diffuse honeycombing predominantly in the subpleural location.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Contrast-enhanced CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Lymphadenopathy in the hilar, prevascular, paratracheal, and subcarinal regions, enlarged main pulmonary artery, diffuse ground-glass opacity throughout the lungs, volume loss at the lung apexes, architectural distortion, traction bronchiectasis, peripheral cicatricial emphysema, and honeycomb-like cystic changes in the lung apexes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary function tests",
+            "date": "Approximately 3 months before evaluation (Other Hospital)",
+            "findings": "FVC: 1.60 liters (32% of predicted value), FEV1: 1.54 liters (37% of predicted value), Ratio of FEV1:FVC: 96%, Total lung capacity: 3.07 liters (46% of predicted value).",
+            "changes_over_time": "At hospital evaluation, FVC: 1.60 liters (34% of predicted value), FEV1: 1.38 liters (35% of predicted value at rest), Ratio of FEV1:FVC: 86%, Total lung capacity: 2.73 liters (46% of predicted value)."
+        },
+        {
+            "procedure_name": "Pulmonary function tests",
+            "date": "At hospital evaluation (date not specified)",
+            "findings": "FVC: 1.60 liters (34% of predicted value), FEV1: 1.38 liters (35% of predicted value at rest), Ratio of FEV1:FVC: 86%, Total lung capacity: 2.73 liters (46% of predicted value).",
+            "changes_over_time": "Prior testing approximately 3 months before evaluation at another hospital showed FVC: 1.60 liters (32% of predicted value), FEV1: 1.54 liters (37% of predicted value), Ratio of FEV1:FVC: 96%, Total lung capacity: 3.07 liters (46% of predicted value)."
+        },
+        {
+            "procedure_name": "Surgical lung biopsy",
+            "date": "Not specified",
+            "findings": "Diffuse fibrosis involved 95% of the lung, with areas of honeycomb fibrosis and bronchiectasis. Histopathological examination showed extensive interstitial fibrosis, interstitial lymphocytic infiltrate, and vacuolated histiocytes.",
+            "changes_over_time": "Post-operative follow-up revealed resolution of pulmonary hypertension and patient improvement, returning to work with FVC at 60-65% of predicted value."
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with poor R-wave progression and nonspecific ST-segment and T-wave findings in leads V1 through V3.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "Moderately echogenic liver texture consistent with fatty infiltration.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cardiac biopsy (post-transplant serial appointments)",
+            "date": "Over the next 3 years post-transplant",
+            "findings": "Assess for signs of rejection post-transplant; No significant medical complications from the transplant.",
+            "changes_over_time": "Followed up weekly; Improvement in psychotic symptoms and movement disorder noted after the transplant; Psychotic symptoms slightly reduced and movement disorder improved after transplant."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Cardiac evaluation/workup",
+            "date": "Not specified",
+            "findings": "Mr. A was found to be in full-blown congestive heart failure with a low ejection fraction and four-chamber cardiac dilation.",
+            "changes_over_time": "Condition deteriorated over time leading to heart failure diagnosis; Initially denied a heart transplant but later reevaluated and accepted for transplant; Condition attributed to viral myocarditis."
+        },
+        {
+            "procedure_name": "Neurological workup",
+            "date": "Not specified",
+            "findings": "No significant findings.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Pulmonary evaluation",
+            "date": "Not specified",
+            "findings": "Rule out possible pulmonary infiltrate.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Heart transplant (cardiac transplant operation)",
+            "date": "Thanksgiving Day 2005",
+            "findings": "Successful heart transplant operation; Received a heart transplant and returned to prior psychiatric baseline.",
+            "changes_over_time": "Post-operative recovery was good; Mr. A returned home 24 days later; Improved ability to perform daily activities and reduction in movement disorder post-transplant."
+        }
+    ]
+}

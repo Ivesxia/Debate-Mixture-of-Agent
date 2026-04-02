@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "11,000/mm³",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Not specified",
+            "findings": "148 white cells/mm³ (46% neutrophils, 40% lymphocytes, 14% monocytes), 6 red cells; protein and glucose levels normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serologic Tests for Powassan Virus",
+            "date": "19 days after onset",
+            "findings": "Positive for Powassan-specific IgM, neutralizing antibody titer of 1:640",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "September 2000",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "September 2000",
+            "findings": "A tiny focus of signal hyperintensity in the white matter of each temporal lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Seven months after onset",
+            "findings": "Multiple areas of T2 hyperintensity in the cerebellum and throughout the hemispheres.",
+            "changes_over_time": "Some enhanced with gadolinium."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmologic examination",
+            "date": "At age 63",
+            "findings": "Moderate parkinsonism; motor neuron signs including gait disturbance, rigidity of the upper extremities, and muscle wasting. Fundus examination revealed PR consisting of linear and crisscrossed defects in the retinal pigment epithelium in the right eye. The left eye was normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

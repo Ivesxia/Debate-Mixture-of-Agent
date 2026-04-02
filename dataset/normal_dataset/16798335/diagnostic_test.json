@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Ventilatory Function Test",
+            "date": "Not specified",
+            "findings": "Mild restrictive pattern: forced expiratory volume in 1 second of 1.63 L (54%), forced vital capacity of 1.85 L (44%), total lung capacity of 3.08 L (56%), expiratory reserve volume of 0.42 L (46%), and functional residual capacity of 1.37 L (47%).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "High displacement of the left hemidiaphragm with contralateral mediastinal shift.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "computed tomography (CT) scan of the chest",
+            "date": "Not specified",
+            "findings": "Major eventration of the left hemidiaphragm with compressive atelectasis of the anterior segment of the lower lobe and appearance of some bilateral apical subpleural bullae.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "total-body computed tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Left orbital fracture, left pneumothorax, multiple rib fractures, left hemothorax, and a large lateral lung hernia protruding through a chest wall defect between the sixth and seventh ribs with contralateral pulmonary contusion.",
+            "changes_over_time": "Six months postoperatively, the CT scan revealed the complete healing of the pulmonary lesion."
+        },
+        {
+            "procedure_name": "CT scan of total body",
+            "date": "Not specified",
+            "findings": "Negative findings, no central or peripheral nervous lesions accounting for phrenic nerve palsy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan after surgery",
+            "date": "6 months postoperative",
+            "findings": "Complete healing of the pulmonary lesion.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intraoperative findings",
+            "date": "5 days after admission",
+            "findings": "Large eventration of the whole left hemidiaphragm invading about 2 thirds of the pleural cavity; central part of the phrenic dome reduced to a thin transparent film.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

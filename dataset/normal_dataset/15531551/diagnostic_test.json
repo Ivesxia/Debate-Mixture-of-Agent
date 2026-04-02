@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified; noted ages at testing: Patient 1 at 7 years; Patient 2 at 3 years 6 months",
+            "findings": "Patient 1: Serum sodium 130 mmol/liter (normal range: 135-145), potassium 2.1 mmol/liter (normal range: 3.6-4.5), chloride 81 mmol/liter (normal range: 98-109). Patient 2: Serum sodium 123 mmol/liter (normal range: 135-145), potassium 1.8 mmol/liter (normal range: 3.6-4.5), chloride 68 mmol/liter (normal range: 98-109).",
+            "changes_over_time": "Patient 2 showed catch-up growth, but urine calcium excretion remained low."
+        },
+        {
+            "procedure_name": "Urinary Calcium to Creatinine Molar Ratio",
+            "date": "Not specified",
+            "findings": "Patient 1: 0.07 (normal range: 0.2-0.6). Patient 2: 0.02 (normal range: 0.2-0.6).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Metabolic Panel (Including pH and Bicarbonate)",
+            "date": "Not specified",
+            "findings": "Patient 1: pH 7.51 (normal range: 7.35-7.45), bicarbonate 32.2 mmol/liter (normal range: 23-27). Patient 2: pH 7.54 (normal range: 7.35-7.45), bicarbonate 29.6 mmol/liter (normal range: 23-27).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Identified three ClC-Kb allelic variants in both patients.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mutation analysis",
+            "date": "Not specified",
+            "findings": "Two new mutations (L27R and W610X) and a G to C substitution found in ClC-Kb gene.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Not specified, but diagnosis relates to renal electrolyte transporter dysfunction.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

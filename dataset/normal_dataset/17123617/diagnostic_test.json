@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Stereo imaging of the optic nerves / Stereo fundus photography",
+            "date": "Not specified",
+            "findings": "Tilted discs were present in 75.0% (24/32) of nerves and peripapillary atrophy in 81.3% (26/32); cup-to-disc ratios ranged from 0.20 to 0.95 and averaged 0.56; optic nerve appearance was stable with no confirmed clinically significant progression.",
+            "changes_over_time": "Baseline stereo fundus photographs compared with subsequent examinations showed no optic nerve progression; no changes in optic nerve appearance or visual field defects were observed over the follow-up period of up to 7 years."
+        },
+        {
+            "procedure_name": "Stereo optic disc photography",
+            "date": "1997 and 2005 (for Case 1)",
+            "findings": "Optic nerve appearance remained similar between the initial presentation in 1997 and the follow-up in 2005.",
+            "changes_over_time": "No change was noted in the extent of nerve fiber defect between 1997 and 2005."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Goldmann Applanation Tonometry (Intraocular Pressure Measurement)",
+            "date": "Not specified",
+            "findings": "The intraocular pressure ranged from 8 mmHg to 29 mmHg (lowest measured IOP 8 mmHg; highest 29 mmHg), with an average range of 13.5 to 17.9 mmHg.",
+            "changes_over_time": "Over 8 years, IOP ranged from 15 to 19 mmHg in both eyes, with no significant change in optic nerve appearance or visual field defect."
+        },
+        {
+            "procedure_name": "Automated Perimetry / Visual Field Examination",
+            "date": "Not specified",
+            "findings": "The most common visual field defect was an arcuate defect, found in 31.3% (10/32) of patients; initial visual field indicated a superior arcuate scotoma in the left eye and a nasal step in the right eye; static automated white-on-white threshold perimetry showed initial visual field defects were stable.",
+            "changes_over_time": "There were no significant changes in visual field defects during the follow-up period (up to 7 years), with no significant change in the size or intensity of defects."
+        },
+        {
+            "procedure_name": "Humphrey Visual Field (Case 1)",
+            "date": "1997 and 2005 (for Case 1)",
+            "findings": "Initial visual field showed arcuate and nasal step defects; automated static perimetry indicated a superior arcuate scotoma in the left eye and a nasal step in the right eye.",
+            "changes_over_time": "Field defects remained stable over 8 years."
+        },
+        {
+            "procedure_name": "Humphrey Visual Field (Case 2)",
+            "date": "1999 and 5-year follow-up (for Case 2)",
+            "findings": "Initial visual field showed arcuate and nasal step defects.",
+            "changes_over_time": "Field defects remained stable over the 5-year follow-up period."
+        },
+        {
+            "procedure_name": "Cup-to-Disc Ratio Measurement",
+            "date": "Not specified",
+            "findings": "Cup-to-disc ratios ranged from 0.20 to 0.95, averaging 0.56.",
+            "changes_over_time": "There was no significant progression in cup-to-disc ratios during follow-up."
+        },
+        {
+            "procedure_name": "Optic Nerve Examination",
+            "date": "Not specified",
+            "findings": "Tilted discs were present in 75.0% (24/32) of nerves; cup-to-disc ratios ranged from 0.20 to 0.95, averaging 0.56.",
+            "changes_over_time": "No change in optic nerve appearance was observed over the follow-up period."
+        },
+        {
+            "procedure_name": "Gonioscopy",
+            "date": "Not specified",
+            "findings": "Grade IV open angles were revealed bilaterally.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

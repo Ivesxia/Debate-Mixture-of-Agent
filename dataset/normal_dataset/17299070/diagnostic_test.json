@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "TSH",
+            "date": "Not specified",
+            "findings": "18.9 mU/liter (reference range 0.85–6.5 mU/liter) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "fT4",
+            "date": "Not specified",
+            "findings": "0.7 pmol/liter (reference range 12.1–22.0 pmol/liter) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "Not specified",
+            "findings": "109.3 pg/ml (reference range up to 70 pg/ml) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "2.48 mmol/liter (2.1–2.65 mmol/liter) - within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Phosphate",
+            "date": "Not specified",
+            "findings": "1.33 mmol/liter (1.36–1.96 mmol/liter) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-I",
+            "date": "Not specified",
+            "findings": "91 /H9262g/liter (117–771 /H9262g/liter) - outside normal range",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "radiography",
+            "date": "Not specified",
+            "findings": "Bone age was accelerated to 13 years and 6 months (Greulich and Pyle).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Molecular genetic analysis",
+            "date": "Not specified",
+            "findings": "Heterozygous insertion of an adenosine in exon 3 altering codon 85, resulting in a frame shift and a stop codon in exon 4.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunoblot analysis of Gs/H9251-L",
+            "date": "Not specified",
+            "findings": "Approximately 50% diminished protein concentration of Gs/H9251-L compared with controls; Gs/H9251-S level was unaltered.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gs/H9251 protein activity",
+            "date": "Not specified",
+            "findings": "Measured in patient as 77.3% and 71.4% compared with healthy controls; diminished to about 75% of normal in erythrocyte membranes; both results diminished, confirming the diagnosis of PHP Ia.",
+            "changes_over_time": "The samples of her mother and younger brother showed reduced Gs/H9251 activity to 71.9% and 67.5% respectively; both reduced activity and the mutation were also found in the mother and affected younger brother."
+        },
+        {
+            "procedure_name": "RT-PCR of Gs/H9251 mRNA",
+            "date": "Not specified",
+            "findings": "Detected unchanged Gs/H9251-S variants, reduced expression of Gs/H9251-L transcripts from the maternal allele.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Allele-specific expression analysis",
+            "date": "Not specified",
+            "findings": "Demonstrated the existence of Gs/H9251-L mRNA from the paternal allele and a strong reduction of the maternally derived mutation bearing transcript.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Count",
+            "date": "Not specified",
+            "findings": "11,200; differential within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "16 g/100 ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "48",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Alcohol",
+            "date": "Not specified",
+            "findings": "0.05 mg/100 ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnesium",
+            "date": "Not specified",
+            "findings": "2.3 mEq/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "SGOT",
+            "date": "Not specified",
+            "findings": "128 IU",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bilirubin",
+            "date": "Not specified",
+            "findings": "1.9 percent",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolyte Sodium",
+            "date": "Not specified",
+            "findings": "150 mEq/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chlorides",
+            "date": "Not specified",
+            "findings": "108 mEq/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CO2",
+            "date": "Not specified",
+            "findings": "27 mEq/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal except for 2 plus albuminuria",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "No findings to support a respiratory or other infectious disorder.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Physical examination",
+            "date": "Not specified",
+            "findings": "Flushed face, dilated pupils, sweating, tremor, hyperactive deep tendon reflexes, slight tenderness at the right costal margin over the liver.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chlordiazepoxide administration",
+            "date": "Not specified",
+            "findings": "Initially given 20mg by mouth, repeated every 4 hours for the first 24 hours.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thiamine administration",
+            "date": "Not specified",
+            "findings": "50mg given intramuscularly, followed by daily multivitamins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Emergency room evaluation",
+            "date": "February 1972",
+            "findings": "Confusion, hallucinations about 'big beetles', significant agitation, elevated temperature (101.2°F), elevated pulse (140 bpm), and rapid respiration (25/min).",
+            "changes_over_time": "Following treatment, hallucinations ceased, and overall condition improved within the first night."
+        },
+        {
+            "procedure_name": "Follow-up contact",
+            "date": "Six months after admission",
+            "findings": "Continued an uneventful recovery at the PHS hospital.",
+            "changes_over_time": "Reportedly doing well after discharge."
+        }
+    ]
+}

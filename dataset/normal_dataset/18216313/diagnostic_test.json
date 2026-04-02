@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Proteinuria assessment",
+            "date": "Not specified",
+            "findings": "24 g/d proteinuria",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Albumin test",
+            "date": "Not specified",
+            "findings": "Albumin 23 g/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum creatinine test",
+            "date": "At presentation",
+            "findings": "Serum creatinine 1.1 mg/dL",
+            "changes_over_time": "Remained normal throughout with a current serum creatinine of 1.1 mg/dL after 10 years."
+        },
+        {
+            "procedure_name": "Gene sequencing",
+            "date": "Not specified",
+            "findings": "Demonstrated a frameshift type 2 mutation 238 del A in the EXT1 gene.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Renal biopsy",
+            "date": "Not specified",
+            "findings": "The renal biopsy contained 13 glomeruli, one of which was globally sclerosed. The remaining glomeruli showed only subtle changes at light microscopy with a mild increase in mesangial cellularity and matrix, and focal thickening of capillary walls. Immunofluorescence was negative for IgG, IgA, IgM, C3, and C1q. Electron microscopy revealed widespread mesangial expansion by fibrillar collagen; capillary walls were normal in many loops, but there was expansion of capillary walls by subendothelial electron dense material and areas of duplication of the lamina densa.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

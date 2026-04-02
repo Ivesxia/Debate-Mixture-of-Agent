@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Carcinoembryonic Antigen",
+            "date": "Not specified",
+            "findings": "10.2 ng per milliliter (reference range, 0.0 to 2.5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Microsatellite Instability Analysis",
+            "date": "Not specified",
+            "findings": "No microsatellite instability detected; loss of heterozygosity of p53 and adenomatous polyposis coli (APC) genes detected, indicating chromosomal instability.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "KRAS Sequence Analysis",
+            "date": "Not specified",
+            "findings": "No mutations identified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Thickening of the wall of the cecum and appendix, multiple small nodules in the greater omentum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Upper gastrointestinal radiographic series",
+            "date": "Not specified",
+            "findings": "A large, lobular mass near the ileocecal valve, extending into the cecum, and an extrinsic mass surrounding the terminal ileum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Combined CT and PET scan",
+            "date": "One week before current evaluation",
+            "findings": "Focus of intense tracer uptake in the cecal region; multiple small omental soft-tissue nodules without 18F-FDG avidity; small volume of ascites in the pelvis; several small pulmonary nodules (≤9 mm) with low-level tracer uptake.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Whole-body PET-CT scan",
+            "date": "Not specified",
+            "findings": "Suspicious masslike thickening in the cecum with intense 18F-FDG uptake, numerous soft-tissue nodules scattered throughout the abdomen and pelvis, and lung nodules with low-level 18F-FDG uptake.",
+            "changes_over_time": "Findings compatible with metastatic disease in the lung, suggestive of peritoneal carcinomatosis."
+        },
+        {
+            "procedure_name": "CT scans",
+            "date": "After 6 months of treatment",
+            "findings": "No obvious evidence of metastatic disease.",
+            "changes_over_time": "Approximately 6 months later, the level of carcinoembryonic antigen began to rise, and lung nodules enlarged."
+        },
+        {
+            "procedure_name": "CT scans",
+            "date": "Not specified",
+            "findings": "New bone lesions seen.",
+            "changes_over_time": "Progression of bone lesions and development of pain."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pathological examination of biopsy specimens",
+            "date": "Not specified",
+            "findings": "Pathological examination of biopsy specimens of the ulcer showed invasive adenocarcinoma that ranged from well differentiated to moderately differentiated; also described as moderately differentiated, invasive adenocarcinoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

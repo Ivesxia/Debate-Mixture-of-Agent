@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Total Cholesterol",
+            "date": "August 2000",
+            "findings": "Total cholesterol level of 179 mg/dL (4.6 mmol/L), which is within normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "High-Density Lipoprotein (HDL)",
+            "date": "August 2000",
+            "findings": "HDL level of 91 mg/dL (2.4 mmol/L), which is considered high (above normal range).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone density testing",
+            "date": "June 2001",
+            "findings": "T score at the femoral neck of -1.68; indicating osteopenia (osteopenic).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mammogram",
+            "date": "Within the last year",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation treated with nodal ablation; now in sinus rhythm",
+            "changes_over_time": "Progressed from atrial fibrillation to sinus rhythm"
+        }
+    ]
+}

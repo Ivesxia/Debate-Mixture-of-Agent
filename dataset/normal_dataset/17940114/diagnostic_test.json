@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "Not specified",
+            "findings": "Family A: serum FT4 was low (0.51 ng/dl); serum TSH and FT3 were normal; serum thyroglobulin (Tg) was elevated at 1312 ng/ml (normal range 0–80 ng/ml). Family B: serum TSH was elevated at 7.08 /H9262U/ml; serum FT4 was low at 0.73 ng/dl (9.40 pmol/liter); FT3 was normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Free T4 (FT4)",
+            "date": "Not specified",
+            "findings": "Proposita A FT4: 0.51 ng/dl (6.56 pmol/liter; normal range 0.85–1.69 ng/dl). Proposita B FT4: 0.73 ng/dl (9.40 pmol/liter).",
+            "changes_over_time": "Proposita A adapted to poor organification by increasing deiodinase activities in the goiter, avoiding hypothyroidism. FT4 levels remained low or low-normal despite increasing doses of L-thyroxine."
+        },
+        {
+            "procedure_name": "Urine iodine",
+            "date": "Not specified",
+            "findings": "102 /H9262g/liter (median value for her age is 79.7 /H9262g/liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Perchlorate test",
+            "date": "Not specified",
+            "findings": "Showed an organification defect (reported in Family A).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Iodine uptake kinetics",
+            "date": "Not specified",
+            "findings": "High iodine uptake with low efflux leading to iodine retention in T-PS2 cells. Normal thyrocytes showed fast iodide uptake while T-PS2 cells demonstrated increased iodide retention.",
+            "changes_over_time": "Iodide retention was higher in T-PS2 cells than in normal NT cells. T-PS2 cells showed a progressive increase in intracellular iodide levels and reached the iodide uptake plateau later than normal cells, indicating differences in efficiency."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Enlarged vestibular aqueducts.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-Needle Aspiration Cytology",
+            "date": "Not specified",
+            "findings": "Suggestive of follicular neoplasia in Family B.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total Thyroidectomy",
+            "date": "Not specified",
+            "findings": "Post-operative discharge on 100 /H9262g L-thyroxine daily.",
+            "changes_over_time": "Increase in L-thyroxine requirements after surgery due to loss of the thyroid as a source of T3."
+        },
+        {
+            "procedure_name": "Histological and Immunohistochemical Studies",
+            "date": "Not specified",
+            "findings": "Thyroid glands showed hypercellular appearance with tall columnar cells in follicles; both propositi lacked pendrin immunoreactivity at the luminal border.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "L-thyroxine dosage",
+            "date": "Not specified",
+            "findings": "Increasing daily doses were provided (25, 50, 75, and 100 /H9262g).",
+            "changes_over_time": "FT4 levels remained low or low-normal despite the increasing doses."
+        }
+    ]
+}

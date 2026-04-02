@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathology and Staining",
+            "date": "Not specified",
+            "findings": "H capsulatum was shown to be present in the lesion by both histopathology and staining, confirmed after 15 days of culture.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Parasitologic Examination",
+            "date": "Not specified",
+            "findings": "3 small intracellular inclusions consistent with H capsulatum-like yeasts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serologic Tests",
+            "date": "Not specified",
+            "findings": "Positive for anti-Histoplasma antibodies and negative for HIV-1/2 antibodies.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "No lung alteration.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdomen computed tomography scan",
+            "date": "Not specified",
+            "findings": "No evidence of hepatomegaly, splenomegaly or lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Incisional biopsy",
+            "date": "Not specified",
+            "findings": "Acanthomatous epithelium with areas of ulceration, a granulomatous arrangement, and infiltration by histiocytes with a chronic inflammatory cell infiltrate.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Laryngoscopy and esophageal endoscopy",
+            "date": "Not specified",
+            "findings": "Failed to reveal any area of comparable lesion or suggestive presentation for malignancy relapse.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

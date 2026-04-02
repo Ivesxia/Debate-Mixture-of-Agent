@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing (allelic loss analysis)",
+            "date": "Not specified",
+            "findings": "Demonstrated allelic loss for both 1p and 19q.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "A heterogeneous region of low attenuation in the right frontal lobe with mass effect on adjacent structures and without evidence of enhancement after administration of contrast material, suggesting a tumor rather than a territorial infarction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "A nonenhancing, heterogeneous, infiltrative right frontal-lobe lesion involving both gray and white matter with some mass effect. The bulk of the lesion is bright on T2-weighted and FLAIR sequences and is isointense to slightly hypointense to gray matter on T1-weighted sequences. No appreciable enhancement observed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative Imaging",
+            "date": "After surgery",
+            "findings": "Postoperative MRI showed a small amount of residual disease. Residual area of T2 hyperintensity did not enhance with gadolinium and did not have characteristics of malignancy. Some dorsolateral infiltrative signal persisted, but the initial high-grade component was no longer present.",
+            "changes_over_time": "After chemotherapy, the patient's MRI showed no evidence of recurrence of the tumor."
+        },
+        {
+            "procedure_name": "MRI after treatment",
+            "date": "Not specified",
+            "findings": "After four cycles of chemotherapy, there was a small residual focus of bright signal that did not enhance with gadolinium contrast medium.",
+            "changes_over_time": "The initial high-grade component is no longer present; however, some dorsolateral infiltrative signal remains."
+        },
+        {
+            "procedure_name": "Magnetic resonance spectroscopy",
+            "date": "Not specified",
+            "findings": "The finding of a region of higher metabolic activity within a predominantly low-grade tumor, with a choline-to-creatine ratio greater than 4:1, indicating a possible grade 2 to 3 astrocytic tumor or anaplastic oligodendroglioma.",
+            "changes_over_time": "Residual area of T2 hyperintensity did not enhance with gadolinium contrast medium and did not have characteristics of malignancy on subsequent imaging."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Stereotactic Biopsy",
+            "date": "Not specified",
+            "findings": "The analysis of an intraoperative frozen section was consistent with low-grade glioma.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Blood leukocytes were 10,000/ml, hemoglobin was 12.9 g/dl.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood electrolytes",
+            "date": "Not specified",
+            "findings": "Blood electrolytes were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin Ic",
+            "date": "Not specified",
+            "findings": "Troponin Ic was less than 0.04 ng/ml.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Peritoneal fluid cultures",
+            "date": "Not specified",
+            "findings": "Positive for Escherichia coli.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Postoperative day 4",
+            "findings": "3-cm diameter fluid collection at the colorectal anastomosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Regular sinus rhythm",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stress echocardiography",
+            "date": "Not specified",
+            "findings": "Negative for ischemia but showed left ventricular diastolic dysfunction with left ventricular hypertrophy.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

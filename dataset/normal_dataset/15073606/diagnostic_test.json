@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic study",
+            "date": "Not specified",
+            "findings": "A germline p53 gene mutation was detected in exon 10, codon 336, generating a stop codon (E336X). A further p53 mutation was found in exon 7 in the granulosa cell tumor.",
+            "changes_over_time": "Mutation occurred de novo since there was no history of tumors in any family members, all of whom had a wild-type p53."
+        },
+        {
+            "procedure_name": "Histologic study",
+            "date": "Not specified",
+            "findings": "Multifocal granulosa cell tumor with atypical TP53 positive nuclei, hyperchromatism, abundant mitoses, and numerous hyaline globules.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "7 cm multicystic mass in the right ovary.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Laparotomy",
+            "date": "Age 23 years",
+            "findings": "7 cm multicystic mass in the right ovary, which was treated by salpingo-oophorectomy.",
+            "changes_over_time": "The contralateral ovary was normal in appearance."
+        },
+        {
+            "procedure_name": "Laparotomy",
+            "date": "Age 25 years",
+            "findings": "Suspicious uterine fundal masses revealed intramural leiomyomas and an incipient endometrioid adenocarcinoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

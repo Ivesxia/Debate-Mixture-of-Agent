@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "32.8% (low, normal range 36.0-46.0)",
+            "changes_over_time": "Decreased from 32.8% to 30.3% over 3 weeks, then increased to 32.8% 2 days before admission."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "11.0 g/dL (low, normal range 12.0-16.0)",
+            "changes_over_time": "Decreased from 11.0 g/dL to 10.0 g/dL over 3 weeks, then increased to 10.7 g/dL 2 days before admission."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "12,840 per mm3 (high, normal range 4500-11,000)",
+            "changes_over_time": "Increased from 12,840 to 19,510 per mm3 over 3 weeks, then decreased to 12,300 per mm3 2 days before admission."
+        },
+        {
+            "procedure_name": "Differential count",
+            "date": "Not specified",
+            "findings": "Neutrophils 89%, Lymphocytes 5%, Monocytes 1% (Neutrophils high, Lymphocytes low)",
+            "changes_over_time": "Neutrophils remained at 89% over 3 weeks, then dropped to 75% 2 days before admission."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "479,000 per mm3 (high, normal range 150,000-350,000)",
+            "changes_over_time": "Increased from 479,000 to 561,000 per mm3 over 3 weeks, then decreased to 485,000 per mm3 2 days before admission."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "69 mm/hr (high, normal range 0-17)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urea nitrogen",
+            "date": "Not specified",
+            "findings": "32 mg/dL (high, normal range 8-25)",
+            "changes_over_time": "Decreased from 32 mg/dL to 30 mg/dL over 3 weeks before admission."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "1.5 mg/dL (high, normal range 0.6-1.5)",
+            "changes_over_time": "Increased from 1.5 to 1.8 mg/dL over 3 weeks, then slightly decreased to 1.79 mg/dL 2 days before admission."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the temporal bone",
+            "date": "Not specified",
+            "findings": "Hyperdense soft-tissue mass, 3.2 cm by 2.5 cm by 4 cm, against the lateral aspect of the left mastoid bone; opacification of the left mastoid air cells and portions of the middle-ear cavity; retraction of the tympanic membrane; narrowing of the lumen of the external auditory canal.",
+            "changes_over_time": "One month later, MRI showed the mass had increased in size, now entirely filling and obliterating the lumen of the external auditory canal."
+        },
+        {
+            "procedure_name": "MRI of the brain and temporal bone",
+            "date": "1 week later",
+            "findings": "Enhancing soft-tissue mass, 4.5 cm by 2.8 cm by 4.5 cm, in the periauricular region of the left ear, with opacification of the left mastoid air cells and middle-ear cavity.",
+            "changes_over_time": "The mass increased in size from the CT scan, completely obliterating the lumen of the external auditory canal."
+        },
+        {
+            "procedure_name": "MRI scan",
+            "date": "1 month later",
+            "findings": "Bulky mass that completely obliterates the lumen of the external auditory canal, mildly hypointense relative to the brain on T1-weighted images, heterogeneous on T2-weighted images, and showing moderate heterogeneous enhancement.",
+            "changes_over_time": "The mass increased in size compared to the previous MRI, obliterating the external auditory canal."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Audiogram",
+            "date": "Not specified",
+            "findings": "Conductive hearing loss in the left ear, with a speech-reception threshold of 20 dB. Mixed hearing loss in the left ear: purely conductive below 4000 Hz and mostly sensorineural above that frequency.",
+            "changes_over_time": "On follow-up 3 weeks later, speech-reception threshold was in the 35-dB range; other findings were unchanged."
+        },
+        {
+            "procedure_name": "Audiogram",
+            "date": "3 weeks later",
+            "findings": "Speech-reception threshold in the 35-dB range; other findings were unchanged.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tympanogram",
+            "date": "Not specified",
+            "findings": "Flat tympanogram indicating decreased mobility of the ear drum, consistent with the presence of fluid in the middle ear.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Myringotomy with tube placement",
+            "date": "Not specified",
+            "findings": "Described as a procedure; specific findings not detailed.",
+            "changes_over_time": "On follow-up 3 weeks later, abundant debris was found and removed from the left ear canal; dried serous material covered the left tympanic membrane."
+        },
+        {
+            "procedure_name": "Biopsy of postauricular mass",
+            "date": "Not specified",
+            "findings": "Cellular neoplasm composed of large dyshesive myeloid cells, confirming diagnosis of myeloid sarcoma.",
+            "changes_over_time": "The mass recurred 3 months later."
+        }
+    ]
+}

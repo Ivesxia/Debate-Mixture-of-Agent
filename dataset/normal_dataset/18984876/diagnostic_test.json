@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit Test",
+            "date": "Not specified",
+            "findings": "Hematocrit of 33%, indicative of mild normocytic anemia.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal MRI; specifically, 1.5-T MRI reported as normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "High-Resolution 3.0-T Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Mild diffuse cerebellar atrophy and a slightly enlarged right temporal horn, suggestive of a relatively small right temporal lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Spectroscopy (MRS)",
+            "date": "Not specified",
+            "findings": "Slight decreases in N-acetylaspartate concentrations in the left mesial temporal region, suggestive of loss of neuronal elements.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Positron Emission Tomography (PET)",
+            "date": "Not specified",
+            "findings": "Decrease in right temporal lobe use of fluorodeoxyglucose, suggestive of decreased metabolic activity in that region.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Left temporal and left central slow wave activity suggestive of localized cortical injury; rare left temporal interictal epileptiform discharges, suggestive of an area of cortical irritability.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Inpatient EEG telemetry",
+            "date": "Not specified",
+            "findings": "Captured multiple seizures showing bicentral high-amplitude spike and wave discharge; indicative of a mesial frontal origin; followed by bicentral attenuation of EEG activity and then higher-amplitude rhythmic activity associated with the clinical behavior.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetoencephalogram (MEG)",
+            "date": "Not specified",
+            "findings": "Captured a seizure at onset, showing low-voltage fast and ultrafast activity over the left anterior-mesial-frontal region.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Clinical Neuropsychological Testing",
+            "date": "Not specified",
+            "findings": "Moderate difficulty with frontal lobe executive functioning (right greater than left).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Invasive EEG Evaluation",
+            "date": "Not specified",
+            "findings": "Seizure onset localized to the more posterior aspects of the supplementary motor cortex region on the left.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

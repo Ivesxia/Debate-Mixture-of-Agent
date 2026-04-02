@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "WBC count",
+            "date": "Not specified",
+            "findings": "WBCs, /L; hemoglobin, 93.7 g/dL; and platelets, /L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4 cell count",
+            "date": "Not specified",
+            "findings": "CD4 cell count of 60/mm3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Not specified",
+            "findings": "Two sets of cultures of blood obtained on admission yielded acid-fast organisms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Hospital day 6",
+            "findings": "Two sets of cultures yielded acid-fast organisms.",
+            "changes_over_time": "After 4 weeks of therapy, cultures were sterile."
+        },
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Not specified",
+            "findings": "Seven sets of cultures of blood obtained on 3 separate days yielded isolates that were identified as M. fortuitum.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Trans-thoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Mild aortic insufficiency with no evidence of vegetations",
+            "changes_over_time": "Three weeks later, repeated transthoracic echocardiography displayed peduncular vegetations on the left coronary, noncoronary, and right coronary cusps of the aortic valve."
+        },
+        {
+            "procedure_name": "Trans-thoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Peduncular vegetations on the left coronary, noncoronary, and right coronary cusps of the aortic valve.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

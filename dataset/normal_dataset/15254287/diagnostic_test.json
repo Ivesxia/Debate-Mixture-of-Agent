@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count 8,100 per mm³; Neutrophils 71%; Lymphocytes 20%; Monocytes 7%; Eosinophils 1%; Basophils 1%; Hematocrit 32.8%; Hemoglobin 11.1 g/dL; Platelet count 553,000 per mm³.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Tests",
+            "date": "Not specified",
+            "findings": "Thyrotropin 0.65 µU/mL; Thyroxine 1.14 mg/dL (14.67 nmol/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pericardial Fluid Cytology",
+            "date": "Not specified",
+            "findings": "Cytologic examination: blood and no malignant cells; Gram's stain: red cells but no neutrophils or organisms; Culture results: no growth of bacteria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sputum Cultures",
+            "date": "Not specified",
+            "findings": "Smears and cultures negative for acid-fast bacilli and mycobacteria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Angiotensin-Converting Enzyme Level",
+            "date": "Not specified",
+            "findings": "Level 38 U/L (normal range, 7.0 to 46.0).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "Small bilateral pleural effusions and an enlarged cardiac silhouette.",
+            "changes_over_time": "Resolution of the pleural effusions and the development of new, small nodular opacities in the right upper lobe."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Admission",
+            "findings": "A large, circumferential pericardial effusion with right atrial inversion, diastolic inversion of the right ventricular wall, and respiratory variation in the intracardiac flows.",
+            "changes_over_time": "No reaccumulation of the pericardial effusion; no reaccumulation was observed on the second hospital day."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Two months after discharge",
+            "findings": "Mediastinal lymphadenopathy; a cluster of small nodules in the right upper lobe (two small nodular opacities in the right upper lung zone); new right pleural effusion present.",
+            "changes_over_time": "Decrease in the size of the anterior mediastinal lymph nodes and in the size of the nodules in the right upper lobe; nodular opacities slightly decreased in size compared to the previous CT (with one decreased in size). A new right pleural effusion developed four months after discharge."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Holter Monitor",
+            "date": "Not specified",
+            "findings": "No abnormal rhythms were revealed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pericardiocentesis",
+            "date": "Not specified",
+            "findings": "370 ml of bloody fluid was removed; pericardial pressure decreased from 7 to 0 mm Hg.",
+            "changes_over_time": "Fluid drained decreasing amounts during the next 48 hours and was removed."
+        },
+        {
+            "procedure_name": "Tuberculin Skin Test",
+            "date": "Performed during hospitalization",
+            "findings": "16 mm of induration developed two days after discharge.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Widening of the carina; normal mucosa.",
+            "changes_over_time": "Biopsy specimens showed necrotizing granulomas with caseation."
+        }
+    ]
+}

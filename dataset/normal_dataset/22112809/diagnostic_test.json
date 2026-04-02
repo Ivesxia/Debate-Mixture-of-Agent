@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinary and serum cortisol test",
+            "date": "2007",
+            "findings": "Elevated urinary and serum cortisol",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dehydroepiandrosterone sulfate test",
+            "date": "2007",
+            "findings": "Elevated dehydroepiandrosterone sulfate",
+            "changes_over_time": "Increased from 1.7 to 4.6 mmol/liter postoperatively (normal <8.7 mmol/liter)"
+        },
+        {
+            "procedure_name": "Total testosterone test",
+            "date": "2007",
+            "findings": "Total testosterone declined from 6.14 to 0.32 nmol/liter (normal <3.7 nmol/liter)",
+            "changes_over_time": "Declined significantly postoperatively"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "2007",
+            "findings": "9-cm right adrenal mass and a normal-appearing left adrenal gland.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative CT scan",
+            "date": "Postoperative (exact date not specified)",
+            "findings": "Negative for metastases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Three months post-surgery",
+            "findings": "Low-attenuating lesion measuring 2.2 cm in the tumor bed",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up imaging",
+            "date": "29 months after initial surgery",
+            "findings": "No evidence of disease in the abdomen, including left adrenal or chest; clear of disease for 29 months.",
+            "changes_over_time": "In the summer of 2010, revealed new disease in the liver and intrapulmonary metastases."
+        },
+        {
+            "procedure_name": "Follow-up abdominal CT scan",
+            "date": "Summer of 2010",
+            "findings": "New multiple liver metastases and retrocaval lymph nodal involvement.",
+            "changes_over_time": "Over 3 months, reduction in the size of liver metastases from 4.4 cm to 2.6 cm; right adrenal bed remained stable."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pathology examination of adrenalectomy specimen",
+            "date": "2007",
+            "findings": "8.5-cm mass with MIB-1 labeling index of 20% and unequivocal angioinvasion; the tumor exhibited a solid growth pattern with areas of geographic necrosis and high mitotic activity. P53 expressed in 20% of tumor. Nontumorous adrenal cortex revealed characteristic features of primary pigmented nodular adrenocortical disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Heterozygosity for a novel PRKAR1 frame shift mutation resulting in a premature stop codon and a heterozygous p53 polymorphic substitution.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Open Right Radical Nephrectomy",
+            "date": "5 months after initial surgery",
+            "findings": "Pathology confirmed metastatic adrenocortical carcinoma with resection margins negative for malignancy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chemotherapy",
+            "date": "Not specified",
+            "findings": "Patients underwent chemotherapy with cisplatin, etoposide, and doxorubicin due to disease progression.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

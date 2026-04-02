@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood culture",
+            "date": "April 2000",
+            "findings": "Positive for Ampicillin-sensitive Escherichia coli, leukocytosis (leukocyte count 9 cells/L), neutrophil count 9, platelet count 9. Escherichia coli isolated from blood culture.",
+            "changes_over_time": "E. coli was isolated from blood cultures despite 18 days of appropriate antibiotic therapy. E. coli was again isolated from blood cultures despite prolonged antibiotic therapy."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Day 8 of admitting",
+            "findings": "Methicillin-resistant Staphylococcus aureus (MRSA) was isolated from blood culture and a central line tip.",
+            "changes_over_time": "MRSA was isolated again from additional blood cultures over the next 3 weeks, despite ongoing antibiotic therapy. Additional blood cultures grew MRSA over the next 3 weeks."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "February 2000",
+            "findings": "Pseudomonas aeruginosa was isolated from a blood culture.",
+            "changes_over_time": "P. aeruginosa grew on 8 separate blood cultures during the next 11 days."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "5 weeks after hospitalization",
+            "findings": "Pseudomonas aeruginosa was isolated from blood culture.",
+            "changes_over_time": "Pseudomonas aeruginosa grew on 8 separate blood cultures during the next 11 days following the initial infection."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Day 68 after hospitalization",
+            "findings": "Blood cultures positive for Pseudomonas aeruginosa.",
+            "changes_over_time": "Recurrent bacteremia with Pseudomonas aeruginosa after a new TIPS stent placement."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Right subphrenic collection; the TIPS stent was patent with normal-direction blood flow.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "No evidence to suggest reaccumulation of the subphrenic collection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Doppler ultrasound",
+            "date": "Not specified",
+            "findings": "Patent TIPS stent with normal-direction blood flow.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI scan",
+            "date": "Two weeks after discharge",
+            "findings": "Revealed lumbar diskitis.",
+            "changes_over_time": "Rapid radiological and clinical improvement of diskitis after treatment."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Failed to reveal an infective focus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal CT scan",
+            "date": "Not specified",
+            "findings": "Right subphrenic collection identified.",
+            "changes_over_time": "Radiological resolution of the collection was noted."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transjugular Intrahepatic Portosystemic Shunt (TIPS) procedure",
+            "date": "Not specified",
+            "findings": "Three cases of TIPS stent infection were identified; overall infection rate of 1.7%.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

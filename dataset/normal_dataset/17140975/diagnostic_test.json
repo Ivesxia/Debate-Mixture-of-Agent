@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "210 mg/dL (high)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood urea nitrogen",
+            "date": "Not specified",
+            "findings": "50 mg/dL (high)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "2.4 mg/dL (high)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathologic analysis of excised trachea",
+            "date": "Not specified",
+            "findings": "The neoplasm showed infiltrative patterns with vascular invasion and negative tracheal margins after resection.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "Not specified",
+            "findings": "2.5 cm opacity projected over the distal trachea on the frontal view; the lateral view was unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Lobulated transmural solid mass involving the distal anterior tracheal wall 1.5 cm proximal to the carina; 3.2 cm extraluminal pretracheal component that was coarsely calcified; 2.2 cm endobronchial component predominantly exhibited soft tissue density with a thin rim of calcification at its interface with the distal anterior tracheal wall; near-total occlusion of the distal trachea.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan (follow-up)",
+            "date": "Not specified",
+            "findings": "No recurrence or lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Forced expiratory volume in 1 second",
+            "date": "Not specified",
+            "findings": "20% of predicted value (low)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Forced vital capacity",
+            "date": "Not specified",
+            "findings": "86% of predicted value (normal)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Forced expiratory volume in 1 second/forced vital capacity",
+            "date": "Not specified",
+            "findings": "70.3% of predicted value (normal)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Diffusion capacity",
+            "date": "Not specified",
+            "findings": "84% of predicted value (normal)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Resting oxygen saturation",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Peak expiratory flow",
+            "date": "Not specified",
+            "findings": "22% of predicted value (low)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Lobulated, smooth, exophytic mass located approximately 2 cm above the carina, producing 80% obstruction of the tracheal lumen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tumor resection and reconstruction",
+            "date": "Not specified",
+            "findings": "The tumor involved the full thickness of the tracheal wall, with areas of strong S100 positivity and negative staining for more specific melanocytic markers, indicating a low-grade malignant peripheral nerve sheath tumor.",
+            "changes_over_time": "Postoperative surveillance bronchoscopy at 8 weeks demonstrated a well-healed anastomosis."
+        }
+    ]
+}

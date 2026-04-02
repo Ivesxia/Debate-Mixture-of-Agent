@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Cell Count",
+            "date": "Not specified",
+            "findings": "Results within normal limits.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid Hormone Tests",
+            "date": "Not specified",
+            "findings": "Results within normal limits.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV Test",
+            "date": "Not specified",
+            "findings": "Negative (reported as \"Results negative\" and \"Negative\").",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia (reported as \"Revealed sinus tachycardia\" and \"Sinus tachycardia\").",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

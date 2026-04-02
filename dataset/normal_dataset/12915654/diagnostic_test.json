@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Total Calcium",
+            "date": "Not specified",
+            "findings": "7.2 mg/dL (low; normal range 8.8–10.6 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Total Calcium",
+            "date": "Not specified",
+            "findings": "7.6 mg/dL (low; normal range 8.8–10.6 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Phosphate",
+            "date": "Not specified",
+            "findings": "7.5 mg/dL (high; normal range 3.75–5.4 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Phosphate",
+            "date": "Not specified",
+            "findings": "7.2 mg/dL (high; normal range 3.75–5.4 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum PTH",
+            "date": "Not specified",
+            "findings": "0.6 pmol/L (low; normal range 1–5.2 pmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Calcium/Creatinine Clearance Ratio",
+            "date": "Not specified",
+            "findings": "0.057 (increased; normal range varies)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Calcium/Creatinine Clearance Ratio",
+            "date": "Not specified",
+            "findings": "0.063 (increased; normal range varies)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Total Calcium",
+            "date": "At 7 4/12 yr",
+            "findings": "Not specified",
+            "changes_over_time": "Nephrocalcinosis and urolithiasis diagnosed"
+        },
+        {
+            "procedure_name": "Serum Phosphate",
+            "date": "At 7 4/12 yr",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum PTH",
+            "date": "At 7 4/12 yr",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Calcium/Creatinine Clearance Ratio",
+            "date": "At 7 4/12 yr",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Calcification of the basal ganglia and the cortical medullary junction of the frontal lobe",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "Left hydroureteronephrosis and a very small (3-mm) renal stone in the left lower calyceal region",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Direct sequence analysis of CASR gene exons",
+            "date": "Not specified",
+            "findings": "Identified a heterozygous mutation (F788L) in exon 7 in probands III-2 and III-3; normal genotype in father II-1 and brother III-1.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Denaturing HPLC",
+            "date": "Not specified",
+            "findings": "Demonstrated evidence of approximately 10% of the mutant allele in the mother (II-2); normal genotypes in father (II-1) and brother (III-1).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MAPK assay",
+            "date": "Not specified",
+            "findings": "F788L mutant showed significant leftward shift in the dose-response to extracellular calcium compared to wild-type CASR.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA fingerprint analysis",
+            "date": "Not specified",
+            "findings": "Confirmed family relationships with a probability of more than 99.9%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Subcloning of CASR exon VII and restriction enzyme analysis",
+            "date": "Not specified",
+            "findings": "Identified mosaicism in the mother (II-2) with a finding of 9% mutant CASR; probands III-2 and III-3 were heterozygous.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

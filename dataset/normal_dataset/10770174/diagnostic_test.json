@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Osteocalcin Measurement",
+            "date": "Not specified",
+            "findings": "Serum osteocalcin was 8.3 ng/mL pretreatment. After 6 months, it increased to 21.7 ng/mL (normal range for adult male: 3.4–9.1 ng/mL) and dropped to 12.9 ng/mL after 12 months.",
+            "changes_over_time": "Increased from 8.3 ng/mL pretreatment to 21.7 ng/mL at 6 months, then decreased to 12.9 ng/mL at 12 months."
+        },
+        {
+            "procedure_name": "Bone Specific Alkaline Phosphatase Measurement",
+            "date": "Not specified",
+            "findings": "Bone specific alkaline phosphatase was 36.5 U/L pretreatment (normal range for adult male: 15–41 U/L). After 6 months of therapy, it increased to 82.2 U/L and then decreased to 38.5 U/L after 12 months.",
+            "changes_over_time": "Rose from 36.5 U/L pretreatment to 82.2 U/L after 6 months, then fell to 38.5 U/L at 12 months."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Dual-energy x-ray absorptiometry",
+            "date": "Not specified",
+            "findings": "At baseline, lumbar BMD was severely reduced compared with age-matched controls (L2–L4 region, 0.58 g/cm²; SD score, -4.88). During rhIGF-I therapy, lumbar BMD increased to 0.60 g/cm² after 6 months on 80 mg/kg and to 0.68 g/cm² after 12 months. By 12 months, BMD increased by 17%, bone mineral content increased by 26%, and bone mineral apparent density (BMAD) increased by 7%.",
+            "changes_over_time": "Lumbar BMD rose from 0.58 g/cm² at baseline to 0.60 g/cm² at 6 months and 0.68 g/cm² at 12 months; by 12 months, BMD was up 17%, bone mineral content up 26%, and BMAD up 7%."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bergman-modified minimal model frequent sampling iv glucose tolerance test (FSIGT)",
+            "date": "Not specified",
+            "findings": "Insulin sensitivity (Si) was markedly reduced at baseline at 1.45 x 10^(-24) min^(-1). Baseline fasting insulin was 28.9 mU/L with an exaggerated insulin response. Reference values reported: normal value for lean adult male Si is 5.1 x 10^(-24) min^(-1); normal fasting insulin range for stage 2 puberty is 8–18 mU/L.",
+            "changes_over_time": "Si improved dose-dependently with rhIGF-I therapy: after 3 months on 40 mg/kg daily, Si was 2.06 x 10^(-24) min^(-1); after 6 months on 80 mg/kg daily, Si was 4.39 x 10^(-24) min^(-1), reaching the normal range for age and puberty. Fasting insulin decreased from 28.9 mU/L at baseline to 14.2 mU/L after 1 month on 40 mg/kg and to 7.5 mU/L after 6 months on 80 mg/kg."
+        },
+        {
+            "procedure_name": "Auxological measurements",
+            "date": "Not specified",
+            "findings": "Pretreatment height was 120.4 cm with a height velocity of 3.8 cm/year.",
+            "changes_over_time": "Height increased to 126.9 cm after 12 months, with height velocity increasing to 7.3 cm/year on 80 mg/kg/day of rhIGF-I."
+        }
+    ]
+}

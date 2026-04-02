@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Histologic findings of PXE including calcification, fragmentation, and clumping of elastic fibers in the mid and deep dermis; calcification and fragmentation of elastic fibers in the mid dermis; basophilic granular alteration of elastic fibers with calcium deposits within the area of granular elastotic alteration; and a well-circumscribed collection of tangled, granular, lightly basophilic fibers in the mid dermis surrounded by a hyalinized, acellular connective tissue.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Histologic examination revealed calcification and fragmentation of elastic fibers in the mid dermis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram (two-dimensional)",
+            "date": "Not specified",
+            "findings": "Mitral valve prolapse.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fluorescein angiography",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Funduscopic examination",
+            "date": "Not specified",
+            "findings": "Peau d’orange appearance on the retina; subtle angioid streak in the left eye; and drusenlike bodies in both fundi.",
+            "changes_over_time": "Stable ocular findings 13 years later; no skin lesions; and no visual, cardiovascular, or gastrointestinal symptoms at follow-up examination 13 years later."
+        },
+        {
+            "procedure_name": "Dilated fundus examination",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

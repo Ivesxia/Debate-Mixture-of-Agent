@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA mutation analysis for V717L mutation in APP gene",
+            "date": "1999-2000",
+            "findings": "Four of 15 embryos tested for maternal mutation were mutation-free. Two PGD cycles resulted in 8 oocytes in the first cycle with 2 affected; and 15 oocytes in the second cycle with 6 normal and 7 affected.",
+            "changes_over_time": "The first cycle had affected embryos, while the second cycle identified normal embryos for transfer, leading to a successful pregnancy."
+        },
+        {
+            "procedure_name": "pregnancy outcome testing and chorionic villus sampling",
+            "date": "Not specified",
+            "findings": "birth of a healthy child free of predisposing gene mutation according to chorionic villus sampling and testing of the neonate’s blood",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Preimplantation Genetic Diagnosis (PGD)",
+            "date": "1999-2000",
+            "findings": "Four of 15 embryos tested for maternal mutation in 2 PGD cycles were preselected for embryo transfer, yielding a clinical pregnancy and birth of a healthy child free of predisposing gene mutation.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

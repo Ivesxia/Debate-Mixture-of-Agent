@@ -1,0 +1,67 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cell count: 6200 per cubic millimeter; polymorphonuclear cells: 49%; lymphocytes: 37%; monocytes: 13%; hematocrit: 31.8%; mean corpuscular volume: 93 fl; platelet count: 352,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Basic Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Blood urea nitrogen: 18 mg per deciliter (6.4 mmol per liter); creatinine: 1.4 mg per deciliter (124 μmol per liter); glucose: 88 mg per deciliter (4.8 mmol per liter); calcium: 10.2 mg per deciliter (2.6 mmol per liter); total protein: 8.6 g per deciliter; albumin: 3.9 g per deciliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Electrolytes: Normal range; liver function: Normal range.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Stimulating Hormone (TSH)",
+            "date": "Not specified",
+            "findings": "TSH: 1.7 μU per milliliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin Time (PT) and Activated Partial-Thromboplastin Time (aPTT)",
+            "date": "Not specified",
+            "findings": "Prothrombin time: 13.7 seconds (normal range, 11.8 to 14.6); activated partial-thromboplastin time: 49.6 seconds (normal range, 23.8 to 36.6).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mixing test for activated partial-thromboplastin time",
+            "date": "Not specified",
+            "findings": "Activated partial-thromboplastin time returned to normal after mixing with normal plasma, suggesting a factor deficiency.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Iron Studies",
+            "date": "Not specified",
+            "findings": "Serum iron: 27 μg per deciliter (4.8 μmol per liter); ferritin: 76 ng per milliliter; total iron-binding capacity: 314 μg per deciliter (56.2 μmol per liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Factor VIII Activity Tests",
+            "date": "Not specified",
+            "findings": "Factor VIII activity: 20% (normal range, 50 to 150); von Willebrand factor antigen: 22% (normal range, 50 to 160); ristocetin cofactor activity: 14% (normal range, 50 to 160).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Protein Electrophoresis",
+            "date": "Not specified",
+            "findings": "Normal concentrations of protein in the albumin and in the alpha 1, alpha 2, and beta regions; single spike within the gamma region with reported concentrations of 2.37 g per deciliter (normal range, 0.8 to 1.7) and 1.91 g per deciliter; IgG kappa monoclonal gammopathy detected/confirmed.",
+            "changes_over_time": "IgG levels increased over 2 years."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Normal trilineage hematopoiesis with approximately 20% plasma cells; approximately 20% plasma cells detected; diagnostic of multiple myeloma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

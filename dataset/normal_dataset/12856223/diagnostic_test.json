@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Leukocytosis, neutrophilia",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "30 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sputum Culture",
+            "date": "Not specified",
+            "findings": "Numerous acid-fast bacilli (AFB) observed; M. tuberculosis cultured from multiple sources",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastric aspirate culture",
+            "date": "Not specified",
+            "findings": "Numerous AFB observed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastric aspirate culture (Patient 2)",
+            "date": "Not specified",
+            "findings": "Positive for M. tuberculosis; cultures positive for M. tuberculosis.",
+            "changes_over_time": "Condition improved after treatment"
+        },
+        {
+            "procedure_name": "Bronchial aspirate culture",
+            "date": "Not specified",
+            "findings": "M. tuberculosis cultured.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoalveolar lavage",
+            "date": "Not specified",
+            "findings": "M. tuberculosis cultured.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serological Testing for S. Enteritidis",
+            "date": "Not specified",
+            "findings": "Positive among the 3 sisters (antibody response titer, 1:320); Positive (antibody response titer, 1:320).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph and CT scan",
+            "date": "Not specified",
+            "findings": "Enlarged mediastinum with cardiomegaly, narrowing of the trachea, and a diffuse pattern of fine nodules in both lungs.",
+            "changes_over_time": "Findings of chest CT scan were normal 9 months after the initiation of treatment."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Six months after patient 1 diagnosis of TB",
+            "findings": "Bilateral infiltrates in upper lung fields, with multiple enlarged mediastinal lymph nodes.",
+            "changes_over_time": "Follow-up chest radiographs showed complete clearance of lung infiltrates and resolution of mediastinal enlargement."
+        },
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "Not specified",
+            "findings": "Enlarged mediastinum, cardiomegaly, diffuse miliary pattern in both lungs.",
+            "changes_over_time": "Normal findings after 9 months post-treatment for patient 1."
+        },
+        {
+            "procedure_name": "Chest Radiograph for patient 2",
+            "date": "After 9 months of treatment",
+            "findings": "Complete clearance of lung infiltrates and resolution of mediastinal enlargement.",
+            "changes_over_time": "Condition improved after treatment"
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Normal findings for the two sisters of patient 1.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lung biopsy",
+            "date": "Not specified",
+            "findings": "Well-circumscribed caseating lymphoepithelioid granulomas with numerous Langhans cells and AFB.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echo-cardiographic",
+            "date": "Not specified",
+            "findings": "Presence of a small upper pericardial effusion confirmed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tuberculin skin test (TST)",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "TST (Patient 2)",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

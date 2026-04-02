@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Flow Cytometry",
+            "date": "Not specified",
+            "findings": "Double-negative (CD3+CD4-CD8-) T cells constituted 32% of all CD3+ T cells (increased accumulation of double-negative T cells). In normal donors, these cells are less than 2% of CD3+ T cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fas-mediated Apoptosis Test",
+            "date": "Not specified",
+            "findings": "3% of cells were positive for annexin V, as compared with 33% in one healthy subject.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Sequencing of the Fas Gene",
+            "date": "Not specified",
+            "findings": "A novel point mutation in intron 7 affecting a canonical splicing site was identified, causing the skipping of exon 7 and a frame shift.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Sequencing of the Perforin Gene",
+            "date": "Not specified",
+            "findings": "A point mutation in exon 3 (755A>G), causing a change from asparagine to serine at position 252 (N252S), was identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cytotoxicity Assays",
+            "date": "Not specified",
+            "findings": "The levels of activity of natural killer cells and cytotoxic T cells were similar to those in healthy controls. Natural killer activity assessed against the K562 cell line revealed normal intracellular levels of perforin.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Reactive follicular hyperplasia.",
+            "changes_over_time": "Two years later, cervical lymphadenopathy recurred, and a lymph-node biopsy was diagnostic of a T-cell–rich, histiocyte-rich, diffuse large-B-cell lymphoma."
+        },
+        {
+            "procedure_name": "Lymph-node biopsy",
+            "date": "Not specified",
+            "findings": "Diagnostic of a T-cell–rich, histiocyte-rich, diffuse large-B-cell lymphoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "Did not reveal lymphoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

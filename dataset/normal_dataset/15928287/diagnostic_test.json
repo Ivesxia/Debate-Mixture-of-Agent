@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "PSA",
+            "date": "Not specified",
+            "findings": "Prostate-specific antigen (PSA) level of 4.2 ng/mL (normal range: 0.0-4.0 ng/mL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PSA measurement",
+            "date": "Every 3 months since surgery",
+            "findings": "Confirmed undetectable levels",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Transrectal ultrasound-guided biopsy",
+            "date": "Not specified",
+            "findings": "No sonographic abnormalities; 12-core biopsy confirmed the diagnosis of adenocarcinoma with a Gleason score of 6; cancer involved 80% of a single core from the right base region of the prostate.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Radical prostatectomy",
+            "date": "1 year ago",
+            "findings": "Final pathology confirmed the presence of organ-confined prostate cancer with negative surgical margins, pelvic lymph nodes, and seminal vesicles.",
+            "changes_over_time": "Erectile function lost for approximately 9 months but by 9 months and 16 days post-surgery, he could achieve erections on his own."
+        },
+        {
+            "procedure_name": "Sexual Health Inventory for Men (SHIM)",
+            "date": "Not specified",
+            "findings": "Score of 25 (range: 0-25) indicating full erectile function pre-surgery.",
+            "changes_over_time": "12-month postoperative SHIM score was 18."
+        },
+        {
+            "procedure_name": "Sexual Health Inventory for Men (SHIM)",
+            "date": "12 months post-operative",
+            "findings": "SHIM score was 18.",
+            "changes_over_time": "Initial score was 25 at the first consultation, with a decrease in score noted following the surgery until recovery of function."
+        }
+    ]
+}

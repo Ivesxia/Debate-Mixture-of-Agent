@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum total calcium",
+            "date": "Not specified.",
+            "findings": "10.8 mg/dl (2.7 mmol/liter) - elevated; normal range 8.8–10.4 mg/dl (2.2–2.6 mmol/liter)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum ionized calcium",
+            "date": "Not specified.",
+            "findings": "5.64 mg/dl (1.41 mmol/liter) - elevated; normal range 4.6–5.12 mg/dl (1.15–1.28 mmol/liter)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum phosphate",
+            "date": "Not specified.",
+            "findings": "3.38 mg/dl (1.09 mmol/liter) - normal; normal range 3.72–5.36 mg/dl (1.2–1.73 mmol/liter)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum PTH",
+            "date": "Not specified.",
+            "findings": "46 pg/ml - normal; normal range 10–62 pg/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum alkaline phosphatase",
+            "date": "Not specified.",
+            "findings": "90 IU/liter - normal; normal range not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum calcitonin",
+            "date": "Not specified.",
+            "findings": "48 pg/ml - normal; normal range not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "25-hydroxyvitamin D3",
+            "date": "Not specified.",
+            "findings": "42 ng/ml - normal; normal range not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified.",
+            "findings": "60 (Not specified) - normal; normal range not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary calcium excretion",
+            "date": "Not specified.",
+            "findings": "Not measured at this time.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium-to-creatinine clearance ratio",
+            "date": "Not specified.",
+            "findings": "Low calcium-to-creatinine clearance ratio; indicative of benign hypocalciuric hypercalcemia and led to a diagnosis of benign hypocalciuric hypercalcemia.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skeletal x-ray",
+            "date": "Not specified",
+            "findings": "Focal decalcification of wrist bones and small periarticular cysts and erosions of finger phalanges, without decreased total bone mineral density (1.008 g/cm²; Z score -0.07).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "Not specified",
+            "findings": "A hypoechogenic structure 5 mm in diameter behind the inferior pole of the left thyroid gland.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Parathyroidectomy",
+            "date": "Not specified",
+            "findings": "One slightly enlarged parathyroid gland was resected. Pathologically, the gland had normal histology.",
+            "changes_over_time": "After surgery, normocalcemia was obtained, although 2 weeks later the serum calcium had returned to the presurgery elevated levels."
+        },
+        {
+            "procedure_name": "Direct sequence analysis of CASR gene",
+            "date": "Not specified",
+            "findings": "Heterozygous R227Q mutation identified in exon 4 of the CASR gene.",
+            "changes_over_time": "This mutation segregated with other affected family members."
+        },
+        {
+            "procedure_name": "Western blot analysis",
+            "date": "Not specified",
+            "findings": "Both mutant receptors (R227Q and R227L) were expressed at a similar level to wild-type, demonstrating mature glycosylation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MAPK assay",
+            "date": "Not specified",
+            "findings": "Both mutants (R227Q and R227L) exhibited significant rightward shifts in their dose-response curves relative to wild-type.",
+            "changes_over_time": "The rightward shift was less marked for the R227Q mutant."
+        }
+    ]
+}

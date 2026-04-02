@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "Not specified",
+            "findings": "TSH > 500 mU/liter, undetectable Tg (<0.1 ng/dL) with negative Tg antibodies",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fine-needle aspiration (FNA)",
+            "date": "Not specified",
+            "findings": "FNA of the thyroid nodules showed follicular cells with atypia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid surgery histopathological examination",
+            "date": "Not specified",
+            "findings": "Hyperplastic nodules consistent with dyshormonogenesis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroglobulin gene sequencing",
+            "date": "Not specified",
+            "findings": "A homozygous G to A point mutation at position /H110011 of the splice donor site of intron 5 (g.IVS5 /H110011G3A) was detected in both patients, while a monoallelic mutation was found in their parents.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RT-PCR amplification",
+            "date": "Not specified",
+            "findings": "A 191-bp fragment was found in the patients and both 351- and 191-bp fragments were present in their father, confirming deletion of exon 5 in the 191-bp fragment.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FNA of metastastic lesion",
+            "date": "Not specified",
+            "findings": "Confirmed diagnosis of metastatic follicular thyroid cancer.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "Multiple thyroid nodules up to 3.7 cm in size.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "123I whole-body scan (WBS)",
+            "date": "Not specified",
+            "findings": "Several foci in the neck, the skull, abdomen, and right upper femur.",
+            "changes_over_time": "Last WBS in May 2005 showed marked improvement indicating only a faint activity in the thyroid bed without evidence of any other abnormal uptake in the previously described skeletal sites."
+        },
+        {
+            "procedure_name": "Diagnostic whole-body scan (WBS)",
+            "date": "May 2005",
+            "findings": "Marked improvement showing only faint activity in the thyroid bed without evidence of abnormal uptake in skeletal sites",
+            "changes_over_time": "Prior scans showed several foci in the neck, skull, abdomen, and right upper femur"
+        },
+        {
+            "procedure_name": "Chest CT scan",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the right femur",
+            "date": "Not specified",
+            "findings": "High signal intensity subtrochantric lesion of 4 cm size.",
+            "changes_over_time": "FNA of this lesion confirmed the diagnosis of metastatic follicular thyroid cancer."
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "131I treatment",
+            "date": "August 2002",
+            "findings": "190 mCi; Tg undetectable before therapy",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "131I treatment",
+            "date": "September 2003",
+            "findings": "190 mCi; Tg undetectable before therapy",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "131I treatment",
+            "date": "November 2004",
+            "findings": "195 mCi; Tg undetectable before therapy",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

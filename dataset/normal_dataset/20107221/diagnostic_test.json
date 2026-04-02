@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes, Glucose, Magnesium, Calcium, Phosphorus, Protein, Albumin, Globulin",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood lysosomal-enzyme analysis",
+            "date": "Not specified",
+            "findings": "Very low leukocyte galactosylceramidase activity (0.05 nmol per milligram of protein per hour; reference range, 1 to 8), consistent with Krabbe disease.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography (CT) of the head",
+            "date": "Not specified",
+            "findings": "Increased attenuation along the corticospinal tracts, with no evidence of subdural hematoma or cerebral contusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the brain",
+            "date": "Not specified (fifth day after admission)",
+            "findings": "Abnormal signal in both cerebellar hemispheres and other brain regions; increased T2-weighted signal in the vicinity of the deep nuclei, deep cerebral white matter, periventricular regions, internal capsules, corpus callosum, pons, medulla, and spinothalamic tracts; mild volume loss in the thalami; decreased T2-weighted signal within the hypothalami; enlarged optic chiasm and optic nerves. No mass effect, midline shift, extra-axial collections, or evidence of acute hemorrhage or infarction.",
+            "changes_over_time": "The findings indicated tissue damage consistent with Krabbe disease, with notable spasticity and developmental regression."
+        },
+        {
+            "procedure_name": "Spectroscopy",
+            "date": "Not specified",
+            "findings": "Marked depression of N-acetyl aspartate peak in specific brain areas, indicating severe neuronal loss.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified (ninth day after admission)",
+            "findings": "Light pink and slightly turbid cerebrospinal fluid (CSF), with 3090 red cells and 1 white cell per cubic millimeter; protein 145 mg per deciliter (high); glucose 62 mg per deciliter (within normal range); lactate 1.9 mmol per liter (within normal range); no organisms seen on Gram’s staining; sterile culture.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nerve-conduction studies",
+            "date": "Not specified (seventh day after lumbar puncture)",
+            "findings": "Slow conduction velocities consistent with a generalized primary demyelinating sensorimotor polyneuropathy; nearly normal amplitudes; prolonged distal motor latencies.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

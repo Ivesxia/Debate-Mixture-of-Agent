@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "1 Day after Presentation",
+            "findings": "White-cell count: 12,800 per mm3 (Reference Range: 5,000–19,500); Neutrophils: 17% (Reference Range: 20–46%); Lymphocytes: 76% (Reference Range: 50–85%); Monocytes: 2% (Reference Range: 4–11%); Eosinophils: 5% (Reference Range: 0–8%); Hematocrit: 31.0% (Reference Range: 29.0–41.0%); Hemoglobin: 11.0 g/dl (Reference Range: 9.5–13.5 g/dl); Platelet count: 505,000 per mm3 (Reference Range: 150,000–450,000).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "1 Day after Presentation",
+            "findings": "Aspartate aminotransferase: 64 U/liter (Reference Range: 9–80 U/liter); Alanine aminotransferase: 52 U/liter (Reference Range: 7–30 U/liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bilirubin Test",
+            "date": "1 Day after Presentation",
+            "findings": "Total bilirubin: 0.3 mg/dl (Reference Range: 0–1.0 mg/dl); Direct bilirubin: 0.0 mg/dl (Reference Range: 0–0.4 mg/dl).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fluorescence In Situ Hybridization (FISH)",
+            "date": "Not specified",
+            "findings": "11q23 rearrangement observed in 28 of 50 nuclei (exceeded normal range up to 1%); observed a rearrangement at 11q23 involving the MLL gene; chromosomes 8 and 21: normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cytologic analysis of cerebrospinal fluid",
+            "date": "Not specified",
+            "findings": "Negative for leukemic cells.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination showed an infiltrate of mononuclear cells involving the upper and deep dermis, with a periadnexal pattern, sparing the epidermis. Immunohistochemistry: CD68 positive, lysozyme positive, CD117 positive, CD34 positive; CD1a negative, mast-cell tryptase negative, myeloperoxidase negative. Findings suggested cutaneous infiltration by acute monocytic leukemia, with a diagnosis of acute monoblastic leukemia involving the skin.",
+            "changes_over_time": "After the start of therapy, there was noticeable regression of skin lesions within a few days, and within a week they had almost completely resolved; however, the rash recurred one month after completion of consolidation therapy."
+        },
+        {
+            "procedure_name": "Bone marrow aspirate",
+            "date": "Not specified",
+            "findings": "Trilineage hematopoiesis with 13% blast cells showing monocytic differentiation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "13% blast cells with monocytic differentiation. Cytogenetic analysis: normal female karyotype. FISH analysis: no rearrangement of MLL.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

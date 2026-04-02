@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Mutation analysis of NPR2 gene",
+            "date": "Not specified",
+            "findings": "Identified a novel missense mutation L658F in KHD of NPR-B in homozygous state in the patient and heterozygous state in his parents.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Saturation Binding Assay",
+            "date": "Not specified",
+            "findings": "The L658F mutant conferred normal binding affinity for C-type natriuretic peptide but impaired ligand-induced cGMP production.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "cGMP Measurement",
+            "date": "Not specified",
+            "findings": "The L658F mutant did not lead to significant cGMP production when treated with CNP.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "Not specified",
+            "findings": "Disproportionate mesomelic shortening of the arms with bowing of the radius, shortening of the phalanges and metacarpal bones, and mild platyspondyly and mild interpediculate narrowing of the vertebral column.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography scan",
+            "date": "Not specified",
+            "findings": "Abdominal aortic pseudoaneurysm diagnosed.",
+            "changes_over_time": "Six months after the operation, recurrence of pseudoaneurysm on the right common iliac artery."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Random Drug Levels",
+            "date": "Not specified",
+            "findings": "Serum level: 6.4 mg/mL; Bursal level: 2.3 mg/mL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest roentgenography",
+            "date": "Not specified",
+            "findings": "extensive left lower lobe and lingular infiltrate",
+            "changes_over_time": "resolution of chest roentgenogram abnormalities after 14 days of oral therapy"
+        },
+        {
+            "procedure_name": "chest roentgenography",
+            "date": "Not specified",
+            "findings": "right lower lobe infiltrate",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest roentgenography",
+            "date": "Not specified",
+            "findings": "left lower lobe infiltrate",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "well-circumscribed, septated, fluid-filled prepatellar bursa without evidence of septic arthritis or osteomyelitis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bursal Aspiration",
+            "date": "Not specified",
+            "findings": "Fluid aspirated from the bursa showed 55,000 WBCs/mm3, predominantly lymphocytes. Culture of the fluid yielded Sporothrix schenckii.",
+            "changes_over_time": "Cultures from 3 bursal fluid aspirates were negative for fungi over the next 2 months. No clinical improvement was seen, necessitating subsequent surgical intervention."
+        },
+        {
+            "procedure_name": "Prepatellar Bursectomy",
+            "date": "Not specified",
+            "findings": "Pathologic examination showed inflammation of the bursal synovium, but no organisms were seen on special stains. Fungus cultures of the tissue were negative.",
+            "changes_over_time": "Postoperatively, the patient developed a wound infection with Staphylococcus epidermidis, requiring incision and debridement. No further evidence of infection was detected, and the patient had full range of motion of the knee at 9 months after bursal excision."
+        }
+    ]
+}

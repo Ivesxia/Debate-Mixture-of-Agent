@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HIV serologic test",
+            "date": "Not specified",
+            "findings": "Positive",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4 T lymphocyte count",
+            "date": "Not specified",
+            "findings": "109 cells/mm3",
+            "changes_over_time": "Rose to 170 cells/mm3 after follow-up; increased to 412 cells/mm3 after approximately 1 year; last recorded count was 144 cells/mm3."
+        },
+        {
+            "procedure_name": "Virus burden test",
+            "date": "Not specified",
+            "findings": "324,000 copies/mL",
+            "changes_over_time": "Fell to <10,000 copies/mL after initial treatment; last recorded was 150,000 copies/mL."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Right lower lobe infiltrate",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest and abdomen",
+            "date": "Not specified",
+            "findings": "Consolidation of the right lower lobe with air bronchograms, central cavitation, and hilar and subcarinal lymphadenopathy; several small hepatic abscesses",
+            "changes_over_time": "Improvement in pulmonary and hepatic lesions at follow-up imaging studies"
+        },
+        {
+            "procedure_name": "Follow-up imaging studies",
+            "date": "Not specified",
+            "findings": "Pulmonary and hepatic lesions were improved.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Open lung biopsy",
+            "date": "Not specified",
+            "findings": "Diagnosis of Burkholderia cepacia pneumonia based on examination of biopsy specimen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT-guided fine-needle aspirate",
+            "date": "Not specified",
+            "findings": "Revealed gram-positive, modified acid-fast bacillus-positive filamentous organisms consistent with Nocardia species.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Showed fungal elements, culture grew Paecilomyces lilacinus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Granulocyte transfusions",
+            "date": "Not specified",
+            "findings": "Administered 5 days a week for 3 consecutive weeks.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

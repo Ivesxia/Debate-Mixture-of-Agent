@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Normal epidermis with a few ectatic vessels in the papillary dermis; superficial ectatic vessels in the papillary dermis; GLUT-1 antibody reacted with endothelial cells of the ectatic vessels; positive GLUT-1 immunostaining.",
+            "changes_over_time": "Remained unchanged at follow-up at 2 years of age; Not specified."
+        },
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Ectatic vessels in the papillary and superficial reticular dermis without signs of active proliferation or lobular pattern; GLUT-1 antibody stained endothelial cells; positive GLUT-1 immunostaining.",
+            "changes_over_time": "Lesion remained unchanged at last follow-up at 10 months of age."
+        },
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Ectatic vessels observed in the papillary and reticular dermis; lobules of capillaries seen in the reticular dermis and subcutis; deep capillary lobules observed; positive GLUT-1 immunostaining.",
+            "changes_over_time": "Lesion remained unchanged since birth."
+        },
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Superficial ectatic vessels and deep lobules of capillary vessels; deep capillary lobules; positive GLUT-1 immunostaining.",
+            "changes_over_time": "Lesion remained unchanged since birth; lesion had been present from birth without any change."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Superficial ectatic vessels, positive GLUT-1 immunostaining in endothelial cells.",
+            "changes_over_time": "Lesions remained unchanged over time in patients 1, 2, and 4. Patient 3 had similar findings and remained unchanged."
+        }
+    ]
+}

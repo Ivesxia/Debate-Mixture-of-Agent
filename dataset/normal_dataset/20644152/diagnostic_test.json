@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hormonal evaluation",
+            "date": "Not specified",
+            "findings": "Evidence of hypergonadotropic hypogonadism, partial GH deficiency, normal levels of PRL, TSH, T4, and cortisol; Hypergonadotropic hypogonadism, partial growth hormone deficiency.",
+            "changes_over_time": "Partial growth hormone (GH) insufficiency remained significant despite the normalization of gonadotropin levels after testosterone treatment; Partial growth hormone deficiency remained significant despite normalization of gonadotropin levels."
+        },
+        {
+            "procedure_name": "Insulin tolerance test for GH response",
+            "date": "Not specified",
+            "findings": "GH peak response indicated partial deficiency with highest levels reached at 90 minutes; GH peak response less than 3 ng/mL indicates growth hormone deficiency.",
+            "changes_over_time": "Insulin tolerance test was prematurely stopped because of severe symptomatic hypoglycemia; Insulin tolerance test was prematurely stopped due to severe symptomatic hypoglycemia."
+        },
+        {
+            "procedure_name": "Plasma lactic acid level",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Right frontal cortical infarct and several bilateral subcortical infarcts.",
+            "changes_over_time": "At age 29, new brain infarctions in right middle cerebral artery territory were revealed by MRI; New brain infarctions in the right middle cerebral artery territory observed at a later date."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Occlusion of the internal carotid arteries distal to the origin of the ophthalmic artery with moyamoya vessels and a leptomeningeal/transdural anastomosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRA",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Conventional cerebral angiography",
+            "date": "Not specified",
+            "findings": "Occlusion of the internal carotid arteries distal to the origin of the ophthalmic artery with moyamoya vessels.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Severe and nonspecific dilated cardiomyopathy with depressed LVFS from unknown origin; Severe and nonspecific dilated cardiomyopathy with depressed left ventricular fractional shortening.",
+            "changes_over_time": "From this time, he was hospitalized several times for recurrent episodes of heart failure and recurrent neurologic deficits; Depressed left ventricular fractional shortening persisted despite various treatments."
+        },
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Not specified",
+            "findings": "Did not reveal signs of a mitochondrial disorder.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

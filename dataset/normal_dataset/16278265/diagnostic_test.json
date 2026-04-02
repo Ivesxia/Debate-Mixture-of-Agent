@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Alkaline phosphatase: 440 U/liter (normal: <270 U/liter); Aspartate aminotransferase: 118 U/liter (normal: <38 U/liter); Alanine aminotransferase: 135 U/liter (normal: <41 U/liter); Gamma-glutamyltransferase: 527 U/liter (normal: <53 U/liter); Total bilirubin: 2.0 mg/dL (normal: <1.0 mg/dL).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Uric Acid",
+            "date": "Not specified",
+            "findings": "8.4 mg/dL (normal range: 3.5–7.2 mg/dL).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Random Plasma Glucose",
+            "date": "Not specified",
+            "findings": "11.8 mmol/L (normal: <11.1 mmol/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lipid Panel",
+            "date": "Not specified",
+            "findings": "Cholesterol: 6.52 mmol/L; Triglycerides: 4.47 mmol/L; HDL cholesterol: 0.85 mmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Urinary protein/creatinine ratio: 0.19 g/g creatinine (normal range: 0–0.25 g/g creatinine); Serum creatinine: Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Roentgenological survey",
+            "date": "Not specified",
+            "findings": "Diffuse osteoporosis and calcifications of the tendons at the knees, elbows, and ankles, with further progression of degenerative changes in the knees.",
+            "changes_over_time": "Further progression of degenerative changes in the knees."
+        },
+        {
+            "procedure_name": "Chest roentgenogram",
+            "date": "Not specified",
+            "findings": "No evidence of hypertension or cardiomegaly.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "Not specified",
+            "findings": "Osteopenia of the hands, shoulder joints, and pelvic bones; hyperostosis frontalis. Right knee: findings consistent with status post removal of infected prosthesis. Both knees: superior displacement of the patella with associated calcifications. Left knee: reduction in joint space with loss of articular cartilage and erosion of the femoral medial condyle and proximal tibia, leading to varus deformity. Soft-tissue/tendon calcifications noted, including the Achilles tendon, medial malleolus, and joints of the left foot; calcifications of tendons at multiple sites.",
+            "changes_over_time": "Progression of degenerative changes in the knees noted over time."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Mutational analysis of LMNA",
+            "date": "Not specified",
+            "findings": "A homozygous nucleotide substitution, 1718C / H11022T, in exon 11 of the LMNA gene, resulting in S573L mutation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunofluorescence staining",
+            "date": "Not specified",
+            "findings": "Occasional misshapen nuclei observed in skin fibroblasts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "At age 38",
+            "findings": "Normal electrocardiogram.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Antinuclear antibody test",
+            "date": "26 days before admission",
+            "findings": "Positive at a titer of 1:2560 with a homogeneous pattern.",
+            "changes_over_time": "Reported as positive at the same titer again at admission in one report; another report notes the titer increased to 1:1280 during hospital admission."
+        },
+        {
+            "procedure_name": "Antinuclear antibody test",
+            "date": "On admission",
+            "findings": "Positive for antinuclear antibodies; reported as 1:2560 with a homogeneous pattern at admission in one report; another report notes a titer of 1:1280 during hospital admission.",
+            "changes_over_time": "Previously positive at a titer of 1:2560 with a homogeneous pattern 26 days before admission."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "2 Days before Admission",
+            "findings": "34.7%",
+            "changes_over_time": "Increased to 35.7% on admission."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "2 Days before Admission",
+            "findings": "4,200 per mm³",
+            "changes_over_time": "Increased to 7,500 per mm³ on admission."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "2 Days before Admission",
+            "findings": "41 mm/hr",
+            "changes_over_time": "Increased to 44 mm/hr on admission."
+        },
+        {
+            "procedure_name": "Prothrombin time",
+            "date": "2 Days before Admission",
+            "findings": "12.5 seconds",
+            "changes_over_time": "Increased to 12.8 seconds on admission."
+        },
+        {
+            "procedure_name": "Partial-thromboplastin time",
+            "date": "2 Days before Admission",
+            "findings": "46.0 seconds",
+            "changes_over_time": "Increased to 48.0 seconds on admission."
+        },
+        {
+            "procedure_name": "Urine Sediment",
+            "date": "2 Days before Admission",
+            "findings": "10–20 white cells, 0–2 red cells per high-power field, 0–2 hyaline casts per low-power field, a few bacteria.",
+            "changes_over_time": "Positive for albumin; contained 20–50 red cells and 100 white cells, 3–5 hyaline casts, and a few bacteria on admission."
+        },
+        {
+            "procedure_name": "Anti-double-stranded DNA antibody test",
+            "date": "Not specified",
+            "findings": "Positive at a titer of 1:1280 upon follow-up.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complement levels (C3 and C4)",
+            "date": "Not specified",
+            "findings": "Low levels of C3 and C4.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Unremarkable; no pulmonary abnormality, pleural effusion, or pneumothorax.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "No evidence of pulmonary embolism; several hilar lymph nodes (5 to 9 mm), and small shotty mediastinal nodes; lungs and pleural spaces were clear.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonographic examination of the legs",
+            "date": "Not specified",
+            "findings": "No evidence of deep venous thrombosis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "The histologic examination revealed a superficial perivascular infiltrate, predominantly neutrophilic, associated with leukocytoclasis and no evidence of vasculitis. Mild vacuolar changes at the dermoepidermal junction were also noted.",
+            "changes_over_time": "The patient showed improvement after treatment but experienced a rash recurrence two weeks after discharge, with lesions on follow-up suggesting changes indicative of systemic lupus erythematosus."
+        }
+    ]
+}

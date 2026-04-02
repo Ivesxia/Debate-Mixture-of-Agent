@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hormonal Evaluation",
+            "date": "Not specified",
+            "findings": "Testosterone 3.1 nmol/L (reference range 10–35); estradiol <73 pmol/L (normal <180); luteinizing hormone (LH) 3.5 IU/L (3.3 to 25); follicle-stimulating hormone (FSH) 2.4 IU/L (1.6 to 16.8); inhibin B 352 pg/mL (150 to 400).",
+            "changes_over_time": "After hCG therapy, testosterone increased to 13 nmol/L after 2 months, with a sperm count of 89 million/mL."
+        },
+        {
+            "procedure_name": "Inhibin B",
+            "date": "Not specified",
+            "findings": "352 pg/mL (normal range 150 to 400).",
+            "changes_over_time": "Unchanged during hCG therapy, then stable at 305 pg/mL six weeks after discontinuing hCG."
+        },
+        {
+            "procedure_name": "Semen Analysis",
+            "date": "Not specified",
+            "findings": "Sperm count was 0 initially. After hCG therapy, the sperm count was 89 million/mL, and then 91.4 million/mL six weeks after discontinuing hCG.",
+            "changes_over_time": "Sperm count increased from 0 to 89 million/mL after 4 months of hCG therapy, then to 91.4 million/mL six weeks after discontinuation."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "No anatomic abnormality of the hypothalamic-pituitary region.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Neuroendocrine Assessment",
+            "date": "Six weeks after discontinuing hCG",
+            "findings": "LH increased to 7.1 IU/L; FSH 3.9 IU/L; Testosterone 12.5 nmol/L; Sperm count 91.4 million/mL.",
+            "changes_over_time": "Pulsatile LH secretion normalized with 5 pulses/12 h, and testosterone levels remained increased compared to baseline."
+        },
+        {
+            "procedure_name": "Repeat Neuroendocrine Assessment",
+            "date": "Six months after discontinuing hCG",
+            "findings": "LH 6.1 IU/L; FSH 3.9 IU/L; Testosterone 7 nmol/L; Sperm count 42 million/mL.",
+            "changes_over_time": "Testosterone levels decreased but remained in the lower range of normal; sperm count was lower compared to the assessment six weeks post-therapy."
+        },
+        {
+            "procedure_name": "Standard GnRH Test",
+            "date": "Not specified",
+            "findings": "LH response increased from 6.2 to 14.5 IU/L; FSH response increased from 3.4 to 4.6 IU/L.",
+            "changes_over_time": "Responses post-hCG therapy indicated improved gonadotropin levels."
+        },
+        {
+            "procedure_name": "Physiologic GnRH Administration",
+            "date": "Not specified",
+            "findings": "LH exhibited pulsatile secretion with a mean amplitude of 3.8 IU/L; testosterone ranged from 11 to 15 nmol/L during the study; FSH response remained flat during the 7 days of treatment.",
+            "changes_over_time": "Indicated continued LH responsiveness despite the variation in FSH."
+        }
+    ]
+}

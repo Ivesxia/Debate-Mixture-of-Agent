@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-h urine collection for catecholamines",
+            "date": "Not specified",
+            "findings": "Massive elevation of catecholamines detected",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum creatinine",
+            "date": "Not specified",
+            "findings": "1.3 mg/dl, slightly impaired kidney function",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine clearance",
+            "date": "Not specified",
+            "findings": "87 ml/min per 1.73 m² body surface",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary noradrenaline excretion",
+            "date": "Two years later after initial presentation",
+            "findings": "Elevated",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative ACTH test",
+            "date": "Not specified",
+            "findings": "Baseline cortisol 56 ng/ml; stimulated cortisol at 30 min 133 ng/ml; at 60 min 136 ng/ml",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "large left adrenal mass and a second tumor in the hilus of the liver with pheochromocytoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "123Iodine-metaiodobenzylguanidine scintigraphy",
+            "date": "Not specified",
+            "findings": "Uptake of the adrenal mass but only marginally of the second tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "1998",
+            "findings": "complete ischemic infarction of the left kidney.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "without evidence of tumor recurrence.",
+            "changes_over_time": "Kidney function was slightly impaired."
+        },
+        {
+            "procedure_name": "3,4-dihydroxyphenylalanine (DOPA)-positron emission tomography",
+            "date": "Not specified",
+            "findings": "showed a 2-cm mass in the right adrenal gland; confirmed as pheochromocytoma.",
+            "changes_over_time": "This lesion was operated using adrenal sparing endoscopic surgery."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "left carotid body tumor showed slight growth.",
+            "changes_over_time": "Removed at age 34 years."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "remaining head and neck paragangliomas did not grow over 8 years.",
+            "changes_over_time": "Currently, at age 37 years, catecholamines remain normal."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic testing for VHL and RET genes",
+            "date": "Not specified",
+            "findings": "Both mutation negative.",
+            "changes_over_time": "Germline mutation in SDHD was identified a year later."
+        },
+        {
+            "procedure_name": "Genetic testing for family members",
+            "date": "Not specified",
+            "findings": "Family-specific mutation identified in the patient’s sister and father.",
+            "changes_over_time": "Both mutation carriers had normal MRI and catecholamine excretion."
+        }
+    ]
+}

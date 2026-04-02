@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Vitamin B12",
+            "date": "Not specified",
+            "findings": "222 pg per milliliter (164 pmol per liter); reference range >250 pg per milliliter (>185 pmol per liter), indicating low levels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis - First Lumbar Puncture",
+            "date": "Not specified",
+            "findings": "Colorless, clear; xanthochromia: none; red cells per mm3: none; white cells per mm3: 6; neutrophils: 0%; lymphocytes: 0%; monocytes: 100%; protein: 74 mg/dl; glucose: 71 mg/dl.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis - Second Lumbar Puncture",
+            "date": "Second Hospital Day",
+            "findings": "Colorless, clear; xanthochromia: none; red cells per mm3: 1; white cells per mm3: 16; neutrophils: 0%; lymphocytes: 100%; monocytes: 0%; protein: 50 mg/dl; glucose: 71 mg/dl.",
+            "changes_over_time": "The white cell count increased from 6 to 16, with a corresponding decrease in monocytes from 100% to 0%. Protein decreased from 74 mg/dl to 50 mg/dl."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Hyperinflation of the lungs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the brain",
+            "date": "Not specified",
+            "findings": "Minimal atrophic changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Second hospital day",
+            "findings": "Changes in the medial temporal lobe bilaterally that did not enhance, with no evidence of a mass, infarct, or ischemia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest and abdomen",
+            "date": "Eighth hospital day",
+            "findings": "An anterior mediastinal mass (4.1 cm by 2.0 cm), calcified pleural plaques in the left middle chest, a tiny subpleural nodule in the posterior right middle lung, three hepatic cysts, calcified gallstones, and a round nodule of low density in the right adrenal gland.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FLAIR MRI of the brain",
+            "date": "Not specified",
+            "findings": "Symmetric hyperintensity involving the medial temporal lobes, left basal forebrain, and bilateral insular regions, more on the left side.",
+            "changes_over_time": "Decreases in signal hyperintensity on FLAIR images and volume loss within the temporal lobes were noted on a subsequent MRI."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Neuropsychological testing",
+            "date": "Not specified",
+            "findings": "Profound anterograde amnesia and mild retrograde amnesia. Mild difficulty with phonemic fluency and visuospatial processing.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mediastinal mass resection",
+            "date": "Not specified",
+            "findings": "Tumor was 5.5 cm by 1.5 cm, well circumscribed with thin capsule, consistent with atypical carcinoid tumor.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase (CK)",
+            "date": "Not specified",
+            "findings": "Peak value of 657 U/L; CK-MB value of 63 U/L.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Angiographic Measurements (Baseline)",
+            "date": "Baseline (Not specified)",
+            "findings": "Reference diameter 3.09±0.42 mm; minimal lumen diameter 0.75±0.32 mm; lesion length 13.8±9.5 mm.",
+            "changes_over_time": "After procedure, minimal lumen diameter increased to 3.02±0.44 mm with acute gain of 2.27±0.43 mm. Subsequent follow-up showed: at 6 months, late loss 0.47 mm (also reported as 0.47±1.01 mm), late loss index 0.17 (also reported as 0.17±0.39), restenosis in 2 lesions (13.3%); at 12 months, late loss 1.36 mm (also reported as 1.36±0.94 mm), late loss index 0.62 (also reported as 0.62±0.44), restenosis in 8 lesions (61.5%). Progression noted from 6 to 12 months: restenosis rate increased from 13.3% to 61.5%."
+        },
+        {
+            "procedure_name": "Angiographic Measurements (After Procedure)",
+            "date": "After Procedure (Not specified)",
+            "findings": "Minimal lumen diameter 3.02±0.44 mm; acute gain 2.27±0.43 mm.",
+            "changes_over_time": "Progression noted at follow-up: minimal intimal hyperplasia at 6 months; late loss increased from 0.47 mm to 1.36 mm by 12 months; restenosis increased from 13.3% (2 lesions) at 6 months to 61.5% (8 lesions) at 12 months."
+        },
+        {
+            "procedure_name": "Coronary Angiography (Angiographic Follow-Up, 6-month)",
+            "date": "6-month follow-up",
+            "findings": "Reference diameter 2.97±0.97 mm; minimal lumen diameter 2.65±0.64 mm; minimal intimal hyperplasia; late loss 0.47 mm (also reported as 0.47±1.01 mm); late loss index 0.17 (also reported as 0.17±0.39); angiographic restenosis in 2 lesions (13.3%); target lesion revascularization 20%; 2 patients (13.3%) had angiographic restenosis.",
+            "changes_over_time": "Compared to the 12-month follow-up: late loss increased to 1.36 mm (also reported as 1.36±0.94 mm); late loss index increased to 0.62 (also reported as 0.62±0.44); angiographic restenosis increased to 8 lesions (61.5%)."
+        },
+        {
+            "procedure_name": "Coronary Angiography (Angiographic Follow-Up, 12-month)",
+            "date": "12-month follow-up",
+            "findings": "Reference diameter 3.24±0.29 mm; minimal lumen diameter 1.47±1.12 mm; late loss 1.36 mm (also reported as 1.36±0.94 mm); late loss index 0.62 (also reported as 0.62±0.44); angiographic restenosis occurred in 8 lesions (61.5%); 8 of 13 patients (61.5%) had angiographic restenosis.",
+            "changes_over_time": "Significant progression from 6 months: restenosis increased from 2 lesions (13.3%) to 8 lesions (61.5%); late loss increased from 0.47 mm to 1.36 mm; late loss index increased from 0.17 to 0.62."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Stent Implantation",
+            "date": "December 2000 to January 2001",
+            "findings": "Minimal intimal hyperplasia at 6-month follow-up; 8 of 13 patients (61.5%) had angiographic restenosis at 12 months.",
+            "changes_over_time": "Antiproliferative effect not maintained at the 12-month follow-up, resulting in delayed occurrence of angiographic restenosis."
+        }
+    ]
+}

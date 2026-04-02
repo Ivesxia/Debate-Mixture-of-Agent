@@ -1,0 +1,128 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Cell Count",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Proteins",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coagulation Tests",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoccult Test",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "No pathologic findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cranial sinuses X-ray",
+            "date": "Not specified",
+            "findings": "No pathologic findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Panoramic radiography",
+            "date": "Not specified",
+            "findings": "No pathologic findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "No pathologic findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Doppler sonography of the vascular system of the right thigh",
+            "date": "Not specified",
+            "findings": "No pathologic findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skeletal scintigraphy",
+            "date": "Not specified",
+            "findings": "No pathologic findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the right thigh",
+            "date": "Not specified",
+            "findings": "Mainly subcutaneously localized vascular tumors with no infiltration of muscles or other nearby structures and no connection to larger arteries or veins, except for some calcification of the subcutaneous parts of the tumor.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Histologic examination",
+            "date": "Not specified",
+            "findings": "Diagnosis of disseminated cutaneous glomangiomas was confirmed histologically in 4 family members of 3 different generations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic linkage analysis",
+            "date": "Not specified",
+            "findings": "Exclusion of genetic linkage to chromosome 11q23 for the affected family members.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemical investigation",
+            "date": "Not specified",
+            "findings": "Positive staining with monoclonal antibodies directed against smooth muscle alpha actin and partially with vimentin, but not with desmin.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electron microscopy",
+            "date": "Not specified",
+            "findings": "Multiple perivascular glomus cells surrounded by a basal lamina and numerous myofilaments, with visible dense bodies and nerve fibers.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cutaneous surgery",
+            "date": "Not specified",
+            "findings": "An excellent cosmetic result with no reoccurrence after a 3-year follow-up after excision of the glomangioma.",
+            "changes_over_time": "No reoccurrence after a 3-year follow-up."
+        }
+    ]
+}

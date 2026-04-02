@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood culture",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White blood cell and platelet counts",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Cardiothoracic ratio of 60% to 65% and pulmonary hilar congestion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "An aneurysm of the anterior mitral leaflet causing moderate to severe mitral regurgitation; other valves appeared normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "Detailed anatomic view of the aneurysm; provided confirmation of the diagnosis; an aneurysm of the anterior mitral leaflet with the mouth of the aneurysm in communication with the left ventricle; detailed anatomic view of the lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Left ventriculogram",
+            "date": "Not specified",
+            "findings": "Aneurysm bulging from the mitral valve; anterior mitral leaflet aneurysm; severe mitral regurgitation noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracic computed tomographic scans",
+            "date": "Not specified",
+            "findings": "2 ground-glass opacities: 1 corresponded to a 0.5-cm previously undetected lesion in the right lower lobe, and the other corresponded to a 0.7-cm stationary lesion in the left lower lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiographic studies",
+            "date": "Not specified",
+            "findings": "Bleeding emerged from multiple sites.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, normal axis, and left ventricular hypertrophy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angioembolization",
+            "date": "Not specified",
+            "findings": "Embolized major supplying vessels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgery",
+            "date": "3 days after embolization",
+            "findings": "Tumor was smoothly resected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracoscopic resection",
+            "date": "Not specified",
+            "findings": "Bilateral pulmonary lesions were successfully resected.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

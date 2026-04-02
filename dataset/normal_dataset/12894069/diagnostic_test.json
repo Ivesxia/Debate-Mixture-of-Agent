@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Negative for systemic involvement.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Dense lymphocytic infiltrate predominantly composed of large dysplastic lymphocytes, marked as B cells (CD20, BCL-2 positive); dense, diffuse lymphoid infiltrate, predominantly large dysplastic cells; dense, diffuse lymphocytic infiltrate in the papillary and reticular dermis, composed predominantly of large dysplastic lymphocytes marked as B cells (CD20, /H11001). Two cases had neoplastic cells that were BCL-2 positive.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scans (chest, abdomen, pelvis)",
+            "date": "Not specified",
+            "findings": "No systemic involvement; no lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Chemotherapy (cyclophosphamide, doxorubicin, vincristine, and prednisone)",
+            "date": "Not specified",
+            "findings": "Significant decrease in the size of tumors and edema; Patient 1 responded well with significant decrease in size of tumors and edema post-treatment.",
+            "changes_over_time": "Achieved a complete response lasting for 1 year; Patient 1 had a complete clinical remission 28 months after diagnosis."
+        },
+        {
+            "procedure_name": "Electron beam radiotherapy (localized)",
+            "date": "Not specified",
+            "findings": "Complete response that was durable for 1 year; achieved a complete response after treatment in Case 1, but near complete response in Case 3.",
+            "changes_over_time": "Relapsed with new nodules after 12 months; Patient 1 relapsed after 12 months; Patient 2 developed new painful nodules shortly after treatment."
+        },
+        {
+            "procedure_name": "Anti-CD20 monoclonal antibody (rituximab)",
+            "date": "Not specified",
+            "findings": "Now in complete clinical remission; Patient 1 had a complete and durable second response.",
+            "changes_over_time": "Received 2 courses of 4 weekly infusions."
+        },
+        {
+            "procedure_name": "Radiotherapy (3800 cGy)",
+            "date": "Not specified",
+            "findings": "Near complete response.",
+            "changes_over_time": "Developed several new painful nodules soon after treatment."
+        },
+        {
+            "procedure_name": "Radiotherapy (3500 cGy)",
+            "date": "Not specified",
+            "findings": "Achieved a near complete response.",
+            "changes_over_time": "Maintained partial response after 3 months."
+        }
+    ]
+}

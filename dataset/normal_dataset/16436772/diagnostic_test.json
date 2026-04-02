@@ -1,0 +1,164 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "3+ bilirubin and 2+ occult blood; otherwise normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "1st Admission",
+            "findings": "30.5%",
+            "changes_over_time": "25.9% on 2nd hospital day"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "1st Admission",
+            "findings": "9.7 g/dL",
+            "changes_over_time": "8.1 g/dL on 2nd hospital day"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "1st Admission",
+            "findings": "5,600 per mm3",
+            "changes_over_time": "7,500 per mm3 on 2nd hospital day"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "1st Admission",
+            "findings": "292,000 per mm3",
+            "changes_over_time": "241,000 per mm3 on 2nd hospital day"
+        },
+        {
+            "procedure_name": "Mean corpuscular volume",
+            "date": "1st Admission",
+            "findings": "71 μm3",
+            "changes_over_time": "70 μm3 on 2nd hospital day"
+        },
+        {
+            "procedure_name": "Bilirubin",
+            "date": "1st Admission",
+            "findings": "Conjugated: 3.2 mg/dL; Total: 6.0 mg/dL",
+            "changes_over_time": "Conjugated decreased to 0.4 mg/dL; Total decreased to 1.4 mg/dL by 4th hospital day"
+        },
+        {
+            "procedure_name": "Protein",
+            "date": "1st Admission",
+            "findings": "Total: 8.5 g/dL; Albumin: 3.2 g/dL; Globulin: 5.3 g/dL",
+            "changes_over_time": "Total decreased to 6.9 g/dL; Albumin decreased to 2.5 g/dL by 3rd hospital day"
+        },
+        {
+            "procedure_name": "Alkaline phosphatase",
+            "date": "1st Admission",
+            "findings": "655 U/liter",
+            "changes_over_time": "Fell to 348 U/liter by 4th hospital day"
+        },
+        {
+            "procedure_name": "Aspartate aminotransferase",
+            "date": "1st Admission",
+            "findings": "219 U/liter",
+            "changes_over_time": "Decreased to 105 U/liter by 4th hospital day"
+        },
+        {
+            "procedure_name": "Alanine aminotransferase",
+            "date": "1st Admission",
+            "findings": "196 U/liter",
+            "changes_over_time": "Decreased to 123 U/liter by 4th hospital day"
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "1st Admission",
+            "findings": "216 U/liter",
+            "changes_over_time": "Decreased to 155 U/liter on 2nd hospital day"
+        },
+        {
+            "procedure_name": "Amylase",
+            "date": "1st Admission",
+            "findings": "26 U/liter",
+            "changes_over_time": "Bumped up to 294 U/liter on 3rd hospital day"
+        },
+        {
+            "procedure_name": "Lipase",
+            "date": "1st Admission",
+            "findings": "3.8 U/dL",
+            "changes_over_time": "Increased to 119.9 U/dL on 3rd hospital day"
+        },
+        {
+            "procedure_name": "Carcinoembryonic antigen",
+            "date": "Not specified",
+            "findings": "0.9 ng/ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alpha-fetoprotein",
+            "date": "1st Admission",
+            "findings": "6.7 ng/ml",
+            "changes_over_time": "Increased to 7.1 ng/ml later"
+        },
+        {
+            "procedure_name": "CA 19-9",
+            "date": "Not specified",
+            "findings": "1 U/ml",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Two small ill-defined opacities at both lung apexes.",
+            "changes_over_time": "Stable bilateral apical lung opacities."
+        },
+        {
+            "procedure_name": "Abdominal CT scan",
+            "date": "Not specified",
+            "findings": "Dilatation of the intrahepatic and extrahepatic ducts; enlargement of the pancreatic head; complex cystic masses adjacent to the pancreatic head and tail; low-density splenic lesion.",
+            "changes_over_time": "Stent in place with decreased bile-duct dilatation and the pancreatic head mass slightly decreased in size. The complex cystic mass in the head of the pancreas had decreased in size."
+        },
+        {
+            "procedure_name": "Endoscopic retrograde cholangiopancreatography (ERCP)",
+            "date": "Not specified",
+            "findings": "Diffusely dilated biliary tree above a localized stenosis of the middle third of the common bile duct, measuring 10 mm in length. A sphincterotomy was performed, and afterward a stent was placed with bile flow seen through the stent.",
+            "changes_over_time": "Persistent stricture of the middle third of the main bile duct and a patent sphincterotomy; cytologic analysis of bile-duct brushings was negative for malignant cells."
+        },
+        {
+            "procedure_name": "Abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "Confirmed dilated intrahepatic and extrahepatic bile ducts and a complex cystic mass in the pancreatic head.",
+            "changes_over_time": "No changes over time specified."
+        },
+        {
+            "procedure_name": "Second abdominal CT scan",
+            "date": "Approximately two months after the first scan",
+            "findings": "No residual intrahepatic biliary dilatation; cystic mass in the head of the pancreas almost fully resolved; multiple enlarged retroperitoneal lymph nodes developed.",
+            "changes_over_time": "Improvement in cystic mass and reduction in biliary dilatation."
+        },
+        {
+            "procedure_name": "Endoscopic ultrasonography",
+            "date": "Two weeks before admission",
+            "findings": "Unchanged mass in the porta hepatis and decrease in the size of the pancreatic-head mass.",
+            "changes_over_time": "The pancreatic head mass decreased in size."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-needle aspiration biopsy",
+            "date": "Not specified",
+            "findings": "Cytologic examination showed rare reactive epithelial cells, acute and chronic inflammation, and no malignant cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT-guided core biopsy",
+            "date": "Three weeks later after initial hospitalization",
+            "findings": "Revealed necrotizing granulomatous inflammation in soft tissue; no pancreatic tissue was identified. Cytologic examination showed rare atypical epithelial cells, acute inflammation, multinucleated giant cells, and epithelioid histiocytes forming vague granulomas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Excisional biopsy of paraduodenal and periportal lymph nodes",
+            "date": "Not specified",
+            "findings": "Showed a necrotizing granulomatous lymphadenitis, with cultures yielding growth of M. tuberculosis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

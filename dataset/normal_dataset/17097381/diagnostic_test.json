@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum 25-hydroxycholecalciferol",
+            "date": "Not specified",
+            "findings": "Low serum levels.",
+            "changes_over_time": "Serum 25-(OH)-D was normalized within 3 weeks after oral substitution with vitamin D (5000 IU/d) and calcium (1000 mg/d)."
+        },
+        {
+            "procedure_name": "Serum parameters",
+            "date": "Not specified",
+            "findings": "1, 25-dihydroxycholecalciferol, parathyroid hormone, calcium, phosphate were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urine parameters",
+            "date": "Not specified",
+            "findings": "Calcium and phosphate were normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographic examination of the skeleton",
+            "date": "Not specified",
+            "findings": "Severe generalized osteopenia with deformities and marginal erosions of the metatarsal/metacarpal bones and phalanges, and big cystic lesions of both tibiae. S-shaped torsion-scoliosis with beginning osteochondrosis and bilateral coxarthrosis with necrosis of the right femoral head.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tc 99m bone scan",
+            "date": "Not specified",
+            "findings": "Demonstrated generalized osteopathia with pseudofractures of the ribs.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging of the skull",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Excision of Cystic Tumors",
+            "date": "Not specified",
+            "findings": "Multiple cystic tumors were excised from the scalp, face, right shoulder, and right thigh.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Microscopic examination showed different histopathologic features depending on the biopsy site, including trichilemmal cysts and discrete acanthosis with papillomatosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Vitamin D and Calcium supplementation",
+            "date": "Not specified",
+            "findings": "Serum 25-hydroxycholecalciferol was low prior to supplementation; levels normalized within 3 weeks after oral supplementation.",
+            "changes_over_time": "Serum 25-OH-D normalized after 3 weeks of supplementation."
+        }
+    ]
+}

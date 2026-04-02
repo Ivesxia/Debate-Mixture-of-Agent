@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Perchlorate Discharge Test",
+            "date": "Not specified",
+            "findings": "Positive in 50% of cases tested (only in the index cases); 19% discharge from individual AII-1 and 38% discharge from individual BII-1.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Test",
+            "date": "Not specified",
+            "findings": "Normal in all individuals tested.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Autoantibodies Test",
+            "date": "Not specified",
+            "findings": "All thyroid autoantibodies were negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA Analysis",
+            "date": "Not specified",
+            "findings": "Identified four mutations, three of which were novel: S398del in exon 10, IVS8–2A3G in intron 8, and IVS13/H110019C3G in intron 13. The H723R mutation was also found.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography (CT) of the petrous temporal bones",
+            "date": "Not specified",
+            "findings": "Enlarged vestibular aqueducts (EVA) in all examined individuals; Mondini cochlea present only in family II.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

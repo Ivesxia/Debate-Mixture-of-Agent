@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Calcium and Phosphate Levels",
+            "date": "Not specified",
+            "findings": "Normal serum calcium and phosphate concentrations.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary Calcium Excretion",
+            "date": "Not specified",
+            "findings": "Elevated urinary calcium excretion (in both children).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum PTH",
+            "date": "Not specified",
+            "findings": "Serum PTH was below the normal range in both boys and in the lower end of the normal range in the father.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tubular Reabsorption of Phosphate",
+            "date": "Not specified",
+            "findings": "Below normal limit in patient D2; low-normal in patients D1 and D3.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum 1,25 Dihydroxy Vitamin D",
+            "date": "Not specified",
+            "findings": "Elevated serum 1,25 dihydroxy vitamin D.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skeletal radiological surveys",
+            "date": "Not specified",
+            "findings": "Generalized osteopenia and symmetric bowing of the long bones, mainly affecting the lower limbs. All long bones appeared short and were characterized by markedly splayed and fragmented metaphyses and mildly broadened diaphyses with evidence for persistent cartilaginous remnants within the growth plates.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Dual-energy x-ray absorptiometry",
+            "date": "Not specified",
+            "findings": "Z scores at the spine (L2–L4) were -2.40 (patient D2) and -2.66 (patient D1); whole-body bone mineral content Z scores were -0.47 (patient D2) and -1.59 (patient D1).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Renal ultrasound",
+            "date": "Not specified",
+            "findings": "Findings compatible with nephrolithiasis in patient D1.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genomic DNA analysis",
+            "date": "Not specified",
+            "findings": "Identified a heterozygous nucleotide substitution T410R in the PTH/PTHrP receptor gene.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Physical examination",
+            "date": "Not specified",
+            "findings": "Both patients were found to be slightly below the third percentile for height, with significant genu valgum and widening of the metaphyseal areas of long bones.",
+            "changes_over_time": "Patient D2 developed kidney stones at age 7, and patient D1 presented with painful gross hematuria at age 7.5."
+        }
+    ]
+}

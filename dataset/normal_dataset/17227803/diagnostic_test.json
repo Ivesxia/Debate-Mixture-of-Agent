@@ -1,0 +1,134 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "Not specified",
+            "findings": "norepinephrine: 0.17 and 0.22 µmol/24 h; epinephrine: 0.02 µmol/24 h; dopamine: 1.48 and 1.75 µmol/24 h",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "2003",
+            "findings": "norepinephrine: 0.15 and 0.34 µmol/24 h; epinephrine: 0.00 µmol/24 h; dopamine: 0.53 and 2.25 µmol/24 h; VMA: 16 and 23 µmol/24 h",
+            "changes_over_time": "No excessive secretion of catecholamines despite lymph node metastasis found."
+        },
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "2002",
+            "findings": "norepinephrine: 0.87 and 0.88 µmol/24 h; VMA: 31 µmol/24 h; epinephrine: 0.06 µmol/24 h; dopamine: 2.04 µmol/24 h",
+            "changes_over_time": "Persistent increase in norepinephrine excretion noted."
+        },
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "2005",
+            "findings": "norepinephrine: 10.70 µmol/24 h; dopamine: 4.13 µmol/24 h",
+            "changes_over_time": "Elevated levels indicating catecholamine excess."
+        },
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "Postoperative (not specified)",
+            "findings": "norepinephrine: 0.82 µmol/24 h; dopamine: 1.53 µmol/24 h",
+            "changes_over_time": "Reduction in catecholamine secretion but no normalization."
+        },
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "Not specified",
+            "findings": "norepinephrine: 0.65 and 0.50 µmol/24 h; epinephrine: 0.07 µmol/24 h; dopamine: 1.89 µmol/24 h",
+            "changes_over_time": "Elevated norepinephrine levels noted."
+        },
+        {
+            "procedure_name": "24-hour urine catecholamines",
+            "date": "Not specified",
+            "findings": "norepinephrine: 0.62 and 0.57 µmol/24 h; normetanephrine: 393 µmol per mol creatinine; epinephrine: 0.02 µmol/24 h; dopamine: 1.40 µmol/24 h",
+            "changes_over_time": "Elevated levels of norepinephrine."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "1993",
+            "findings": "Multiple pulmonary nodules and a nodular lesion with a diameter of 12 mm in the left adrenal gland.",
+            "changes_over_time": "Wait-and-scan policy was continued due to extremely slow progression of the disease."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "2002",
+            "findings": "Lytic lesion in the left iliac crest with destruction and invasion into the adjacent muscles.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "2002",
+            "findings": "Nodular lesion with a diameter of 2 cm of the left adrenal gland.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MIBG scan",
+            "date": "2002",
+            "findings": "Intense activity in the area of the left adrenal gland and the left iliac crest; intense activity in the known tumors in the head-and-neck area.",
+            "changes_over_time": "New lesions found in vertebrae 4 and 9 and irregular uptake in several ribs."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "2003",
+            "findings": "CT scan of the abdomen revealed two new lytic lesions in the ischium and three enlarged parailiacal and paraaortic lymph nodes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MIBG scan",
+            "date": "2003",
+            "findings": "Increased activity only in the specific locus of the pelvic lesion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "2005",
+            "findings": "Irregular destruction of the petrosal bone and the temporomandibular joint.",
+            "changes_over_time": "Significant increase in norepinephrine excretion noted in 2005."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "2005",
+            "findings": "Demonstrated a vagal glomus tumor and a small carotid body tumor on the left.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "2005",
+            "findings": "Tumor with a diameter of 8 cm in direct relation with the bladder.",
+            "changes_over_time": "Development of recurrent tumor tissue and multiple peritoneal metastases identified."
+        },
+        {
+            "procedure_name": "MIBG scan",
+            "date": "2005",
+            "findings": "Increased uptake in the right side of the neck, suspect for paraganglioma, and intense uptake in the area of the right adrenal and the liver, suspect for a pheochromocytoma and/or liver metastases.",
+            "changes_over_time": "Presence of three small cysts in the liver with a maximal diameter of 6 mm."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "biopsy",
+            "date": "2002",
+            "findings": "Biopsy of the pelvic lesion revealed a metastasis of a paraganglioma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "histological examination",
+            "date": "2003",
+            "findings": "Histological examination of the lymph node revealed a metastasis of the paraganglioma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "biopsy",
+            "date": "1993",
+            "findings": "Histological evaluation of a biopsy of the left iliac crest lesion revealed paraganglioma cells.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "histological investigation",
+            "date": "2005",
+            "findings": "Pathological examination revealed paraganglioma.",
+            "changes_over_time": "Postoperatively, 24-h urine catecholamine secretion returned to normal."
+        }
+    ]
+}

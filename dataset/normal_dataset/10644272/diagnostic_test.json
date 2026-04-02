@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified",
+            "findings": "At presentation: Total bilirubin 65 mmol/L (3.8 mg/dL), direct bilirubin 41 mmol/L (2.4 mg/dL), alanine aminotransferase (ALT) 31.57 mkat/L, aspartate aminotransferase 46.68 mkat/L, alkaline phosphatase 3.4 mkat/L, prothrombin time 92.7 seconds (international normalized ratio 9.59), albumin 36 g/L, creatinine 300 mmol/L (3.4 mg/dL).",
+            "changes_over_time": "Aspartate aminotransferase: peak 184.94 mkat/L; normal at discharge: ALT level 3.28 mkat/L. ALT peaked at 184.94 mkat/L; at discharge, ALT level was 3.28 mkat/L. Albumin: initial 36 g/L, normal at discharge 39 g/L. Creatinine: initial 300 mmol/L (3.4 mg/dL), normal at discharge 106 mmol/L (1.2 mg/dL). Prothrombin time: abnormal initially 92.7 seconds (INR 9.59); normal at discharge not specified."
+        },
+        {
+            "procedure_name": "Toxicology Screening",
+            "date": "Not specified",
+            "findings": "Negative for acetaminophen, alcohol, and other known hepatotoxins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serologic Testing",
+            "date": "Not specified",
+            "findings": "Negative for hepatitis A, B, and C; Epstein–Barr virus; and cytomegalovirus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Gas Analysis",
+            "date": "Not specified",
+            "findings": "pH 7.15; PCO2 14 mm Hg; bicarbonate 5 mmol/L; PO2 257 mm Hg.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Small bibasilar pleural effusions and mild pulmonary edema.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal computed tomography",
+            "date": "Not specified",
+            "findings": "Minimal ascites.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

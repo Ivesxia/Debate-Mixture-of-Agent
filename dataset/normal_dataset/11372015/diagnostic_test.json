@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematologic studies",
+            "date": "Not specified",
+            "findings": "Hematocrit (%): Admission 32.4; Second Hospital Day 34.5; Third Hospital Day 33.8; Fifth Hospital Day 33.7. Mean corpuscular volume (µm³): 85. Erythrocyte sedimentation rate (mm/hr): 62. White-cell count (per mm³): Admission 6600; Second Hospital Day 9200; Third Hospital Day 7900; Fifth Hospital Day 9100. Differential count (%): Neutrophils [73, 69, 69]; Lymphocytes [19, 19, 19]; Monocytes [7, 7, 7]; Eosinophils [1, 5]. Platelet count (per mm³): Admission 176000; Second Hospital Day 187000; Third Hospital Day 196000; Fifth Hospital Day 212000.",
+            "changes_over_time": "Hematocrit remained stable with minor fluctuations; White-cell count increased on the second hospital day and then decreased before rising again; Platelet counts steadily increased."
+        },
+        {
+            "procedure_name": "Blood chemical tests",
+            "date": "Second Hospital Day, Third Hospital Day, Fifth Hospital Day",
+            "findings": "Urea nitrogen (mg/dl): Second Hospital Day 0.4; Third Hospital Day Normal; Fifth Hospital Day 4.0. Creatinine: Normal. Calcium (mg/dl): 8. Phosphorus: Normal. Sodium (mmol/liter): 142. Potassium (mmol/liter): 3.8. Chloride (mmol/liter): 105. Carbon dioxide (mmol/liter): 22.8. Magnesium (mmol/liter): 0.6. Lipase (U/dl): 20.",
+            "changes_over_time": "Urea nitrogen increased from 0.4 on the second hospital day to 4.0 on the fifth hospital day; other parameters remained normal."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic (CT) scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Concentric thickening of the wall of the cecum and proximal ascending colon, with fat stranding and prominent lymph nodes in the adjacent mesentery; concentric thickening of the colon from the cecum to the hepatic flexure, with adjacent fat stranding.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominal radiograph",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colonoscopic examination",
+            "date": "Not specified",
+            "findings": "No abnormalities; mucosa of the hepatic flexure and right side of the colon was purple; procedure discontinued at the splenic flexure due to the presence of stool.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Segment of cecum and ascending colon showed thickened and edematous colonic wall with mucosal erosions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laparotomy",
+            "date": "Not specified",
+            "findings": "Revealed marked edema of the right side of the colon without evidence of peritonitis, perforation, or serosal involvement.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

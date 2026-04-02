@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Positron Emission Tomography (PET)",
+            "date": "Not specified",
+            "findings": "FDG PET demonstrated increased activity at two areas: right upper lung mass (maximum standardized uptake value [SUV] 13.2) and right lower lung mass (maximum SUV 11.2). Kaolin nodules showed SUVs ranging from 1 to 3.7. SUVs of 2.5 or greater indicate malignancy.",
+            "changes_over_time": "The right upper and right lower lung mass gradually increased in size over 2 years."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Multiple bilateral lung nodules and a right upper and right lower lung mass.",
+            "changes_over_time": "The right upper and right lower lung mass gradually increased in size over 2 years."
+        },
+        {
+            "procedure_name": "Serial radiologic examination",
+            "date": "Not specified",
+            "findings": "Multiple bilateral lung nodules that remained relatively stable in size.",
+            "changes_over_time": "The right upper and right lower lung mass gradually increased in size over 2 years."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Open lung biopsy",
+            "date": "Not specified",
+            "findings": "Initial frozen section specimens were negative for malignancy; however, permanent sections revealed histologic evidence of well-differentiated adenocarcinoma and bronchoalveolar carcinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Spirometry",
+            "date": "Not specified",
+            "findings": "Demonstrated restrictive lung dysfunction with decreased FVC and FEV1.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

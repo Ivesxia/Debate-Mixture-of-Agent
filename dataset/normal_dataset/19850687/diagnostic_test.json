@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "IGF-I",
+            "date": "Not specified",
+            "findings": "67 ng/ml (normal for her age is 111–551 ng/ml)",
+            "changes_over_time": "328 ng/ml (normal for age is 143–693) during the first year, 543 ng/ml (normal, 183–850) during the second year, 415 ng/ml (normal, 183–850) during the third year, and 648 ng/ml (normal, 237–996) during the fourth year of GH therapy."
+        },
+        {
+            "procedure_name": "FSH",
+            "date": "At presentation",
+            "findings": "6.67 U/liter (prepubertal).",
+            "changes_over_time": "Rise from 6.67 U/liter to 100 U/liter indicating progression."
+        },
+        {
+            "procedure_name": "FSH",
+            "date": "13 yr",
+            "findings": "100 U/liter confirming gonadal dysgenesis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "LH",
+            "date": "At presentation",
+            "findings": "0.19 U/liter (prepubertal).",
+            "changes_over_time": "Rise from 0.19 U/liter to 30.1 U/liter indicating progression."
+        },
+        {
+            "procedure_name": "LH",
+            "date": "13 yr",
+            "findings": "30.1 U/liter confirming gonadal dysgenesis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs",
+            "date": "Not specified",
+            "findings": "Marked shortening and thickening with metaphyseal flaring of femur, tibia, fibula, humerus, ulna, and radius bilaterally, with tibia/fibula being more significantly involved than femur and marked attenuation of distal ulna.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Aortic valve anomaly with residual perimembranous ventricular septal defect and mild aortic dilatation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal ultrasound",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pelvic ultrasound",
+            "date": "At age 11 yr, 5 months",
+            "findings": "Uterus and absence of bilateral ovaries.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "Chronological age 13 yr, 7 months",
+            "findings": "Bone age was 10 yr.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "Chronological age 14 yr, 9 months",
+            "findings": "Bone age was 12 yr.",
+            "changes_over_time": "A progression in bone age was observed."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Karyotype testing",
+            "date": "Not specified",
+            "findings": "45,X/46,X,idic(X). Deletion breakpoint at Xp11.23.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic analysis of SHOX gene",
+            "date": "Not specified",
+            "findings": "Did not detect any exonic mutations; absence of alleles of the flanking marker DXYS233.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

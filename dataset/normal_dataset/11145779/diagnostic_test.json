@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "4.3 mmol/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "5.8 mmol/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "5.9 mmol/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Alcohol Level",
+            "date": "Not specified",
+            "findings": "0.08 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Alcohol Level",
+            "date": "Not specified",
+            "findings": "0.11 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Toxicology Screening",
+            "date": "Not specified",
+            "findings": "Presence of opiates, pseudoephedrine, tetrahydrocannabinods, tetrahydrocannabinols, amphetamines, methamphetamines, and GHB",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Toxicology Screening",
+            "date": "Not specified",
+            "findings": "Presence of tetrahydrocannabinods and GHB",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Toxicology Screening",
+            "date": "Not specified",
+            "findings": "Presence of cannabinoids, 3,4-methylenedioxymethamphetamine, and GHB",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial blood gas analysis",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus rhythm without evidence of atrioventricular block.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GCS assessment",
+            "date": "Not specified",
+            "findings": "GCS score improved from 3 to 15 after physostigmine administration.",
+            "changes_over_time": "Improved GCS scores over time."
+        }
+    ]
+}

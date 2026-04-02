@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Albumin",
+            "date": "Not specified",
+            "findings": "Low serum albumin (3.6 g/dl)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pre-albumin",
+            "date": "Not specified",
+            "findings": "Low pre-albumin (17.0 mg/dl)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "Mild anemia (hemoglobin 10.6 g/dl; hematocrit=33%)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "T1-weighted non-contrasted magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Normal anatomy without mass, midline-shift, hemorrhage, or infarction. The ventricular system and calvarium were unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Normal cardiac profile, hyper-inflated lung volumes with flattened diaphragms, large left-sided pleural effusion, mild thoracic scoliosis, pectus excavatum, evidence of prior sternotomy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computerized tomography scan",
+            "date": "Not specified",
+            "findings": "Paucity of intra-abdominal fat and ureteral diverticulum, but no structural anatomic variant of the upper abdomen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Upper gastrointestinal series",
+            "date": "Not specified",
+            "findings": "No stricture, hiatal hernia, or inflammatory changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastric Emptying Study",
+            "date": "Not specified",
+            "findings": "Markedly delayed and prolonged gastric emptying but no specific outlet obstruction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DEXA Bone Densitometry",
+            "date": "At age 25",
+            "findings": "T score of -1.5, indicating osteopenia; T score consistent with both disordered eating and William’s syndrome-associated hypercalcemia.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Inverted T waves in inferior leads and pronounced P waves in lead 2 showing previous myocardial changes due to supravalvar aortic stenosis, and possible nonspecific atrial changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Moderate aortic regurgitation and an ejection fraction of approximately 55%.",
+            "changes_over_time": "Ejection fraction previously noted at 50% two years prior to admission; evidence of moderate aortic regurgitation noticed 2 years before admission; previously stable cardiac function."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematologic and blood chemical tests",
+            "date": "At age of 17 years",
+            "findings": "Hematocrit 39.3%; mean corpuscular volume 95 µm³; prothrombin time: normal; partial thromboplastin time: normal; glucose 124 mg/dL; urea nitrogen: normal; creatinine: normal; sodium 139 mmol/L; potassium 3.2 mmol/L; chloride 98 mmol/L; carbon dioxide 32.3 mmol/L; carbamazepine 5.9 µg/ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "At age 17 years",
+            "findings": "Cerebrospinal fluid clear and colorless; initial pressure 156 mm of water (single value reported; age attribution not specified); glucose 67 mg/dL; total protein 29 mg/dL; microscopical examination: no organisms; cells: 2 lymphocytes; cultures: negative; cryptococcal antigen: negative; test for cysticercosis: negative.",
+            "changes_over_time": "Compared with the lumbar puncture at age 23 years: glucose increased from 67 mg/dL to 68 mg/dL; total protein increased from 29 mg/dL to 37 mg/dL; cells decreased from 2 lymphocytes to 0; microscopical examination, cultures, cryptococcal antigen, and test for cysticercosis remained negative."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "At age 23 years",
+            "findings": "Cerebrospinal fluid clear and colorless; initial pressure 156 mm of water (single value reported; age attribution not specified); glucose 68 mg/dL; total protein 37 mg/dL; microscopical examination: no organisms; cells: 0; cultures: negative; cryptococcal antigen: negative; test for cysticercosis: negative.",
+            "changes_over_time": "Compared with the lumbar puncture at age 17 years: glucose increased from 67 mg/dL to 68 mg/dL; total protein increased from 29 mg/dL to 37 mg/dL; cells decreased from 2 lymphocytes to 0; microscopical examination, cultures, cryptococcal antigen, and test for cysticercosis remained negative."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Focal area of dense calcification, less than 1 cm in diameter, in the region of the left hippocampus adjacent to the choroid fissure; high-density calcified focus in the medial portion of the left temporal lobe.",
+            "changes_over_time": "Follow-up CT one year later showed no change in the calcific lesion."
+        },
+        {
+            "procedure_name": "Cranial CT study",
+            "date": "One year later (specific date not provided)",
+            "findings": "No change in the calcific lesion in the left temporal lobe.",
+            "changes_over_time": "No changes noted compared to prior CT."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Focus of abnormal magnetic susceptibility in the medial portion of the left temporal lobe; mucosal thickening in the right sphenoid and ethmoid sinuses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PET scan",
+            "date": "Not specified",
+            "findings": "Reduced accumulation in the left temporal lobe; no evidence of abnormal uptake elsewhere in the brain.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram",
+            "date": "At age 17 years",
+            "findings": "Normal while awake and asleep.",
+            "changes_over_time": "Normal at age 23 years as well."
+        },
+        {
+            "procedure_name": "Electroencephalogram",
+            "date": "At age 23 years",
+            "findings": "Normal while awake and asleep.",
+            "changes_over_time": "Normal at age 17 years as well."
+        },
+        {
+            "procedure_name": "Skin test (tuberculin)",
+            "date": "Not specified",
+            "findings": "Positive, producing a 13-mm induration.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histopathological examination revealed a cyst circumscribed by a collagenous capsule, with evidence consistent with cysticercosis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Sodium Current Recordings",
+            "date": "Not specified",
+            "findings": "Peak sodium current amplitude was markedly reduced in DN/H and DN/DN mice compared with H/H littermates. Late sodium current was increased in DN/DN mice compared with DN/H and H/H littermates. Marked reduction in sodium current amplitude in DN mice compared to controls.",
+            "changes_over_time": "Consistent changes in gating observed, including increased late sodium current in DN/DN mice compared to DN/H and H/H littermates; other temporal specifics not provided."
+        },
+        {
+            "procedure_name": "Western Blotting",
+            "date": "Not specified",
+            "findings": "Western blotting showed a reduction in sodium channel protein abundance associated with the DN allele, which was more dramatic in DN/DN compared with DN/H hearts.",
+            "changes_over_time": "Changes in sodium channel protein levels corresponded with the presence of DN alleles, but specifics on progression over time are not provided."
+        },
+        {
+            "procedure_name": "mRNA Quantification",
+            "date": "Not specified",
+            "findings": "Real-time polymerase chain reaction showed that SCN5A transcript levels were elevated in mice with the DN allele.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "At 12 weeks",
+            "findings": "H/H: end diastole 3.01 ± 0.08 mm; end systole 1.49 ± 0.09 mm; fractional shortening 52.0 ± 1.6%. DN/H: end diastole 3.09 ± 0.08 mm; end systole 1.76 ± 0.05 mm; fractional shortening 43.1 ± 0.7%. DN/DN: end diastole 3.33 ± 0.07 mm; end systole 2.01 ± 0.05 mm; fractional shortening 39.9 ± 0.7%.",
+            "changes_over_time": "There was consistent and statistically significant end-diastolic and end-systolic left ventricular dilatation and calculated left ventricular fractional shortening reduction in a gene-dose-dependent fashion. Statistically significant dilatation and reduction in left ventricular fractional shortening observed at 12 weeks compared to earlier assessments."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Normal echocardiography during initial presentation and no significant fibrosis or myocyte disarray on histological examination.",
+            "changes_over_time": "Echocardiography has been normal during a follow-up of 10 years."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "At 3 weeks",
+            "findings": "Heart rate: 388 ± 68 bpm (H/H); 354 ± 68 bpm (DN/H); 335 ± 61 bpm (DN/DN). P-wave duration: 13.0 ± 0.6 ms (H/H); 17.0 ± 0.3 ms (DN/H); 19.4 ± 0.5 ms (DN/DN). PR interval: 33.7 ± 0.7 ms (H/H); 35.6 ± 0.7 ms (DN/H); 44.1 ± 0.9 ms (DN/DN). QRS duration: 9.8 ± 0.2 ms (H/H); 11.8 ± 0.3 ms (DN/H); 22.3 ± 2.2 ms (DN/DN). QT interval: 48.5 ± 1.9 ms (H/H); 50.2 ± 1.1 ms (DN/H); 67.6 ± 4.2 ms (DN/DN).",
+            "changes_over_time": "The prolongation of the P-wave duration, PR interval, and QRS duration associated with the DN allele was progressive with age."
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "At 12 weeks",
+            "findings": "Heart rate: 387 ± 68 bpm (H/H); 368 ± 611 bpm (DN/H); 317 ± 618 bpm (DN/DN). P-wave duration: 14 ± 0.5 ms (H/H); 18.6 ± 0.3 ms (DN/H); 27.1 ± 1.2 ms (DN/DN). PR interval: 37.8 ± 0.8 ms (H/H); 39.7 ± 0.7 ms (DN/H); 57.1 ± 3.1 ms (DN/DN). QRS duration: 10.7 ± 0.4 ms (H/H); 12.9 ± 0.3 ms (DN/H); 33.4 ± 2.7 ms (DN/DN). QT interval: 51.2 ± 0.6 ms (H/H); 54.8 ± 0.8 ms (DN/H); 77.9 ± 3.7 ms (DN/DN).",
+            "changes_over_time": "The prolongation of the P-wave duration, PR interval, and QRS duration associated with the DN allele was progressive with age."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "The ECG demonstrated unusually slow atrial flutter that was conducted 1:1 to the ventricles along with prolonged QRS duration, sinus node dysfunction, high-degree atrioventricular block, and a normal QT interval post-ablation. Hypotension during exertion was noted.",
+            "changes_over_time": "Prolongation of P-wave duration, PR interval, and QRS duration was progressive with age in mice with the DN allele, observed at both 3 and 12 weeks."
+        },
+        {
+            "procedure_name": "Histological examination",
+            "date": "Not specified",
+            "findings": "No significant fibrosis or myocyte disarray was noted.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

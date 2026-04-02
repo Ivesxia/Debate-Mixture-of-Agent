@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial Blood Gas Analysis",
+            "date": "Not specified",
+            "findings": "pH: 6.83 (reference range: 7.35 to 7.45), partial pressure of oxygen: 156 mm Hg, partial pressure of carbon dioxide: 43 mm Hg.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear Antibody Test",
+            "date": "Not specified",
+            "findings": "Antinuclear-antibody titer: 1:640; testing for antibodies to double-stranded DNA, Jo-1, La, Ro, Sm, Scl-70, and RNP was negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cytologic Examination of Pleural Fluid",
+            "date": "Not specified",
+            "findings": "Cytologic examination revealed inflammatory cells; infiltrative inflammatory cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathological examination of pleura",
+            "date": "Not specified",
+            "findings": "Chronic inflammation and fibrosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Paramediastinal linear opacities in the upper lobes, with architectural distortion, features consistent with radiation fibrosis, and bilateral small pleural effusions.",
+            "changes_over_time": "Present since she was 30 years of age."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) scan",
+            "date": "54 years of age",
+            "findings": "Paramediastinal architectural distortion of the bilateral upper lobes and bronchiectasis, features consistent with radiation fibrosis; calcification of the left anterior descending and left circumflex coronary arteries suggestive of atherosclerosis; slight dilatation of the left atrium; a small posterior left-sided pleural effusion.",
+            "changes_over_time": "Increasing thickening of aortic-valve and mitral-valve leaflets over years."
+        },
+        {
+            "procedure_name": "Barium swallow examination",
+            "date": "55 years of age",
+            "findings": "Lack of primary peristaltic waves indicative of a motility disorder; severe esophageal dysmotility; spontaneous reflux of barium up to the clavicles.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mammogram",
+            "date": "55 years of age",
+            "findings": "Clustered pleomorphic microcalcifications in the upper outer quadrant of the right breast suggestive of ductal carcinoma in situ.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI)",
+            "date": "55 years of age",
+            "findings": "Clumped nodular enhancement in the upper outer quadrant of the right breast that corresponds to the microcalcifications seen on the mammogram, suggestive of ductal carcinoma in situ.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Between 46 and 55 years of age",
+            "findings": "Thickening of aortic valve leaflets with mild insufficiency; progressive thickening of aortic-valve and mitral-valve leaflets resulting in mild-to-moderate aortic stenosis, moderate aortic regurgitation, and moderate mitral regurgitation.",
+            "changes_over_time": "Progressive thickening and calcification were noted over the years."
+        },
+        {
+            "procedure_name": "Cardiac catheterization",
+            "date": "Not specified",
+            "findings": "85% stenosis of the proximal right coronary artery and 70% stenosis in the middle segment; normal left ventricular contraction with an ejection fraction of 0.73.",
+            "changes_over_time": "The patient had increasing symptoms which led to the exam; increased thickening of aortic-valve and mitral-valve leaflets over time, with mild insufficiency."
+        },
+        {
+            "procedure_name": "Coronary angiogram",
+            "date": "At admission (date not specified)",
+            "findings": "85% stenosis of the proximal right coronary artery and 70% stenosis in the middle third of the proximal right coronary artery.",
+            "changes_over_time": "Initial detection 2 years earlier during previous cardiac catheterization."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary Function Tests",
+            "date": "When patient was 51 years of age (also referenced as before 51 years of age)",
+            "findings": "Forced expiratory volume in 1 second: 36% of predicted; vital capacity: 48%; total lung capacity: 64%; carbon monoxide diffusing capacity: 67%.",
+            "changes_over_time": "A gradual decrease in lung function was noted over time."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "ST-segment elevation in the inferior leads, consistent with acute inferior myocardial infarction; third-degree atrioventricular block; ST-segment elevation consistent with myocardial infarction and bradycardic cardiac arrest.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Stress Test",
+            "date": "At 38 years of age",
+            "findings": "Normal results.",
+            "changes_over_time": "Two cardiac stress tests conducted after at 55 years of age were nondiagnostic."
+        }
+    ]
+}

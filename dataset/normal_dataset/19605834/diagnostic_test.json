@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "12 weeks before admission",
+            "findings": "Hematocrit 21.7%; Hemoglobin 8.6 g/dl; White-cell count 2200 per mm3; Platelet count 7000 per mm3; Lactic dehydrogenase 1245 U/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "First Admission",
+            "findings": "Hematocrit 24.3%; Hemoglobin 10.2 g/dl; White-cell count 3700 per mm3; Platelet count 12000 per mm3; Lactic dehydrogenase 837 U/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "Second Admission",
+            "findings": "Hematocrit 29.3%; Hemoglobin 10.7 g/dl; White-cell count 2900 per mm3; Platelet count 7000 per mm3; Lactic dehydrogenase 190 U/liter.",
+            "changes_over_time": "Increasing hemoglobin, hematocrit; decreasing white cell and platelet counts."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "15th Hospital Day",
+            "findings": "Hematocrit 30.2%; Hemoglobin 9.5 g/dl; White-cell count 400 per mm3; Platelet count 31000 per mm3; Lactic dehydrogenase: Not specified.",
+            "changes_over_time": "Decreasing hemoglobin and hematocrit; increasing platelet count; severe neutropenia."
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "31st Hospital Day",
+            "findings": "Hematocrit 25.3%; Hemoglobin: Not specified; White-cell count 200 per mm3; Platelet count 10000 per mm3; Lactic dehydrogenase: Not specified.",
+            "changes_over_time": "Decreasing hemoglobin, platelet count; severe leukopenia."
+        },
+        {
+            "procedure_name": "Bilirubin",
+            "date": "First Admission",
+            "findings": "Total 2.0 mg/dl; Direct 0.6 mg/dl.",
+            "changes_over_time": "Total bilirubin decreased to 0.4 mg/dL on Second Admission."
+        },
+        {
+            "procedure_name": "Bilirubin",
+            "date": "Second Admission",
+            "findings": "Total 0.4 mg/dL; Direct: Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Prothrombin time",
+            "date": "First Admission",
+            "findings": "Prothrombin time 13.8 sec; International normalized ratio 1.2.",
+            "changes_over_time": "Prothrombin time increased to 16.0 sec by 15th Hospital Day."
+        },
+        {
+            "procedure_name": "Prothrombin time",
+            "date": "15th Hospital Day",
+            "findings": "Prothrombin time 16.0 sec; International normalized ratio: Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lactic dehydrogenase",
+            "date": "Second Admission",
+            "findings": "Lactic dehydrogenase 190 U/liter.",
+            "changes_over_time": "Decreased from 1245 to 190 U/liter between admissions."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "10th hospital day",
+            "findings": "Evidence of acute appendicitis; enlarged, thickened appendix with mucosal hyperenhancement and periappendiceal fat stranding.",
+            "changes_over_time": "Abdominal CT scans obtained on the 31st hospital day showed resolution of both the appendiceal changes and the colonic-wall thickening."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "31st hospital day",
+            "findings": "Resolution of both the appendiceal changes and the colonic-wall thickening.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the pelvis",
+            "date": "12th hospital day",
+            "findings": "Thickening of the sigmoid and descending colon consistent with colitis; unchanged appearance of the appendix, with no evidence of perforation; multiple prominent retroperitoneal lymph nodes, up to 1.1 cm in diameter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "31st hospital day",
+            "findings": "Bilateral pulmonary nodules, 2 to 4 mm in diameter; no lymphadenopathy or pleural effusion.",
+            "changes_over_time": "These pulmonary nodules had not been present on chest CT scans obtained 4 weeks earlier."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination of a biopsy specimen of the bone marrow disclosed the presence of acute myeloid leukemia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "15th hospital day",
+            "findings": "A biopsy specimen of bone marrow revealed residual leukemia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Examination showed an inflammatory process in the deep dermis and subcutaneous fat, with a vasculitic component. Septate hyphae with acute angle branching were found, consistent with invasive fungal infection.",
+            "changes_over_time": "The patient's cutaneous nodules showed modest improvement, but most of the existing lesions persisted."
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph",
+            "date": "Not specified",
+            "findings": "The formation of the medial first toe was hypoplastic, and only traces of the phalanges with a normal first metatarsal appeared on a radiograph.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Postoperative Radiograph",
+            "date": "Not specified",
+            "findings": "Favorable growth of the nail plate and phalangeal bone.",
+            "changes_over_time": "Three years after surgery, a postoperative radiograph showed favorable growth of the nail plate and phalangeal bone."
+        },
+        {
+            "procedure_name": "Postoperative angular measurement",
+            "date": "Not specified",
+            "findings": "The metatarsal and distal phalangeal angle improved from –94 degrees to 9 degrees.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgery for congenital hallux varus",
+            "date": "Not specified",
+            "findings": "The medial first toe was hypoplastic, and only traces of the phalanges with a normal first metatarsal appeared on a radiograph.",
+            "changes_over_time": "Three years after surgery, the surgical scars were inconspicuous and conventional shoes could be worn comfortably. A postoperative radiograph showed favorable growth of the nail plate and phalangeal bone. The metatarsal and distal phalangeal angle improved from –94 degrees to 9 degrees."
+        }
+    ]
+}

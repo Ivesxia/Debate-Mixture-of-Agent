@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Hemoglobin: 8.2 g/dL; leukocytes: 17.7 /H11003109/L; platelets: 330 /H11003109/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar Puncture - CSF Analysis",
+            "date": "Not specified",
+            "findings": "CSF glucose: 4.7 mmol/L (normal range 3–5 mmol/L); protein: 0.6 mg/L (normal 0.2–0.6 mg/L); white cells: 6; red cells: 327 per high-power field.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Clotting Screen Test",
+            "date": "Not specified",
+            "findings": "PT >160 seconds (normal range 10–15 seconds); aPTT >200 seconds (normal range 25.6–38.4 seconds).",
+            "changes_over_time": "Results were grossly abnormal. Repeated tests showed PT of 32 seconds and aPTT of 42.9 seconds."
+        },
+        {
+            "procedure_name": "Clotting Tests (Post-Operation)",
+            "date": "Not specified",
+            "findings": "PT: 32 seconds; aPTT: 42.9 seconds; thrombin time: within normal range.",
+            "changes_over_time": "Results were abnormal but less so compared to prior."
+        },
+        {
+            "procedure_name": "Postoperative Clotting Results",
+            "date": "Not specified",
+            "findings": "PT: 37 seconds; aPTT: 42.9 seconds; plasma D-dimer levels were elevated (/H11022500 but /H110211000 ng/ml).",
+            "changes_over_time": "Similar to results recorded prior to surgery. Some improvement in PT and aPTT levels, although still abnormal."
+        },
+        {
+            "procedure_name": "Factor X Deficiency Analysis",
+            "date": "Not specified",
+            "findings": "Factor X levels: 1.5% of normal values.",
+            "changes_over_time": "Child had severe factor X deficiency."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Acute hemorrhage in the right frontal lobe with edema of the cortex and white matter, and a midline shift from right to left.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI)",
+            "date": "1 week and 6 months post-surgery",
+            "findings": "Involuting contrast-enhancing nidus in the hematoma cavity.",
+            "changes_over_time": "The imaging showed changes from the initial findings to an involuting nidus by 6 months post-surgery; involution of the contrast-enhancing nidus observed over time."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histological analysis of the biopsy specimen revealed normal brain tissue with hemorrhagic infiltration.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

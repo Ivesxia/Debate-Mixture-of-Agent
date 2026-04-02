@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Troponin I level",
+            "date": "Not specified",
+            "findings": "2.4 /H9262g/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Total creatine kinase level",
+            "date": "Not specified",
+            "findings": "1246 U/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine kinase with muscle and brain subunit",
+            "date": "Not specified",
+            "findings": "18.2 /H9262g/L (index, 1.5%)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine level",
+            "date": "Not specified",
+            "findings": "Initial creatinine level of 251.63 /H9262mol/L (3.3 mg/dL), decreased to 76.25 /H9262mol/L (1.0 mg/dL).",
+            "changes_over_time": "Decreased from 251.63 to 76.25 /H9262mol/L."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Apical akinesis with an ejection fraction of 30% to 35%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "After resuscitation",
+            "findings": "Apical akinesis with an ejection fraction of 30% to 35%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cardiac catheterization",
+            "date": "Not specified",
+            "findings": "30% mid–left anterior descending tubular stenosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cardiac catheterization",
+            "date": "After resuscitation",
+            "findings": "30% mid–left anterior descending tubular stenosis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, left atrial enlargement, Q waves in V1 and V2, diffuse T-wave abnormalities, QT interval of 508 ms, corrected QT interval of 545 ms.",
+            "changes_over_time": "After treatment, QT interval normalized to 288 ms and corrected QT interval to 385 ms; normalization of QTc was contemporaneous with administration of lipid emulsion and recovery of normal vital signs."
+        },
+        {
+            "procedure_name": "12-lead Electrocardiography",
+            "date": "One hour after cardiac arrest",
+            "findings": "Sinus tachycardia at 107 beats/min, QT interval of 288 ms, corrected QT interval of 385 ms.",
+            "changes_over_time": "Not specified; normalization of QTc was contemporaneous with administration of lipid emulsion and recovery of normal vital signs."
+        },
+        {
+            "procedure_name": "Lipid Emulsion Infusion",
+            "date": "Not specified",
+            "findings": "Successful resuscitation from haloperidol-induced cardiac arrest.",
+            "changes_over_time": "Converted to narrow, supraventricular tachycardia within 2 minutes of lipid infusion."
+        },
+        {
+            "procedure_name": "Levosimendan Administration",
+            "date": "Not specified",
+            "findings": "Improved hemodynamic stability and resolved cardiogenic shock.",
+            "changes_over_time": "Normalization of arterial pressure, correction of metabolic acidosis, and resolution of heart failure signs by the next day."
+        }
+    ]
+}

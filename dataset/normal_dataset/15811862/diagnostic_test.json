@@ -1,0 +1,24 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Twelve-lead ECG",
+            "date": "Not specified",
+            "findings": "QT prolongation (QTm 600 ms, QTc 577 ms); presence of a delta wave with preexcitation; negative delta wave in inferior leads and positive delta wave in precordial leads V1 to V5.",
+            "changes_over_time": "After radiofrequency ablation: QT prolongation persisted (QTm 640 ms, QTc 604 ms) and no delta wave was visible."
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "Not specified",
+            "findings": "Polymorphic ventricular tachycardia (torsade de pointes) lasting 50 seconds, self-terminating.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiofrequency ablation",
+            "date": "Not specified",
+            "findings": "Successful treatment of the left inferoposterior accessory pathway.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

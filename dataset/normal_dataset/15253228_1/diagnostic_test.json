@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Leukocytosis with a white blood cell count of 19,000/mm3.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Human Immunodeficiency Virus Testing",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bacteriological Culture",
+            "date": "Not specified",
+            "findings": "Group A streptococci detected in necrotic fascia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "48 hours after the onset of symptoms",
+            "findings": "Recent ischemic lesions in the territory of the two anterior cerebral arteries. Fat emboli in the brain arteries noted as high/spontaneous signal intensity, including findings reported on diffusion-weighted MRI (high signal intensity suggesting fat emboli) and T1-weighted MRI (fat emboli identified in brain arteries as high signal intensity).",
+            "changes_over_time": "A second MRI scan revealed cortical lamellar necrosis in the region of the left anterior cerebral artery; corticallamellar necrosis developed in the region of the left anterior cerebral artery after 3 weeks."
+        },
+        {
+            "procedure_name": "Second Magnetic Resonance Imaging",
+            "date": "Three weeks after the onset of symptoms",
+            "findings": "Cortical lamellar necrosis in the region of the left anterior cerebral artery.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "The lesion was diagnosed as a malignant eccrine poroma.",
+            "changes_over_time": "The lesion started to ulcerate and grow significantly during the last 2 months before presentation."
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tracheostomy scar revision",
+            "date": "Not specified",
+            "findings": "Depressed tracheostomy scar.",
+            "changes_over_time": "Patient was extremely happy with surgical results post-operation."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Botox injection",
+            "date": "Not specified",
+            "findings": "Painful spasms ceased completely within 1 week.",
+            "changes_over_time": "Ongoing assessment no further injections planned."
+        },
+        {
+            "procedure_name": "Histopathologic examination",
+            "date": "During surgical intervention",
+            "findings": "Malignant eccrine poroma cells infiltrated into epidermis and dermis.",
+            "changes_over_time": "No recurrence within 12 months post-operative follow-up."
+        }
+    ]
+}

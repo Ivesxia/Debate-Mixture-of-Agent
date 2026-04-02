@@ -1,0 +1,73 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test (Free T3 and Free T4)",
+            "date": "4 wk gestation",
+            "findings": "FT3 and FT4 slightly above elevated prepregnancy levels, coinciding with elevated hCG.",
+            "changes_over_time": "At 6-7 wk gestation, FT3 and FT4 increased in parallel with hCG levels. Context: during the second pregnancy (exact date not specified)."
+        },
+        {
+            "procedure_name": "Thyroid function test (TSH)",
+            "date": "10 wk gestation",
+            "findings": "TSH became undetectable.",
+            "changes_over_time": "TSH remained below normal limits until 28 wk gestation."
+        },
+        {
+            "procedure_name": "Thyroid function test (TSH)",
+            "date": "12 wk gestation",
+            "findings": "TSH became undetectable.",
+            "changes_over_time": "TSH remained below normal limits until 28 wk gestation."
+        },
+        {
+            "procedure_name": "Thyroid function test (Free T3 and Free T4)",
+            "date": "16 wk gestation",
+            "findings": "FT3 and FT4 had declined.",
+            "changes_over_time": "Between 10 and 12 wk gestation, FT3 and FT4 declined, and symptoms subsided. Thyroid hormone levels were slightly below prepregnancy levels during the third trimester."
+        },
+        {
+            "procedure_name": "TSH-releasing hormone (TRH) test",
+            "date": "10 wk gestation (exact date not specified)",
+            "findings": "No measurable response of TSH to TRH.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid function test (TSH, FT3, FT4)",
+            "date": "At 4 wk of age (newborn)",
+            "findings": "TSH was 4.6 mU/liter, FT3 was 10.9 pmol/liter, FT4 was 28.3 pmol/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genotyping of newborn's leukocyte DNA",
+            "date": "At 4 weeks of age (exact date not specified)",
+            "findings": "Confirmed presence of the TR/H9252 mutation R243Q.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "12 wk gestation",
+            "findings": "Normally developing fetus without any evidence of goiter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "15 wk gestation",
+            "findings": "Normally developing fetus without any evidence of goiter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "22 wk gestation",
+            "findings": "Normally developing fetus without any evidence of goiter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "33 wk gestation",
+            "findings": "Normally developing fetus without any evidence of goiter.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

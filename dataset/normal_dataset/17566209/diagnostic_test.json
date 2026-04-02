@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathological Examination",
+            "date": "Not specified",
+            "findings": "Confirmed diagnoses of lipomeningocele and dermoid cyst.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Spinal MRI",
+            "date": "Not specified",
+            "findings": "Complex multiple spinal malformations including hemispondylous malformations at multiple contiguous thoracic levels, diastematomyelia at T1–5, and thoracic lipomeningocele at T6–7. A large posterior median bone spur split the spinal canal into two symmetrical halves, each containing a hemicord with its own dural sac. A large syrinx cavity extending from T-1 to C-6. A dermoid cyst was present in the upper and lateral part of the lipomeningocele.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Moderate supratentorial ventricular dilation.",
+            "changes_over_time": "Preoperative moderate ventricular dilation was decompressed by the surgical repair of the spinal malformation."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical Procedure for Lipomeningocele Repair",
+            "date": "Not specified",
+            "findings": "Confirmed diagnoses of lipomeningocele and dermoid cyst.",
+            "changes_over_time": "Postoperative course complicated by CSF leakage, which required external ventricular drainage and later an ETV. Ventriculoperitoneal shunt placement resolved clinical complications."
+        },
+        {
+            "procedure_name": "CSF Monitoring",
+            "date": "Postoperative days 1-4",
+            "findings": "Intracranial pressure continuously monitored and remained constantly higher than normal. Daily amount of drained CSF was more than 250 ml.",
+            "changes_over_time": "Increased intracranial pressure indicated complications post-surgery."
+        },
+        {
+            "procedure_name": "External Ventricular Drainage",
+            "date": "4th postoperative day",
+            "findings": "Continuous monitoring of intracranial pressure remained constantly higher than normal; daily drained CSF was more than 250 ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endoscopic Third Ventriculostomy (ETV)",
+            "date": "8 days after first operation",
+            "findings": "Did not result in control of the CSF fistula.",
+            "changes_over_time": "Subsequent ventriculoperitoneal shunt placement resolved clinical complications."
+        }
+    ]
+}

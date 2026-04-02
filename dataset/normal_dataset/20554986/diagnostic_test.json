@@ -1,0 +1,103 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HIV RNA measurement",
+            "date": "at age 5 yr 10 mo",
+            "findings": "2,239,206 copies/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV RNA measurement",
+            "date": "at age 6 yr 4 mo",
+            "findings": "3,342 copies/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV RNA measurement",
+            "date": "at age 7 yr 4 mo",
+            "findings": "4,300 copies/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV RNA measurement",
+            "date": "at age 7 yr 7.75 mo",
+            "findings": "22,000 copies/ml",
+            "changes_over_time": "HIV RNA levels decreased from 2,239,206 to 3,342 copies/ml, then increased to 4,300 copies/ml, and finally rose to 22,000 copies/ml over the course of treatment; despite initial decrease, full viral suppression was not achieved, and subsequent follow-ups showed persistent elevation of viral loads."
+        },
+        {
+            "procedure_name": "CD4 T-cell count",
+            "date": "at age 5 yr 10 mo",
+            "findings": "9 cells/mm3",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 T-cell count",
+            "date": "at age 6 yr 4 mo",
+            "findings": "236 cells/mm3",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 T-cell count",
+            "date": "at age 7 yr 4 mo",
+            "findings": "146 cells/mm3",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 T-cell count",
+            "date": "at age 7 yr 7.75 mo",
+            "findings": "471 cells/mm3",
+            "changes_over_time": "CD4 T-cell count increased from 9 to 236 cells/mm3, then decreased to 146 cells/mm3, and finally increased to 471 cells/mm3."
+        },
+        {
+            "procedure_name": "CD4 T-cell percentage",
+            "date": "at age 5 yr 10 mo",
+            "findings": "1%",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 T-cell percentage",
+            "date": "at age 6 yr 4 mo",
+            "findings": "6%",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 T-cell percentage",
+            "date": "at age 7 yr 4 mo",
+            "findings": "6.1%",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 T-cell percentage",
+            "date": "at age 7 yr 7.75 mo",
+            "findings": "17.9%",
+            "changes_over_time": "CD4 T-cell percentage increased from 1% to 6%, remained at 6.1%, and increased to 17.9%."
+        },
+        {
+            "procedure_name": "Hemoglobin measurement",
+            "date": "Not specified",
+            "findings": "10.3 g/dL (reference range for children, 11.5 to 15.5 g/dL)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mean corpuscular volume (MCV)",
+            "date": "Not specified",
+            "findings": "96 fL (reference range, 76 to 94 fL)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV-1 Drug Resistance Genotyping",
+            "date": "Not specified",
+            "findings": "Mutations associated with multidrug resistance were detected; high-level resistance to protease inhibitors and nucleoside reverse-transcriptase inhibitors.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "12 months before evaluation",
+            "findings": "Numerous leukocytes and no organisms, including no mycobacteria. Pathological examination showed granulomas with necrosis resembling caseation consistent with active tuberculosis.",
+            "changes_over_time": "The supraclavicular abscess resolved after antibiotic treatment; it had resolved the following month."
+        }
+    ]
+}

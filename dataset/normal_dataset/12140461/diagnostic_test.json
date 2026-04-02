@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal Fluid Evaluation",
+            "date": "Not specified",
+            "findings": "Cytologically normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Screening tests",
+            "date": "Not specified",
+            "findings": "Negative for phenylketonuria, galactosemia, hypothyroidism, hemoglobinopathy, and adrenal hyperplasia",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Diffuse cortical dysplasia with calcification of the right cerebral hemisphere consistent with hemimegalencephaly. Subarachnoid cysts within the cerebellomedullary and cerebellopontine cisterns. Bilateral lipomas at the cerebellopontine angles. Extensive melanosis of the leptomeninges, left amygdala, and cerebellar hemispheres. A frondlike choroid plexus papilloma identified in the trigone of the right lateral ventricle.",
+            "changes_over_time": "Follow-up MRI scans at 2, 4, 6, and 17 months of age were unchanged."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Histologic Examination",
+            "date": "Not specified",
+            "findings": "Atypical nodular proliferations of dermal nevomelanocytes observed in congenital melanocytic nevi. In some nevi, single and dyscohesive intraepidermal nests of atypical nevomelanocytes were identified, simulating superficial spreading melanoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Debulking and Excision Procedure",
+            "date": "Not specified",
+            "findings": "Performed to facilitate eyelid closure and relieve astigmatism; left sector iris heterochromia was observed post-operatively.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

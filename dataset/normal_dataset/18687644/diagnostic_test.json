@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count of 11,150 per cubic millimeter with 83% polymorphonuclear leukocytes, 10% lymphocytes, 5% mononuclear cells, 1% eosinophils, and 1% basophils. Hematocrit was 30.1%, and platelet count was 339,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "107 mm per hour.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-Reactive Protein (CRP)",
+            "date": "Not specified",
+            "findings": "25.4 mg per liter (normal range, 0 to 0.5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Chemical Profile",
+            "date": "Not specified",
+            "findings": "Potassium level of 2.9 mmol per liter (normal range, 3.5 to 5.0), glucose level of 287 mg per deciliter (normal range, 60 to 99), albumin level of 1.9 g per deciliter (normal range, 3.5 to 5.5), and total protein level of 5.0 g per deciliter (normal range, 6.0 to 8.2).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Analysis of Cerebrospinal Fluid (CSF)",
+            "date": "Not specified",
+            "findings": "4 white cells per cubic millimeter with normal glucose and protein levels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gram Staining of Induced Sputum, Blood, and CSF",
+            "date": "Not specified",
+            "findings": "All negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gram staining",
+            "date": "Not specified",
+            "findings": "Gram-negative bacilli were identified from material of the paraspinal abscess.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Identification of Gram-Negative Rods",
+            "date": "Not specified",
+            "findings": "Gram-negative bacilli identified from drainage material grew and were identified as oxidase-positive.",
+            "changes_over_time": "Identified as Burkholderia pseudomallei on the ninth hospital day."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Patchy infiltrates and a cavitary lesion in the right upper lobe.",
+            "changes_over_time": "A chest CT obtained before discharge showed a reduction in the size of the lung cavity."
+        },
+        {
+            "procedure_name": "CT Scan of the Chest",
+            "date": "Not specified",
+            "findings": "Confirmed cavitary lesion and multiple smaller infiltrates throughout the right lung.",
+            "changes_over_time": "Showed a reduction in the size of the lung cavity after treatment."
+        },
+        {
+            "procedure_name": "MRI of the Spine",
+            "date": "Not specified",
+            "findings": "Hypointense T1-weighted and hyperintense T2-weighted bone marrow signal involving vertebral bodies T2, T3, and T4; vertebral compression fractures; an epidural fluid collection; spinal cord compression; large paraspinal abscess.",
+            "changes_over_time": "Analysis showed improvement during the hospitalization period."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Vertebral osteomyelitis of T2, T3, and T4, with bony destruction and compression fractures; diskitis of the T2–T3 space; an epidural abscess extending from T1 to T5; thoracic cord compression.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Pathological studies of the operative specimen revealed granulation and chronic inflammation. No organisms were identified with the use of routine or special stains, including an auramine–phenol stain for acid-fast bacilli.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "purified protein derivative (PPD) test",
+            "date": "Not specified",
+            "findings": "Positive, with 12 cm of induration.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

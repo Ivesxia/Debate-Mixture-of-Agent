@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "Not specified",
+            "findings": "free T4 1.4 pmol/liter (normal, 10–22); free T3 1.27 pmol/liter (normal, 3.1–6.4); TSH 0.19 mU/liter (normal, 0.3–5 mU/liter).",
+            "changes_over_time": "Following treatment with 50 µg l-T4, serum free T4 and free T3 concentrations increased to 11.5 and 6.6 pmol/liter, respectively; serum TSH level remained low at 0.07 mU/liter."
+        },
+        {
+            "procedure_name": "Thyroid function tests after treatment",
+            "date": "Not specified",
+            "findings": "free T4 11.5 pmol/liter; free T3 6.6 pmol/liter; TSH 0.07 mU/liter.",
+            "changes_over_time": "Increase in serum free T4 and free T3 concentrations; serum TSH level remained low."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-Ray of the knee",
+            "date": "Not specified",
+            "findings": "Retarded ossification, compatible with hypothyroidism.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound of the thyroid gland",
+            "date": "Not specified",
+            "findings": "Thyroid gland of normal size.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic Analysis",
+            "date": "Not specified",
+            "findings": "Homozygous G to A transition at position /H110015 of the donor splice site of intron 2 discovered in the proposita, causing TSH deficiency due to exon skipping.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Exon-Trapping System Analysis",
+            "date": "Not specified",
+            "findings": "Demonstrated that the mutation in the donor splice site causes exon 2 to be skipped, resulting in TSH deficiency.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

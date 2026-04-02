@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Pathological examination of esophageal biopsy",
+            "date": "Not specified",
+            "findings": "Moderately to poorly differentiated adenocarcinoma infiltrating glandular mucosa beneath squamous mucosa; focal intestinal metaplasia in glandular mucosa consistent with Barrett’s esophagus; changes in squamous mucosa consistent with reflux esophagitis; adenocarcinoma with focal glandular metaplasia indicating Barrett’s esophagus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Upper gastrointestinal series",
+            "date": "Not specified",
+            "findings": "Severe erosive changes in the distal esophagus; an eccentric filling defect in the anterolateral portion of the esophagus; minimal gastroesophageal reflux.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Approximately 6 days after upper gastrointestinal series",
+            "findings": "Thickening of the right anterolateral wall of the distal esophagus; enlarged 1.0 cm lymph node in the gastrohepatic ligament; mild thickening of the distal esophageal wall; cholelithiasis; bilateral renal cysts; diverticulosis; no pulmonary nodules or enlarged mediastinal lymph nodes; findings suspicious for metastatic disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PET scan with 18F-FDG",
+            "date": "6 days after the CT scan",
+            "findings": "Intense area of increased uptake in the region of the distal esophagus and gastrohepatic ligament; area of increased uptake in the distal esophagus and gastrohepatic ligament; suspicious for metastatic lymphadenopathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Combined PET–CT study",
+            "date": "Not specified",
+            "findings": "Decrease in mass size in the gastroesophageal junction and gastrohepatic node; marked decrease in 18F-FDG uptake in both areas.",
+            "changes_over_time": "Significant reduction in tumor sizes and metabolic activity compared with previous studies; decrease in size and uptake compared to previous studies."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endoscopic ultrasonography",
+            "date": "Not specified",
+            "findings": "Non-obstructing, hypoechoic mass in the distal esophagus (34 to 37 cm from the incisors), extending to the muscularis propria and focally into the periesophageal fat (stage uT3); hypoechoic lymph node (2.1 cm in diameter) in the gastrohepatic area.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Upper gastrointestinal endoscopy",
+            "date": "3 days before evaluation",
+            "findings": "Mass in the distal esophagus, 32 cm from incisors, extending to the gastroesophageal junction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fine-needle aspiration",
+            "date": "Not specified",
+            "findings": "Adenocarcinoma identified in the gastrohepatic lymph node.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Laparoscopy",
+            "date": "Not specified",
+            "findings": "No evidence of intraabdominal metastases.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

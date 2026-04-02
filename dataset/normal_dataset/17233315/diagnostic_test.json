@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Clotting Screen",
+            "date": "Not specified",
+            "findings": "Postoperative abnormal results: international normalized ratio 1.73 (control 1.0); prothrombin time 21.7 seconds (control 11.5–15 seconds); activated partial thromboplastin time 32.2 seconds (control 25–36 seconds); fibrinogen 1.12 g/L (control 2.0–4.0 g/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic analysis for Type I collagen genes",
+            "date": "Not specified",
+            "findings": "The child was heterozygous for the missense mutation c767G/H11022T, pG256V at exon 16 of COL1A2, consistent with OI.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Extensive left-side frontotemporoparietal epidural hematoma and an overlying temporal bone fracture.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scanning",
+            "date": "At age 5 months",
+            "findings": "Fractures at T-9, T-10, T-12, and L-1.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "isotope bone scan",
+            "date": "At age 5 months",
+            "findings": "Posterior fractures of the seventh and ninth ribs on the right side.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Emergency left-sided frontotemporoparietal craniotomy and evacuation of the EDH",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "The child made a satisfactory recovery and had a mild right upper-extremity paresis, which gradually improved with physical therapy."
+        }
+    ]
+}

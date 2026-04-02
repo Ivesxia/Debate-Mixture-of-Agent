@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "1994",
+            "findings": "Original quadriceps muscle biopsy was mildly abnormal with myopathic features.",
+            "changes_over_time": "A repeated muscle biopsy performed 8 years later demonstrated vacuolization with prominent vacuoles and marked myopathic features; biopsy findings progressed from mild abnormalities to prominent vacuoles and myopathic features."
+        },
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "8 years later",
+            "findings": "Repeated muscle biopsy demonstrated vacuolization with prominent vacuoles and marked myopathic features.",
+            "changes_over_time": "Compared with the 1994 biopsy, which was mildly abnormal with myopathic features, the findings had progressed."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the thighs",
+            "date": "1994",
+            "findings": "First MRI of the thighs demonstrated relative preservation of the quadriceps muscle (relative sparing), compared to dense atrophy in other muscle groups.",
+            "changes_over_time": "The follow-up MRI 8 years later showed the same relative preservation of the quadriceps muscle; this relative preservation persisted even 8 years later."
+        },
+        {
+            "procedure_name": "MRI of the thighs",
+            "date": "8 years later",
+            "findings": "Follow-up MRI of the thighs demonstrated relative preservation of the quadriceps muscle (relative sparing) persisting 8 years later.",
+            "changes_over_time": "Findings were unchanged compared with the first MRI in 1994, with continued relative preservation of the quadriceps muscle."
+        }
+    ],
+    "other_examinations": []
+}

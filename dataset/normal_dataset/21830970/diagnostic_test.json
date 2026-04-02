@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "Not specified",
+            "findings": "Opening pressure: 24 cm of water. Appearance: Tube 1 light pink, slightly turbid; Tube 4 light yellow, clear. Xanthochromia: Yes. Red cells (per mm3): Tube 1 2070, Tube 4 0. White cells (per mm3): Tube 1 1, Tube 4 3. Differential count in tube 4 (%): lymphocytes 94, monocytes 6. Protein: 211 mg/dl. Glucose: 63 mg/dl. Gram’s stain: moderate mononuclear cells, no organisms. Culture: no growth. Enterovirus RNA, PCR: negative. Herpes simplex virus DNA, PCR: negative. Cytomegalovirus DNA, PCR: negative. Varicella–zoster virus, PCR: negative. Epstein–Barr virus DNA: none detected. Cryptococcal antigen: negative. Oligoclonal bands: two seen in 63× concentrate. Ratio of CSF IgG:albumin to serum IgG:albumin: 0.67.",
+            "changes_over_time": "On admission: opening pressure 26 cm of water, protein 266 mg/dl, glucose 65 mg/dl, xanthochromia none. Other hospital: opening pressure 24 cm of water, protein 211 mg/dl, glucose 63 mg/dl, xanthochromia yes. This hospital: protein 257 mg/dl and glucose 89 mg/dl; opening pressure and xanthochromia not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Lesions with restricted diffusion in the periventricular and subcortical white matter and the corpus callosum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) with Gadolinium",
+            "date": "Not specified",
+            "findings": "New hyperintense, nonenhancing lesions in the corpus callosum and left cerebellum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Multiple hyperintense lesions in the periventricular, infratentorial, and subcortical white matter and the corpus callosum.",
+            "changes_over_time": "Decrease in the size and number of the white-matter lesions; MRI of the spine was normal."
+        },
+        {
+            "procedure_name": "Computed Tomographic (CT) scan",
+            "date": "Not specified",
+            "findings": "CT scan of the brain was normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "New bilateral, hyperintense lesions in the right frontal subcortical and deep white matter; enhancing lesions in the right cingulate and superior frontal gyri, left caudate body, and cerebellum; persistent lesions in the corpus callosum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "1 month after initial evaluation",
+            "findings": "Multiple, small T2-weighted and FLAIR hyperintense signal abnormalities in the white matter within the corpus callosum and in the periventricular white matter.",
+            "changes_over_time": "Repeated MRI revealed new signal abnormalities with enhancement after administration of contrast material."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "New puncate focus of restricted diffusion in the left splenium of the corpus callosum; unchanged foci of hyperintensity on T2-weighted FLAIR images in both hemispheres.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Opening pressure 24 cm of water. Appearance: tube 1 colorless, clear; tube 4 colorless, clear. Xanthochromia: Yes. Red cells in tube 1: 12. White cells in tube 1: 1; white cells in tube 4: 3. Protein: 211 mg/dl. Glucose: 63 mg/dl.",
+            "changes_over_time": "Red cells: initial 12, subsequent 0. White cells in tube 1: initial 1, subsequent 4. Protein levels: initial 211 mg/dl, subsequent 257 mg/dl. Glucose levels: initial 63 mg/dl, subsequent 89 mg/dl."
+        },
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "Not specified",
+            "findings": "Episodes of generalized irregular high-voltage delta activity throughout, especially anteriorly; intermittent sharp theta activity and transient sharp waves over the left midtemporal region.",
+            "changes_over_time": "A repeat EEG showed occasional left frontotemporal sharp waves and intermittent generalized slowing."
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "Not specified",
+            "findings": "No evidence of cancer; changes suggestive of microangiopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fluorescein angiography",
+            "date": "Not specified",
+            "findings": "Occlusion of the superior branch of the retinal artery in the right eye and regions of retinal vascular staining and leakage in both eyes.",
+            "changes_over_time": "Ten days later revealed multiple branch retinal arterial occlusions in both eyes, with regions of edematous retina."
+        },
+        {
+            "procedure_name": "Audiogram",
+            "date": "Not specified",
+            "findings": "Right ear: normal hearing; word recognition 94%. Left ear: moderate, predominantly sensorineural hearing loss at low frequencies; word recognition 0%.",
+            "changes_over_time": "First audiogram: left ear moderate low-frequency sensorineural hearing loss with word recognition 0%; right ear normal with word recognition 94%. Second audiogram: left ear stable sensorineural hearing loss with word recognition 42%; right ear normal with word recognition 92%."
+        }
+    ]
+}

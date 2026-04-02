@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urine Protein Examination",
+            "date": "Not specified",
+            "findings": "Protein excretion in the urine was 5382 mg/24 h (normal, 30-100 mg/24 h).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine Clearance",
+            "date": "Not specified",
+            "findings": "Creatinine clearance was 1.4 mL/s (normal, 1.5-2.1 mL/s).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Creatinine and Blood Urea Nitrogen Test",
+            "date": "Not specified",
+            "findings": "Serum creatinine and blood urea nitrogen were within reference range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Alpha-galactosidase A (a-gal A) Activity Test",
+            "date": "Not specified",
+            "findings": "a-Galactosidase A activity in extracts of the patient’s cultured peripheral white blood cells was less than 1% of the mean of 3 normal control specimens.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary Globotriaosylceramide Examination",
+            "date": "24 hours before infusion; 24 hours, 7 days, and 28 days post-infusion",
+            "findings": "Globotriaosylceramide in the 24-hour pre-infusion sample was 1958 nmol/g of creatinine.",
+            "changes_over_time": "Gb3 in the 28-day post-infusion sample was 640 nmol/g of creatinine (67% reduction); no reduction of Gb3 was seen in the 24-hour or 7-day post-infusion specimens."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Mild left ventricular hypertrophy, mild aortic and tricuspid regurgitation, intraventricular conduction delay, notched QRS in lead III, and early repolarization in some precordial leads.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Percutaneous liver biopsy (pre-infusion)",
+            "date": "Before infusion of a-gal A",
+            "findings": "Histological examination revealed scattered foamy macrophages in the portal areas and within sinusoids. The storage cells were PAS positive and diastase resistant. Electron microscopy revealed storage inclusions in Kupffer and vascular endothelial cells. Gb3 in the liver sample obtained before infusion was 25 nmol/mg of protein.",
+            "changes_over_time": "Forty-four hours after infusion, a second percutaneous liver biopsy was performed. After infusion, the value decreased to 16 nmol/mg of protein (36% reduction)."
+        },
+        {
+            "procedure_name": "Second percutaneous liver biopsy (post-infusion)",
+            "date": "Forty-four hours after infusion",
+            "findings": "Immunocytochemical staining revealed infused a-gal A localized primarily in Kupffer cells and sinusoidal endothelial cells. The amount of Gb3 in the liver sample after infusion was 16 nmol/mg of protein.",
+            "changes_over_time": "Compared with the pre-infusion liver sample (25 nmol/mg of protein), this represents a 36% reduction."
+        },
+        {
+            "procedure_name": "Sural nerve biopsy",
+            "date": "Not specified",
+            "findings": "Focal areas of myelin loss and interstitial fibrosis confirmed with luxol fast blue, PAS, and trichrome stains.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "IV infusion of a-gal A",
+            "date": "Not specified",
+            "findings": "The patient tolerated the infusion of a-gal A without incident. No antibody to the enzyme was detected in the serum.",
+            "changes_over_time": "Postinfusion urine samples showed Gb3 levels of 1958 nmol/g of creatinine in the 24-hour preinfusion sample, which reduced to 640 nmol/g of creatinine in the 28-day postinfusion sample (67% reduction). No reduction was seen in the 24-hour or 7-day postinfusion specimens."
+        }
+    ]
+}

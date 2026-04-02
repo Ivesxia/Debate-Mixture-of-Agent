@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Biochemical Tests",
+            "date": "Not specified",
+            "findings": "FT4: 65 pg/ml (84 pmol/liter; normal values, 7.5–15.5 pg/ml) — high. FT3: 9.8 pg/ml (15.2 pmol/liter; normal values, 3.5–5.7 pg/ml) — high. TSH: less than 0.01 mU/liter (normal values, 0.4–3.5 mU/liter) — suppressed.",
+            "changes_over_time": "Normalized after 6 weeks of treatment."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cell blood count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary iodine excretion",
+            "date": "Not specified",
+            "findings": "Markedly increased at 9100 /H9262g/24 h (normal values, 100–300 /H9262g/24 h)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Thyroid ultrasonography",
+            "date": "Not specified",
+            "findings": "Slightly hypoechogenic (hypo-echogenic) gland with an estimated volume of 18 ml and no nodules.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Color flow Doppler sonography (CFDS)",
+            "date": "Not specified",
+            "findings": "Pattern 0 (absent hypervascularity) with peak systolic velocity at the inferior thyroid artery normal at 3 cm/sec (normal range 2–7 cm/sec).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid radioactive iodine uptake (RAIU)",
+            "date": "Not specified",
+            "findings": "0.7% after 3 hours and 0.9% at 24 hours, indicating very low uptake (low uptake).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

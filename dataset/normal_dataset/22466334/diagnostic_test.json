@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Endocrine test",
+            "date": "Not specified",
+            "findings": "Somatotroph, corticotroph, and gonadotroph deficits identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endocrine investigation",
+            "date": "16 months",
+            "findings": "GH deficiency and TSH deficiency noted.",
+            "changes_over_time": "ACTH deficiency and hypogonadotroph hypogonadism diagnosed at 23 months and 14 years, respectively."
+        },
+        {
+            "procedure_name": "Endocrine investigations",
+            "date": "24 years",
+            "findings": "Confirmed isolated GH deficiency.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hormonal investigation",
+            "date": "At pubertal age",
+            "findings": "Complete GH and TSH deficits, along with symptomatic corticotroph and gonadotroph deficiencies.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Partial intrasellar arachnoidocele, hypoplastic anterior pituitary, ectopic posterior pituitary lobe (EPP), absent pituitary stalk, and thin anterior corpus callosum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Anterior pituitary hypoplasia and lack of posterior pituitary signal.",
+            "changes_over_time": "Follow-up MRI showed ectopic posterior pituitary, pituitary stalk interruption, and porencephaly."
+        },
+        {
+            "procedure_name": "Follow-up MRI",
+            "date": "Not specified",
+            "findings": "Showed ectopic posterior pituitary (EPP), pituitary stalk interruption, and porencephaly.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic analysis (PROKR2)",
+            "date": "Not specified",
+            "findings": "Identified two PROKR2 mutations (p.Leu173Arg and p.Arg85His) and a novel PROKR2 variant (p.Ala51Thr) that did not impair receptor signaling activity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic analysis (HESX1)",
+            "date": "Not specified",
+            "findings": "Three allelic variants of HESX1 identified: p.Phe156Ser and p.Arg109X mutations were functionally deleterious, whereas p.Ser67Thr was a rare variant in association with p.Arg85His PROKR2 mutation.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Glucose Test",
+            "date": "Not specified",
+            "findings": "Diabetic hyperosmolar coma.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Feeding Gastrotomy Tube Placement",
+            "date": "Not specified",
+            "findings": "Initially undesirable weight gain after tube placement; mental function continued to deteriorate.",
+            "changes_over_time": "Continued refusal or inability to take oral medications; her ability to take oral medications decreased and she became increasingly less verbally responsive."
+        },
+        {
+            "procedure_name": "Assessment of Eating Difficulties",
+            "date": "Not specified",
+            "findings": "Noted difficulty eating, including pushing food away and refusal to swallow.",
+            "changes_over_time": "Eating problems persisted after her diabetic hyperosmolar coma."
+        },
+        {
+            "procedure_name": "Discussion about Goals of Care",
+            "date": "Not specified",
+            "findings": "Agreement on comfort care, including a do not resuscitate order, but uncertainty about feeding tube.",
+            "changes_over_time": "Eventually, a decision to remove the feeding tube was made after four years of use."
+        }
+    ]
+}

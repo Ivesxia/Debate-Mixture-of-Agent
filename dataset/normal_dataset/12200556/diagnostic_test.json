@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematologic Laboratory Values",
+            "date": "Not specified",
+            "findings": "Hematocrit: 36.1%; Mean corpuscular volume: 87 µm3; Erythrocyte sedimentation rate: 8 mm/hr; White-cell count: 6200 per mm3; Differential count: neutrophils 47%, lymphocytes 41%, monocytes 5%, eosinophils 2%, basophils 1%; Platelet count: 222,000 per mm3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Chemical Values",
+            "date": "Not specified",
+            "findings": "Urea nitrogen: Normal; Creatinine: Normal; Glucose: Normal; Calcium: Normal; Phosphorus: Normal; Magnesium: Normal; Electrolytes: Normal; Ammonia: 35 µmol/liter; Lactic acid: 1.9 mmol/liter; Pyruvate: 0.82 mg/dl; Valproic acid: <5 µg/ml.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar Puncture",
+            "date": "Not specified",
+            "findings": "Appearance of fluid: clear, colorless; Cells: 2 per mm3 (1 red cell, 1 lymphocyte); Glucose: 68 mg/dl; Protein: total 17 mg/dl with albumin 10.4 mg/dl; IgG: 1.1 mg/dl; Pyruvate: 0.47 mg/dl; Lactic acid: 1.1 mmol/liter; Microscopical examination: no microorganisms; Culture: no organisms.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Diffuse cerebral and cerebellar atrophy; poorly defined band of increased signal intensity in the periventricular white matter on T1-weighted images; slight enlargement of the lateral ventricle and cisterna magna; cerebellum appeared intact.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cranial MRI",
+            "date": "Not specified",
+            "findings": "Poorly demarcated, periventricular, band-like signal present bilaterally that was isointense in relation to cortical gray matter on all imaging sequences; slight prominence of the ventricles, cisterns, and sulci.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Video Electroencephalographic Monitoring",
+            "date": "Not specified",
+            "findings": "Frequent bursts of a frontally predominant 2-Hz spike and slow-wave discharges with amplitude about 500 µV; slight background slowing of theta waves.",
+            "changes_over_time": "Frequency of the spike–wave activity increased with sleep."
+        },
+        {
+            "procedure_name": "Visual Evoked Potentials",
+            "date": "Not specified",
+            "findings": "Positive component with amplitude 22 to 24 µV occurring at about 90 msec.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Somatosensory Evoked Potentials",
+            "date": "Not specified",
+            "findings": "Central conduction time: 9 msec; N19–P22 amplitude: 20 µV on left-sided stimulation and 30 µV on right-sided stimulation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroretinography",
+            "date": "Not specified",
+            "findings": "Attenuated responses to stimulation consistent with advanced diffuse retinal degenerations affecting cone photoreceptor function.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of Left Quadriceps Muscle and Sural Nerve",
+            "date": "Not specified",
+            "findings": "Slight variation in size of myofibers with increased lysosomal activity; ultrastructural examination revealed membrane-bound curvilinear bodies and lamellar membranous bodies.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Amniocentesis",
+            "date": "Not specified",
+            "findings": "Granular deposits and curvilinear bodies within cells tentatively identified as macrophages.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

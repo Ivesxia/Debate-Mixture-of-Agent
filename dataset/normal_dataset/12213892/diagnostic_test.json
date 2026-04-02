@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma Cortisol",
+            "date": "Not specified",
+            "findings": "Morning plasma cortisol was less than 27 nmol/liter and did not rise in response to iv administration of 250 µg synthetic ACTH-(1-24).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma ACTH",
+            "date": "Not specified",
+            "findings": "Markedly elevated at 252 and 142 pmol/liter on two separate occasions (normal range, 2-11 pmol/liter).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma ACTH",
+            "date": "Not specified",
+            "findings": "Plasma ACTH was more than 330 pmol/liter on two occasions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma ACTH",
+            "date": "At 19 months of age",
+            "findings": "Greater than 330 pmol/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma Cortisol",
+            "date": "At 19 months of age",
+            "findings": "Low at 27 and 55 nmol/liter on two occasions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Baseline Plasma ACTH",
+            "date": "At 4 3/12 years of age",
+            "findings": "330 pmol/liter (1500 ng/liter) 6 hours after hydrocortisone dose.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma Cortisol",
+            "date": "At 4 3/12 years of age",
+            "findings": "Less than 27 nmol/liter.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Hydrocortisone Administration",
+            "date": "Not specified",
+            "findings": "The patient responded well to iv saline, glucose and hydrocortisone during an episode of nausea, vomiting, dehydration, hyponatremia, hypoglycemia, and a grand mal seizure.",
+            "changes_over_time": "He has done well on replacement doses of hydrocortisone, with stress doses at the time of illness."
+        }
+    ]
+}

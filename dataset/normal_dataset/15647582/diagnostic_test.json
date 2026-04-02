@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal levels of blood glucose, electrolytes, calcium, phosphorus, magnesium, protein, amylase, lipase, and lactic dehydrogenase were found, as well as normal results from renal- and liver-function tests.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan and MRI of the brain",
+            "date": "Not specified",
+            "findings": "Two enhancing brain masses, one expanding and infiltrating the splenium of the corpus callosum and spreading into the parietal white matter bilaterally; a smaller mass in the right temporal and parietal lobes connecting with the main mass. Lesions were isodense with respect to gray matter before contrast and enhanced intensely and uniformly after contrast. Initially isodense on CT; after contrast, intensely and uniformly enhanced with linear structures indicating spread through the Virchow–Robin spaces.",
+            "changes_over_time": "MRI scans obtained two weeks after the initiation of high-dose methotrexate showed a profound early radiographic response, with the splenial mass markedly decreased in size. Significant reduction in size, enhancement, and mass effect observed after treatment with high-dose methotrexate, with complete radiographic response six months later."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Two weeks after treatment initiation",
+            "findings": "Marked decrease in size, enhancement, and mass effect of the splenial mass; adjacent edema and mass effect diminished.",
+            "changes_over_time": "Complete radiographic response after six months where earlier abnormal signals completely resolved."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Approximately four and a half years after initial presentation",
+            "findings": "Showed recurrent primary CNS lymphoma with a new mass in the splenium of the corpus callosum, mildly hyperintense on T2-weighted MRI and enhancing after contrast on T1-weighted MRI.",
+            "changes_over_time": "Recurrence of primary CNS lymphoma identified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "stereotactic biopsy",
+            "date": "Not specified",
+            "findings": "Intraoperative analysis of a frozen section confirmed the presence of tumor and suggested that it was lymphoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "lumbar puncture",
+            "date": "Not performed",
+            "findings": "Not applicable",
+            "changes_over_time": "Not applicable"
+        }
+    ]
+}

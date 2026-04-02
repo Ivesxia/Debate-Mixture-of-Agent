@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Tongue biopsy",
+            "date": "Not specified",
+            "findings": "The biopsy showed an infiltrate of mononuclear inflammatory cells that extended from the mucosal–submucosal junction to the skeletal muscle fibers. The overlying mucosa was focally ulcerated. The mixed inflammatory infiltrate included histiocytes, lymphocytes, plasma cells, with numerous small blood vessels with plump endothelial cells. The biopsy contained clusters of epithelioid histiocytes, and treponemal forms were confirmed positive for T. pallidum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rapid plasma reagin test",
+            "date": "Not specified",
+            "findings": "Initial test was positive at a titer of 1:64, confirming the diagnosis of syphilis.",
+            "changes_over_time": "Repeat test showed a titer of 1:4; Follow-up test was 1:4, down from 1:64."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A well-defined, low-density lesion on the ventral surface of the left tongue with little surrounding enhancement; soft-tissue densities within both valleculae interpreted as hyperplastic lingual tonsils; multiple bilateral enlarged cervical lymph nodes, up to 2.3 cm in the greatest dimension; mild mucosal thickening in the alveolar recesses of the maxillary sinuses.",
+            "changes_over_time": "The lesion slightly increased in size."
+        }
+    ],
+    "other_examinations": []
+}

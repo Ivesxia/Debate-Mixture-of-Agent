@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cardiac biomarkers",
+            "date": "Not specified",
+            "findings": "Hemoglobin: 11.1 g/dL; platelet count: 190,000/mm³; white cell count: 10,300/mm³; serum creatinine: 0.7 mg/dL; blood urea nitrogen: 17 mg/dL; blood glucose: 106 mg/dL; creatine kinase: 135 IU/L (normal range, 26 to 180); creatine kinase MB: 14.1 ng/mL (normal range, 0 to 4.9); serum troponin I: 4.23 ng/mL (normal value, <0.30).",
+            "changes_over_time": "The cardiac biomarker levels decreased from the peak values noted at admission."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiography",
+            "date": "Not specified",
+            "findings": "Normal mediastinum, small bilateral pleural effusions, and Kerley’s B lines compatible with mild interstitial pulmonary edema.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "On third hospital day",
+            "findings": "Ejection fraction of 35%; moderate mitral regurgitation; mild ventricular systolic dysfunction with akinesis of the apex, mid anterior wall, mid anteroseptum, mid septum, and mid posterior wall.",
+            "changes_over_time": "A repeat echocardiogram one month after discharge showed left ventricular hypertrophy with normal left ventricular function, estimated ejection fraction of 75%, and resolution of the mitral regurgitation."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "One month after discharge",
+            "findings": "Left ventricular hypertrophy with normal left ventricular function; estimated ejection fraction of 75%; resolution of the mitral regurgitation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coronary angiography",
+            "date": "Not specified",
+            "findings": "Minimal luminal irregularities with no evidence of plaque rupture or thrombus.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm; ST-segment elevations of 1 to 2 mm in leads V2 to V4, with a biphasic T wave in V3; and deep, symmetric T-wave inversions in leads V4 to V6.",
+            "changes_over_time": "A repeat electrocardiogram showed persistent ST-segment elevation and T-wave inversions."
+        },
+        {
+            "procedure_name": "Left heart catheterization",
+            "date": "Not specified",
+            "findings": "Left ventricular end-diastolic pressure: 30 mm Hg (normal range, 5 to 15); left ventricular systolic pressure: 123 mm Hg; gradient between aortic and left ventricular pressure: 49 mm Hg.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

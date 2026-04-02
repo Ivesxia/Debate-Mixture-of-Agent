@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Fibrinogen level testing",
+            "date": "2006",
+            "findings": "Preoperatively, fibrinogen level was increased to >1 g/L before anesthesia. Postoperatively on the fourth day, fibrinogen level was 0.3 g/L; subsequently maintained at a minimum of 0.5 g/L.",
+            "changes_over_time": "Fibrinogen levels were monitored during the recovery and an eighteen-week monitoring period, showing a minimum of 0.3 g/L (early postoperative) and later maintained at ≥0.5 g/L, with a peak at 1.4 g/L. Levels varied according to treatment adjustments."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Biplanar radiographs",
+            "date": "2006",
+            "findings": "Severe degenerative arthritis according to the modified Arnold and Hilgartner classification of hemophiliac arthropathy, advanced joint-space narrowing on the ulnar side, complete collapse on the radial side, substantial elbow deformity, especially of the radial head with large osteophytes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative radiographs",
+            "date": "2006",
+            "findings": "Proper positioning of the implant with no signs of loosening.",
+            "changes_over_time": "At the one and two-year follow-up visits, radiographs showed a satisfactory position of the implant with no signs of loosening."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "open elbow synovectomy",
+            "date": "1991",
+            "findings": "Decreased frequency of joint bleeding substantially.",
+            "changes_over_time": "Left elbow became increasingly symptomatic secondary to recurrent hemarthroses."
+        },
+        {
+            "procedure_name": "total elbow arthroplasty",
+            "date": "2006",
+            "findings": "Severe degenerative arthritis with complete loss of articular cartilage.",
+            "changes_over_time": "Postoperative range of motion showed flexion of 140° and extension loss of 10°; at six months it plateaued with flexion of 135° and loss of extension of 30° without loss of range of motion at one and two-year follow-ups."
+        }
+    ]
+}

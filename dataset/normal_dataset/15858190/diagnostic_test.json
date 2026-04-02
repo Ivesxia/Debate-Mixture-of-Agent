@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Laboratory tests",
+            "date": "Not specified.",
+            "findings": "The results of routine laboratory tests were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic testing (NF1 gene)",
+            "date": "Not specified.",
+            "findings": "No alterations found in the NF1 gene by protein-truncation testing; detected mutation G3827A, corresponding to substitution of glutamine for arginine at residue 1276 in the NF1 gene.",
+            "changes_over_time": "Same mutation found in the nephew."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph of the left knee",
+            "date": "Not specified.",
+            "findings": "Described as tumors.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of the left leg/sciatic nerve",
+            "date": "Not specified.",
+            "findings": "Enhancing lesion, 2 cm in diameter, on the sciatic nerve, extending from the ischial tuberosity to the deep peroneal nerve; enlargement of the sciatic nerve with typical appearance of neurofibroma.",
+            "changes_over_time": "Repeated MRI study showed that the thickening of the sciatic nerve increased in diameter to 3.6 cm; subsequent MRI showed increased nerve thickening and cystic changes; subsequent MRI scanning revealed more widespread disease with multiple tumors of cervical nerve roots."
+        },
+        {
+            "procedure_name": "MRI scanning of the brain and cervical, thoracic, and lumbar spine",
+            "date": "Three months later",
+            "findings": "No abnormalities of the brain; bilateral enhancing lesions in all cervical neural foramina, with cord compression at C1–2, C2–3, and C4–5.",
+            "changes_over_time": "Increased pain and foot drop on the left developed."
+        },
+        {
+            "procedure_name": "MRI of the cervical spine",
+            "date": "About one year after starting treatment with gabapentin",
+            "findings": "Bilateral enhancing tumors at each level with cord compression at C1–2 level. C4–5 cord was displaced into the right canal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "About one year after treatment",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the thoracic and lumbar spine",
+            "date": "Not specified.",
+            "findings": "Expanded nerve roots bilaterally at every level without cord compression; moderate stenosis of the canal at the L4–5 level.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomographic (CT) scan of the abdominal area",
+            "date": "Not specified.",
+            "findings": "Multiple tumors involving the pelvic and paraspinal nerves and multiple subcutaneous masses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Diagnostic MRIs through spine, lumbosacral plexus, and brain",
+            "date": "Not specified.",
+            "findings": "Large masses along multiple bilateral cervical nerve roots with severe compression of the cervical spinal cord at the C2 level.",
+            "changes_over_time": "Multiple neurogenic tumors consistent with neurofibromas or schwannomas."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified.",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the cervical spine",
+            "date": "Not specified.",
+            "findings": "Bilateral enhancing tumors at each level; presence of multiple mass lesions along the cervical spinal roots.",
+            "changes_over_time": "Weakness increased over a period of about a year and spread to include his right leg and arm."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified.",
+            "findings": "Diagnosed von Recklinghausen’s neurofibromatosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laminectomy of C3–6",
+            "date": "Not specified.",
+            "findings": "Revealed large extradural tumors; all tumors were neurofibromas.",
+            "changes_over_time": "Three months later, the patient’s pain had diminished and his gait had improved, but a new right foot drop developed."
+        }
+    ]
+}

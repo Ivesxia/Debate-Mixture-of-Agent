@@ -1,0 +1,109 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "April 2005",
+            "findings": "26 U/L",
+            "changes_over_time": "Increased to 245 U/L on 18 January 2006, 940 U/L on 3 March 2006, then decreased to 369 U/L on 16 March 2006, and further decreased to 226 U/L on 21 March 2006."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "18 January 2006",
+            "findings": "245 U/L",
+            "changes_over_time": "Increased from 26 U/L in April 2005; further increased to 940 U/L on 3 March 2006; then decreased to 369 U/L on 16 March 2006 and 226 U/L on 21 March 2006."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "3 March 2006",
+            "findings": "940 U/L",
+            "changes_over_time": "Increased from 26 U/L in April 2005 and 245 U/L on 18 January 2006; decreased to 369 U/L on 16 March 2006 and 226 U/L on 21 March 2006."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "16 March 2006",
+            "findings": "369 U/L",
+            "changes_over_time": "Decreased from 940 U/L on 3 March 2006; further decreased to 226 U/L on 21 March 2006."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "21 March 2006",
+            "findings": "226 U/L",
+            "changes_over_time": "Decreased from 369 U/L on 16 March 2006 following prior peak of 940 U/L on 3 March 2006."
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "April 2005",
+            "findings": "0.3 mg/dL",
+            "changes_over_time": "Increased to 0.4 mg/dL on 18 January 2006, 2.1 mg/dL on 3 March 2006, peaked at 17.9 mg/dL on 21 March 2006, and decreased to 2 mg/dL on 21 April 2006."
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "18 January 2006",
+            "findings": "0.4 mg/dL",
+            "changes_over_time": "Increased from 0.3 mg/dL in April 2005; further increased to 2.1 mg/dL on 3 March 2006; peaked at 17.9 mg/dL on 21 March 2006; decreased to 2 mg/dL on 21 April 2006."
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "3 March 2006",
+            "findings": "2.1 mg/dL",
+            "changes_over_time": "Increased from 0.3 mg/dL in April 2005 and 0.4 mg/dL on 18 January 2006; peaked at 17.9 mg/dL on 21 March 2006; decreased to 2 mg/dL on 21 April 2006."
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "21 March 2006",
+            "findings": "17.9 mg/dL",
+            "changes_over_time": "Peaked at 17.9 mg/dL; decreased to 2 mg/dL on 21 April 2006; prior values were 0.3 mg/dL in April 2005 and 0.4 mg/dL on 18 January 2006, and 2.1 mg/dL on 3 March 2006."
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "21 April 2006",
+            "findings": "2 mg/dL",
+            "changes_over_time": "Decreased from peak of 17.9 mg/dL on 21 March 2006; prior values included 0.3 mg/dL in April 2005, 0.4 mg/dL on 18 January 2006, and 2.1 mg/dL on 3 March 2006."
+        },
+        {
+            "procedure_name": "Antinuclear Antibody (ANA)",
+            "date": "Not specified",
+            "findings": "1:160",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anti-Smooth Muscle Antibody",
+            "date": "Not specified",
+            "findings": "1:160",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "IgG Level",
+            "date": "Not specified",
+            "findings": "2640 mg/dL",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "International Normalized Ratio (INR)",
+            "date": "Not specified",
+            "findings": "1.5",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Panlobular hepatitis with lobular disarray, multifocal bridging necrosis, focal pan-acinar necrosis, and lobular collapse. Predominantly lymphocytic infiltrate with plasma cells and some eosinophils.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF test",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

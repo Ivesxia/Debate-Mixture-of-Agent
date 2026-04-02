@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Triglycerides (TG)",
+            "date": "Not specified",
+            "findings": "Pre-splenectomy: 2.09 mmol/L; Post-splenectomy: 7.27 mmol/L; 3 months post-splenectomy: 2.31 mmol/L; 1 year post-splenectomy: 7.27 mmol/L.",
+            "changes_over_time": "TG increased markedly from 2.09 mmol/L pre-splenectomy to 7.27 mmol/L post-splenectomy, then decreased to 2.31 mmol/L 3 months after treatment."
+        },
+        {
+            "procedure_name": "Total Cholesterol (TC)",
+            "date": "Not specified",
+            "findings": "Pre-splenectomy: 2.32 mmol/L; Post-splenectomy: 5.17 mmol/L; 3 months post-splenectomy: 6.56 mmol/L; 1 year post-splenectomy: 5.17 mmol/L.",
+            "changes_over_time": "TC increased from 2.32 mmol/L pre-splenectomy to 5.17 mmol/L post-splenectomy, then rose further to 6.56 mmol/L after 3 months on treatment."
+        },
+        {
+            "procedure_name": "High-Density Lipoprotein Cholesterol (HDL-C)",
+            "date": "Not specified",
+            "findings": "Pre-splenectomy: 0.54 mmol/L; Post-splenectomy: 0.59 mmol/L; 3 months post-splenectomy: 0.85 mmol/L; 1 year post-splenectomy: 0.49 mmol/L.",
+            "changes_over_time": "HDL-C fluctuated, initially increasing after splenectomy then decreasing slightly at 1 year."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "Not specified",
+            "findings": "121 U/L (normal, 58–116).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lipoprotein Analysis",
+            "date": "Not specified",
+            "findings": "Post-splenectomy: increased b-VLDL; VLDL-C/plasma TG ratio: 0.21.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma ApoE Concentration",
+            "date": "Not specified",
+            "findings": "Pre-treatment: 11.5 mg/dL (normal mean, 5.1 ± 1.6).",
+            "changes_over_time": "Decreased to 7.7 mg/dL after treatment."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT of the abdomen",
+            "date": "Not specified",
+            "findings": "Splenomegaly and fatty infiltration of the liver. Spleen of generous size with an estimated volume of 523 cc.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electron Beam CT scan of the heart",
+            "date": "Not specified",
+            "findings": "One dominant focus of calcification in the left anterior descending coronary artery.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Splenectomy",
+            "date": "Not specified",
+            "findings": "Presence of sea-blue histiocytes in the spleen, spleen weighed 1200 g (normal, 70–250 g), and red pulp markedly expanded by foamy histiocytes.",
+            "changes_over_time": "Increased triglyceride levels from 2.09 mmol/L presplenectomy to 7.27 mmol/L one year post-splenectomy."
+        },
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Severe macrovesicular steatosis without fibrosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Normocellular marrow.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

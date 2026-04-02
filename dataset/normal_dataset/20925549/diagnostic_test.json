@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count 2900 per cubic millimeter (low); hematocrit 36.1%; mean corpuscular volume 102 fl; platelet count 149,000 per cubic millimeter; peripheral blood smear showed occasional schistocytes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Creatinine 0.93 mg per deciliter [82.2 μmol per liter] (normal).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes, Aminotransferases, and Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "Electrolyte, aminotransferase, and alkaline phosphatase levels were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyrotropin",
+            "date": "Not specified",
+            "findings": "Thyrotropin level 1.23 mIU per milliliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Albumin",
+            "date": "Not specified",
+            "findings": "Albumin level 3.9 g per deciliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "Not specified",
+            "findings": "Total bilirubin level 1.9 mg per deciliter (elevated; normal range up to 1.2 mg per deciliter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Iron and Total Iron-Binding Capacity",
+            "date": "Not specified",
+            "findings": "Serum iron level 108 μg per deciliter; total iron-binding capacity 288 μg per deciliter; ferritin level 118 μg per deciliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "International Normalized Ratio (INR)",
+            "date": "Not specified",
+            "findings": "INR 2.0.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Immunofixation",
+            "date": "Not specified",
+            "findings": "Monoclonal IgG lambda spike 0.4 g per deciliter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Free Light-Chain Assay",
+            "date": "Not specified",
+            "findings": "Lambda light chains 199 mg per liter (elevated); normal kappa light level 11.8; kappa:lambda ratio 0.06 (abnormal).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Moderate concentric left ventricular thickening (1.5 cm); ejection fraction 50%. Right ventricle mildly enlarged and hypokinetic, with a thickened free wall. Severe biatrial enlargement. St. Jude mitral-valve prosthesis well seated with a mean gradient of 5 mm Hg (normal) and minimal mitral regurgitation. Mild aortic insufficiency and moderate tricuspid regurgitation. Inferior vena cava was dilated and nonpulsatile. Mild-to-moderate pulmonary hypertension.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac catheterization",
+            "date": "Not specified",
+            "findings": "Chronically occluded, well-collateralized posterior descending artery and diffuse, nonobstructive coronary artery disease. Elevated biventricular filling pressures. Rapid y descent in the right atrial pressure tracing. Near equalization of diastolic pressures. Concordant respiratory variation of right and left ventricular pressures.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation with a slow ventricular response; low voltage in limb leads; rightward axis; poor R-wave progression with clockwise rotation; diffuse nonspecific T-wave changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of the Right Ventricular Myocardium",
+            "date": "Not specified",
+            "findings": "Amyloid deposition (positive staining with both sulfated Alcian blue and Congo red), with no evidence of myocarditis, granulomas, or iron deposition.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Subcutaneous Fat Sample Biopsy",
+            "date": "Not specified",
+            "findings": "Positive for anti-lambda staining; negative for kappa and transthyretin staining, confirming the diagnosis of AL amyloidosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "Hypocellular marrow (<20% cellularity). Plasma cells constituted 20 to 30% of all cells and were seen singly and in small clusters. Monoclonal IgG lambda spike.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

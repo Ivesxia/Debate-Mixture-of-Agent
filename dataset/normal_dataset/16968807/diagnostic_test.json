@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "GHRH infusion test",
+            "date": "Not specified",
+            "findings": "GH peak value: less than 10.05 ng/ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Basal plasma ACTH and cortisol measurements",
+            "date": "Not specified",
+            "findings": "ACTH: within normal range (10–50 pg/ml); Cortisol: within normal range (210–560 nmol/liter).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CRH test",
+            "date": "Not specified",
+            "findings": "No responses of ACTH and cortisol.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "LHRH test",
+            "date": "Not specified",
+            "findings": "Normal responses of LH and FSH after GnRH provocative test; Basal testosterone level: Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Basal thyroid hormone levels and TSH concentration measurement",
+            "date": "Not specified",
+            "findings": "Basal free T3: 1.24 pmol/liter (normal range 3.0–9.0 pmol/liter); Basal free T4: 8.78 pmol/liter (normal range 10–30 pmol/liter); TSH: 0.05 IU/ml (normal range 0.2–6.0 mIU/liter).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "TRH test",
+            "date": "Not specified",
+            "findings": "TSH and PRL measurements showed no responses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum basal levels of GH, PRL, and TSH measurement",
+            "date": "Not specified",
+            "findings": "All undetectable; GH: less than 10.05 ng/ml, PRL: 1.0 ng/ml, TSH: 0.05 IU/ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GH response study",
+            "date": "Not specified",
+            "findings": "Undetectable serum levels of GH at baseline (<0.05 ng/ml) and blunted GH responses to insulin and arginine stimulation tests.",
+            "changes_over_time": "GH therapy administered from 4.8 to 18 years of age; specific changes in GH levels over time not mentioned."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Hypoplastic anterior pituitary gland.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "POU1F1 gene analysis",
+            "date": "Not specified",
+            "findings": "Novel homozygous mutation identified in exon 4 (S179R).",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

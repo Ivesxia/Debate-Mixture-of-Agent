@@ -1,0 +1,24 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal fluid (CSF) analysis",
+            "date": "Not specified",
+            "findings": "Protein 1.96 mg/dL; glucose 6.0 mmol/L; polymorphs 3 cells per μL; lymphocytes 57 cells per μL. VDRL: Positive (1:2); TPHA: Positive. High protein concentration and lymphocyte count; VDRL test on CSF was positive.",
+            "changes_over_time": "After 14 days of treatment, sensory symptoms had resolved; full recovery was noted at final follow-up in November 2010."
+        },
+        {
+            "procedure_name": "VDRL test",
+            "date": "Not specified",
+            "findings": "Positive in both CSF and serum (titre 1 to 128)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HIV ELISA",
+            "date": "November, 2010",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

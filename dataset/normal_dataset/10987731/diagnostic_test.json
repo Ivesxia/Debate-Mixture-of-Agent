@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "WBC count",
+            "date": "Not specified",
+            "findings": "Normal WBC and differential blood cell counts.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "Hematocrit of 33.2%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "Normal platelet count.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal electrolyte levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood urea nitrogen",
+            "date": "Not specified",
+            "findings": "Normal blood urea nitrogen levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Normal creatinine levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "Not specified",
+            "findings": "Normal lactate dehydrogenase level.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Prothrombin time",
+            "date": "Not specified",
+            "findings": "Normal prothrombin time.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Partial thromboplastin time",
+            "date": "Not specified",
+            "findings": "Normal partial thromboplastin time.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "Erythrocyte sedimentation rate of 34 mm/h.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "30 WBCs (88% lymphocytes), 6 RBCs, protein level of 40 mg/dL, glucose level of 72 mg/dL, elevated myelin basic protein level at 13.6 ng/mL (normal level !5 ng/mL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serology for B. henselae",
+            "date": "Not specified",
+            "findings": "Titers of IgG and IgM antibodies to B. henselae were 1:2048 and !1:20, respectively. Diagnosis confirmed through serology; elevated IgG and IgM titers.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Day of admission",
+            "findings": "Diffuse enlargement of the spinal cord, extending from the level of C2 to T10; consistent with a diffuse inflammatory process such as myelitis. Cord edema from C2 to T10.",
+            "changes_over_time": "Repeated MRI on day 2 of admission revealed decreased edema."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Day 2 of admission",
+            "findings": "Decreased edema compared to admission.",
+            "changes_over_time": "Decreased edema observed on Day 2 compared to admission."
+        },
+        {
+            "procedure_name": "CT",
+            "date": "Not specified",
+            "findings": "No evidence of acute hemorrhage.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Frozen-section biopsy",
+            "date": "Not specified",
+            "findings": "Led to earlier diagnosis of necrotizing fasciitis.",
+            "changes_over_time": "Statistically significant improvement in mortality compared with cases diagnosed on clinical grounds alone."
+        }
+    ]
+}

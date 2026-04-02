@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "WBC count",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemoglobin level",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gram stain",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bacterial culture",
+            "date": "Not specified",
+            "findings": "Positive for P. acnes after 10 days.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "At age 10",
+            "findings": "120 mm/h.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fibrinogen level",
+            "date": "At age 10",
+            "findings": "6.8 g/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "C-reactive protein level",
+            "date": "At age 10",
+            "findings": "55 mg/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Nitroblue tetrazolium test",
+            "date": "Not specified",
+            "findings": "Diagnosis of Chronic Granulomatous Disease (CGD)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bacterial culture",
+            "date": "At age 10 years for Patient 2",
+            "findings": "Bacterial cultures were positive for P. acnes after 10 days.",
+            "changes_over_time": "Isolate was resistant to cotrimoxazole, susceptible to penicillin, doxycycline, erythromycin, vancomycin, and rifampicin, complete clinical and biological remission achieved within 3 weeks."
+        },
+        {
+            "procedure_name": "Serologic testing for Aspergillus species",
+            "date": "At age 3 years for Patient 2",
+            "findings": "Results consistently negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serologic testing for Aspergillus species",
+            "date": "At age 10 years for Patient 2",
+            "findings": "Results consistently negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "At age 10",
+            "findings": "Mediastinal mass and later normal findings after treatment.",
+            "changes_over_time": "Normal findings reported at the end of treatment; Normal findings of chest tomodensitometry after treatment."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "liquid mass in the superior mediastinum",
+            "changes_over_time": "Normal findings of chest tomodensitometry after treatment"
+        },
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "At age 10 years",
+            "findings": "alveolar pneumonia of the middle lobe",
+            "changes_over_time": "Normal findings at the end of treatment and at the last follow-up visit 3 years later; Abnormal findings initially that normalized after treatment; Post-treatment and last follow-up visit three years later, normal findings."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Diagnostic aspiration",
+            "date": "Not specified",
+            "findings": "Direct bacterial examination showed many gram-positive bacilli identified as P. acnes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anatomy pathologic examination",
+            "date": "Not specified",
+            "findings": "Revealed fibrinous pleurisy and chronic inflammatory lesions of the lung.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

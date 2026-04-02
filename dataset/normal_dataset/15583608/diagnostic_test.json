@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Shave biopsy",
+            "date": "Not specified",
+            "findings": "Histologic analysis revealed changes consistent with the diagnosis of squamous cell carcinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Human papillomavirus testing / Polymerase chain reaction (HPV testing)",
+            "date": "Not specified",
+            "findings": "Polymerase chain reaction results proved to be negative. Results proved to be negative for human papillomavirus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Full-body computed tomography scan",
+            "date": "Not specified",
+            "findings": "Demonstrated no evidence of metastatic disease; no evidence of metastatic disease.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Mohs surgical technique for cancer removal",
+            "date": "Not specified",
+            "findings": "The procedure was performed to remove the penile carcinoma and the patient did not experience any post-procedural complications.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

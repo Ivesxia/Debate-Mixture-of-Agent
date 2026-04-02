@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA testing",
+            "date": "February 29, 2000",
+            "findings": "The twins matched at all loci studied in genetic testing, confirming that they were in fact identical twins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA testing",
+            "date": "September 5, 2001",
+            "findings": "Both patients were confirmed as monozygotic twins with DNA testing.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA testing",
+            "date": "October 17, 2006",
+            "findings": "The sisters were deemed monozygotic twins after DNA testing.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA testing",
+            "date": "Not specified",
+            "findings": "Confirmed that the twins were indeed identical twins, matching at all loci studied.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "BRCA1 and BRCA2 mutation testing",
+            "date": "Not specified",
+            "findings": "Test results were negative for BRCA1 or BRCA2 mutations in all three sets of twins.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Breast Imaging (Mammography/Ultrasound not explicitly stated)",
+            "date": "Not specified",
+            "findings": "The recipient twin had a history of stage II breast cancer and underwent a right mastectomy, followed by immediate reconstruction. Postoperative radiation therapy led to the exposure and infection of the silicone prosthesis.",
+            "changes_over_time": "No specific imaging findings over time described."
+        },
+        {
+            "procedure_name": "Breast Imaging (Mammography/Ultrasound not explicitly stated)",
+            "date": "Not specified",
+            "findings": "The recipient twin had a history of invasive carcinoma of the left breast treated with mastectomy, followed by postoperative chemotherapy.",
+            "changes_over_time": "Signs of ischemia were observed in the distal inferior lateral aspect of the flap, requiring debridement."
+        },
+        {
+            "procedure_name": "Breast Imaging (Mammography/Ultrasound not explicitly stated)",
+            "date": "Not specified",
+            "findings": "Recipient twin underwent left prophylactic mastectomy with implant reconstruction and later developed symptomatic capsular contracture.",
+            "changes_over_time": "The recipient twin exhibited contracture of the irradiated skin superiorly requiring flap revisions."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Breast reconstruction using perforator flaps",
+            "date": "February 29, 2000",
+            "findings": "Successful breast reconstruction using a DIEP flap from the donor twin with an uncomplicated postoperative course.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Breast reconstruction using SIEA flap",
+            "date": "September 5, 2001",
+            "findings": "Successful breast reconstruction with a SIEA flap; however, distal inferior lateral aspect showed signs of ischemia, requiring debridement.",
+            "changes_over_time": "Patient did very well after debridement and was discharged the following day."
+        },
+        {
+            "procedure_name": "Breast reconstruction using bilateral DIEP flaps",
+            "date": "October 17, 2006",
+            "findings": "Successful bilateral breast reconstruction with two DIEP flaps from the donor twin, both sisters were discharged postoperatively without complication.",
+            "changes_over_time": "Three months post-operation, recipient twin required bilateral nipple reconstruction and flap revisions due to contracture."
+        },
+        {
+            "procedure_name": "Fat grafting",
+            "date": "Three months post initial procedure",
+            "findings": "Fat harvested from the donor twin and injected into the recipient twin's left reconstructed breast for contour correction.",
+            "changes_over_time": "Estimated a 40 percent take of the fat graft at 11 months post-operation."
+        }
+    ]
+}

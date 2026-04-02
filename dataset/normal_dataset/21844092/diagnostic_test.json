@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete blood count, electrolytes, and renal blood tests",
+            "date": "Not specified",
+            "findings": "All normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Hyperdynamic, small left ventricle (35 mm at end diastole) with ejection fraction of 81%. Asymmetrical septal hypertrophy (septal thickness 17 mm, posterior wall thickness 12 mm). Late-peaking left ventricular outflow tract (LVOT) gradient of 129 mm Hg at rest, increasing to 185 mm Hg with Valsalva maneuver. Moderate to severe posterolaterally directed mitral regurgitation due to systolic anterior motion of the mitral valve. Tricuspid aortic valve with thickening and calcification of leaflets, resulting in restricted aortic opening (peak gradient 44 mm Hg, mean gradient 27 mm Hg, valve area 1.4 cm²). Left atrial enlargement.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cardiac catheterization",
+            "date": "Not specified",
+            "findings": "Right-sided pressures: right atrial pressure 8 mm Hg; right ventricular pressure 35/10 mm Hg; pulmonary artery pressure 35/15 mm Hg; pulmonary capillary wedge pressure 15 mm Hg. Left-sided catheterization: LV apex pressure 160/21 mm Hg; LVOT pressure 141/21 mm Hg; ascending aortic pressure 126/65 mm Hg. Peak-to-peak gradients: 19 mm Hg within the LV cavity and 15 mm Hg at the aortic valve. Brockenbrough sign is present. Presence of dynamic LVOT obstruction.",
+            "changes_over_time": "Gradient at rest is markedly less than that seen on echocardiography, which is common due to variability in LVOT gradient. LVOT gradient increases to 105 mm Hg with the Valsalva maneuver."
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "Not specified",
+            "findings": "Did not demonstrate ventricular tachycardia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, left atrial enlargement, left-axis deviation, left ventricular hypertrophy by Sokolow-Lyon criteria (R in aVL >11 mm) with repolarization abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Septal myectomy",
+            "date": "Not specified",
+            "findings": "Pathology of the hypertrophied septum notable for myocyte disarray, interstitial fibrosis, and arterial hyperplasia consistent with hypertrophic cardiomyopathy (HCM).",
+            "changes_over_time": "Postoperatively, complete resolution of dyspnea on exertion noted."
+        }
+    ]
+}

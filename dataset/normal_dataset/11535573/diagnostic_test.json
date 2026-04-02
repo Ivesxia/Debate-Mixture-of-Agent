@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum electrolyte levels",
+            "date": "Not specified",
+            "findings": "Sodium, potassium, magnesium, and calcium levels were in the normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic analysis of SCN5A gene",
+            "date": "Not specified",
+            "findings": "An abnormal migration pattern in exon 23 of the SCN5A gene was identified. A G-to-C transversion leading to a heterozygous missense mutation (Ala1330Pro) in exon 23 of the SCN5A gene was identified and was absent in both parents, suggesting a de novo origin.",
+            "changes_over_time": "Subsequent analyses confirmed the absence of this mutation in the parents."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Day 1",
+            "findings": "Sinus rhythm with normal QTc interval of 410 ms.",
+            "changes_over_time": "A subsequent ECG on day 5 showed marked QTc prolongation."
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Day 5",
+            "findings": "Marked QTc prolongation to 600 ms; polymorphic ventricular tachyarrhythmias documented (soon after birth).",
+            "changes_over_time": "Initially, sinus rhythm with normal QTc interval (410 ms) was noted on day 1; subsequently, a prolonged QTc interval was found that persisted."
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "Not specified",
+            "findings": "Documented T-wave alternans and increased QT dispersion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Home monitor recording",
+            "date": "9 weeks",
+            "findings": "Recorded fatal nonterminating tachyarrhythmia with heart rate of 300 bpm.",
+            "changes_over_time": "Recurrent bradycardias with heart rate of 60 bpm were documented before the lethal event."
+        }
+    ]
+}

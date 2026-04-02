@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma IGF-I",
+            "date": "Not specified",
+            "findings": "3.8 n mol/liter (/H110025.6 SDS)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma prolactin",
+            "date": "At age 16",
+            "findings": "1.4 U/liter (normal value /H110210.3 U/liter). Elevated plasma prolactin level measured at 1.4 U/liter at age 16.",
+            "changes_over_time": "At age 30, serum prolactin was markedly elevated at 110 U/liter."
+        },
+        {
+            "procedure_name": "Plasma prolactin",
+            "date": "At age 30",
+            "findings": "110 (five times the upper limit of normal). 110 U/liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Growth hormone (GH) response to GHRH",
+            "date": "Not specified",
+            "findings": "25 /H9262g/liter (considered to be a normal response)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Maximal GH response after GHRH-arginine",
+            "date": "At age 30",
+            "findings": "29.4 mU/liter (11.3 ng/ml), considered to be normal response",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Maximal GH response after insulin",
+            "date": "At age 30",
+            "findings": "37.0 mU/liter, which is also considered to be a normal response",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Basal GH level",
+            "date": "At age 30",
+            "findings": "0.33 mU/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-I during GH treatment",
+            "date": "Not specified",
+            "findings": "5.8 nmol/liter (/H110024.7 SDS). IGF-I levels increased slightly during treatment with recombinant human GH.",
+            "changes_over_time": "Slight increase during treatment but did not significantly improve growth rate. IGF-I levels increased only slightly to 5.8 nmol/liter after treatment."
+        },
+        {
+            "procedure_name": "Circulating levels of IGF-I, IGF-II, IGFBP-3, ALS",
+            "date": "At age 30",
+            "findings": "Markedly reduced levels of IGF-I, IGF-II, IGFBP-3, and ALS. IGFBP-3: 0.18 mg/liter (/H1100212.4 SDS). Acid-labile subunit (ALS): 0.7 mg/liter (/H110027.0 SDS).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGFBP-1",
+            "date": "At age 30",
+            "findings": "31 ng/liter",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "No abnormalities in the pituitary and hypothalamus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Skin biopsy revealed a homozygous frameshift mutation in the STAT5b gene.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western Blotting",
+            "date": "Not specified",
+            "findings": "Total STAT5b could not be detected in protein extracts from the patient’s fibroblasts, indicating the protein is biologically inactive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bromocriptine treatment for prolactin",
+            "date": "Not specified",
+            "findings": "Serum prolactin decreased (/H110210.05 U/liter) after starting bromocriptine 2.5 mg/d",
+            "changes_over_time": "Decreased serum prolactin level noted after treatment"
+        }
+    ]
+}

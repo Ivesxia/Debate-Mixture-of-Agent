@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urine Culture",
+            "date": "Not specified",
+            "findings": "A few mixed bacteria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Analysis",
+            "date": "Not specified",
+            "findings": "Urine was red and cloudy, positive (+++) for bile and albumin, positive (++) for ketones; sediment contained 5 to 10 white cells, innumerable red cells, and moderate numbers of bacteria per high-power field.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hematocrit 39.3%; WBC count 9,400 per cubic millimeter with 79% neutrophils, 17% lymphocytes, 3% monocytes, and 1% eosinophils; platelet count 303,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "119 mg per deciliter (6.6 mmol per liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total Protein",
+            "date": "Not specified",
+            "findings": "8.5 g per deciliter (albumin 4.6 g per deciliter; globulin 3.9 g per deciliter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase (ALT)",
+            "date": "Not specified",
+            "findings": "45 U per liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hepatitis B Antigen Test",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antibodies to Hepatitis B Antigen Test",
+            "date": "Not specified",
+            "findings": "Positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alpha-Fetoprotein",
+            "date": "Not specified",
+            "findings": "4.0 IU per milliliter (normal value, less than 11.0 IU per milliliter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Quantitative Hepatitis B Virus DNA Test",
+            "date": "Not specified",
+            "findings": "0.360 pg per milliliter (normal value, less than 0.01).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Hepatic Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Areas of signal loss with irregular contours consistent with fatty infiltration, predominantly affecting the right lobe. No focal hepatic lesions or abnormal enhancement seen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal pelvic computed tomographic (CT) examination",
+            "date": "Not specified",
+            "findings": "Kidneys and ureters normal, no renal, ureteral, or bladder stones, presence of heterogeneous, mixed-attenuation, nonenhancing debris in both dependent and nondependent portions of the bladder, mass in the dome of the bladder found to be 3 to 4 cm in diameter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up MRI scan",
+            "date": "Not specified",
+            "findings": "Small (8-mm) area of residual tumor.",
+            "changes_over_time": "Subsequently excised completely by partial cystectomy."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cystoscopy",
+            "date": "Not specified",
+            "findings": "Several clots were identified in the bladder and removed; a mass, 3 to 4 cm in diameter, was seen in the dome of the bladder.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transurethral Resection",
+            "date": "Not specified",
+            "findings": "Microscopical examination showed a variably cellular proliferation of mesenchymal cells against an edematous background, typical of inflammatory pseudotumor.",
+            "changes_over_time": "A follow-up MRI scan showed a small (8-mm) area of residual tumor, which was subsequently excised completely by partial cystectomy."
+        }
+    ]
+}

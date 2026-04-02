@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma Methylmalonic Acid Measurement",
+            "date": "Not specified",
+            "findings": "Plasma methylmalonic acid measured at 45–147 µmol/L (normal range: 0.08–0.28 µmol/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Methylmalonic Acid Measurement",
+            "date": "Not specified",
+            "findings": "Urine methylmalonic acid measured at 797 mmol/mol creatinine (normal range: 0.0–3.6 mmol/mol creatinine).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Holomutase Activity in Fibroblasts",
+            "date": "Not specified",
+            "findings": "Holomutase activity in fibroblasts: B12 supplemented 55 pmol/min/mg protein (normal range: 271–993 pmol/min/mg protein); Ado-Cbl supplemented 88 pmol/min/mg protein (normal range: 585–2,090 pmol/min/mg protein).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Renal ultrasound",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Exercise test",
+            "date": "Not specified",
+            "findings": "Reduced maximum workload of 80 W (normal value: 234 ± 110 W; normal value in age-matched men: 234 W) and reduced maximal oxygen uptake of 18 mL/kg/min (normal value: 35 to 45 mL/kg/min). Baseline plasma lactate values ranged from 1.0 to 2.2 mmol/L. Maximal exercise at 80 W evoked increases in plasma lactate to 8.1 and 11.2 mmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Not specified",
+            "findings": "Histology of a needle biopsy from the vastus lateralis muscle showed widespread subsarcolemmal accumulation of mitochondria (SSAM) in more than 5% of muscle fibers, bordering ragged red and blue fibers.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Glucose",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Kidney Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Prostate-Specific Antigen (PSA)",
+            "date": "Not specified",
+            "findings": "9.4 ng/mL (high; reference range: 0.0 to 4.0)",
+            "changes_over_time": "Rising levels; 10.7 ng/mL at subsequent examination."
+        },
+        {
+            "procedure_name": "Cytologic Examination of Urine",
+            "date": "Three and a half years before evaluation",
+            "findings": "Cells consistent with transitional-cell carcinoma were seen.",
+            "changes_over_time": "Up to that point, cytology was negative; later examinations revealed positive findings."
+        },
+        {
+            "procedure_name": "Cytologic Examination of Urine",
+            "date": "Not specified",
+            "findings": "Malignant cells consistent with transitional-cell carcinoma.",
+            "changes_over_time": "Three and a half years prior, found malignant cells; later examinations showed no abnormalities, followed by positive results again."
+        },
+        {
+            "procedure_name": "Blood Urea Nitrogen and Creatinine Levels",
+            "date": "Not specified",
+            "findings": "Rising creatinine levels ranging from 1.8 to 2.3 mg/dL (reference range: 0.6 to 1.5).",
+            "changes_over_time": "Creatinine levels began to rise after ileal-interposition surgery."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "No evidence of metastases.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "Three months before evaluation",
+            "findings": "No evidence of metastases.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the abdomen and pelvis",
+            "date": "16 months before evaluation",
+            "findings": "Smooth narrowing of a short segment of the distal left ureter at the ureterovesical junction; thought to be due to previous instrumentation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "10 months before evaluation",
+            "findings": "Circumferential thickening and small irregular filling defects in the midportion of the left ureter, with ureteral dilatation, suggesting the presence of a tumor.",
+            "changes_over_time": "Slight enlargement of the circumferential mass noted three months before evaluation."
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "At the time of current evaluation",
+            "findings": "Progressive thickening and enhancement of the left proximal ureter, with intraluminal filling defects extending to the ureteropelvic junction.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cystoscopy",
+            "date": "Not specified",
+            "findings": "No mucosal lesions in the bladder.",
+            "changes_over_time": "Follow-up cystoscopic examinations and cytologic examination of urine specimens showed no evidence of recurrent transitional-cell carcinoma during the next 2 years."
+        },
+        {
+            "procedure_name": "Biopsy specimens of the bladder and prostatic urethra",
+            "date": "Not specified",
+            "findings": "No carcinoma or dysplasia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cystoscopic examination of washings of the left ureter",
+            "date": "Not specified",
+            "findings": "Disclosed transitional-cell carcinoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cystoscopic examination",
+            "date": "Two months before evaluation",
+            "findings": "Malignant cells consistent with transitional-cell carcinoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ileal-interposition surgery",
+            "date": "Two years follow-up",
+            "findings": "Recent abdominal, pelvic, and chest CT scans negative for metastatic disease. Urinary cytologic analyses have been negative.",
+            "changes_over_time": "Postoperative complications included extensive mucus production and metabolic acidosis; however, the condition stabilized without recurrence."
+        }
+    ]
+}

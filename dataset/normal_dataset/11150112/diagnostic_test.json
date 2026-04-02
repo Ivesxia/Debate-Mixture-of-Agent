@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Temperature Measurement",
+            "date": "Not specified",
+            "findings": "Temperature reached approximately 39°C.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Infant Weight Measurement",
+            "date": "Ten days after birth",
+            "findings": "Infant weighed 8 lb 10 oz.",
+            "changes_over_time": "Weight progressed from 7 lb 4 oz at birth to 8 lb 10 oz at ten days."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Breast Ultrasound",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Breast Examination",
+            "date": "Not specified",
+            "findings": "Mrs C experienced a bright red spot on her breast that spread to cover three quarters of the breast, and she developed a temperature of 39°C.",
+            "changes_over_time": "After 24 hours of herbal treatment, her signs and symptoms had virtually cleared."
+        },
+        {
+            "procedure_name": "Lactation Support",
+            "date": "Not specified",
+            "findings": "Mrs C had difficulty with breastfeeding, including cracked and painful nipples, which were likely due to an incorrect latch.",
+            "changes_over_time": "After 10 days, breastfeeding was proceeding uneventfully."
+        },
+        {
+            "procedure_name": "Nursing Consultation",
+            "date": "Not specified",
+            "findings": "Mrs C was referred to a pediatrician specializing in holistic medicine, who recommended herbal preparations.",
+            "changes_over_time": "There were no specific changes in this finding noted over time since it resulted in improved symptoms within 24 hours."
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "Liposarcoma with a heterogeneous appearance, some portions appearing myxoid and others pleomorphic, of intermediate grade (G2). Surgical margins were clear.",
+            "changes_over_time": "Recurring nodule developed 2 months later; another anterior orbitotomy and excision revealed a myxoid liposarcoma, again G2. Second recurrence occurred 2 months later."
+        },
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "Pleomorphic liposarcoma with marked cellular atypia and muscle infiltration.",
+            "changes_over_time": "Five years later, mild ipsilateral proptosis developed; imaging confirmed recurrence with residual macroscopic disease."
+        },
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "Low-grade (G1) liposarcoma.",
+            "changes_over_time": "Recurring tumor 11 months later revealed low-grade liposarcoma; subsequent recurrence 6 months later showed intermediate-grade liposarcoma."
+        },
+        {
+            "procedure_name": "Incisional Biopsy",
+            "date": "Not specified",
+            "findings": "Well-differentiated liposarcoma, with positive S-100 immunohistochemical staining.",
+            "changes_over_time": "No recurrence at last follow-up 2.5 years later."
+        },
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "Myxoid liposarcoma with evidence of lipoblasts in a mucinous matrix.",
+            "changes_over_time": "Recurrence noted 4 months later with increasing proptosis."
+        },
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "Myxoid liposarcoma.",
+            "changes_over_time": "Received exenteration and local radiotherapy but did not attend for follow-up."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Hypodense oval-shaped lesion localized in the superomedial quadrant of the orbit.",
+            "changes_over_time": "Recurrence confirmed 5 years later."
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Solid, round infiltrative extraconal mass in the superomedial orbit, irregularly enhancing.",
+            "changes_over_time": "Further recurrence reported after several anterior orbitotomies."
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Enlargement of the right inferior rectus with irregular extension into the intraconal fat.",
+            "changes_over_time": "No evidence of recurrence at last follow-up 2.5 years later."
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Mass in the superomedial orbit, patchy enhancement post-contrast.",
+            "changes_over_time": "Increased proptosis noted 4 months later."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Lobulated, well-circumscribed retrobulbar mass with marked contrast enhancement.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Anterior Orbitotomy",
+            "date": "Not specified",
+            "findings": "An oval-shaped, pseudoencapsulated whitish lesion above the levator muscle and close to the superior oblique muscle; histopathology showed a liposarcoma with heterogeneous appearance (myxoid and pleomorphic components) of intermediate grade (G2).",
+            "changes_over_time": "Palpable nodule developed at medial canthus representing recurrence; subsequent anterior orbitotomy revealed a new lesion, which was again excised en bloc with no residual macroscopic disease. Additional recurrence led to further anterior orbitotomy confirming recurrence of myxoid liposarcoma."
+        },
+        {
+            "procedure_name": "Anterior Orbitotomy",
+            "date": "Not specified",
+            "findings": "Nodular, whitish lesion arising from the superior oblique muscle; histopathology confirmed a pleomorphic liposarcoma with marked cellular atypia and muscle infiltration.",
+            "changes_over_time": "Five years later, mild ipsilateral proptosis developed with imaging confirming recurrence. A subsequent anterior orbitotomy was performed with residual macroscopic disease confirmed as low-grade (G1) liposarcoma."
+        },
+        {
+            "procedure_name": "Anterior Orbitotomy",
+            "date": "Not specified",
+            "findings": "Low-grade (G1) liposarcoma confirmed after three anterior orbitotomies over 15 years.",
+            "changes_over_time": "Recurrence led to further anterior orbitotomy where two distinct lesions were excised, followed by recurrence necessitating eyelid-sparing exenteration, with pathology confirming myxoid liposarcoma."
+        },
+        {
+            "procedure_name": "Incisional Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy revealed well-differentiated liposarcoma with mature adipocytes and multivacuolated lipoblasts.",
+            "changes_over_time": "No mention of changes over time."
+        },
+        {
+            "procedure_name": "Incisional Biopsy",
+            "date": "Not specified",
+            "findings": "Histopathology revealed myxoid liposarcoma with evidence of lipoblasts and characteristic scalloped edges lying in a mucinous matrix.",
+            "changes_over_time": "Subsequent escalating proptosis necessitating orbital radiotherapy, radical mastectomy, and chemotherapy before the development of extensive lung metastases."
+        },
+        {
+            "procedure_name": "Incisional Biopsy",
+            "date": "Not specified",
+            "findings": "Histopathologic examination revealing myxoid liposarcoma.",
+            "changes_over_time": "No follow-up information provided for changes over time."
+        }
+    ]
+}

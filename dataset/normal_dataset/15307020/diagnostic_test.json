@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HCV RNA load",
+            "date": "Not specified",
+            "findings": "Baseline HCV RNA load was 2 million copies/mL; at the end of treatment, it had decreased by 4 logs and was undetectable. Soon after completion of treatment, the HCV RNA load rebounded to 11 million copies/mL.",
+            "changes_over_time": "Rising HCV RNA load after the completion of treatment."
+        },
+        {
+            "procedure_name": "HIV RNA load",
+            "date": "Not specified",
+            "findings": "HIV RNA load was 1000 copies/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CD4 count",
+            "date": "Not specified",
+            "findings": "CD4 count was 700 cells/mL (33%).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified",
+            "findings": "Results remained stable; serum alanine aminotransferase and aspartate aminotransferase levels, prothrombin and partial thromboplastin time were within normal limits. Albumin level was 3.4 g/dL (normal range 3.5-5.0 g/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Arterial blood gas levels",
+            "date": "Not specified",
+            "findings": "Arterial partial pressure of oxygen (PaO2) was 59 mm Hg, and arterial partial pressure of carbon dioxide (PaCO2) was 33 mm Hg.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal; chest radiograph appeared normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the chest with and without contrast",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT pulmonary angiogram",
+            "date": "Not specified",
+            "findings": "No evidence of pulmonary emboli.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary function testing",
+            "date": "Not specified",
+            "findings": "Mild airway obstruction demonstrated (FEV1/FVC ratio 73% of the predicted value). Diffusion capacity for carbon monoxide was moderately reduced (57% of the predicted value).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Contrast-enhanced echocardiogram (bubble study)",
+            "date": "Not specified",
+            "findings": "Normal ejection fraction (60%). Air bubbles were observed in the left heart chambers within 3–4 cycles after their appearance in the right heart chambers. No intracardiac shunt was detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Grade 4, stage 2 chronic hepatitis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

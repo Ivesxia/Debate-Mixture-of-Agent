@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HIV test",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Leukocyte and differential cell counts",
+            "date": "Not specified",
+            "findings": "Within normal ranges",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4 cell count",
+            "date": "Not specified",
+            "findings": "1307 cells/mL, within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD8 cell count",
+            "date": "Not specified",
+            "findings": "1858 cells/mL, within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Natural killer cell count",
+            "date": "Not specified",
+            "findings": "349 cells/mL, within normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lymphocyte proliferative responses",
+            "date": "Not specified",
+            "findings": "Normal responses to multiple antigens",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neutrophil function assays",
+            "date": "Not specified",
+            "findings": "Normal evaluations of chemotaxis, NADPH oxidase activity, myeloperoxidase levels, and CD11b",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A small nodular lesion (diameter, < 1 cm) in the right upper lobe; unchanged appearance noted on CT scan at the time of presentation.",
+            "changes_over_time": "Unchanged"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-needle aspiration",
+            "date": "Not specified",
+            "findings": "Nondiagnostic necrotic material",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathologic examination",
+            "date": "Not specified",
+            "findings": "Invasive filamentous fungal infection morphologically consistent with Aspergillus species",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Therapy with cyclodextrin formulation of itraconazole",
+            "date": "Not specified",
+            "findings": "Treatment initiated for possible residual microfoci of infection",
+            "changes_over_time": "No recurrence of disease since undergoing surgical resection in November 2000"
+        }
+    ]
+}

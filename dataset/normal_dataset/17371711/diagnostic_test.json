@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Basic metabolic panel",
+            "date": "Not specified",
+            "findings": "Neutrophilic leucocytosis and hyperglycemic ketoacidosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Swab and blood cultures",
+            "date": "Not specified",
+            "findings": "Growth of oxacillin-sensitive Staphylococcus aureus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "plain facial radiograph",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Retention cysts with fluid levels and mucosal thickening over left maxillary and ethmoid sinuses; marked increased signal intensity within the orbital apex; impinged left optic nerve; increased signal intensity within the orbital apex impinging left optic nerve.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Nonspecific ST changes (no elevations) and sinus tachycardia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical debridement and drainage",
+            "date": "Not specified",
+            "findings": "Mobiles silicone nasal prosthesis surrounded by purulent exudates was identified and removed.",
+            "changes_over_time": "Visual acuity impairment and ophthalmoplegia persisted over the following 2 months."
+        }
+    ]
+}

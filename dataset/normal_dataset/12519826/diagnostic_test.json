@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "GH response during insulin tolerance testing",
+            "date": "Not specified",
+            "findings": "Blunted peak GH response.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GH response to clonidine",
+            "date": "Not specified",
+            "findings": "Normal peak GH response.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GnRH stimulation test",
+            "date": "At age 13.5 yr",
+            "findings": "Prepubertal basal serum LH and FSH levels (1.2 and 1.6 IU/liter respectively; normal prepubertal values: LH, 1.5 IU/liter; FSH, 4 IU/liter).",
+            "changes_over_time": "LH showed a 2-fold increase with no increase in FSH levels."
+        },
+        {
+            "procedure_name": "Hormonal reevaluation",
+            "date": "At age 17 yr",
+            "findings": "Even lower serum testosterone levels of 3.5 nmol/liter; blunted LH and FSH peak levels in response to GnRH.",
+            "changes_over_time": "Serum testosterone levels progressively fell to the peripubertal range."
+        },
+        {
+            "procedure_name": "TSH response to TRH",
+            "date": "At age 17 yr",
+            "findings": "Prolonged TSH response with TSH at 60 min: 9.8 mU/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GH and gonadotropins hormonal evaluation",
+            "date": "At age 19.5 yr",
+            "findings": "Patient attained Tanner pubertal development G4P4 with testicular volumes of approximately 7.5 ml, height 164 cm. Normal PRL levels.",
+            "changes_over_time": "Continued to grow at 3.5 cm/yr."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the sella turcica",
+            "date": "Not specified",
+            "findings": "Normal computed tomography (CT) scan of the sella.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the pituitary gland",
+            "date": "Not specified",
+            "findings": "Decreased volume of the anterior pituitary lobe (height, 2.0 mm; normal, 4 –8 mm), with no abnormalities in the pituitary stalk or the optic chiasm, and a normal posterior pituitary bright spot on T1-weighted images.",
+            "changes_over_time": "The MRI scan of the hypophysis also revealed a slightly decreased volume of the anterior pituitary gland, but no other abnormalities."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Orchidopexy",
+            "date": "At age 4 yr",
+            "findings": "Performed due to bilateral cryptorchidism.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

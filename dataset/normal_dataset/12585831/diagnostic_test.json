@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Ankle-Brachial Index (ABI)",
+            "date": "Not specified",
+            "findings": "ABI score of 1 (normal); indicating normal peripheral arterial disease limits; the ABI examination yielded a score of 1.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transcutaneous Oxygen Measurement",
+            "date": "Not specified",
+            "findings": "Transcutaneous oxygen measurement was normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical Debridement",
+            "date": "Not specified",
+            "findings": "The patient underwent surgical debridement of the ulcer.",
+            "changes_over_time": "The ulcer size remained unchanged after debridement."
+        },
+        {
+            "procedure_name": "multilayer compression therapy",
+            "date": "1 month later",
+            "findings": "Ulcer remains unchanged.",
+            "changes_over_time": "Ulcer is unchanged."
+        },
+        {
+            "procedure_name": "Skin Grafting",
+            "date": "Not specified",
+            "findings": "The patient underwent grafting of the ulcer with bioengineered skin.",
+            "changes_over_time": "The ulcer was healed at follow-up two months later."
+        },
+        {
+            "procedure_name": "grafting with bioengineered skin",
+            "date": "2 months later",
+            "findings": "Ulcer is healed.",
+            "changes_over_time": "Ulcer healed from previous unchanged status."
+        }
+    ]
+}

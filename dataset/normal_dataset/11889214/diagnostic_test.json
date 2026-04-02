@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Chromosome analysis (G-banding)",
+            "date": "Not specified",
+            "findings": "Karyotype was normal in all five subjects examined.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fluorescence in situ hybridization (FISH)",
+            "date": "Not specified",
+            "findings": "FISH analysis showed loss of SHOX from the Y chromosome of the proband and from the X chromosome of the father, demonstrating heterozygous SHOX deletion in the two males. The Xp/Yp telomeric region and MIC2 were present in two copies in the proband and the father, indicating a pseudoautosomal interstitial microdeletion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mutational analysis of SHOX",
+            "date": "Not specified",
+            "findings": "Direct sequencing revealed a C502T transition at the nucleotide position 502 in exon 4 of the proband hemizygous for SHOX. This C502T transition results in substitution of the 168th arginine codon by a tryptophan codon (R168W). The C502T mutation was identified in heterozygous status in the sister, the mother, and the grandmother, and was absent from the father.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Roentgenograms",
+            "date": "19 months of age",
+            "findings": "Features of Langer mesomelic dysplasia, including severely shortened mesomelic bones, markedly curved radii, and hypoplastic distal ulnas and proximal fibulas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Roentgenograms",
+            "date": "Not specified",
+            "findings": "Apparently normal findings in the sister, and findings indicative of Léri-Weill dyschondrosteosis (LWDC) such as bilateral mild radial curvature in the father, and bilateral moderate radial curvature, decreased carpal angle and distal radial angulation in the mother and grandmother.",
+            "changes_over_time": "Assessments indicated normal findings in the sister and LWDC features in other adults, but no prior mentions of progression or changes."
+        },
+        {
+            "procedure_name": "Roentgenograms",
+            "date": "Not specified",
+            "findings": "Bilateral fibular exostosis in the father and mother, and left tibial exostosis in the grandmother.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

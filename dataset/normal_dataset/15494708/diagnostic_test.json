@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic analysis for APC mutations",
+            "date": "Not specified",
+            "findings": "Lesion 1 had a 50-bp deletion involving codons 1502–1517. Lesion 2 had a 2-bp deletion at codon 1465. Six of 18 fundic gland polyps had a 1-bp insertion at codon 1556. No genetic alterations in low-grade dysplasia lesions or in 12 out of 18 fundic gland polyps.",
+            "changes_over_time": "High-frequency somatic APC mutations were present in high-grade dysplasia lesions and fundic gland polyps."
+        },
+        {
+            "procedure_name": "Biopsy of gastric body",
+            "date": "At age 46",
+            "findings": "Biopsy specimen showed high-grade dysplasia (corresponding to Category 4 in the Vienna classification). Two large high-grade dysplasia lesions in the gastric body, showing dysplastic epithelium covering non-neoplastic oxyntic glands.",
+            "changes_over_time": "Biopsy showed high-grade dysplasia after previous endoscopy did not indicate any dysplasia or carcinomas."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Upper gastrointestinal endoscopy",
+            "date": "Not specified",
+            "findings": "Fundic gland polyposis detected endoscopically, no adenomas/dysplasia or carcinomas were found in the stomach or duodenum.",
+            "changes_over_time": "High-grade dysplasia detected in a biopsy when the patient was 46 years old, prior imaging showed no dysplasia."
+        }
+    ],
+    "other_examinations": []
+}

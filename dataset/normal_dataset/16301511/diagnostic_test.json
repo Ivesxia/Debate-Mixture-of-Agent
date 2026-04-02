@@ -1,0 +1,158 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CSF Analysis",
+            "date": "Not specified",
+            "findings": "Increased protein content (82 mg/dL) with normal cell count; oligoclonal IgG bands restricted to CSF detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF analysis on re-admission",
+            "date": "Three years later",
+            "findings": "Slight pleocytosis of 12 white blood cells/µL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "Not specified",
+            "findings": "Slight elevation (2.2 mg/dL).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver enzymes",
+            "date": "Not specified",
+            "findings": "Slight elevation (exact values not provided).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "Peak troponin T was 0.06 ng/mL (within normal range).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Western blot immunoassay (antibodies to 68-kD bovine inner ear protein)",
+            "date": "Not specified",
+            "findings": "Positive.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HSV PCR from brain biopsy and CSF",
+            "date": "Not specified",
+            "findings": "Confirmed herpes simplex encephalitis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Multiple T2-hyperintense lesions in the pons, paraventricular region, and corpus callosum without gadolinium enhancement.",
+            "changes_over_time": "At 3-year follow-up, increased T2-lesion load and one gadolinium-enhancing lesion in the pons."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Three years later",
+            "findings": "Increased T2-lesion load and one gadolinium-enhancing lesion in the pons.",
+            "changes_over_time": "Demonstrated increased T2-lesion load."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Two days after craniotomy/meningioma resection",
+            "findings": "Typical features of herpes simplex encephalitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Right-sided edema with diffuse contrast enhancement.",
+            "changes_over_time": "During the next 2 days, the patient’s level of consciousness decreased and tentorial herniation was observed."
+        },
+        {
+            "procedure_name": "SPECT",
+            "date": "Not specified",
+            "findings": "Increased perfusion in the right temporo-parieto-occipital area during seizure.",
+            "changes_over_time": "Comparison with interictal SPECT scans showed localized hypoperfusion."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "One day before admission",
+            "findings": "Tachycardia to the 130s and ejection fraction of 42% with segmental left ventricular dysfunction.",
+            "changes_over_time": "Heart rate normalized approximately 2 hours after the onset of tachycardia; normal heart rate after next dose of PD medications."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EMG",
+            "date": "Not specified",
+            "findings": "Mixed axonal-demyelinating polyneuropathy; demyelinating sensorimotor neuropathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sural nerve biopsy",
+            "date": "Not specified",
+            "findings": "Onion bulbs and loss of myelinated fibers, without inflammatory infiltrates.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Right mid to posterior temporal spikes correlated with seizures.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Visual Evoked Potentials (VEP)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Visual Evoked Potentials (VEP)",
+            "date": "One month later",
+            "findings": "Marked prolongation of P100 wave latency.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Visual Evoked Potentials (VEPs)",
+            "date": "Three years later",
+            "findings": "Marked prolongation of P100 wave latency.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brainstem Auditory Evoked Potentials (BAEP)",
+            "date": "Not specified",
+            "findings": "Alterations bilaterally.",
+            "changes_over_time": "Unchanged at the three-year follow-up."
+        },
+        {
+            "procedure_name": "BAEP study",
+            "date": "Not specified",
+            "findings": "Normal, with no abnormalities of absolute or interwave latencies.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Audiogram",
+            "date": "Not specified",
+            "findings": "Normal hearing on the left side with a 30 dB loss at 8 kHz on the right side.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Quantitative vestibular testing",
+            "date": "Not specified",
+            "findings": "73% right caloric paresis and 19% right directional preponderance.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Distortion product otoacoustic emissions study",
+            "date": "Not specified",
+            "findings": "Poor responses above 3,000 Hz but normal responses at low frequencies in the right ear.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "EKG",
+            "date": "Not specified",
+            "findings": "Wide complex tachycardia at a rate of 133 beats/min with pacer spikes.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

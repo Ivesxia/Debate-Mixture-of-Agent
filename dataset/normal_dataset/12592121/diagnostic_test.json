@@ -1,0 +1,42 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "Not specified",
+            "findings": "Multiple foci of uptake in the ribs bilaterally, particularly on the left anterolaterally.",
+            "changes_over_time": "FDG-PET scan was performed 17 days after fracture. CT scans performed 35 days after the PET showed healing fractures with callus formation in several ribs. Ten months later, a bone scan showed faint uptake in three left ribs, consistent with old healing fractures; new lumbar vertebral and sacral fractures were observed, with only faint uptake in the previous rib fractures."
+        },
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "8 days after injury",
+            "findings": "Low-grade diffuse uptake in the left upper lobe consistent with inflammation and uptake in several ribs bilaterally.",
+            "changes_over_time": "CT scan confirmed the presence of healing fractures, with callus formation corresponding to the FDG-PET abnormality, in a left rib posterolaterally."
+        },
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "8 weeks after fall",
+            "findings": "Normal findings.",
+            "changes_over_time": "Five weeks after the fall, a bone scan showed increased tracer uptake. FDG-PET performed 8 weeks after the fall showed normal findings. Follow-up over 3 years revealed no evidence of cancer."
+        },
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "Not specified",
+            "findings": "Metabolically active solitary pulmonary nodule with low-grade activity in two foci in the lower left lateral chest wall corresponding to rib fractures.",
+            "changes_over_time": "Fractures were presumably sustained during cardiopulmonary resuscitation 1 month before the PET scan. Patient had a right middle lobectomy 2 weeks after successful coronary artery bypass graft; the pulmonary nodule was confirmed as non-small-cell lung carcinoma without evidence of spread to lymph nodes."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Opaque area in the left upper lobe.",
+            "changes_over_time": "CT scan confirmed the abnormality in the left upper lobe. FDG-PET showed low-grade diffuse uptake consistent with inflammation and uptake in several ribs bilaterally."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "5 weeks after the fall",
+            "findings": "Bone marrow replacement at the S1-S2 level, possibly due to fracture, discitis, or metastatic replacement.",
+            "changes_over_time": "FDG-PET scan performed 8 weeks after the fall was normal. Follow-up over 3 years revealed no evidence of cancer."
+        }
+    ],
+    "other_examinations": []
+}

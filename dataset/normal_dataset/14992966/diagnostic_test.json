@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC with differential",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Metabolic panel",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver function test (ALT and AST)",
+            "date": "Not specified",
+            "findings": "ALT was 47 IU/liter; AST was 43 U/liter.",
+            "changes_over_time": "Serum ALT and AST levels were normal on the third day."
+        },
+        {
+            "procedure_name": "Thyroid function test (TSH)",
+            "date": "Not specified",
+            "findings": "Thyrotropin (TSH) level was 0.36 µIU/ml; repeat TSH level was 0.53 µIU/ml (range=0.50–4.50). Free T4 and T3 were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Urinalysis revealed gross hematuria. A repeat urinalysis showed resolution of the hematuria.",
+            "changes_over_time": "Hematuria resolved by the second hospital day."
+        },
+        {
+            "procedure_name": "Vitamin B12 and folate levels",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "RPR",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the brain",
+            "date": "Not specified",
+            "findings": "Normal. Normal brain CT.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound of the kidneys",
+            "date": "Not specified",
+            "findings": "Benign cyst in the right kidney and a smaller cyst in the lower pole of the left kidney.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the kidneys",
+            "date": "Not specified",
+            "findings": "Revealed a benign cyst in the right kidney and a smaller cyst in the lower pole of the left kidney.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Stage 3 precirrhotic disease",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Psychiatric evaluation",
+            "date": "February 2002",
+            "findings": "Psychotic mania characterized by elation, irritability, grandiosity, impulsive generosity, insomnia, hypersexuality, delusions of external control, excessive religiousness",
+            "changes_over_time": "Symptoms evolved to euphoria, impulsive generosity, increased libido, excessive religiousness, thought disorder, grandiose delusions, and delusions of external control."
+        },
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "Not specified",
+            "findings": "Unable to answer questions",
+            "changes_over_time": "A follow-up exam later showed a score of 30/30 indicating return to baseline cognitive function."
+        },
+        {
+            "procedure_name": "Lithium treatment",
+            "date": "Not specified",
+            "findings": "Initial dose of 150 mg twice daily; increased to 300 mg twice daily",
+            "changes_over_time": "Treatment aimed to stabilize the patient post-mania; lithium was eventually discontinued after several months at the patient's request."
+        }
+    ]
+}

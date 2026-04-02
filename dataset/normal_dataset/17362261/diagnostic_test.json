@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Specific Serum IgE Testing",
+            "date": "Not specified",
+            "findings": "Total serum IgE level 34 IU/l; serum-specific IgE to latex 3.2 KU/l; specific serum IgE to turnip 0.64 KU/l; specific serum IgE to zucchini <0.35 KU/l; specific IgE levels to rHev b proteins: rHev b1 0 KU/l, rHev b5 0.31 KU/l, rHev b6.01 2.9 KU/l.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cross-reactivity Inhibition Study",
+            "date": "Not specified",
+            "findings": "Inhibition of turnip ImmunoCAP reaction by 99.3%; latex ImmunoCAP reaction inhibited by both zucchini and turnip extracts; inhibition of rHev b6.01 by 63% with turnip extract and 52.3% with zucchini extract.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin Prick Test",
+            "date": "Not specified",
+            "findings": "Report 1: Positive for kiwi (3 mm), pear (4 mm), banana (5 mm), watermelon (5 mm), cherry (6 mm), passion fruit (5 mm), walnut (5 mm), pistachio (4 mm), and latex (12 mm); positive control 8 mm, negative control 0 mm. Report 2: Positive responses to kiwi (3 mm), pear (4 mm), banana (5 mm), watermelon (6 mm), cherry (5 mm), passion fruit (5 mm), walnut (4 mm), pistachio (3 mm), and latex (12 mm); positive control 8 mm and negative control 0 mm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pulmonary Function Tests",
+            "date": "Not specified",
+            "findings": "Progressive improvement in respiratory function in twins treated with omalizumab; specific values not mentioned.",
+            "changes_over_time": "Improvement in respiratory function noted during extended treatment period of 6 years."
+        },
+        {
+            "procedure_name": "Monoclonal Anti-IgE Antibody Treatment (Omalizumab)",
+            "date": "1998 (enrollment date for the study)",
+            "findings": "Twin receiving omalizumab reduced long-term treatment with fluticasone to 500 µg/day with clinical improvement; the other required 1250 µg/day and regular courses of oral corticosteroids.",
+            "changes_over_time": "Improvement in respiratory function over 6 years with absence of hospitalizations for severe attacks and disappearance of pollen-induced rhinitis."
+        }
+    ]
+}

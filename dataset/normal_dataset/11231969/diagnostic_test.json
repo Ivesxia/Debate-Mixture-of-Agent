@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Electrolyte panel",
+            "date": "Not specified",
+            "findings": "Hyponatremia (Na, 116 mEq/L); Hyperkalemia (K, 8.6 mEq/L); Metabolic acidosis (base excess, 28.0 mEq/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma aldosterone concentration",
+            "date": "Not specified",
+            "findings": "29,740 pmol/L (normal range for neonates, 560–2,800).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Renin Activity (PRA)",
+            "date": "Not specified",
+            "findings": "192 mg/L zh (normal range, 0.2–17.5).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum cortisol response",
+            "date": "Not specified",
+            "findings": "1,290 nmol/L (within normal range).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genomic DNA sequencing",
+            "date": "Not specified",
+            "findings": "Identified compound heterozygote for 1627delG and 1570-1G 3A mutations in the gsubunit gene of ENaC.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RT-PCR",
+            "date": "Not specified",
+            "findings": "mRNA from the allele harboring the splice site mutation (1570-1G 3A) was not identified.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

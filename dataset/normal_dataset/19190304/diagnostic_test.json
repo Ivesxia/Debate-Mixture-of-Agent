@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum creatinine",
+            "date": "Not specified",
+            "findings": "Baseline creatinine level of 1.8 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum urea nitrogen",
+            "date": "Not specified",
+            "findings": "Serum urea nitrogen level of 68 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Stool studies for C difficile toxin",
+            "date": "Not specified",
+            "findings": "Initial sample positive for C difficile toxin A during the initial hospitalization for diarrhea; subsequent samples obtained when symptoms recurred were negative.",
+            "changes_over_time": "Initial hospitalization showed positive results, later results were negative during symptomatic recurrences."
+        },
+        {
+            "procedure_name": "Urine culture",
+            "date": "Not specified",
+            "findings": "Recent urine culture showed resolution of a previous Pseudomonas infection.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Straight catheterization",
+            "date": "Not specified",
+            "findings": "Neurogenic bladder thought to be due to spinal stenosis; Foley catheter was removed.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Phenytoin Concentration",
+            "date": "Not specified",
+            "findings": "18.6 mg/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Valproic Acid Concentration",
+            "date": "12 hours after administration of IV valproic acid",
+            "findings": "10 mg/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Valproic Acid Concentration",
+            "date": "At the time the mental status returned to normal",
+            "findings": "28 mg/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serological Testing for Anti-AChR Antibodies",
+            "date": "1983-1998",
+            "findings": "Identified 1,010 seropositive patients with myasthenia gravis (MG).",
+            "changes_over_time": "New cases identified between January 1, 1986, and December 31, 1997, included 301 women and 300 men."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cranial MRI",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "Not specified",
+            "findings": "Frequent polyspike-and-wave bursts with visibility of myoclonic jerks, correlating with visible myoclonic jerks.",
+            "changes_over_time": "Normal on repeat EEG after IV valproic acid."
+        },
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "After IV valproic acid administration (approximately 5 minutes after infusion)",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "At the time the mental status returned to normal",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "March to December 1997",
+            "findings": "Pain intensity ratings during needle insertion were evaluated.",
+            "changes_over_time": "Pain intensity was significantly reduced with simultaneous finger slapping during needle insertion."
+        }
+    ]
+}

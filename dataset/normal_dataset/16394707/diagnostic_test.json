@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Nuclear magnetic resonance and infrared spectrometry",
+            "date": "Day 2",
+            "findings": "Concentration of vaseline oil in lung secretions was measured to be 44 mg/ml.",
+            "changes_over_time": "Concentration of vaseline oil decreased to 4 mg/ml by Day 51."
+        },
+        {
+            "procedure_name": "Microscopic examination of fluid from bronchoalveolar lavages",
+            "date": "Day 2 to Day 40",
+            "findings": "Cycle of intracellular oil, then extracellular oil was noted.",
+            "changes_over_time": "The presence of oil was observed both intracellularly and extracellularly across several days."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Day 1",
+            "findings": "Quantitative analysis showed a lung weight of 2,101.00 g with an excess tissue mass of 1,311.26 g (261.18%) and only 5% normally aerated lung parenchyma.",
+            "changes_over_time": "CT scan taken on day 46 was nearly identical to the scan taken on day 1, showing no significant changes. A whole-lung CT scan on day 55 showed marked improvement in lung aeration."
+        },
+        {
+            "procedure_name": "Lung CT scan",
+            "date": "Day 46",
+            "findings": "Not specified.",
+            "changes_over_time": "CT scan results were nearly identical to those taken on day 1."
+        },
+        {
+            "procedure_name": "Whole-lung CT scan",
+            "date": "Day 55",
+            "findings": "Marked improvement in lung aeration.",
+            "changes_over_time": "Significant improvement in lung aeration was noted compared to previous scans."
+        },
+        {
+            "procedure_name": "High-resolution lung CT scan",
+            "date": "Not specified",
+            "findings": "Persistence of diffuse ground-glass opacification, more marked in the lower lobes.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoalveolar lavage",
+            "date": "Day 2",
+            "findings": "Lipid-laden macrophages with oil drops on the surface of the fluid.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lung lavage",
+            "date": "Day 51",
+            "findings": "Vaseline oil concentration: 4 mg/ml.",
+            "changes_over_time": "Concentration was 10 times lower than at the start, which was 44 mg/ml."
+        },
+        {
+            "procedure_name": "Lung lavage with polysorbate 80",
+            "date": "Day 49",
+            "findings": "Repeated lavages until the effluent solution appeared to be free of lipid; cumulative lavage volume was approximately 20 l/lung.",
+            "changes_over_time": "Marked improvement in lung aeration observed on whole-lung CT scan on Day 55."
+        }
+    ]
+}

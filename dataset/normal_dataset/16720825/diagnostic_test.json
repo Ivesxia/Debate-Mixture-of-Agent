@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fluorescein angiogram",
+            "date": "Not specified",
+            "findings": "Subretinal lesions that hyperfluoresce early and leak late are consistent with choroidal neovascularization.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmologic Examination",
+            "date": "Most recent (Not specified)",
+            "findings": "Visual acuity in the right eye was 20/400; left eye 20/30. The left fundus showed large soft drusen larger than 125µm, mild pigmentary mottling, but no evidence of subretinal fluid or hemorrhage.",
+            "changes_over_time": "His visual acuity in the right eye initially showed some interval improvement but has ultimately worsened to “count fingers” vision."
+        },
+        {
+            "procedure_name": "Photodynamic therapy (PDT)",
+            "date": "Not specified",
+            "findings": "Initial improvement in visual acuity in the right eye followed by worsening to 'count fingers' vision.",
+            "changes_over_time": "The visual acuity in the right eye ultimately worsened."
+        },
+        {
+            "procedure_name": "Intraocular triamcinolone injection",
+            "date": "Not specified",
+            "findings": "Added experimentally to photodynamic therapy regimen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cataract surgery",
+            "date": "3 months ago",
+            "findings": "Aborted due to intraorbital hemorrhage during anesthesia.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

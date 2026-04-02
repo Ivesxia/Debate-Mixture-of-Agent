@@ -1,0 +1,109 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Admission",
+            "findings": "Hematocrit 35.4 (reference range 36.0–46.0, women); Hemoglobin 11.4 (reference range 12.0–16.0, women); White cell count 6,500 (reference range 4,500–11,000); Reticulocytes 2.3 (reference range 0.5–2.5); Mean corpuscular volume 72 (reference range 80–100); Red cell distribution width 18.2 (reference range 11.5–14.5).",
+            "changes_over_time": "Day 7: hematocrit 25.8; hemoglobin 8.5; white cell count 9,600."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Day 7",
+            "findings": "Hematocrit 25.8; Hemoglobin 8.5; White cell count 9,600.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Admission",
+            "findings": "Alanine aminotransferase 38 (reference range 7–30); Aspartate aminotransferase 43 (reference range 9–32); Bilirubin, total 1.1 (reference range 0.0–1.0); Bilirubin, direct 0.4 (reference range 0.0–0.4); Alkaline phosphatase 120 (reference range 30–100); Lactate dehydrogenase 612 (reference range 110–210).",
+            "changes_over_time": "Day 5: alanine aminotransferase 131, aspartate aminotransferase 215. Day 7: bilirubin, total 3.1; bilirubin, direct 2.0."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Day 5",
+            "findings": "Alanine aminotransferase 131; Aspartate aminotransferase 215.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Day 7",
+            "findings": "Bilirubin, total 3.1; Bilirubin, direct 2.0.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Specific gravity 1.025; pH 6.0; Bilirubin 2+; Protein 1+; Ketones trace; Urobilinogen trace; Culture sterile.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Day 3",
+            "findings": "Leukocytes >100 white cells per high-power field; Culture grew Proteus mirabilis and Escherichia coli.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Testing for Antibodies",
+            "date": "5th Day",
+            "findings": "Borrelia burgdorferi negative; Cytomegalovirus negative; Hepatitis B negative; Hepatitis C negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anticardiolipin Antibody Testing",
+            "date": "Not specified",
+            "findings": "IgG 19.4 (reference range 0–15); IgM 23.7 (reference range 0–15).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Repeat serologic testing for EBV",
+            "date": "10 days after admission",
+            "findings": "Presence of IgM antibodies against viral capsid antigen and absence of IgG antibodies, indicating acute EBV infection.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serologic testing for EBV",
+            "date": "10 months later",
+            "findings": "IgG antibodies against viral capsid antigen and EBV nuclear antigen present, indicating seroconversion.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Malrotation of the left extrarenal pelvis; multiple cortical defects in the left kidney consistent with scarring; mildly enlarged spleen (14.8 cm); prominent periportal, mesenteric, inguinal, and retroperitoneal lymph nodes (up to 1.4 cm); trace free fluid in the pelvis; urinary catheter in the urethra.",
+            "changes_over_time": "Persistent mild splenomegaly with peripheral wedge-shaped areas of hypoattenuation consistent with infarcts; other findings unchanged."
+        },
+        {
+            "procedure_name": "Repeat CT scan of the abdomen and pelvis",
+            "date": "Day 5 of hospitalization",
+            "findings": "Performed after intravenous administration of contrast; persistent splenomegaly with wedge-shaped areas of hypoenhancement in the spleen consistent with splenic infarcts; other findings unchanged from the CT performed on admission.",
+            "changes_over_time": "Unchanged from previous CT."
+        },
+        {
+            "procedure_name": "CT scan three months after discharge",
+            "date": "Three months after discharge",
+            "findings": "Spleen returned to normal size with almost complete resolution of all focal defects.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Low lung volumes with no opacities suggestive of pneumonia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography of kidneys and venous system / kidneys and lower extremities",
+            "date": "Not specified",
+            "findings": "Normal with no evidence of hydronephrosis or deep venous thrombosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Normal, with no evidence of valvular vegetations.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

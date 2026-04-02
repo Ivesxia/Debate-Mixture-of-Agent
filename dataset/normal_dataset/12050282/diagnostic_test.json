@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Gonadotropin secretion analysis (Dynamic Tests for Gonadotropin Secretion with pulsatile GnRH administration)",
+            "date": "2 months after withdrawal of sex steroid replacement therapy",
+            "findings": "During the basal profile, LH and FSH serum levels were less than 0.1 IU/liter. During pulsatile GnRH administration, LH remained less than 0.1 IU/L and FSH levels were either 0.1 or 0.2 IU/liter. Detailed sampling showed: baseline LH <0.1 IU/liter and FSH <0.1 IU/liter; during pulsatile GnRH administration, LH <0.1 IU/liter, and FSH values were 0.2 IU/liter in sample 1, 0.1 IU/liter in sample 2, and 0.1 IU/liter in the remaining samples.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GnRH test",
+            "date": "Not specified",
+            "findings": "Complete lack of response, with LH and FSH serum levels remaining less than 0.1 IU/liter and 0.1 IU/liter, respectively, in all samples. Time-point results: LH at 0, 30, and 60 minutes all <0.1 IU/liter; FSH at 0, 30, and 60 minutes all <0.1 IU/liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genomic DNA sequencing for GnRHR mutation",
+            "date": "Not specified",
+            "findings": "A G to A transversion in the acceptor splice site at the intron 1–exon 2 boundary was identified in the homozygous state in the propositus. PCR amplification of genomic DNA identified the same change. The patient’s sister was heterozygous for this variant.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RNA analysis (RT-PCR for GnRHR)",
+            "date": "Not specified",
+            "findings": "A truncated GnRHR mRNA was identified from the patient’s cDNA, confirming the deletion of exon 2. The transcript was lacking all of exon 2 (exon 2 skipping) with splicing of exon 1 to exon 3, yielding a product size of 149 bp instead of the expected larger size.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Normal hypothalamo-pituitary region.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum creatinine",
+            "date": "Not specified",
+            "findings": "160 mmol/L (outside normal range)",
+            "changes_over_time": "Increased creatinine clearance to 102 mL/min after 3 months."
+        },
+        {
+            "procedure_name": "Urinary creatinine clearance",
+            "date": "Not specified",
+            "findings": "Initial creatinine clearance was 66 mL/min (outside normal range).",
+            "changes_over_time": "Increased to 102 mL/min after 3 months."
+        },
+        {
+            "procedure_name": "Total cholesterol",
+            "date": "Not specified",
+            "findings": "9.6 mmol/L (outside normal range)",
+            "changes_over_time": "Decreased to 4.4 mmol/L after 3 months."
+        },
+        {
+            "procedure_name": "LDL cholesterol",
+            "date": "Not specified",
+            "findings": "7.2 mmol/L (outside normal range)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum creatine phosphokinase",
+            "date": "Not specified",
+            "findings": "Total serum creatine phosphokinase was elevated at 744 U/L.",
+            "changes_over_time": "Creatine phosphokinase had returned to normal after 3 months."
+        },
+        {
+            "procedure_name": "Thyroid stimulating hormone (TSH)",
+            "date": "Not specified",
+            "findings": "TSH concentration was 146 mU/L (outside normal range; normal < 5 mU/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum thyroxin",
+            "date": "Not specified",
+            "findings": "3.1 pmol/L (outside normal range)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "ST-segment elevation in the anteroseptal leads and negative T waves in the anterolateral leads; abnormal.",
+            "changes_over_time": "Electrocardiogram was normal after 3 months; normal electrocardiogram after 6 months."
+        }
+    ]
+}

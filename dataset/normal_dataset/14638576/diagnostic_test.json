@@ -1,0 +1,12 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "ECT (Electroconvulsive Therapy)",
+            "date": "Not specified",
+            "findings": "Transient improvement in depressive symptoms after an 18-session course of ECT.",
+            "changes_over_time": "Only transient improvement noted after 18 sessions with no significant long-term changes; after ECT, Dr. A felt hopeless over his failure to improve."
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Fasting plasma glucose",
+            "date": "Not specified",
+            "findings": "8.8 mmol/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HbA1c",
+            "date": "Not specified",
+            "findings": "8.2%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Insulin",
+            "date": "Not specified",
+            "findings": "1074 pmol/liter (reference, 34–172)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-peptide",
+            "date": "Not specified",
+            "findings": "950 pmol/liter (reference, 176–664)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total cholesterol",
+            "date": "Not specified",
+            "findings": "9.42 mmol/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "High-density lipoprotein cholesterol",
+            "date": "Not specified",
+            "findings": "1.33 mmol/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Triglycerides",
+            "date": "Not specified",
+            "findings": "35.0 mmol/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lipoprotein lipase (LPL) activity",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Free androgen index",
+            "date": "Not specified",
+            "findings": "134 (normal ratio, 0–8)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Excessive and relatively symmetrical deposition of subcutaneous fat on the face, neck, and upper trunk, with disproportionate depletion of subcutaneous fat in the lower body.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "DNA sequence analysis",
+            "date": "Not specified",
+            "findings": "The proband was heterozygous for a novel C 3T mutation in the PPARG gene, leading to the substitution of arginine 194 by tryptophan (R194W), which was absent from 100 healthy Caucasians.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrophoretic Mobility Shift Assay (EMSA)",
+            "date": "Not specified",
+            "findings": "The R194W mutant did not bind DNA, demonstrating lack of transcriptional activity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Functional analysis of PPARγ mutants",
+            "date": "Not specified",
+            "findings": "R194W mutant PPARγ was transcriptionally inactive, independent of cell type.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

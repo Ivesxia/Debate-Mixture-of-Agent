@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Prostate-specific antigen (PSA) test",
+            "date": "Not specified",
+            "findings": "PSA level was 7.6 ng/mL (reference range: 0 to 4 ng/mL) at initial diagnosis, 0.6 ng/mL twenty-two months after brachytherapy, and <0.1 ng/mL five years after the procedure.",
+            "changes_over_time": "PSA levels decreased from 7.6 ng/mL to <0.1 ng/mL over ten years."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Approximately 6 months before this evaluation",
+            "findings": "Revealed microscopic hematuria. PSA level was reportedly <0.2 ng/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cytologic examination of urine",
+            "date": "Approximately 6 months before this evaluation",
+            "findings": "Reportedly showed malignant cells suggestive of adenocarcinoma.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Even distribution of radioactive seeds throughout the prostate; no evidence of metastases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis with contrast",
+            "date": "Not specified",
+            "findings": "No evidence of metastases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endorectal MRI of the prostate",
+            "date": "Not specified",
+            "findings": "Heterogeneity of signal intensity within the gland; loss of normally high signal intensity in the right seminal vesicle compared to the left, raising suspicion for recurrent prostate cancer.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the prostate",
+            "date": "Three months before this evaluation",
+            "findings": "Abnormal signal in the prostate and right seminal vesicle, features consistent with postradiation changes; bulging of the prostate capsule of the right lobe; cancer involving the prostate and right seminal vesicle could not be ruled out.",
+            "changes_over_time": "Cancer involving the prostate and right seminal vesicle could not be ruled out."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cystoscopy",
+            "date": "Not specified",
+            "findings": "Benign-appearing bladder with some irregularities of the prostatic urethra.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cystoscopy with transurethral biopsies",
+            "date": "Two months before this evaluation",
+            "findings": "Examination of the bladder was normal; prostatic urethra was narrow and rigid; two small papillary projections in the prostatic urethra, which were resected; tissue revealed invasive adenocarcinoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Core needle biopsy",
+            "date": "Not specified",
+            "findings": "Adenocarcinoma of the prostate was made (Gleason score, 6 [grade 3 plus grade 3]) involving less than 5% of one of six cores of tissue examined.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transrectal ultrasound-guided needle biopsy",
+            "date": "three weeks after previous biopsy",
+            "findings": "Benign prostatic tissue.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Pathological examination of cystoprostatectomy specimen",
+            "date": "after radical cystoprostatectomy and urethrectomy",
+            "findings": "Adenocarcinoma cells lining the prostatic urethra (adenocarcinoma in situ) and invading the adjacent prostate stroma.",
+            "changes_over_time": "The diagnosis was confirmed as urothelial-type adenocarcinoma which was attributed to radiation exposure."
+        },
+        {
+            "procedure_name": "Pathological examination of prostatic urethral tumor biopsy",
+            "date": "Not specified",
+            "findings": "Similar to previous specimens, positive for CK20 and CDX2, negative for PSA and PSAP.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

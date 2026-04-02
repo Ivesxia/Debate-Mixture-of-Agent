@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Forced Expiratory Volume in 1 second (FEV1)",
+            "date": "Not specified",
+            "findings": "Baseline FEV1 was 59% of predicted normal value.",
+            "changes_over_time": "FEV1 values progressively increased during treatment, reaching reference normal values (up to 98%) after 4 months."
+        },
+        {
+            "procedure_name": "Forced Expiratory Volume in 1 second (FEV1)",
+            "date": "After 4 months",
+            "findings": "FEV1 reached reference normal values (up to 98%).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skin Prick Test to Wheat Flour and Alpha-Amylase",
+            "date": "Not specified",
+            "findings": "Highly positive to wheat flour and alpha-amylase.",
+            "changes_over_time": "Repeated after 6 months revealing the absence of wheal."
+        },
+        {
+            "procedure_name": "Skin Prick Test to Wheat Flour and Alpha-Amylase",
+            "date": "After 6 months of omalizumab treatment.",
+            "findings": "Skin prick test revealed the absence of wheal to wheat flour and alpha-amylase.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Asthma Control Test (ACT)",
+            "date": "Beginning of treatment and then every month.",
+            "findings": "Initial ACT score was 11.",
+            "changes_over_time": "Increased up to 25 at the fourth month; ACT score persisted without any change after reaching 25."
+        },
+        {
+            "procedure_name": "Asthma Control Test (ACT)",
+            "date": "Fourth month",
+            "findings": "ACT score was 25.",
+            "changes_over_time": "Persisted without any change after reaching 25."
+        },
+        {
+            "procedure_name": "Juniper Asthma Quality of Life Questionnaire",
+            "date": "Beginning of treatment",
+            "findings": "Not specified.",
+            "changes_over_time": "Remarkable improvement in all individual domains after 6 months of treatment."
+        },
+        {
+            "procedure_name": "Juniper Asthma Quality of Life Questionnaire",
+            "date": "After 6 months",
+            "findings": "Remarkable improvement of all individual domains of QoL.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

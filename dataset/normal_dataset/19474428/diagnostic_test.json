@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma DHEAS Level",
+            "date": "Age 8 years",
+            "findings": "DHEAS levels below the detection limit (<0.4 µmol per liter [147.4 ng per liter]).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma DHEAS Level",
+            "date": "Age 12 years",
+            "findings": "DHEAS levels below the detection limit; the most sensitive assay indicated 0.27 µmol per liter (99.5 ng per liter), still below the normal range (1.4–10.4 µmol per liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma DHEA Level",
+            "date": "Age 8 years",
+            "findings": "DHEA level 15.0 nmol per liter (4.3 μg per liter), near the upper limit of normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma DHEA Level",
+            "date": "Age 12 years",
+            "findings": "At 12 years, it peaked at 20.0 nmol per liter during testing.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Androstenedione Level",
+            "date": "Age 8 years",
+            "findings": "Under normal levels for her age and sex, androstenedione was 4.1 nmol per liter (normal range 0.14–2.4).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Androstenedione Level",
+            "date": "Age 12 years",
+            "findings": "27.0 nmol per liter (upper limit >12.0).",
+            "changes_over_time": "Resulted in increased levels, indicating twice as high values at 12 years compared to 8 years."
+        },
+        {
+            "procedure_name": "Plasma Testosterone Level",
+            "date": "Age 8 years",
+            "findings": "1.2 nmol per liter (normal range 0.03–0.65).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Testosterone Level",
+            "date": "Age 12 years",
+            "findings": "2.1 nmol per liter (normal range 0.51–1.26).",
+            "changes_over_time": "Results show doubled testosterone levels at 12 years."
+        },
+        {
+            "procedure_name": "17β-Estradiol Level",
+            "date": "Age 8 years",
+            "findings": "36 pmol per liter (normal range <18–52).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "17β-Estradiol Level",
+            "date": "Age 12 years",
+            "findings": "220 pmol per liter.",
+            "changes_over_time": "Increase in estradiol levels over time signifies increasing ovarian activity."
+        },
+        {
+            "procedure_name": "Urinary Steroid Metabolites",
+            "date": "Not specified",
+            "findings": "Increased excretion of androsterone at 5376 μg in 24 hours (normal range 287 to 2215).",
+            "changes_over_time": "Results in an increased output of androgen metabolites."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs",
+            "date": "Not specified",
+            "findings": "Mild lumbar scoliosis, flattened vertebrae (platyspondyly) with irregular vertebral end plates in the thoracolumbar region, and shortened tubular bones, but no epiphyseal or metaphyseal changes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Dexamethasone Suppression Test",
+            "date": "Not specified",
+            "findings": "Plasma cortisol level suppressed to less than 0.02 nmol per liter, reduced DHEA level from 15.0 to 1.6 nmol per liter, and reduced androstenedione level from 4.1 to 2.9 nmol per liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GnRH Stimulation Test",
+            "date": "Not specified",
+            "findings": "Plasma gonadotropin levels within normal prepubertal range at baseline and increased after administration. Luteinizing Hormone (LH): baseline <0.2 U per liter and 4.5 U per liter after stimulation (<0.05–20.2 U per liter). Follicle-Stimulating Hormone (FSH): baseline 0.7 U per liter (normal range <0.2–3.7); after stimulation 8.5 U per liter.",
+            "changes_over_time": "Demonstrated low baseline levels with a significant increase after stimulation, indicating possible activation of the hypothalamic-pituitary-gonadal axis. Exhibited increased response to stimulation, indicating normal function."
+        },
+        {
+            "procedure_name": "Cosyntropin Stimulation Test",
+            "date": "Not specified",
+            "findings": "DHEA levels increased during the test from 20.0 nmol per liter at baseline to 43.0 nmol per liter at 60 minutes. DHEAS levels remained below the limit of detection throughout the test. Plasma cortisol level was 140 nmol per liter at baseline and rose to 650 nmol per liter after cosyntropin administration (>500 denotes elevated).",
+            "changes_over_time": "Indicates a rise in cortisol levels post-stimulation; DHEA increased during stimulation; DHEAS remained undetectable."
+        },
+        {
+            "procedure_name": "Hormone Level Assessment",
+            "date": "Initial assessment at age 8, follow-up at age 12",
+            "findings": "At 8 years: DHEAS below detection limit, DHEA at upper limit of normal, androstenedione and testosterone about twice normal levels. At 12 years: DHEAS below detection limit, DHEA at upper limit, androstenedione and testosterone still twice the upper limits.",
+            "changes_over_time": "DHEAS levels at 12 years were 0.27 μmol per liter during follow-up, indicating slight improvement."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Karyotype analysis",
+            "date": "Not specified",
+            "findings": "Normal findings; lack of structural and numerical chromosome abnormalities.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone survey",
+            "date": "Not specified",
+            "findings": "Punctate cystic changes in the long tubular bones of the hands and feet, right-sided rotoscoliosis, slight scalloping in the posterior L2-L4 vertebrae, and compact enostosis in the right talus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominopelvic ultrasonography",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid ultrasonography",
+            "date": "Not specified",
+            "findings": "Multinodular goiter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed tomography of the brain",
+            "date": "Not specified",
+            "findings": "Symmetrical increase in brain size with normal ventricles (megalencephaly).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Small-bowel follow-through barium examination",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Two years after diagnosis",
+            "findings": "Massive gastrointestinal bleeding and hamartomatous polyposis of the colon.",
+            "changes_over_time": "The polyps have been surgically removed and the patient is well at 6-month postoperative follow-up."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Findings of axonal neuropathy; low peroneal compound muscle action potential amplitude; prolongation of the motor unit action potential in the biceps femoris and vastus lateralis muscles. No sign of denervation or interference pathology.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endoscopy",
+            "date": "Not specified",
+            "findings": "Antral gastritis; otherwise normal findings.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Excisional Biopsy (Nodule)",
+            "date": "Not specified",
+            "findings": "Dilated blood vessels with intravascular erythrocytes and surrounding smooth muscle; findings consistent with arteriovenous hemangioma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Excisional Biopsy (Verruca-like lesion)",
+            "date": "Not specified",
+            "findings": "Epidermal hyperkeratosis and acanthosis with dilated thin-walled spaces without erythrocytes in the papillary dermis; findings consistent with lymphangiokeratoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Excisional Biopsy (Right Gastrocnemius Muscle)",
+            "date": "Not specified",
+            "findings": "Variation in fiber size and mononuclear cell infiltration among the muscle bundles; interpreted as slight muscle disease.",
+            "changes_over_time": "Serial section did not reveal any lipid deposition."
+        }
+    ]
+}

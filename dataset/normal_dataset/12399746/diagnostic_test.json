@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histologic examination",
+            "date": "Not specified",
+            "findings": "Histologic examination of the excised lesion showed areas of mucoid material bordered by dense collagen bundles; the wall contained fibroblasts and numerous mucoid clefts; no epithelial lining was present.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Conventional radiograph",
+            "date": "Not specified",
+            "findings": "Conventional radiograph of the area showed no bony abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Needle aspiration",
+            "date": "Not specified",
+            "findings": "Clear, gelatinous fluid was obtained.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical exploration",
+            "date": "Not specified",
+            "findings": "A multilocular cyst the size of a chestnut (2 cm) arising from the extensor digitorum communis tendon.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

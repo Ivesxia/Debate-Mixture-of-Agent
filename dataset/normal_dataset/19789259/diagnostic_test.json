@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood tests (serum parathyroid hormone, calcitonin, and alkaline phosphatase levels)",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Severe hyperostosis mainly affecting the skull and mandible; calvarium thickness up to 3.3 cm; extensive sclerosis and hyperostosis of the petrous bones, orbital walls, and calvarium; loss of diploe due to cortical thickening; constriction of the temporomandibular joint and foramina affecting cranial nerves.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Irregular brain surface shape; expanded sella turcica; flattened pituitary gland; elongated pituitary stalk; signs of increased intracranial pressure, including distention of optic nerve sheaths, depletion of subarachnoid space, and herniation of cerebellar tonsils.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pure tone audiogram",
+            "date": "Not specified",
+            "findings": "Bone conduction threshold of approximately 50 dB and an air-bone gap of 50 dB.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Molecular genetic study",
+            "date": "Not specified",
+            "findings": "A 52-kilobase deletion downstream of the SOST gene on chromosome 17q12-q21.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

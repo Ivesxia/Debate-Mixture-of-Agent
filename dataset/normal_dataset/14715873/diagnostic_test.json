@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-h urinary excretion of norepinephrine",
+            "date": "Age 25 for patient II.8",
+            "findings": "Elevated norepinephrine during hypertensive attacks at age 25; increased during a hypertensive attack as well as in a 24-h collection.",
+            "changes_over_time": "Dropping to the normal range after the removal of extraadrenal PGL; subsequently dropped to the normal range postoperatively."
+        },
+        {
+            "procedure_name": "24-h urinary excretion of norepinephrine",
+            "date": "Age 42 for patient II.8",
+            "findings": "Elevated again at age 42, consistent with recurrent PGL.",
+            "changes_over_time": "Normalized after corporectomy of lumbar vertebra 2; remained normal after surgery for lumbar vertebra."
+        },
+        {
+            "procedure_name": "24-h urinary excretion of norepinephrine, epinephrine, and dopamine",
+            "date": "Not specified",
+            "findings": "Normal in patient II.6 and III.3.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Left-sided abdominal mass (8.5 x 5.5 x 3.5 cm) with local lymph node metastasis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Lytic lesions within the lumbar vertebra 2.",
+            "changes_over_time": "Progression of metastatic PGL was noted clinically and biochemically one year later."
+        },
+        {
+            "procedure_name": "123I-MIBG scintigraphy",
+            "date": "Not specified",
+            "findings": "Increased uptake in the proximal right femur and in the frontal skull.",
+            "changes_over_time": "Metastatic PGL progression was noted one year later; progressed clinically and biochemically one year later."
+        },
+        {
+            "procedure_name": "Preoperative abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "Left-sided abdominal mass.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Germline DNA analysis",
+            "date": "Not specified",
+            "findings": "A novel mutation (H132P) in exon 4 of the SDHB gene was identified, absent in 160 control chromosomes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Loss of heterozygosity analysis",
+            "date": "Not specified",
+            "findings": "There was a loss of one SDHB allele in the tumors of patients II.4 and II.8.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RT-PCR-based expression analysis",
+            "date": "Not specified",
+            "findings": "Confirmed exclusive expression of the mutated allele in both tumors of patients II.4 and II.8.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "123I-MIBG therapy",
+            "date": "Not specified",
+            "findings": "Therapeutic administration was unsuccessful.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

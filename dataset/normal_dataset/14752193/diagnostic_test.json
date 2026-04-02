@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "BRCA1 and BRCA2 testing",
+            "date": "Not specified",
+            "findings": "Revealed a deleterious germ line BRCA2 mutation.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Mammography",
+            "date": "Not specified",
+            "findings": "Detected a new 8-mm nonpalpable mass in the lower inner retroareolar region of the left breast which represented infiltrating ductal carcinoma. A new 8-mm nonpalpable mass with lobulated margins detected in the lower inner retroareolar region of the left breast.",
+            "changes_over_time": "New mass detected compared to previous mammographic findings. The mass was thought to be a new primary cancer based on the different hormone receptor profile, absence of circumscribed margins, and previous cancer characteristics."
+        },
+        {
+            "procedure_name": "Mammography",
+            "date": "Not specified",
+            "findings": "Baseline mammograms showed no significant findings except for the noncancerous lymph nodes, which remained unchanged.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Core-needle biopsy",
+            "date": "Not specified",
+            "findings": "Mass represented infiltrating ductal carcinoma with a different hormone receptor profile (first cancer was progesterone receptor positive, second was progesterone receptor negative). The biopsy revealed the mass to represent infiltrating ductal carcinoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mastectomy",
+            "date": "Not specified",
+            "findings": "Mastectomy of the left breast revealed no other sites of malignant disease or metastatic disease in the lymph nodes.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

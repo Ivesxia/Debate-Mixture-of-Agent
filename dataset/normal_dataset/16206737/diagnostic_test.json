@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal fluid and blood serology",
+            "date": "Not specified",
+            "findings": "Normal cerebrospinal fluid and blood serology.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (initial)",
+            "date": "Not specified",
+            "findings": "Cerebral edema associated with abnormal deep white matter signal changes that extended through the cerebral peduncles, more so on the left side, with pontine and cerebellar involvement.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (5 days after admission)",
+            "date": "Not specified",
+            "findings": "Demonstrated no change.",
+            "changes_over_time": "No changes."
+        },
+        {
+            "procedure_name": "Gadolinium-enhanced magnetic resonance imaging (1 month later)",
+            "date": "Not specified",
+            "findings": "Large enhancing lesion in the left cerebellar peduncle, vermis, and medulla oblongata, with effacement of the fourth ventricle and obstructive hydrocephalus, without evidence of supratentorial enhancement.",
+            "changes_over_time": "Progressed from initial edema to a large enhancing lesion; progression from initial images showing no abnormal enhancement to later images demonstrating a bulky enhancing mass."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) scans",
+            "date": "Not specified",
+            "findings": "Cerebellar patchy enhancement and abnormally enhancing foci bilaterally in the frontal and parietal subcortical white matter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Single-voxel MR spectroscopy",
+            "date": "Not specified",
+            "findings": "Nonspecific findings.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "Not specified",
+            "findings": "Brief electrographic seizures with left temporal origin and spread to the neighboring cortex.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy (suboccipital craniectomy)",
+            "date": "Not specified",
+            "findings": "Frozen and permanent tissue samples confirmed the diagnosis of GBM.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

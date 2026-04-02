@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematologic Studies",
+            "date": "12 days before admission",
+            "findings": "Hematocrit: 32.9%; MCV: 86; ESR: 39 mm/hr; WBC: 3,700/mm³; Neutrophils: 22%; Lymphocytes: 73%; Platelet count: 198,000/mm³; Prothrombin time: 11.2 sec.",
+            "changes_over_time": "WBC count reduced from 3,700/mm³ to 3,100/mm³ on admission."
+        },
+        {
+            "procedure_name": "Blood Chemical, Enzyme, and Hormone Values",
+            "date": "On admission",
+            "findings": "Uric acid: 23 mg/dL; Calcium: Normal; Phosphorus: Normal; LDH: 229 U/liter; Alkaline phosphatase: 115 U/liter; Thyrotropin: 6.83 µU/ml (normal range: 0.50–5.0); Total thyroxine: 12.8 µg/dL (normal range: 4.5–10.9)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph of the spine",
+            "date": "Not specified",
+            "findings": "Considerable demineralization, with compression fractures of T11, L1, L3, and L4.",
+            "changes_over_time": "Compression fractures confirmed on MRI performed one month before admission, showing uniform signal intensity in the marrow throughout the spine."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the spine",
+            "date": "One month before admission",
+            "findings": "Compression fractures of T11, L1, L3, and L4; uniform signal intensity in the marrow throughout the spine.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "Not specified",
+            "findings": "Diffuse osteopenia of the thoracic and lumbar spine, with multiple compression deformities of the vertebral bodies; a periosteal reaction along the ulnar side of the midportion of the radius.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lateral radiograph of the lumbar spine",
+            "date": "Not specified",
+            "findings": "Diffuse osteopenia and compression fractures.",
+            "changes_over_time": "No further progression of the vertebral compression fractures post-treatment."
+        },
+        {
+            "procedure_name": "Densitometry",
+            "date": "Not specified",
+            "findings": "Improvement in bone density despite treatment.",
+            "changes_over_time": "Showed improvement over time."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone marrow aspiration and biopsy",
+            "date": "Not specified",
+            "findings": "The bone marrow specimen was packed with leukemic cells. The bony trabeculae appeared normal, and there was no increase in the number of osteoclasts. The marrow spaces were infiltrated by a monomorphic population of immature lymphoid cells, with Wright's staining revealing 80 percent blasts.",
+            "changes_over_time": "The blasts in his bone marrow disappeared rapidly after the initiation of treatment, and he was in complete remission by the 28th day of therapy."
+        }
+    ]
+}

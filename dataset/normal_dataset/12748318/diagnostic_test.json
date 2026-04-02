@@ -1,0 +1,158 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Human chorionic gonadotropin and alpha-fetoprotein levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Levels of urea nitrogen, creatinine, glucose, conjugated and total bilirubin, albumin, electrolytes, aspartate aminotransferase, alanine aminotransferase, and lactate dehydrogenase",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Slight anterior pericardial thickening; no axillary, hilar, or mediastinal lymphadenopathy; no pulmonary parenchymal or pleural abnormality.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "One year after radiation therapy",
+            "findings": "Clear",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominopelvic CT scan",
+            "date": "Two years after treatment for seminoma",
+            "findings": "Unchanged findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "Thirty-three months after treatment",
+            "findings": "Clear",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonographic examination",
+            "date": "Thirty-three months after treatment",
+            "findings": "No evidence of deep venous thrombosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonographic examination of the legs",
+            "date": "Not specified",
+            "findings": "No evidence of deep venous thrombosis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ventilation–perfusion scan",
+            "date": "Thirty-three months after treatment",
+            "findings": "Low probability of pulmonary embolism.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ventilation–perfusion pulmonary scan",
+            "date": "Not specified",
+            "findings": "Low probability of pulmonary embolism",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Nine months later",
+            "findings": "New development of a vague mass-like lesion, 3.2 cm in diameter, in the left lower lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Revealed no abnormalities; new development of a vague mass-like lesion in the left lower lobe suspected to be a cancerous lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Three days after the chest radiograph",
+            "findings": "Multiple peripheral opacities with patchy ground-glass appearance; ring-like opacity in the left lower lobe.",
+            "changes_over_time": "Nonspecific pericardial thickening noted again."
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Nine days after the previous CT scan",
+            "findings": "Multiple subpleural ground-glass and nodular opacities, essentially stable; large left lower lobe mass persisted but appeared less opaque.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Three weeks later",
+            "findings": "Many nodules throughout the lungs decreased in size; ground-glass nodule in the left lower lobe enlarged to 4.2 by 2.6 cm; new nodules of 2 and 4 mm in the right lower lobe.",
+            "changes_over_time": "Some nodules decreased in size while others enlarged; Several nodules became smaller and some resolved, but new lesions appeared."
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Two months later",
+            "findings": "Multiple subpleural nodular opacities, a few resolved but the majority increased in size; many new lesions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Four months later",
+            "findings": "Pulmonary nodules and peripheral opacities became less opaque and assumed a ground-glass appearance; some slightly increased in size; numerous new irregular opacities throughout both lungs; larger opacity than previous examination in the left lower lobe; multiple new peripheral densities present.",
+            "changes_over_time": "Some nodules appeared to increase slightly in size; No lymphadenopathy or osseous lesions seen."
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Five months later",
+            "findings": "Waning and waxing peripheral nodular opacities; representative CT images showed some nodules smaller and new lesions appeared.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up Thoracic CT scan",
+            "date": "Two months later",
+            "findings": "Pulmonary nodules showed regression of some and enlargement of others; slight pericardial thickening.",
+            "changes_over_time": "No new nodules identified."
+        },
+        {
+            "procedure_name": "Double-contrast upper-gastrointestinal series with a small-bowel study",
+            "date": "Not specified",
+            "findings": "Normal bowel-gas pattern; slight slowing of esophageal primary stripping waves; severe gastroesophageal reflux without a hiatal hernia.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-needle aspiration biopsy",
+            "date": "Not specified",
+            "findings": "No evidence of cancer; organizing fibrin, reactive bronchial epithelial cells, histiocytes, and lymphocytes present; no malignant cells found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Video-assisted thoracoscopic biopsy",
+            "date": "Not specified",
+            "findings": "Nodules of lymphohistiocytic inflammation with ill-defined edges; bronchiolitis obliterans with organizing pneumonia.",
+            "changes_over_time": "The lung lesions have not recurred."
+        },
+        {
+            "procedure_name": "Esophageal motility and 24-hour esophageal pH-probing studies",
+            "date": "Not specified",
+            "findings": "Consistent with the presence of severe gastroesophageal reflux disease.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

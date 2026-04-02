@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum creatinine",
+            "date": "Not specified",
+            "findings": "2.1 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "109 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum albumin",
+            "date": "Not specified",
+            "findings": "2.4 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cholesterol",
+            "date": "Not specified",
+            "findings": "260 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Triglycerides",
+            "date": "Not specified",
+            "findings": "240 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "10.4 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Positive for protein; five to 10 red blood cells present, no cellular casts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-h urine protein",
+            "date": "Not specified",
+            "findings": "5.3 g",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine clearance",
+            "date": "Not specified",
+            "findings": "62.0 mL/min per 1.73 m²",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C3 and C4 levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum immunoelectrophoresis",
+            "date": "Not specified",
+            "findings": "IgG band present",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fibrinogen study",
+            "date": "Not specified",
+            "findings": "Positive for fibrinogen",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Mild to moderate left ventricular hypertrophy",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound of the kidneys",
+            "date": "Not specified",
+            "findings": "Normal size",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Kidney biopsy",
+            "date": "Not specified",
+            "findings": "Renal amyloidosis diagnosed based on Congo red positivity with apple-green birefringence under polarized light. Two glomeruli (two out of 12 glomeruli) showed global sclerosis. All glomeruli had hypocellular tufts with mesangial areas expanded by deposits of homogeneous material. Deposits were weakly positive in periodic acid Schiff stain, negative in silver stain, and Congo red positive with apple-green birefringence.",
+            "changes_over_time": "Two years after kidney biopsy, the patient developed renal failure and underwent a combined kidney and liver transplant. Two years after transplantation, she has normal renal function."
+        }
+    ]
+}

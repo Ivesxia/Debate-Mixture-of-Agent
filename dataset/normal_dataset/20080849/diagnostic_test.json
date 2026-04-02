@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "GH secretion test",
+            "date": "Not specified",
+            "findings": "Brisk GH secretion with peak GH level of 70 mU/liter, equivalent to 27 ng/ml with GH standard 80/505.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-I and IGFBP-3 measurement",
+            "date": "1.83 yr of age",
+            "findings": "Both IGF-I and IGFBP-3 repeatedly low (IGF-I: -3.2 SDS).",
+            "changes_over_time": "At 2 yr, IGF-I was -2.5 SDS and IGFBP-3 -7.7 SDS."
+        },
+        {
+            "procedure_name": "IGF-I generation test",
+            "date": "2.1 yr",
+            "findings": "Baseline IGF-I was low and responded only to a high dose of GH (2.8 mg/m²).",
+            "changes_over_time": "At 2.56 yr, plasma IGF-I was normal and responded well to a high dose of GH."
+        },
+        {
+            "procedure_name": "Plasma IGF-I measurement",
+            "date": "4 weeks after stem cell transplantation",
+            "findings": "Plasma IGF-I was normal and responded well to a high dose of GH.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "Not specified",
+            "findings": "Bone age was 1.0 year at the chronological age of 2.0 years.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Stem cell transplantation",
+            "date": "2.4 yr",
+            "findings": "His height was /H110024.4, BMI SDS was /H110011.1, and bone age 1.3 yr.",
+            "changes_over_time": "Four weeks after transplantation, plasma IGF-I was normal."
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Fibroblasts isolated from the patient showed no response to GH and IGF-I despite positive stimulation in controls.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

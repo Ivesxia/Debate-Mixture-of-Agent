@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Alkaline Phosphatase (ALP)",
+            "date": "Not specified",
+            "findings": "75 U/liter; age-matched normal range, 250-1000 U/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Phosphoethanolamine",
+            "date": "Not specified",
+            "findings": "440 µmol/liter; age-matched normal range, 0–78 µmol/liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Inorganic Phosphorus",
+            "date": "Not specified",
+            "findings": "2.38 mmol/liter; age-matched normal range, 1.30–2.20 mmol/liter",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skeletal X-ray",
+            "date": "Not specified",
+            "findings": "Rachitic skeletal changes (rachitic rosary)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "DNA sequencing",
+            "date": "Not specified",
+            "findings": "Identified two distinct missense mutations E174K (c.571G >A) of maternal origin and a de novo mutation M45I (c.186G >C).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Microsatellite analysis",
+            "date": "Not specified",
+            "findings": "Confirmed that the mutation M45I occurred de novo in the paternal germline or in early development.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy (site-directed mutagenesis and transfection studies)",
+            "date": "Not specified",
+            "findings": "Mutation M45I resulted in the absence of in vitro alkaline phosphatase activity, indicating severe allele.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Paternity testing",
+            "date": "Not specified",
+            "findings": "Confirmed paternity with a risk of error of 10^-12.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

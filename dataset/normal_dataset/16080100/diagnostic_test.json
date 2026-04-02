@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Not specified",
+            "findings": "Results of cultures of blood samples obtained prior to receipt of antibiotics were sterile.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vitreous cultures",
+            "date": "Not specified",
+            "findings": "Vitreous cultures revealed branching fungal hyphae, confirmed to be Aspergillus fumigatus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cultures from affected prosthesis",
+            "date": "Not specified",
+            "findings": "Cultures of specimens obtained from the affected prosthesis grew A. fumigatus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cultures during embolectomy",
+            "date": "Not specified",
+            "findings": "Cultures of specimens obtained during this procedure grew A. fumigatus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cultures of resected vessel specimens",
+            "date": "Not specified",
+            "findings": "Results of culture of the resected vessel specimens were again positive for A. fumigatus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Numerous small hemorrhagic strokes in both hemispheres and the cerebellum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebral angiogram",
+            "date": "Not specified",
+            "findings": "3-mm middle cerebral artery mycotic aneurysm.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Large right-frontal hemisphere bleed with mass effect.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "New prosthetic valve vegetation with abscess formation.",
+            "changes_over_time": "Complete dehiscence of the valve in the absence of vegetations observed 2 months after discharge."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "2 months after discharge",
+            "findings": "Demonstrated complete dehiscence of the valve in the absence of vegetations.",
+            "changes_over_time": "Initial echocardiogram showed new prosthetic valve vegetation with abscess formation; later demonstrated resolution."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Post-operative follow-up after aortic root and ascending aorta replacement",
+            "findings": "No vegetations or abscesses were seen in the operating room; all specimens were sterile.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Vitrectomy",
+            "date": "Not specified",
+            "findings": "Cultures revealed branching fungal hyphae identified as Aspergillus fumigatus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Embolectomy",
+            "date": "Not specified",
+            "findings": "Cultures of specimens obtained during the procedure grew A. fumigatus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lumbar Puncture",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Maternal anti-SS-A(Ro) antibody testing",
+            "date": "October 2001",
+            "findings": "Anti-SS-A(Ro) antibody positivity at a titer of 1:21,760.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serial annual laboratory examinations",
+            "date": "Not specified.",
+            "findings": "Unremarkable for active connective tissue disease.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Persistent scarring, atrophy, and dyspigmentation.",
+            "changes_over_time": "During treatment with hydroquinone and tretinoin, significant improvement in dyspigmentation was noted after 6 months, although atrophy persisted."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Closed Patch Test",
+            "date": "Not specified.",
+            "findings": "Identified Chinese traditional herbal medicine, ma huang (Ephedra Hebra), as the causative drug for the fixed drug eruption.",
+            "changes_over_time": "Eruption cleared gradually without residual pigmentation; however, similar eruptions recurred in the same region."
+        }
+    ]
+}

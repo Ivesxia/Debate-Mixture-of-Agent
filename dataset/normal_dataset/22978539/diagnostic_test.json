@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing for NF1 mutations",
+            "date": "Not specified",
+            "findings": "Initial genetic testing of the patient’s white blood cells was negative, with sequencing of all coding exons, copy number analysis, microsatellite marker analysis, and RNA studies performed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for NF1 mutations",
+            "date": "Not specified",
+            "findings": "Resected tumor analysis also showed no mutation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathological examination of resected tumors",
+            "date": "Not specified",
+            "findings": "All 15 tumors examined showed the same histology and immunohistochemical staining results consistent with neurofibromas, including small spindle-shaped cells and myxoid stroma; tumors exhibited the same histology and immunohistochemical staining results across multiple resections.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Multiple nerve sheath tumors in the intercostal nerves and in the retroperitoneum and pelvis; pulmonary nodules with no evidence of pulmonary fibrosis; bilateral involvement of lumbar/sacral nerve roots and sciatic and femoral nerves.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Similar findings to MRI with multiple nerve sheath tumors.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Tumor Excision",
+            "date": "2002",
+            "findings": "Excision of left middle finger and right breast tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tumor Excision",
+            "date": "2005",
+            "findings": "Excision of left proximal sciatic, right femoral, and distal medial thigh tumors.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tumor Excision",
+            "date": "2008",
+            "findings": "Removal of bilateral retromastoid scalp lesions and exploration of previously resected right saphenous nerve mass, revealing a painful scar neuroma.",
+            "changes_over_time": "Postoperatively, the patient was stable; transiently slightly weaker in her left hip flexor but was able to bear weight."
+        },
+        {
+            "procedure_name": "Tumor Excision",
+            "date": "2008",
+            "findings": "Removal of two 3-cm tumors from left posterior thigh and medial buttock.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tumor Excision",
+            "date": "2009",
+            "findings": "Removal of left mons pubis lesion and a large left femoral nerve sheath tumor.",
+            "changes_over_time": "Postoperative recovery was excellent with normal strength and sensation."
+        },
+        {
+            "procedure_name": "Tumor Excision",
+            "date": "2011",
+            "findings": "Removal of tumors from the left infraclavicular brachial plexus, left breast, and right medial thigh, all firm, well-encapsulated masses.",
+            "changes_over_time": "Gross-total resection was performed in each case."
+        }
+    ]
+}

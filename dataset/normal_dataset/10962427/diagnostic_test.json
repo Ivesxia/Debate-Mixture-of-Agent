@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Opacity abutting the lower right border of the heart.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Cystic opacity in the major fissure, apparently attached to the pericardium. A 1-cm nodule was also detected in the right lower lobe.",
+            "changes_over_time": "Two months later, a new moderate-sized right-sided pleural effusion and an increase in the size of the cyst was observed."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Moderate-sized right-sided pleural effusion and increase in the size of the cyst.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thoracentesis",
+            "date": "Not specified",
+            "findings": "Exudate with no malignant cells detected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical resection",
+            "date": "Not specified",
+            "findings": "Dumbbell-shaped rubbery mass arising from the medial aspect of the diaphragmatic pleura extending to the inferior pericardium.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

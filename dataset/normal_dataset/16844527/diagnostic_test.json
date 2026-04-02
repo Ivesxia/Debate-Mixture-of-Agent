@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cholesterol Screening",
+            "date": "Not specified",
+            "findings": "Elevated triglycerides up to 489 mg/dL and total cholesterol up to 250 mg/dL.",
+            "changes_over_time": "Triglycerides and cholesterol levels normalized over the next 1 to 2 months."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Diagnostic biopsy showed an epidermal inclusion cyst.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Swab culture",
+            "date": "Not specified",
+            "findings": "Swab culture from lesions on the buttock and shoulder grew out Enterococcus species.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Treatment with isotretinoin",
+            "date": "Starting dose Not specified",
+            "findings": "Lesions showed clinical improvement.",
+            "changes_over_time": "During follow-ups, the acne conglobata stabilized with no dramatic increase in the number of lesions."
+        },
+        {
+            "procedure_name": "Infliximab treatment",
+            "date": "Not specified",
+            "findings": "Dramatic decrease in the size and number of cystic lesions after the 3rd dose.",
+            "changes_over_time": "Continued decrease in the number of lesions and significant improvement of pain symptoms over at least 6 months."
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Optic nerve photographs",
+            "date": "Not specified",
+            "findings": "Bilateral optic nerve photographs showed a temporal wedge-shaped area of excavation; temporal pallor in all eyes (moderate to severe); mild to moderate pallor of the remaining neuroretinal rim; gray crescents in all eyes; peripapillary atrophy; and a cup-to-disc ratio of more than 0.5 in at least one eye of eight patients.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual acuity testing",
+            "date": "Not specified",
+            "findings": "Best-corrected visual acuity ranged from 20/30 to 2 feet/200 (mean, 20/112; logMAR 0.75). Most patients had a mild to moderate reduction in visual acuity with acuities ranging from 20/20 to 20/60 in 40% of cases, 20/70 to 20/100 in 45% of cases, and from 20/200 to 20/600 in 15% of cases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Color vision testing",
+            "date": "Not specified",
+            "findings": "Color vision as tested with Hardy-Rand-Rittler plates was reduced; averaged 4.0/10 plates correctly identified (range, 0–10).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Goldmann visual field testing",
+            "date": "Not specified",
+            "findings": "Demonstrated central or paracentral scotomas in seven of the eight patients.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intraocular pressure measurement",
+            "date": "Not specified",
+            "findings": "All patients had normal intraocular pressures (mean, 15.0 mmHg; range, 10–19 mmHg).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

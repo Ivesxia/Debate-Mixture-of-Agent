@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "T-cell count",
+            "date": "10 months",
+            "findings": "Very low T-cell counts; B-cell counts normal, eosinophilia (1000 cells per cubic millimeter).",
+            "changes_over_time": "T-cell counts low at 10 months, gradually increased until age of 2 years, but remained below normal values."
+        },
+        {
+            "procedure_name": "Fluorescence in situ hybridization",
+            "date": "Not specified",
+            "findings": "Maternal lymphocytes could not be detected in the blood.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum immunoglobulin levels",
+            "date": "Not specified",
+            "findings": "Elevated serum immunoglobulin levels; IgM heterogeneity was restricted; IgG autoantibodies against erythrocytes and neutrophils were detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Antibody response to immunization",
+            "date": "Not specified",
+            "findings": "No antibodies detected after immunization with tetanus toxoid, diphtheria toxoid and poliovirus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "T-cell receptor–CD3 complex analysis",
+            "date": "10 months",
+            "findings": "90% of circulating T cells with low levels of T-cell receptor–CD3 complex; 10% with normal levels. In the patient's T cells, both CD4+ and CD8+ cells with low levels of the T-cell receptor–CD3 complex were found, whereas almost all T cells with normal levels were CD4+. Phosphorylated ZAP-70 was not detected in T cells with normal levels of the receptor.",
+            "changes_over_time": "Normal levels of the T-cell receptor–CD3 complex were detected after mutations; however, T-cell receptor signaling remained defective. The CD4+ T cells with low levels of the T-cell receptor–CD3 complex increased over time, but consistent issues with activation persisted."
+        },
+        {
+            "procedure_name": "Proliferation assays",
+            "date": "10 months",
+            "findings": "Impaired T-cell proliferation compared to controls; partial restoration of response with interleukin-2.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Western blot analysis",
+            "date": "Not specified",
+            "findings": "ZAP-70 present but not phosphorylated in T cells with normal levels of T-cell receptor–CD3 complex.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genomic DNA Analysis",
+            "date": "Not specified",
+            "findings": "A homozygous C-to-T transition leading to a nonsense mutation at position 70 (Q70X) was detected, which impaired formation of the T-cell receptor–CD3 complex.",
+            "changes_over_time": "The analysis of CD3ζ gene indicated the presence of both inherited and somatic mutations that partially corrected the deficiency."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Immune Function Analysis",
+            "date": "Not specified",
+            "findings": "The patient’s T-cell counts were very low, B-cell counts were normal, and there was eosinophilia (1000 cells per cubic millimeter). Serum immunoglobulin levels were elevated, IgM heterogeneity was restricted, and IgG autoantibodies against erythrocytes and neutrophils were detected.",
+            "changes_over_time": "The T-cell counts were low at the age of 10 months and gradually increased until the age of 2 years, but the levels remained below normal values."
+        },
+        {
+            "procedure_name": "Bone Marrow Transplantation",
+            "date": "30 months old",
+            "findings": "The transplant resulted in sustained donor–recipient chimerism and correction of the immunodeficiency.",
+            "changes_over_time": "Three years later, the patient is well and living at home."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Prolactin (PRL)",
+            "date": "Not specified",
+            "findings": "77 mg/L (normal, <27 mg/L); increased to 423 mg/L after TRH administration.",
+            "changes_over_time": "Postoperatively, PRL levels normalized to 27 mg/L, 17 mg/L, and 10 mg/L on the first, second, and third postoperative days."
+        },
+        {
+            "procedure_name": "Insulin-induced hypoglycemia",
+            "date": "Not specified",
+            "findings": "GH peak: 7.5 mg/L; cortisol peak: 568 nmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endocrine laboratory investigations",
+            "date": "Not specified",
+            "findings": "PRL: 84 mg/L; plasma cortisol: 35 nmol/L; LH, FSH (<1 mIU/L); GH (0.1 mg/L).",
+            "changes_over_time": "Postoperative MRI showed significant resolution of the lesion; persistent anterior pituitary failure requiring hormone replacement."
+        },
+        {
+            "procedure_name": "Serum Prolactin (PRL)",
+            "date": "Not specified",
+            "findings": "Postoperatively normalized to 11 mg/L.",
+            "changes_over_time": "Two years later, normal levels (10 mg/L) and regular menstrual function maintained."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Diffuse isodense sellar enlargement with upward displacement into the suprasellar space.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "1.9-cm sellar mass with suprasellar extension.",
+            "changes_over_time": "Postoperative MRI showed significant resolution of the lesion; however, 6 months later, there was recurrence of the lesion."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "1-cm inhomogeneous lesion, bright on T1- and T2-weighted images; suggestive of a cyst.",
+            "changes_over_time": "The size of the lesion did not regress on repeat MRI two years later."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "3 months after corticosteroids treatment",
+            "findings": "Complete resolution of the pituitary lesion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "3 months postoperative",
+            "findings": "Normal postoperative MRI scan.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Diffuse infiltration of the adenohypophysis by numerous lymphocytes with occasional plasma cells and macrophages. No giant cells or granulomas were identified. No adenoma was identified.",
+            "changes_over_time": "Postoperatively, complaints of headaches, galactorrhea, and oligomenorrhea resolved. Serum PRL levels normalized to 27 mg/L, 17 mg/L, and 10 mg/L on the first, second, and third postoperative days, respectively. A 3-month postoperative MRI scan was normal. Continues to have normal pituitary and menstrual function with no requirement for hormone replacement after 6 years of follow-up."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Necrotizing granulomatous inflammation with variable numbers of plasma cells and foamy histiocytes with vacuolated cytoplasm. Areas of old hemorrhage with hemosiderin deposition were present.",
+            "changes_over_time": "Postoperative MRI showed significant resolution of the lesion. Six months later, headaches returned and MRI scan showed recurrence of the lesion. After treatment with corticosteroids, a follow-up MRI showed complete resolution of the pituitary lesion."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Chronic hypophysitis with fibrosis, lymphoplasmacytic infiltration, necrosis, hemorrhage, hemosiderin deposition, and foamy histiocytes. No evidence of an adenoma or cyst wall remnants.",
+            "changes_over_time": "Postoperatively, PRL levels normalized to 11 mg/L without dopaminergic inhibition. Two years later, continues to have normal pituitary function, including PRL levels (10 mg/L) and regular menstrual function."
+        }
+    ]
+}

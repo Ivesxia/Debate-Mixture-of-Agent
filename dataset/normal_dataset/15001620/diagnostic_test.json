@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "GH",
+            "date": "Not specified",
+            "findings": "GH peak 45 g/liter during hypoglycemia",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-I",
+            "date": "Not specified",
+            "findings": "IGF-I 8.0 g/liter (normal range 54–389)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF binding protein-3",
+            "date": "Not specified",
+            "findings": "IGFBP-3 16 nmol/liter (normal range 61–254)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GHBP",
+            "date": "Not specified",
+            "findings": "GHBP 6.8% (normal >10)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-I",
+            "date": "Not specified",
+            "findings": "IGF-I 38.8 g/liter (normal range 54–290)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF binding protein-3",
+            "date": "Not specified",
+            "findings": "IGFBP-3 30 nmol/liter (normal range 61–196)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total cholesterol",
+            "date": "Not specified",
+            "findings": "Initially elevated at 8.6 mmol/liter, decreased to 6.4 mmol/liter after treatment with simvastatin (10 mg/d)",
+            "changes_over_time": "Decreased from 8.6 mmol/liter to 6.4 mmol/liter"
+        },
+        {
+            "procedure_name": "Circulating blood glucose",
+            "date": "Not specified",
+            "findings": "4.9 mmol/liter (normal range 6.4)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunoreactive insulin",
+            "date": "Not specified",
+            "findings": "53 pmol/liter (normal range 16)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-peptide",
+            "date": "Not specified",
+            "findings": "656 pmol/liter (normal range 300–600)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HbA1C",
+            "date": "Not specified",
+            "findings": "6.1%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Homeostasis assessment model index",
+            "date": "Not specified",
+            "findings": "11.54 (higher than normal range 3.02–10.86)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Dual-energy x-ray absorptiometry",
+            "date": "Not specified",
+            "findings": "Confirmed high body fat (51.3% of total body composition, normal 29.7%), low absolute lean body mass (48%, normal 72.7%), bone mineral density and content within the age-matched normal range (0.907 g/cm² and 948.36 g; Z-score, -1.4; T-score, -2.2).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic analysis",
+            "date": "Not specified",
+            "findings": "Sequencing of the nine GHR coding exons revealed a homozygous 22-bp deletion in exon 10, resulting in a frameshift introducing novel codons from position 424-449 and a premature termination codon at 450.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western blotting",
+            "date": "Not specified",
+            "findings": "GHR1–449 showed Jak2 activation. Phosphorylation of Jak2, Stat3, and Erk2 was confirmed, but no Stat5 activation was detected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunofluorescence",
+            "date": "Not specified",
+            "findings": "GHR1–449 and GHRwt showed similar intracellular and cell surface distribution, localized in the endoplasmic reticulum and Golgi complex.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FACS analysis",
+            "date": "Not specified",
+            "findings": "Mean fluorescence levels for expressed GHR1–449 and GHRwt were similar, demonstrating comparable cell surface expression.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

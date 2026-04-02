@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolyte Levels",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tests of Kidney Function",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Tests",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Catecholamine Metabolite Measurement",
+            "date": "Not specified",
+            "findings": "Plasma norepinephrine 3556 pg/mL (very high). Urinary epinephrine, norepinephrine, and dopamine were elevated/high.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "Revealed a large tumor of the right adrenal gland (4 cm in diameter).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "QT interval is 400 msec and the corrected QT interval is 448 msec. Clear notch in the T wave. Ventricular extrasystoles are observed, originating from the end of the T wave. QT interval looks abnormal.",
+            "changes_over_time": "On day 6 of hospitalization, the QT interval is 540 msec, and the corrected QT interval is 493 msec, with giant inverted T waves in the precordial leads."
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Post-defibrillation, the patient shows deep T-wave inversion.",
+            "changes_over_time": "Intravenous lidocaine was administered, and during the following days, there were no arrhythmias recorded."
+        },
+        {
+            "procedure_name": "Holter recording",
+            "date": "Not specified",
+            "findings": "Ventricular extrasystoles",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Temporary pacing electrode insertion",
+            "date": "Not specified",
+            "findings": "Ventricular pacing at a rate of 110 beats per minute completely suppressed the ventricular arrhythmias.",
+            "changes_over_time": "Pacing rate was gradually decreased to 80 beats per minute while the dose of metoprolol was increased."
+        },
+        {
+            "procedure_name": "Permanent dual-chamber pacemaker implantation",
+            "date": "Not specified",
+            "findings": "Pacing rate reduced to 70 beats per minute.",
+            "changes_over_time": "Patient experienced ventricular fibrillation and cardiac arrest three days later."
+        },
+        {
+            "procedure_name": "Surgical resection of adrenal tumor",
+            "date": "Two weeks later after hospitalization",
+            "findings": "Large tumor of the right adrenal gland (4 cm in diameter).",
+            "changes_over_time": "Symptoms and electrocardiographic abnormalities resolved post-resection."
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "ImmunoCAP",
+            "date": "Not specified",
+            "findings": "Specific IgEs documented at 7 kU/L for quinoa. Negative for spinach.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Prick test",
+            "date": "Not specified",
+            "findings": "Positive with a wheal diameter of 15 mm for quinoa; 5 mm for codeine control. Negative to fish and wheat.",
+            "changes_over_time": "The patient had a previous reaction to quinoa in 2006."
+        },
+        {
+            "procedure_name": "Patch-test",
+            "date": "Not specified",
+            "findings": "Positive reaction (+) to DMF 0.001% at 96 h.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

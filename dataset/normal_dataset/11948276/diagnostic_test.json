@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cortisol Level",
+            "date": "Not specified",
+            "findings": "Fasting cortisol level was 10.4 µg per deciliter (287 nmol per liter); one hour after the intravenous injection of cosyntropin, the level was 27.1 µg per deciliter (748 nmol per liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "Hematocrit was 42.8 percent.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White Cell Count",
+            "date": "Not specified",
+            "findings": "White cell count was 8300 per cubic millimeter, with 64 percent neutrophils, 27 percent lymphocytes, 6 percent monocytes, and 3 percent eosinophils.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "Platelet count was 325,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin Time and Partial-Thromboplastin Time",
+            "date": "Not specified",
+            "findings": "Both prothrombin time and partial-thromboplastin time were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "The urine was normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "Not specified",
+            "findings": "The cardiomediastinal silhouette was normal and lungs were clear.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "cranial computed tomographic (CT) scanning",
+            "date": "Not specified",
+            "findings": "showed no abnormalities",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Showed a normal rhythm at a rate of 71 beats per minute.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "Two masses detected: the larger mass, 3.8 by 2.8 cm, appeared to originate from the chordae tendineae attached to the anterolateral papillary muscle; the smaller mass, 2.5 by 2.5 cm, was attached to the interatrial septum near the base of the anterior leaflet of the mitral valve. Both masses were mobile, globular, and pedunculated. Trace mitral, tricuspid, and aortic regurgitation was evident. All valves were structurally normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Left ventricular and left atrial masses were nonhomogeneous, mobile, and globular. Normal size of both left and right heart chambers, with normal left and right ventricular systolic function. No pericardial effusion and only trace mitral insufficiency observed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histological examination showed paucicellular myxomatous tissue containing lepidic cells, fibrin, degeneration, and fibrosis, along with a typical capillary network for myxomas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cushing's syndrome diagnosis",
+            "date": "Not specified",
+            "findings": "Confirmed based on elevated levels of plasma adrenocorticotropic hormone, serum cortisol, and other hormonal tests.",
+            "changes_over_time": "Clinical and biochemical remission of Cushing's syndrome sustained for 1.9 years without medication."
+        }
+    ]
+}

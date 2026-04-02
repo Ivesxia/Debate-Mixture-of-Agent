@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma renin activity",
+            "date": "Not specified",
+            "findings": "Suppressed in all affected patients.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma aldosterone concentration (PAC)",
+            "date": "Not specified",
+            "findings": "Low in all affected patients.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum potassium",
+            "date": "Not specified",
+            "findings": "Normal to low in patients; hypokalemia is noted in some cases.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary steroid profile",
+            "date": "Not specified",
+            "findings": "Increased ratio of urinary free cortisol to cortisone; (THF/THF)/THE ratios showed an abnormal range, with values being 2.4 to 40, and notably low urinary free cortisone in nearly all cases except one; Decreased cortisol inactivation, urinary tetrahydrocortisol and tetrahydrocortisone ratio (THF/THF)/THE ranging from 2.4 to 40, and nearly absent urinary free cortisone in all but one case; High urinary cortisol/cortisone ratio indicative of AME.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Kidneys appeared normal; Kidneys were normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Extensive nephrocalcinosis",
+            "changes_over_time": "BP normalized after treatment with salt restriction and hydrochlorothiazide"
+        },
+        {
+            "procedure_name": "Renal ultrasound",
+            "date": "Not specified",
+            "findings": "Nephrocalcinosis",
+            "changes_over_time": "BP remains normal with salt restriction"
+        },
+        {
+            "procedure_name": "Echocardiography (cardiac echocardiography)",
+            "date": "Not specified",
+            "findings": "Left ventricular hypertrophy (LVH); Left ventricular hypertrophy (LVH) in some individuals.",
+            "changes_over_time": "LVH has resolved after treatment; Resolved in some cases after treatment."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Blood pressure measurements",
+            "date": "Not specified",
+            "findings": "Patients presented with high blood pressure (bp) ranging from 140/100 to 200/100 mmHg depending on the case.",
+            "changes_over_time": "Two years later, BP was normalized in one case following treatment."
+        },
+        {
+            "procedure_name": "Genetic analysis of HSD11B2 gene",
+            "date": "Not specified",
+            "findings": "Distinct homozygous point mutations in four families, a compound heterozygous mutation in one family, and a large 23-bp exonic insert with frameshift and disruption of the amino acid sequence in another family.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biochemical investigations",
+            "date": "Not specified",
+            "findings": "Low plasma renin and low aldosterone levels in affected individuals, indicating mineralocorticoid hypertension.",
+            "changes_over_time": "Treatment with dexamethasone and spironolactone resulted in normalization of BP in some cases, maintaining these improvements over time."
+        }
+    ]
+}

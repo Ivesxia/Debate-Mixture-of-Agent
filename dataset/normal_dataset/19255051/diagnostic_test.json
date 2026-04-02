@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Body Mass Index (BMI)",
+            "date": "Not specified",
+            "findings": "Preoperative BMI = 47; Postoperative BMI after 12 months = 32.8; After additional weight loss at 18 months = 30; Weight at 2 years = 186 lb (BMI=30.9); Weight at 4 years = 205 lb (BMI=34.1).",
+            "changes_over_time": "BMI decreased from 47 preoperatively to 30.8 at 12 months, further decreased to 30 at 18 months, then increased to 30.9 at 2 years, and finally to 34.1 at 4 years."
+        },
+        {
+            "procedure_name": "Fasting Glucose Level",
+            "date": "Not specified",
+            "findings": "Normalized within several months after surgery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cholesterol (Hyperlipidemia)",
+            "date": "Not specified",
+            "findings": "Normalized within several months after surgery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Pressure (Hypertension)",
+            "date": "Not specified",
+            "findings": "Normalized within several months after surgery.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Laparoscopic Roux-en-Y gastric bypass",
+            "date": "Not specified",
+            "findings": "Ms. W was able to start eating soft foods 2 weeks after surgery; she experienced some nausea after eating, which resolved over a few months. Specific foods caused mild dumping symptoms. Post-surgical course reported that hyperlipidemia, hypertension, and fasting glucose levels normalized within several months.",
+            "changes_over_time": "By 12 months after surgery, she had lost 83 lb. At 18-month follow-up, she had lost an additional 17 lb. Two years after surgery, she had regained 6 lb; gradual weight gain and emotional issues (including urges to overeat) were reported over the next 2 years."
+        },
+        {
+            "procedure_name": "Psychiatric Evaluation",
+            "date": "Not specified",
+            "findings": "Ms. W has a history of major depressive disorder, anxiety symptoms, and binge eating disorder.",
+            "changes_over_time": "Post-operative monitoring revealed intermittent subjective binge eating episodes and emerging depressive symptoms over time."
+        },
+        {
+            "procedure_name": "Fluoxetine prescription",
+            "date": "Not specified",
+            "findings": "Prescribed for depressive symptoms and binge eating disorder after surgery.",
+            "changes_over_time": "Depressive symptoms resolved, but urges to overeat continued intermittently."
+        }
+    ]
+}

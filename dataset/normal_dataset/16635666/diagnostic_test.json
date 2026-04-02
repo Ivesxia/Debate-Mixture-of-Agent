@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum IgE level measurement",
+            "date": "Not specified",
+            "findings": "Elevated serum IgE of 1177 IU/mL (normal 0-29.2 IU/mL).",
+            "changes_over_time": "At 8 months of age, serum IgE was higher than 5000 IU/mL. After four weeks of cyclos pipeline is wrongsorine, repeat IgE determination was 13,248 IU/mL. After discontinuing cyclosporine, levels were noted to remain high."
+        },
+        {
+            "procedure_name": "Serum IgE level measurement",
+            "date": "Not specified",
+            "findings": "Serum IgE levels were greatly elevated at 15,900 IU/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            " Associative in error?": "Absolute eosinophil count",
+            "date": "Not specified",
+            "findings": "Elevated absolute eosinophil count of 383/mm³ (normal 0-40 mm³).",
+            "changes_over_time": "Upon hospitalization at 8 months, absolute eosinophil count was elevated at 121/mm3."
+        },
+        {
+            "procedure_name": "Complete blood cell count",
+            "date": "Not specified",
+            "findings": "Normal white blood cell count and elevated absolute eosinophil count of 226/mm³.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Wound cultures",
+            "date": "Not specified",
+            "findings": "Methicillin-resistant Staphylococcus aureus (MRSA) identified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "Diagnosis of two cold abscesses confirmed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone density scans",
+            "date": "Not specified",
+            "findings": "Bone density remained within normal limits.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

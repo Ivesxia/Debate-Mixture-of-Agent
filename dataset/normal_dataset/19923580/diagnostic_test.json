@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "294 U per liter (reference range, 27 to 110) - outside normal range",
+            "changes_over_time": "Decreased to 253 U per liter (reference range, 45 to 115) - still outside normal range"
+        },
+        {
+            "procedure_name": "Lactate Dehydrogenase",
+            "date": "Not specified",
+            "findings": "545 U per liter (reference range, 110 to 225) - outside normal range",
+            "changes_over_time": "Increased to 616 U per liter (reference range, 110 to 210) - outside normal range"
+        },
+        {
+            "procedure_name": "Complete Blood Count (Platelet Count)",
+            "date": "Not specified",
+            "findings": "521,000 per cubic millimeter (reference range, 135,000 to 400,000) - outside normal range",
+            "changes_over_time": "Increased to 644,000 per cubic millimeter (reference range, 150,000 to 400,000) - still outside normal range"
+        },
+        {
+            "procedure_name": "Activated Partial-Thromboplastin Time",
+            "date": "Not specified",
+            "findings": "41.5 seconds (reference range, 23.3 to 34.5) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin Time",
+            "date": "Not specified",
+            "findings": "16.8 seconds (reference range, 12.8 to 15.0) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "International Normalized Ratio",
+            "date": "Not specified",
+            "findings": "1.3 (reference range, 0.9 to 1.1) - outside normal range",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Cultures",
+            "date": "Not specified",
+            "findings": "Sterile",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Culture",
+            "date": "Not specified",
+            "findings": "Grew rare staphylococcus species",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "massive hilar and mediastinal lymphadenopathy and ovoid densities in the right apex and superior segment of the left lower lobe",
+            "changes_over_time": "no change in the hilar and mediastinal masses and no evidence of pneumonia observed on the fourth hospital day"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "a large confluent mass of mediastinal and bilateral hilar lymph nodes, masses in the right apex (3.5 cm and 2.8 cm in diameter) and superior left lower lobe (3.6 cm in diameter), and masses in the left lower lobe that extended from the left hilum",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "a permeative, lytic, and destructive lesion in the posterior right iliac bone",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "18F-FDG PET and CT",
+            "date": "Not specified",
+            "findings": "multiple 18F-FDG–avid lesions in the chest, including left lower lobe (4.3 by 2.6 cm), left posterior pleural surface (3.7 by 1.7 cm), right upper lobe (3.6 by 2.2 cm), posterior right apex (0.8 cm), and a bulky mediastinal and hilar mass with a large osteolytic lesion in the right iliac bone",
+            "changes_over_time": "increase in some lung lesions and development of numerous bone lesions observed after initial treatment"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Mediastinoscopy with biopsy",
+            "date": "Not specified",
+            "findings": "Partial effacement of the lymph-node architecture by a monomorphous population of small, round cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia (132 beats per minute) and otherwise normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Not performed due to evidence of widespread disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fluorescence in situ hybridization",
+            "date": "Not specified",
+            "findings": "Rearrangement of the EWS locus in tumor cells.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

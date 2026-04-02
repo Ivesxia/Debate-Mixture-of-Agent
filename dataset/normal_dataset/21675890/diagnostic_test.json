@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal fluid analysis",
+            "date": "Not specified",
+            "findings": "White cell count 6 per cubic millimeter (51% lymphocytes, 36% neutrophils); red cell count 1; protein 46; glucose 41; glucose and protein levels were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal fluid analysis",
+            "date": "Not specified",
+            "findings": "White cell count 0; protein 42; glucose 62.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PCR assays",
+            "date": "Not specified",
+            "findings": "Enterovirus: Negative; cytomegalovirus: <100 copies; herpes simplex virus: Negative; varicella zoster virus: Negative; West Nile virus RNA: Negative; Epstein–Barr virus: <1000 copies; JC virus: Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood tests",
+            "date": "Days 1–30",
+            "findings": "White cell count 17.8; neutrophils 17.1; lymphocytes 0.",
+            "changes_over_time": "Increasing white cell count from 17.8 on days 1-30 to 25.5 on days 61-91"
+        },
+        {
+            "procedure_name": "Blood tests",
+            "date": "Days 31–60",
+            "findings": "White cell count 22.3; neutrophils 18.7; lymphocytes 0.4.",
+            "changes_over_time": "Increasing white cell count from 22.3 on days 31-60 to 25.5 on days 61-91"
+        },
+        {
+            "procedure_name": "Blood tests",
+            "date": "Days 61–91",
+            "findings": "White cell count 25.5; neutrophils 23.7; lymphocytes 0.6.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Days 1–30",
+            "findings": "Aspartate aminotransferase 102; total bilirubin 1.4.",
+            "changes_over_time": "Worsening liver function; AST increased from 102 to 300 in days 61–91"
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Days 61–91",
+            "findings": "Aspartate aminotransferase 300; total bilirubin 19.6.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IgG level measurement",
+            "date": "Not specified",
+            "findings": "IgG 928.",
+            "changes_over_time": "Decreased from 928 mg/dL (first observation) to 409 mg/dL by days 31-60"
+        },
+        {
+            "procedure_name": "Creatinine test",
+            "date": "Not specified",
+            "findings": "Creatinine 0.61.",
+            "changes_over_time": "Slight increase from 0.61 mg/dL (days 1-30) to 0.78 mg/dL (days 61-91)"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "Platelet count 117.",
+            "changes_over_time": "Decreased from 117 (days 1-30) to 42 (days 61-91)"
+        },
+        {
+            "procedure_name": "Stool culture",
+            "date": "Hospital day 74",
+            "findings": "Found to contain enterovirus.",
+            "changes_over_time": "Initial viral cultures were negative."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Increased T2-weighted signal in the spinal-column parenchyma from T7 to the conus medullaris, without contrast enhancement.",
+            "changes_over_time": "New areas of hyperintensity were noted in C3 through C7 on repeat imaging, consistent with anterior horn-cell disease."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography and nerve-conduction testing",
+            "date": "Hospital day 8",
+            "findings": "Consistent with acute motor axonal neuropathy or motor neuronopathy (anterior horn-cell disease).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

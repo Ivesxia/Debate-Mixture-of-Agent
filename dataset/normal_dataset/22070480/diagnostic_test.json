@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Normal (reference range <15).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "22 mm per hour (reference range <15).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "40.7% (reference range, 42 to 52).",
+            "changes_over_time": "Stable over time."
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Timed Urine Collections for Catecholamines",
+            "date": "5 and 7 weeks after presentation",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Chloride Level",
+            "date": "Seven weeks after initial presentation",
+            "findings": "98 mmol per liter (reference range, 100 to 108).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Calcium Level",
+            "date": "Seven weeks after initial presentation",
+            "findings": "11.0 mg per deciliter (reference range, 8.5 to 10.5).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Albumin Level",
+            "date": "Seven weeks after initial presentation",
+            "findings": "5.1 g per deciliter (reference range 3.3 to 5.0).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid Analysis",
+            "date": "12 weeks after initial presentation",
+            "findings": "Appearance: pale pink, slightly turbid; red cells (tube 1): 985 per mm3; white cells (tube 1): 8 per mm3 with lymphocytes 92%; protein: 79 mg/dl; glucose: 69 mg/dl; cytologic analysis: no malignant cells; nucleic acid testing: none detected.",
+            "changes_over_time": "Elevated protein level compared to the reference range and mild pleocytosis."
+        },
+        {
+            "procedure_name": "Laboratory Tests for Autoimmune Antibodies",
+            "date": "Follow-up after treatment",
+            "findings": "Serum showed intense reactivity with antibodies to LGI1 at presentation; lower levels at 6 months; no detectable antibodies at 17 months.",
+            "changes_over_time": "Levels of antibodies declined significantly over time."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the brain",
+            "date": "Not specified",
+            "findings": "Scattered T2-weighted hyperintense foci in the deep and subcortical cerebral white matter bilaterally, suggestive of mild microangiopathic changes, with no associated restricted diffusion; increased T2-weighted signal intensity; mild expansion of the left amygdala and hippocampus without enhancement; mild nonspecific change in the white matter.",
+            "changes_over_time": "MRI after administration of contrast material revealed features the same as the previous study; repeated MRI showed similar findings after contrast administration; persistent mild nonspecific white matter change."
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography of the head",
+            "date": "Not specified",
+            "findings": "No hemodynamically significant intracranial arterial stenosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest and abdomen",
+            "date": "Not specified",
+            "findings": "Multiple renal cysts; a small infrarenal abdominal aortic aneurysm measuring 3.3 cm; no evidence of cancer in the chest, abdomen, or pelvis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "18F-fluorodeoxyglucose (FDG)-PET",
+            "date": "Not specified",
+            "findings": "Initial focus of abnormal hypermetabolism in the left medial temporal lobe; on follow-up, increased hypermetabolism most pronounced in the amygdaloid nucleus.",
+            "changes_over_time": "Hypermetabolism remained pronounced within the amygdaloid nucleus initially, with later examinations showing reduction and gradual abatement correlating with clinical recovery and improvement in symptoms."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Nonspecific ST-segment and T-wave changes; otherwise normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Noninvasive carotid testing",
+            "date": "Not specified",
+            "findings": "Bilateral minimal stenosis (1 to 19%) of the internal carotid arteries.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Mildly dilated left atrium; estimated left ventricular ejection fraction of 63%; thickened aortic leaflets; trace aortic and tricuspid insufficiency; thickened interatrial septum consistent with lipomatous hypertrophy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ambulatory electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "No seizure activity.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fine-needle aspiration biopsy",
+            "date": "Not specified",
+            "findings": "Negative for cancer.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

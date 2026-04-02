@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "TSH",
+            "date": "At age 5.5 years",
+            "findings": "TSH levels low (≤0.1 mU/liter; normal range 0.3–5.0).",
+            "changes_over_time": "TSH levels remained low across subsequent measurements."
+        },
+        {
+            "procedure_name": "Free T4 (FT4)",
+            "date": "At age 5.5 years",
+            "findings": "FT4 1.85 ng/dl (normal range 0.9–1.8).",
+            "changes_over_time": "FT4 peaked at 1.88 ng/dl at age 11.5 years."
+        },
+        {
+            "procedure_name": "Free T3 (FT3)",
+            "date": "At age 5.5 years",
+            "findings": "FT3 6.36 ng/liter (normal range 2.7–5.2).",
+            "changes_over_time": "FT3 remained elevated, showing variation in subsequent measurements."
+        },
+        {
+            "procedure_name": "Thyroid Hormone Measurement",
+            "date": "Not specified",
+            "findings": "Elevated thyroid hormones and suppressed TSH levels in the absence of thyroid autoantibodies.",
+            "changes_over_time": "At the age of 11 5/12 years, the thyroid gland was still not enlarged."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound evaluation",
+            "date": "Not specified",
+            "findings": "Thyroid gland of normal size and structure, with homogeneous echogenicity and without hyperperfusion.",
+            "changes_over_time": "At age 11 5/12 years, the thyroid gland was still not enlarged."
+        },
+        {
+            "procedure_name": "Thyroid Volume",
+            "date": "At age 5.5 years",
+            "findings": "Thyroid volume 2.1 ml (normal range 15.9 ml).",
+            "changes_over_time": "Thyroid volume remained stable at normal size through age 11."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Age Assessment",
+            "date": "Not specified",
+            "findings": "Bone age was 11 6/12 years, not accelerated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Functional Characterization of TSHR",
+            "date": "Not specified",
+            "findings": "Slight reduction of cell surface expression and TSH induced cAMP accumulation compared to the wild type; constitutive activation of the Gs pathway with nearly complete loss-of-function for Gq/11 pathway.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radioiodine Ablation",
+            "date": "When the patient was 15 years old",
+            "findings": "Patient was treated with radioiodine ablation for hyperthyroidism.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

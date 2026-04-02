@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Alkaline phosphatase level was 130 U/L (slightly above normal range), AST level was 54 U/L (above normal range), and ALT level was 67 U/L (above normal range).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plasma Testing for Very-Long-Chain Fatty Acids",
+            "date": "Not specified",
+            "findings": "C26:0 was 2.86 µmol/L (not normal). Ratio of C24:0 to C22:0 was 1.50 (not normal).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Generalized atrophy; no evidence of hemorrhage.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Generalized brain atrophy and diffuse white-matter hyperintensity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the head and chest",
+            "date": "2 months before admission",
+            "findings": "No metastatic lesions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI after gadolinium",
+            "date": "Not specified",
+            "findings": "Generalized cerebral atrophy, more prominent in the left frontal lobe; dilatation of the left lateral ventricle; asymmetric hyperintensity in the occipitoparietal and posterior temporal subcortical white matter.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture (Cerebrospinal Fluid Analysis)",
+            "date": "Not specified",
+            "findings": "Cerebrospinal fluid analysis showed normal cell counts and normal protein and glucose levels; no organisms were evident on Gram’s or acid-fast bacilli staining.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalogram",
+            "date": "Not specified",
+            "findings": "Generalized theta-range background slowing; no epileptiform activity. Generalized low-amplitude theta-range slowing without superimposed epileptiform activity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stereotactic biopsy",
+            "date": "Not specified",
+            "findings": "Microscopical examination revealed slightly hypercellular, gliotic white matter with granular eosinophilic material and patchy loss of myelin.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

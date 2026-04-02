@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "21.1% (1st Admission), 29.2% (At Oncology Clinic), 20.3% (2nd Admission), 21.4% (Admission to This Hospital), 20.3% (2nd Hospital Day)",
+            "changes_over_time": "Increased from 21.1% to 29.2% then decreased to 20.3%, then slightly increased to 21.4%, and stabilized at 20.3%. Returned to normal within 6 weeks after splenectomy."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "6.1 g/dL (1st Admission), 8.9 g/dL (At Oncology Clinic), 5.7 g/dL (2nd Admission), 7.2 g/dL (Admission to This Hospital), 6.8 g/dL (2nd Hospital Day)",
+            "changes_over_time": "Increased from 6.1 g/dL to 8.9 g/dL, then decreased to 5.7 g/dL, increased to 7.2 g/dL, and finally decreased to 6.8 g/dL. Returned to normal within 6 weeks after splenectomy."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Not specified",
+            "findings": "4700 (1st Admission), 4700 (At Oncology Clinic), 4500 (2nd Admission), 4600 (Admission to This Hospital), 3800 (2nd Hospital Day)",
+            "changes_over_time": "Remained stable at 4700, then decreased to 4500, increased to 4600, and finally decreased to 3800."
+        },
+        {
+            "procedure_name": "Partial-thromboplastin time",
+            "date": "Not specified",
+            "findings": "64.6 sec (1st Admission); not corrected with normal plasma; did not correct with mixing with normal plasma and remained prolonged after 2 hours.",
+            "changes_over_time": "Prolonged and did not correct with normal plasma; returned to normal after treatments, specifically after splenectomy."
+        },
+        {
+            "procedure_name": "Serum protein electrophoresis",
+            "date": "Not specified",
+            "findings": "IgM kappa paraprotein detected, marked decrease in normal immunoglobulin.",
+            "changes_over_time": "15 months after splenectomy, elevated IgM paraprotein."
+        },
+        {
+            "procedure_name": "Lactate dehydrogenase",
+            "date": "Not specified",
+            "findings": "530 (1st Admission), 1030 (At Oncology Clinic), 1540 (2nd Admission), 1574 (Admission to This Hospital)",
+            "changes_over_time": "Progressively increased from 530 to 1574; remained high after splenectomy."
+        },
+        {
+            "procedure_name": "Bilirubin, total",
+            "date": "Not specified",
+            "findings": "1.1 mg/dL (1st Admission), 0.7 mg/dL (At Oncology Clinic), 1.5 mg/dL (2nd Admission), 2.4 mg/dL (Admission to This Hospital), 2.3 mg/dL (2nd Hospital Day)",
+            "changes_over_time": "Increased from 1.1 mg/dL to 2.4 mg/dL, then slightly decreased to 2.3 mg/dL."
+        },
+        {
+            "procedure_name": "Bilirubin, direct",
+            "date": "Not specified",
+            "findings": "0.2 mg/dL (1st Admission), 0.5 mg/dL (At Oncology Clinic), 0.7 mg/dL (2nd Admission), 0.6 mg/dL (Admission to This Hospital)",
+            "changes_over_time": "Increased from 0.2 mg/dL to 0.7 mg/dL then slightly decreased to 0.6 mg/dL."
+        },
+        {
+            "procedure_name": "Iron",
+            "date": "Not specified",
+            "findings": "18 μg/dL (1st Admission), 57 μg/dL (At Oncology Clinic)",
+            "changes_over_time": "Increased from 18 μg/dL to 57 μg/dL."
+        },
+        {
+            "procedure_name": "Anticardiolipin IgM",
+            "date": "Not specified",
+            "findings": ">100 (1st Admission), >150.0 (At Oncology Clinic)",
+            "changes_over_time": "Increased from >100 to >150. Anticardiolipin IgM remained elevated after splenectomy; 15 months after splenectomy, anticardiolipin antibody was elevated."
+        },
+        {
+            "procedure_name": "Lupus anticoagulant",
+            "date": "Not specified",
+            "findings": "Detected (Coagulation studies).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Haptoglobin",
+            "date": "Not specified",
+            "findings": "Low, suggesting ongoing hemolysis (post-splenectomy).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Enlarged spleen (30 cm by 10 cm), ascites, and enlarged lymph nodes at multiple sites, including the left base of the neck, the splenic hilum, and the periaortic region.",
+            "changes_over_time": "Unchanged splenomegaly and lymphadenopathy."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination revealed lymphoid aggregates comprising approximately 10% of marrow cellularity and increased interstitial lymphoid cells. Flow cytometry showed kappa light chain–restricted B cells that expressed CD19 but not CD5, CD23, CD10, or CD103.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Splenectomy",
+            "date": "Not specified",
+            "findings": "Post-operative course showed hematocrit and hemoglobin levels returning to normal within 6 weeks; lactate dehydrogenase level remained high; haptoglobin low suggesting ongoing hemolysis; anticardiolipin IgM remained elevated.",
+            "changes_over_time": "15 months after splenectomy, patient experienced recurrence of fatigue and anemia, with elevated IgM paraprotein and anticardiolipin antibody."
+        },
+        {
+            "procedure_name": "CT-guided needle biopsy of retroperitoneal lymph node",
+            "date": "Not specified",
+            "findings": "Disclosed recurrent marginal-zone lymphoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

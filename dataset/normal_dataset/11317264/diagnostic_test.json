@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hemoglobin level of 17.5 g/dL; otherwise normal WBC and platelet counts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial Blood Gas Analysis",
+            "date": "Not specified",
+            "findings": "Initial PaO2 of 38 mm H2O while breathing 3 L of O2; oxygen saturation increased to 88% while breathing 50% O2.",
+            "changes_over_time": "During hospitalization, PaO2 level noted to be 48–52 mm H2O while breathing room air."
+        },
+        {
+            "procedure_name": "Serological Testing",
+            "date": "Not specified",
+            "findings": "Confirmed hepatitis C virus infection; negative for HIV, cryptococcal, and toxoplasma infections.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Culture of Brain Abscess",
+            "date": "Not specified",
+            "findings": "Yielded Streptococcus intermedius.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "13 October 1997",
+            "findings": "appeared unremarkable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ventilation-perfusion scan",
+            "date": "Not specified",
+            "findings": "demonstrated a low probability for pulmonary embolism",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "revealed a lesion suggestive of an abscess in the right parietal region of the motor cortex",
+            "changes_over_time": "showed a new intracerebral hemorrhage and further documented almost complete resolution of the previous abscess"
+        },
+        {
+            "procedure_name": "chest CT scan",
+            "date": "Not specified",
+            "findings": "failed to demonstrate any abnormalities",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "contrast-enhanced, 2-dimensional transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "revealed the presence of an extracardiac shunt",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "lung scanning with technetium Tc 99m macroaggregated albumin",
+            "date": "Not specified",
+            "findings": "showed increased uptake in the brain, salivary glands, thyroid, enlarged spleen, kidneys, and intestines; findings further confirmed the presence of a pulmonary shunt",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "pulmonary angiography",
+            "date": "Not specified",
+            "findings": "failed to show any macroscopic anatomic shunt-producing lesions",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver Biopsy",
+            "date": "Not specified",
+            "findings": "Extensive piecemeal necrosis consistent with chronic hepatitis; confirmed diagnosis of cirrhosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Follow-up After Norfloxacin Treatment",
+            "date": "Four months after initiation of treatment",
+            "findings": "Baseline oxygen saturation increased to 95% while breathing room air; resolution of platypnea and orthodeoxia.",
+            "changes_over_time": "Oxygen saturation did not appreciably change (94%–97%) during moderate exercise."
+        }
+    ]
+}

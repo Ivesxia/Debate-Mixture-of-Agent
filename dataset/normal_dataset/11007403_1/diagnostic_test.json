@@ -1,0 +1,26 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathologic diagnosis",
+            "date": "Not specified",
+            "findings": "All excised specimens were sent for routine histopathologic diagnosis and confirmed as lipomas.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lipoma Excision",
+            "date": "Not specified",
+            "findings": "Thirty-five abdominal wall lipomas were completely excised, confirmed as lipomas through routine histopathologic diagnosis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

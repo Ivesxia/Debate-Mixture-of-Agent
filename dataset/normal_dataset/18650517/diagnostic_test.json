@@ -1,0 +1,146 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alpha-Fetoprotein Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Carcinoembryonic Antigen",
+            "date": "Not specified",
+            "findings": "Detected at a level of 24.4 ng/mL (normal value, <3 ng/mL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pleural Fluid Analysis",
+            "date": "Not specified",
+            "findings": "Protein level 211 g/dL (reference range up to 110; blood level, 8.2), lactate dehydrogenase level 214 U/L (blood level, 154 U/L), specific gravity 1.033, pH 8.0. There were 40,000 red cells and 400 white cells per cubic millimeter. Cytology: no malignant-tumor cells. Gram stain: no organisms found.",
+            "changes_over_time": "Pleural fluid was drained (850 mL over 4 days)."
+        },
+        {
+            "procedure_name": "EGFR Mutation Testing",
+            "date": "Not specified",
+            "findings": "Revealed an in-frame deletion in exon 19 (2235_2249del), one of the most commonly identified EGFR mutations.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph of the abdomen",
+            "date": "Not specified",
+            "findings": "No bowel obstruction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Large pleural effusion on the left side and elevation of the left hemidiaphragm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the spine",
+            "date": "5 days before admission",
+            "findings": "Pathologic T9 vertebral fracture with soft-tissue extension beyond the vertebral body, chronic anterior wedge-compression fracture of the L1 vertebra, degenerative changes in the L5–S1 intervertebral joint, and a large pleural effusion on the left side.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the chest",
+            "date": "Not specified",
+            "findings": "Suprahilar mass, 4.0 cm by 3.5 cm, with extension into the left hilum and mediastinum; increased interstitial markings in the upper lobe of the left lung; a large pleural effusion on the left side; and a destructive lesion in the T9 vertebra.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the thorax",
+            "date": "Not specified",
+            "findings": "Loculation of the pleural effusion on the left side, irregular left pleural thickening, a new, tiny pleural effusion on the right side, and multiple fracture lines in T9 with a nearly circumferential soft-tissue mass.",
+            "changes_over_time": "The primary lesion in the left upper lobe and the mediastinal involvement remain suppressed over time."
+        },
+        {
+            "procedure_name": "Technetium-99m–labeled methylene diphosphonate bone scan",
+            "date": "3 days after admission",
+            "findings": "Diffusely increased uptake in T9 and normal uptake throughout the remainder of the osseous skeleton.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Technetium-99m–labeled methylene diphosphonate bone scan",
+            "date": "Fourth hospital day",
+            "findings": "Diffusely increased uptake in T9 and normal uptake throughout the rest of the skeleton.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "18-Fluorodeoxyglucose positron-emission tomography",
+            "date": "Fourth hospital day",
+            "findings": "18fluorodeoxyglucose avidity of the left lung mass, left pleural surface, subcarinal space, and T9 vertebral body; no abnormal uptake elsewhere.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "After 3 months of gefitinib therapy",
+            "findings": "Marked decrease in the size of the mass in the left lung to 2 cm in diameter, with resultant re-aeration of the left upper lobe and near resolution of the pleural fluid and thickening on the left side.",
+            "changes_over_time": "By the eighth month of gefitinib therapy, CT showed new, predominantly pleural and subpleural nodules, though the primary lesion remained suppressed."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "5 months after diagnosis",
+            "findings": "Marked decrease in size of mass in the left lung to 2 cm in diameter, with resultant re-aeration of the left upper lobe, reduced mediastinal involvement, and near resolution of pleural fluid.",
+            "changes_over_time": "Progressive disease with new, predominantly pleural and subpleural nodules at 8 months of gefitinib therapy."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "10 months after diagnosis",
+            "findings": "Primary lesion in the left upper lobe and mediastinal involvement remained suppressed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI scan of the brain",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Narrowing of the orifice of the bronchus to the upper lobe of the left lung, with irregular friable and bleeding mucosa; cytologic examination revealed non–small-cell cancer of the lung.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Video-assisted Thoracostomy",
+            "date": "Not specified",
+            "findings": "Multiple nodules studding the visceral and parietal pleura and the diaphragm; biopsy specimens were obtained.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Kyphoplasty",
+            "date": "Not specified",
+            "findings": "Biopsy specimens of the T9 vertebral body were obtained.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

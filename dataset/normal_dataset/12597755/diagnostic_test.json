@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs of the left knee",
+            "date": "1999",
+            "findings": "Marked tri-compartmental osteoarthrosis with prominent osteophyte formation and severe joint space narrowing. The medial joint space was the most narrowed compartment. There was subchondral sclerosis in the medial hemi-joint space, lateral subluxation, and varus angulation. Significant subchondral cystic changes were identified involving the tibial plateau centrally as well as the medial femoral condyle, thought to represent geode formation from osteoarthrosis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Arthroscopic debridement",
+            "date": "Not specified",
+            "findings": "Improved level of function and decreased pain for approximately 2 years, but symptoms subsequently recurred.",
+            "changes_over_time": "Symptom recurrence after initial improvement."
+        },
+        {
+            "procedure_name": "Physical therapy",
+            "date": "Not specified",
+            "findings": "Reported to be so painful that Mr. V could not complete the recommended exercises.",
+            "changes_over_time": "Several courses attempted, but none provided long-term relief."
+        },
+        {
+            "procedure_name": "Intra-articular corticosteroid injection",
+            "date": "Not specified",
+            "findings": "Proposed as a treatment option; intended to provide short-term relief of OA pain.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

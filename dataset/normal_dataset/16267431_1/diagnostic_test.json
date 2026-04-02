@@ -1,0 +1,67 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Wrist radiographs",
+            "date": "Not specified",
+            "findings": "Bilateral scapholunate dissociation; right wrist with an 8-mm scapholunate gap; no degenerative osteoarthritis.",
+            "changes_over_time": "Follow-up examination 13.5 years later revealed mild intermittent pain, no new symptoms, and no clinical or radiographic deterioration."
+        },
+        {
+            "procedure_name": "Wrist radiographs",
+            "date": "Not specified",
+            "findings": "Bilateral scapholunate dissociation with wider separation on the right; modest right wrist osteoarthritis; no change in left wrist.",
+            "changes_over_time": "Follow-up 29 months later revealed pain and weakness bilaterally, more severe on the right; symptoms aggravated by lifting; no worsening of condition."
+        },
+        {
+            "procedure_name": "Left wrist radiographs",
+            "date": "Not specified",
+            "findings": "Left scapholunate dissociation with scapholunate ligament perforation; no osteoarthritic changes noted.",
+            "changes_over_time": "Initial follow-up showed excellent resolution of pain; comparison radiographs 6 months later showed an identical symmetric gap between scaphoid and lunate; symptoms unchanged at the last follow-up."
+        },
+        {
+            "procedure_name": "Wrist radiographs",
+            "date": "Not specified",
+            "findings": "Bilateral scapholunate dissociation with no arthritic changes.",
+            "changes_over_time": "Follow-up 13 months later revealed continued mild pain and left wrist popping sensations, with no weakness and no worsening overall."
+        },
+        {
+            "procedure_name": "Wrist radiographs",
+            "date": "Not specified",
+            "findings": "Bilateral scapholunate dissociation; positive provocative tests; full range of motion; no significant other injuries.",
+            "changes_over_time": "Follow-up examination 15 months later showed no symptoms and no weakness; full range of motion maintained; no clinical or radiographic deterioration."
+        },
+        {
+            "procedure_name": "Wrist radiographs",
+            "date": "Not specified",
+            "findings": "Bilateral scapholunate dissociation on clenched fist views; confirmed by arthrograms showing communication through the scapholunate ligament.",
+            "changes_over_time": "Last follow-up 6 months later revealed mild wrist pain with twisting and lifting; no new symptoms; no change in activities."
+        },
+        {
+            "procedure_name": "Arthrogram",
+            "date": "Not specified",
+            "findings": "Confirmed scapholunate dissociation bilaterally with communication through the scapholunate ligament.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Carpal tunnel release surgery",
+            "date": "Not specified",
+            "findings": "Immediate relief of numbness and tingling postoperatively.",
+            "changes_over_time": "At last follow-up 6 months later, the patient continued to complain of mild wrist pain with twisting and lifting, but reported no new symptoms."
+        },
+        {
+            "procedure_name": "Soft-tissue surgical repair (Blatt reconstruction)",
+            "date": "Not specified",
+            "findings": "Severe unilateral instability and persistent pain.",
+            "changes_over_time": "Follow-up examination 15 months later revealed no symptoms and no weakness."
+        },
+        {
+            "procedure_name": "Telephone questionnaire",
+            "date": "Not specified",
+            "findings": "Reported mild or no pain in most cases, with slight worsening symptoms in one case.",
+            "changes_over_time": "Previously reported symptoms remained unchanged in multiple cases."
+        }
+    ]
+}

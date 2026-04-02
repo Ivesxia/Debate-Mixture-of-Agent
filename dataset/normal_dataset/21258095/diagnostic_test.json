@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Coccidioides IgM and IgG serology",
+            "date": "February 2008",
+            "findings": "Positive for both IgM and IgG.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Peripheral blood mononuclear cells (PBMCs) stimulation",
+            "date": "Not specified",
+            "findings": "Significantly reduced production of IFN-γ after stimulation with phytohemagglutinin (PHA) and failure to augment production in response to PHA with IL-12",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sequencing of IL12RB1",
+            "date": "Not specified.",
+            "findings": "Confirmed homozygous 557G>A transition, resulting in a cysteine to tyrosine substitution at amino acid position 186 (C186Y).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Detection of IL-12Rβ1 on cell surface",
+            "date": "Not specified.",
+            "findings": "Patient 1's cells failed to express IL-12Rβ1 on the cell surface.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Phosphorylation of signal transducer and activator of transcription–4 (STAT4)",
+            "date": "Not specified.",
+            "findings": "Absence of phosphorylation in lymphocytes from patient 1 at the same IL-12 doses used in previous tests.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Buccal cell mutation analysis",
+            "date": "Not specified.",
+            "findings": "Demonstrated the same homozygous mutation as that in patient 1.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "February 2008",
+            "findings": "Mediastinal and right supraclavicular lymphadenopathy.",
+            "changes_over_time": "In October 2008, CT demonstrated lymphadenopathy in the cervical, supraclavicular, hilar, mediastinal, retroperitoneal, and upper abdominal areas."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "October 2008",
+            "findings": "Lymphadenopathy in the cervical, supraclavicular, hilar, mediastinal, retroperitoneal, and upper abdominal areas.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cervical lymph node biopsy",
+            "date": "October 2008",
+            "findings": "Showed non-necrotizing granulomata with abundant coccidioidal spherules.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy of nasal lesion",
+            "date": "Not specified",
+            "findings": "Spherules seen on biopsy",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone lesion biopsy",
+            "date": "Not specified",
+            "findings": "Granulomatous osteomyelitis with spherules; cultures grew Coccidioides species",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

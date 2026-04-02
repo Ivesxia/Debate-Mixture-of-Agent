@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HIV Screening",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Syphilis Screening",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gonorrhea Screening",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chlamydia Screening",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hepatitis B and C Screening",
+            "date": "Not specified",
+            "findings": "Serologic evidence present with negative viral titers; normal liver function tests.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Methadone Replacement Therapy",
+            "date": "Late in the third trimester",
+            "findings": "Increased to 40 mg/d.",
+            "changes_over_time": "The dose was initially 30 mg/d, increased later in pregnancy."
+        },
+        {
+            "procedure_name": "Postpartum Visit",
+            "date": "6 weeks postpartum",
+            "findings": "Plans to have an intrauterine contraceptive device placed.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

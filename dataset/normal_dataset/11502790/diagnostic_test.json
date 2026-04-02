@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Biochemical tests for pheochromocytoma",
+            "date": "Not specified",
+            "findings": "Plasma normetanephrine 0.71 pmol/ml (reference 0.10–0.61); plasma epinephrine 1.17 pmol/ml (0.02–0.45); plasma metanephrine 2.72 pmol/ml (0.06–0.31). Urinary normetanephrine 1.63 µmol/day (0.24–2.95); urinary epinephrine 0.62 µmol/day (0–0.11); urinary metanephrine 13.17 µmol/day (0.13–1.17). Elevated fasting plasma glucose 9.91 mmol/liter (normal not specified).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal CT scan",
+            "date": "Not specified",
+            "findings": "Multiple surgical clips in the area of the previous right adrenalectomy. A small nodule anterior to the left kidney. Left adrenal gland was diffusely thickened, suggesting the possibility of a small left adrenal mass. An oblong density left of the aorta, consistent with a left para-aortic node or left renal artery. Diffusely thickened medial limb of the left adrenal gland; no discrete mass detected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal MRI scan",
+            "date": "Not specified",
+            "findings": "Somewhat thickened left adrenal gland without evidence of a discrete mass. No hepatic, splenic, or pancreatic lesions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "[131I]MIBG scanning",
+            "date": "Not specified",
+            "findings": "Focus of activity in the upper abdomen, immediately to the left and anterior to the left lobe of the liver.",
+            "changes_over_time": "Focus disappeared 48 hours after [131I]MIBG scanning, suggesting uptake and excretion in the colon."
+        },
+        {
+            "procedure_name": "[123I]MIBG scintigraphy",
+            "date": "Not specified",
+            "findings": "Focus of activity in the upper abdomen, left and anterior to the left lobe of the liver, with increased [123I]MIBG uptake in the right adrenal bed confirming localization.",
+            "changes_over_time": "Findings confirmed previous results from vena caval sampling and 6-[18F]fluorodopamine PET scanning."
+        },
+        {
+            "procedure_name": "6-[18F]Fluorodopamine PET scan",
+            "date": "Not specified",
+            "findings": "Area of 6-[18F]fluorodopamine-derived radioactivity in the region of the previous right adrenalectomy, suggesting recurrent pheochromocytoma.",
+            "changes_over_time": "Close comparison with MRI indicated that the area extended about 3–4 cm anteriorly and medially from the right adrenal surgical bed to the region of the inferior vena cava."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Vena caval sampling",
+            "date": "Not specified",
+            "findings": "Elevated plasma concentrations of normetanephrine and metanephrine with significant increases at several sampling sites. Plasma epinephrine 0.9–1.5 pmol/ml across seven samples; plasma metanephrine 2.8–3.4 pmol/ml across seven samples. Plasma concentrations of metanephrine more than 2-fold higher than those of epinephrine. High metanephrine concentrations found in the left adrenal vein and inferior vena cava.",
+            "changes_over_time": "Metanephrine showed less fluctuation (21% variation) compared to epinephrine (67% variation) across samples."
+        }
+    ]
+}

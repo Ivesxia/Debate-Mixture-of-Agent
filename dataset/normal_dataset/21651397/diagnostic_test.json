@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Core biopsy of the masses in the right breast",
+            "date": "Not specified",
+            "findings": "Pathological examination revealed invasive ductal carcinoma, grade 3 of 3; ER, PR, and HER2 were negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fine-needle aspiration of the lymph node in the right axilla",
+            "date": "Not specified",
+            "findings": "Specimen contained malignant cells consistent with metastatic carcinoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histologic examination of the mastectomy specimen",
+            "date": "Not specified",
+            "findings": "No residual invasive carcinoma was identified.",
+            "changes_over_time": "Pathological complete response indicated by chronic inflammation without residual cancer."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Digital diagnostic mammography",
+            "date": "Not specified",
+            "findings": "Heterogeneously dense breasts with a solid mass measuring 4.8 cm by 4.2 cm by 4.2 cm in the right breast and at least two smaller solid masses.",
+            "changes_over_time": "On comparison, these masses had not been present on a routine study performed 15 months earlier."
+        },
+        {
+            "procedure_name": "MRI of the right breast",
+            "date": "Not specified",
+            "findings": "Enhancing mass, 5.7 cm in greatest dimension, in the lower outer quadrant that was highly suggestive of carcinoma, with enhancement of the underlying pectoralis muscle and thickening of the skin. Two smaller enhancing masses (13 mm and 17 mm) in the upper outer quadrant and multiple enlarged enhancing lymph nodes (up to 19 mm) in the right axilla.",
+            "changes_over_time": "Subsequent MRI showed enlargement of the dominant mass to 7.1 cm in greatest dimension; timing was reported as five days later in one source and 19 days later in another."
+        },
+        {
+            "procedure_name": "Follow-up MRI",
+            "date": "After four cycles of neoadjuvant chemotherapy",
+            "findings": "Decrease in enhancement and size of the dominant mass, which was now 3.0 cm in greatest dimension. Resolution of skin thickening, resolution of enhancement of the satellite masses, and resolution of axillary lymphadenopathy.",
+            "changes_over_time": "Mass decreased from 7.1 cm to 3.0 cm with resolution of other findings; another report notes decrease from 5.7 cm to 3.0 cm."
+        },
+        {
+            "procedure_name": "Chest and abdomen CT scan",
+            "date": "Not specified",
+            "findings": "No evidence of metastatic disease outside of the breast and axilla.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count and Electrolytes, Calcium, Creatinine, Urea Nitrogen, Protein, Albumin, Globulin, Bilirubin",
+            "date": "Not specified",
+            "findings": "All results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing",
+            "date": "Not specified",
+            "findings": "Identified a missense mutation in the BRCA1 gene.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Bilateral hydronephrosis; bilateral solid ovarian masses (right ovary: 4.4 cm by 2.5 cm, left ovary: 5.6 cm by 4.5 cm); enlarged aortocaval lymph node (1.4 cm in diameter); asymmetrically thickened bladder wall.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pelvic ultrasonographic study",
+            "date": "Not specified",
+            "findings": "Heterogeneous myometrium, possible fibroid on the left side, and solid bilateral adnexal masses.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the pelvis",
+            "date": "Not specified",
+            "findings": "Solid left adnexal mass (4.2 cm by 4.8 cm) with invasion into the uterus; right adnexal mass enhancing, smaller than the left, and not invading the uterus; thickening of the bladder wall.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "No evidence of metastasis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scans of the abdomen and pelvis",
+            "date": "Three months after initial consultation / Three months after treatment initiation",
+            "findings": "Marked shrinkage of the pelvic masses.",
+            "changes_over_time": "Reported improvement in bladder capacity, disappearance of urgency and incontinence, and decreased nocturia."
+        },
+        {
+            "procedure_name": "CT scans",
+            "date": "Six months after initial consultation / Six months after beginning tamoxifen treatment",
+            "findings": "Unchanged from earlier studies.",
+            "changes_over_time": "Patient reported complete disappearance of urinary symptoms."
+        },
+        {
+            "procedure_name": "Repeated CT scans",
+            "date": "Slightly more than three years after beginning treatment",
+            "findings": "Stable disease without progression.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cystoscopy with transurethral resection",
+            "date": "Two weeks before the patient’s evaluation at this hospital",
+            "findings": "Posterior bladder mucosa was thickened and friable; the muscular wall was distorted and effaced by a rigid, infiltrating mass. The ureters were narrowed, and stents were placed. Histological examination revealed invasive transitional-cell carcinoma, grade 3 (out of 3), with invasion of the muscularis propria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathological review of bladder biopsy",
+            "date": "Not specified",
+            "findings": "Infiltrating lobular carcinoma cells that invaded muscularis propria; distinguishing characteristics led to the diagnosis of metastatic breast carcinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tamoxifen treatment",
+            "date": "Three weeks after initial consultation",
+            "findings": "Initial improvement in bladder capacity, disappearance of urgency and incontinence, and decrease in nocturia.",
+            "changes_over_time": "After six months, the symptoms completely disappeared, but CT scans remained unchanged."
+        },
+        {
+            "procedure_name": "Chemotherapy with doxorubicin and cyclophosphamide",
+            "date": "Six months after beginning tamoxifen",
+            "findings": "Stable disease without progression.",
+            "changes_over_time": "Slightly more than three years after the beginning of treatment, CT scans continued to show stable disease without progression."
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "fMRI",
+            "date": "Not specified",
+            "findings": "Initial fMRI study showed activation over the right temporal lobe/right temporal primary auditory cortex with no activation over the left temporal lobe. The second fMRI revealed bilateral activation for the primary and secondary auditory cortex with left-sided predominance; bilateral activation with a left-sided predominance for receptive and expressive language areas/language tasks.",
+            "changes_over_time": "Initial fMRI showed right hemispheric/right temporal activation with no left temporal activation; the first fMRI revealed activation over the right temporal lobe, while the second fMRI activated predominantly the left temporal lobe. The second fMRI, performed 2 weeks later, showed bilateral activation with predominantly left temporal activation for the primary and secondary auditory cortex and for receptive and expressive language areas/language tasks, confirming false lateralization in the initial study."
+        },
+        {
+            "procedure_name": "Ictal SPECT",
+            "date": "Not specified",
+            "findings": "Increased radiopharmaceutical uptake (HMPAO technetium-99m) in the entire left temporal lobe, operculum, and insula.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Left hippocampal sclerosis associated with anterior temporal cortical dysplasia involving the parahippocampal and inferior temporal gyrus up to 5 cm from the temporal tip.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Interictal sharp/slow wave discharges over the left anterior quadrant.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Video-EEG telemetry",
+            "date": "Not specified",
+            "findings": "Interictal sharp/slow wave discharges over the left anterior quadrant, consistent with a left mesial temporal focus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Functional mapping using electrical stimulation",
+            "date": "Not specified",
+            "findings": "Confirmed language cortex localization over the left superior temporal gyrus.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

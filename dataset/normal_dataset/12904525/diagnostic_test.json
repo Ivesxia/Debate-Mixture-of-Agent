@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Cell Count",
+            "date": "Not specified",
+            "findings": "15,200 per cubic millimeter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "39.5 percent",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "326,000 per cubic millimeter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Urea Nitrogen",
+            "date": "Not specified",
+            "findings": "44 mg per deciliter (15.7 mmol per liter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "1.5 mg per deciliter (132.6 µmol per liter) at initial visit",
+            "changes_over_time": "Later increased to 2.7 mg per deciliter."
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "2.7 mg per deciliter (238.7 µmol per liter)",
+            "changes_over_time": "Initially 1.5 mg per deciliter at first visit, increased to 2.7 mg per deciliter during the second visit."
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "4.1 mg per deciliter (362.4 µmol per liter)",
+            "changes_over_time": "Rised from 2.7 mg per deciliter to 4.1 mg per deciliter."
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "4.8 mg per deciliter (424.3 µmol per liter)",
+            "changes_over_time": "Increased from 4.1 mg per deciliter to 4.8 mg per deciliter."
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "9.9 mg per deciliter (875.2 µmol per liter)",
+            "changes_over_time": "Peaked at 9.9 mg per deciliter."
+        },
+        {
+            "procedure_name": "Creatinine Level",
+            "date": "Not specified",
+            "findings": "4.5 mg per deciliter (397.8 µmol per liter)",
+            "changes_over_time": "Decreased from peak of 9.9 mg per deciliter to 4.5 mg per deciliter."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "99 mm per hour",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Protein (1+), no glucose, and 20 to 50 red cells and 2 to 5 white cells per high-power field.",
+            "changes_over_time": "Initially showed mild hematuria, later displayed increased protein levels and red-cell casts."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Protein (3+) with 8 to 10 white cells, 7 to 8 red cells, and granular and hyaline casts.",
+            "changes_over_time": "Initially showed mild hematuria, later displayed increased protein levels and red-cell casts."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "abdominal computed tomography",
+            "date": "Not specified",
+            "findings": "lesion with a low level of attenuation in the left kidney and some fluid and inflammation around the repaired abdominal aortic aneurysm; thickening of the distal bowel was noted.",
+            "changes_over_time": "Radiologists reported no clinically significant collection of fluid at the site of aneurysm repair; renal lesion was thought to be most likely a cyst."
+        },
+        {
+            "procedure_name": "abdominal magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "renal cyst; there was no evidence of a solid mass or thrombosis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "Aortic sclerosis but no valvular vegetations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "No abnormalities found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Acute necrotizing vasculitis with epidermal necrosis, consistent with leukocytoclastic vasculitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal biopsy",
+            "date": "Not specified",
+            "findings": "Diffuse proliferative glomerulonephritis with subendothelial and mesangial deposits of IgA.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

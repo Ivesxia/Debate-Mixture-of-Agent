@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "1986",
+            "findings": "Patient B1: TSH 5.8 mIU/L; FTI 21.8. Patient B2: FTI 17.5; TSH 30 mIU/L.",
+            "changes_over_time": "Patient B1's previous TSH was more than 64 mIU/L and serum T4 was 9.0 mg/dL, suggesting the likelihood of THR; thus, there was a normalizing trend in TSH and FTI over time."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Normal magnetic resonance imaging of the pituitary gland.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Achilles-tendon relaxation time measurement",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Holter monitoring",
+            "date": "Not specified",
+            "findings": "Initially elevated heart rate normalized after discontinuation of nortriptyline.",
+            "changes_over_time": "Heart rate normalized"
+        },
+        {
+            "procedure_name": "Genomic sequencing",
+            "date": "Not specified",
+            "findings": "Presence of E460K and A317T mutations confirmed.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

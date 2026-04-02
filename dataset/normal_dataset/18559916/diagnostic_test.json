@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Gas chromatography-mass spectrometry (GC-MS) urinary steroid profiling",
+            "date": "Not specified",
+            "findings": "Profiles revealed elevated markers of 17-hydroxylase deficiency (e.g., pregnanedriol and corticosterone metabolites) and signs of 21-hydroxylase deficiency with elevated pregnanetriol and pregnanetriolone; findings indicated combined deficiencies of 17,20-lyase and 21-hydroxylase.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum steroid measurements",
+            "date": "Not specified",
+            "findings": "Basal plasma DHEA and androstenedione concentrations were low and unresponsive to ACTH; basal and post-ACTH 17OHP were elevated.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ACTH stimulation test",
+            "date": "Not specified",
+            "findings": "Basal and post-ACTH 17OHP levels were elevated. Testosterone response was subnormal. Cortisol response was poor.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "No radioulnar or radio-humeral synostosis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

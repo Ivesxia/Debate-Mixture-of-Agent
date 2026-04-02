@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Laboratory examination",
+            "date": "Not specified.",
+            "findings": "No evidence of coagulopathy, including factor V Leiden, lupuslike anticoagulant, and homocysteine.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "July 2001",
+            "findings": "Mesencephalic AVM with dilation of the vein of Galen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebral Angiography",
+            "date": "October 2001",
+            "findings": "Confirmed the presence of a large mesencephalic AVM (Spetzler–Martin Grade 4) supplied mainly by two posterior cerebral artery feeding branches, draining into the vein of Galen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) Scan",
+            "date": "February 2003",
+            "findings": "Presence of a patent ductus venosus (PDV).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "February 2003",
+            "findings": "Revealed the presence of a patent ductus venosus (PDV).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified.",
+            "findings": "Revealed a patent ductus venosus (PDV).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebral MRI",
+            "date": "2005",
+            "findings": "Showed the disappearance of the AVM nidus.",
+            "changes_over_time": "Complete regression of the AVM confirmed by angiography in January 2006."
+        },
+        {
+            "procedure_name": "Angiography",
+            "date": "January 2006",
+            "findings": "Complete regression of the AVM with a residual deep venous angioma characterized by a mesencephalic vein draining into the straight sinus and the vein of Galen.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Balloon Occlusion Test",
+            "date": "October 2004",
+            "findings": "Showed an increase in portal pressure from 14 to 19 mm Hg; also reported as an increase from 12 to 21 to 23 mm Hg.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

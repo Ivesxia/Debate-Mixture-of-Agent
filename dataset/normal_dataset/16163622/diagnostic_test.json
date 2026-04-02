@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CD4 cell count",
+            "date": "Not specified",
+            "findings": "45 cells/mL, up from a nadir of 7 cells/mL.",
+            "changes_over_time": "Increased to 121 cells/mL after adherence to antiretroviral therapy."
+        },
+        {
+            "procedure_name": "Serum EBV load (PCR)",
+            "date": "Not specified",
+            "findings": "1700 copies/mL.",
+            "changes_over_time": "Became undetectable two months after starting antiretroviral therapy."
+        },
+        {
+            "procedure_name": "Serologic tests for EBV antibodies",
+            "date": "Not specified",
+            "findings": "Positive for IgG to viral capsid, early, and anti-nuclear antigens; IgM antibodies absent.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum HIV RNA levels",
+            "date": "Not specified",
+            "findings": "Decreased to an undetectable value for the first time in 4 years.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Initial CT showed bilateral axillary lymphadenopathy; prominent pretracheal lymph nodes; and inguinal and paraaortic lymphadenopathy.",
+            "changes_over_time": "Worsening adenopathy noted on a follow-up CT scan performed 5 months later; subsequent follow-up chest CT obtained 8 months after initial scans showed significant shrinkage."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "5 months after initial scans",
+            "findings": "Worsening adenopathy on follow-up CT.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest CT",
+            "date": "8 months after initial scans",
+            "findings": "Significant shrinkage of the lymphadenopathy.",
+            "changes_over_time": "Follow-up scan obtained 8 months after initial scans showed improvement."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Excisional lymph node biopsy",
+            "date": "Not specified",
+            "findings": "Polymorphous lymphoid infiltrate with normal architecture; EBV-related lymphoid hyperplasia indicated (also reported as confirmed).",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

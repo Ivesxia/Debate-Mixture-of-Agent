@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Neonatal Screening",
+            "date": "Not specified",
+            "findings": "Case 1: TSH of 186.2 mU/liter (upper reference value, 16.9 mU/liter), T4 of 6.5 µg/dl (lower reference value, 9.6 µg/dl). Case 2: TSH of 65.0 mU/liter (upper reference value, 14.3 mU/liter), T4 of 9.7 µg/dl (lower reference value, 21.2 µg/dl).",
+            "changes_over_time": "In Case 1, TSH levels remained high and T4 values declined over time. Treatment began at 2 months of age for Case 2 when TSH values remained high and T4 values declined."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Thyroid Scintigraphy",
+            "date": "Not specified",
+            "findings": "Normotopic, bilobulated gland with low uptake.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain magnetic resonance imaging",
+            "date": "Age 7 years (Case 1)",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain magnetic resonance imaging",
+            "date": "Age 4 years (Case 2)",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Heterozygous deletion of a cytosine (C) in the third exon, affecting nucleotide 825 (825delC).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EKG",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Optical imaging",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Psychomotor evaluation",
+            "date": "Age 5 years (Case 1)",
+            "findings": "Poor motor skills; slight decline in verbal scale and manipulative skills within normal range; slight decline in cognitive tests within normal range.",
+            "changes_over_time": "In Case 1, a slight decline was observed over the years."
+        },
+        {
+            "procedure_name": "Psychomotor evaluation",
+            "date": "Age 8 years (Case 1)",
+            "findings": "Poor motor skills; slight decline in verbal scale and manipulative skills within normal range.",
+            "changes_over_time": "Case 1 shows slight decline over the years."
+        },
+        {
+            "procedure_name": "Psychomotor evaluation",
+            "date": "Age 11 years (Case 1)",
+            "findings": "Poor motor skills; slight decline in verbal scale and manipulative skills within normal range.",
+            "changes_over_time": "Case 1 shows slight decline over the years."
+        },
+        {
+            "procedure_name": "Psychomotor evaluation",
+            "date": "Age 4 years (Case 2)",
+            "findings": "Loss of balance, tremor, hyperreflexia; marked decline in verbal and motor skills below the normal range; mental retardation below normal range.",
+            "changes_over_time": "Case 2 showed a marked decline in performance at age 4 compared to earlier assessments; marked decline in various skills."
+        }
+    ]
+}

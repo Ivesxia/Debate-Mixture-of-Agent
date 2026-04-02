@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA analysis",
+            "date": "Not specified",
+            "findings": "Identification of a nonsense mutation in the SHH gene (GAG to TAG) leading to Glu256stop.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA Analysis",
+            "date": "Not specified",
+            "findings": "DNA analysis followed up on embryos confirmed the results of preimplantation genetic diagnosis.",
+            "changes_over_time": "Consistent identification of mutation status across multiple analyses."
+        },
+        {
+            "procedure_name": "Chromosomal analysis",
+            "date": "Not specified",
+            "findings": "Normal results for peripheral-blood lymphocytes from parents and affected child.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Preimplantation genetic diagnosis",
+            "date": "Not specified",
+            "findings": "First cycle: Of 15 embryos, 12 were available for blastomere biopsy. First cycle identified 12 embryos with 8 suitable for analysis; 7 appeared to contain the mutant allele; 1 embryo was mutation-free and was transferred back but yielded no clinical pregnancy.",
+            "changes_over_time": "First cycle yielded no clinical pregnancy."
+        },
+        {
+            "procedure_name": "Preimplantation genetic diagnosis",
+            "date": "Not specified",
+            "findings": "Second cycle: 10 embryos were acceptable for biopsy; only one failed to amplify. The remaining nine were tested for the SHH gene and linked markers. Nine had data available, and eight were mutation-free.",
+            "changes_over_time": "The second cycle of preimplantation genetic diagnosis was performed a year later, identifying mutation-free embryos suitable for transfer, resulting in a singleton pregnancy and the birth of a mutation-free girl."
+        },
+        {
+            "procedure_name": "Single-Sperm Testing",
+            "date": "Not specified",
+            "findings": "Identified mosaicism for the SHH mutation in the father.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Amniocentesis",
+            "date": "Not specified",
+            "findings": "Confirmed mutation-free status of the fetus born after the second preimplantation genetic diagnosis cycle.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Elevated level of 105 mm/h (normal <20 mm/h)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IgG Level",
+            "date": "Not specified",
+            "findings": "Increased to 7,690 mg/dL (normal 694 to 1,618 mg/dL)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Immunofixation Electrophoresis",
+            "date": "Not specified",
+            "findings": "Demonstrated IgG monoclonal protein",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CSF Analysis",
+            "date": "Not specified",
+            "findings": "Cell count of 2/mm³ with elevated protein level of 97 mg/dL (normal 20 to 50 mg/dL) and a detectable oligoclonal band identical to the serum protein band.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Organic Acids Analysis",
+            "date": "Not specified",
+            "findings": "Increased levels of 3-methylglutaconic acid (108.1, normal <14.2), 3-methylglutaric acid (12.8, normal <14.5), and 3-hydroxyisovaleric acid (15.2, normal <12.3), indicating a suspicion for MGA1.",
+            "changes_over_time": "Neurologic status unchanged during follow-up for 1 year after diagnosis."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Late 2003",
+            "findings": "Multiple white matter lesions predominantly involving the right frontal and left basal ganglia region.",
+            "changes_over_time": "Follow-up MRI brain performed 1 year after presentation showed significant regression of the previously described white matter lesions."
+        },
+        {
+            "procedure_name": "T2-weighted MRI",
+            "date": "Not specified",
+            "findings": "Diffuse and symmetric hyperintensity in the cerebral white matter extending into the subcortical U-fibers and symmetric lesions in the middle cerebellar peduncle.",
+            "changes_over_time": "The neurologic status was unchanged during follow-up for 1 year."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual Evoked Potential Test",
+            "date": "Not specified",
+            "findings": "Prolonged P-100 latency at 149 milliseconds on the left side and 115 milliseconds on the right side.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "Not specified",
+            "findings": "Diffuse plasma cell infiltration accounting for 50% of total nucleated cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stereotactic Brain Biopsy",
+            "date": "Not specified",
+            "findings": "Demyelination with aggregates of reactive astrocytes and perivascular lymphohistiocytic infiltration; intact axons on neurofilament immunostain.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Needle Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Widespread giant and polyphasic motor unit potentials, fibrillation, and fasciculation potentials in all four limbs.",
+            "changes_over_time": "Two months after cessation of pesticide use, acute denervation potentials disappeared."
+        },
+        {
+            "procedure_name": "Nerve Conduction Studies",
+            "date": "Not specified",
+            "findings": "Decreased compound muscle action potential amplitudes without conduction block; normal sensory responses.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Motor Evoked Potentials (MEPs)",
+            "date": "Not specified",
+            "findings": "Prolonged central conduction time on left side (26.4 milliseconds, normal <21.04 milliseconds); right side normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

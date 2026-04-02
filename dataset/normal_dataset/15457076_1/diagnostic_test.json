@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CSF Test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Indicated signs of infection with the presence of granulation tissue in the echogenic lesions.",
+            "changes_over_time": "The patient initially demonstrated tenderness and pain, which progressed to showing increased white blood cell count and C-reactive protein levels necessitating surgical intervention."
+        },
+        {
+            "procedure_name": "Indocyanine Green Near-Infrared Video Angiography",
+            "date": "Not specified",
+            "findings": "Delayed intraoperative indocyanine green uptake indicated issues in perfusion for some flaps; two flaps showed delayed intraoperative indocyanine green uptake.",
+            "changes_over_time": "Clinical correlations showed that delayed perfusion led to postoperative complications in two flaps, one resulting in venous congestion. In the postoperative phase, six flaps exhibited a delay in indocyanine green uptake and clearance."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histological analysis showed an inflammatory infiltrate consistent with infection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Cardiopulmonary monitoring was undertaken during imaging.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound-Guided Biopsy",
+            "date": "Not specified",
+            "findings": "Samples produced no growth.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

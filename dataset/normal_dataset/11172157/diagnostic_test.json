@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematologic Laboratory Values",
+            "date": "Not specified",
+            "findings": "One week before admission: hematocrit 43.5%; erythrocyte sedimentation rate 99 mm/hr; white-cell count 14,000 per mm³; platelet count 305,000 per mm³. On admission: hematocrit 35.8%; erythrocyte sedimentation rate 86 mm/hr; white-cell count 11,700 per mm³; platelet count 357,000 per mm³. Mean corpuscular volume 90.5 µm³. Differential count (%): neutrophils 78, lymphocytes 10, monocytes 64, eosinophils 2.",
+            "changes_over_time": "Decreased hematocrit and white-cell count from one week before admission to admission."
+        },
+        {
+            "procedure_name": "Blood Chemical Values",
+            "date": "Not specified",
+            "findings": "Glucose 440 mg/dl one week before admission and 188 mg/dl on admission. Albumin 2.4 g/dl. Sodium 134 mmol/liter. Potassium 3.8 mmol/liter. Chloride 91 mmol/liter. Carbon dioxide 35 mmol/liter. Angiotensin-converting enzyme normal.",
+            "changes_over_time": "Significant decrease in glucose levels from one week before admission to admission."
+        },
+        {
+            "procedure_name": "Lumbar Puncture",
+            "date": "Not specified",
+            "findings": "Appearance of cerebrospinal fluid: clear, colorless. Cells per mm³: red 28, white 75; predominantly lymphocytic pleocytosis. Differential count (%): lymphocytes 65, reactive lymphocytes 19, monocytes 14, eosinophils 2. CSF glucose: 78 mg/dl at other hospital and 165 mg/dl on admission. CSF protein: 71 mg/dl at other hospital and 55 mg/dl on admission. Albumin 28.2 mg/dl. IgG 5.2 mg/dl. Cultures negative for fungi and other microorganisms.",
+            "changes_over_time": "Increase in white cells and lymphocytes observed."
+        },
+        {
+            "procedure_name": "Immunologic Laboratory Findings",
+            "date": "Not specified",
+            "findings": "IgA 365 mg/dl; IgG normal; IgM normal; kappa normal; lambda normal; kappa:lambda ratio normal. Electrophoresis: one very-low-concentration band in the slow gamma region. Immunofixation: two very-low-concentration IgG-kappa M components in the slow gamma region. Borrelia burgdorferi antibodies: negative on the second hospital day and positive on the sixth hospital day. Cryptococcal antigen negative. Serologic test for syphilis negative. HIV test negative. Antinuclear antibodies negative. Rheumatoid factor negative.",
+            "changes_over_time": "Positive test for Borrelia burgdorferi antibodies on the sixth hospital day."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Clear lungs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the cranium",
+            "date": "Not specified",
+            "findings": "Bilateral sphenoid and ethmoid polyps, obstruction of both sphenoid and posterior ethmoid sinuses.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Normal signal in the clivus, opacification of the sphenoid sinus, posterior nasal cavity, and posterior ethmoid air cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Marked enlargement and lobulation of the urinary bladder, with bilateral hydronephrosis and hydroureter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the thorax",
+            "date": "Not specified",
+            "findings": "Several areas of bilateral pleural calcification and thickening consistent with the presence of asbestosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cranial MRI examination",
+            "date": "Not specified",
+            "findings": "Several punctate foci of hyperintensity in the watershed area between the right anterior and middle cerebral arteries; expansion of the clivus with heterogeneous signal intensity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the orbits",
+            "date": "Not specified",
+            "findings": "Mild mucosal disease of the ethmoid air cells and a rind of soft tissue within the sphenoid sinus, without evidence of bony destruction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cranial MRI scan with gadolinium",
+            "date": "Not specified",
+            "findings": "Extensive marrow replacement within the clivus, with extension into the petrous apexes, cavernous sinuses, and greater wings of the sphenoid sinus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI scan of the brain after discharge",
+            "date": "Not specified",
+            "findings": "Chronic inflammatory changes in the sphenoid sinus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Temporal-artery biopsy",
+            "date": "Not specified",
+            "findings": "Reported to be negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Multiple biopsies of the ethmoid sinus and other regions",
+            "date": "Not specified",
+            "findings": "Showed acute and chronic inflammation, necrosis, and hyphal elements; fungi identified as broad, pauciseptate hyphae consistent with mucormycosis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

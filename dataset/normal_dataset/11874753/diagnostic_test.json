@@ -1,0 +1,79 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathology (Light Microscopy)",
+            "date": "Not specified",
+            "findings": "Epithelium exhibited moderate intracellular edema and thickening of the basement membrane. Descemet’s membrane appeared thickened throughout. Attenuated endothelium with prominent intracellular aggregates. Thickened Descemet’s membrane with marked posterior nodularity. Various-sized vacuoles present.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathology (Transmission Electron Microscopy)",
+            "date": "Not specified",
+            "findings": "Thin epithelium with marked vacuolization and intracellular edema. Abnormal Descemet’s membrane with thickening and prominence. Thickened basement membrane. Polymorphic vacuoles in the stroma.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Slit-lamp Examination",
+            "date": "Not specified",
+            "findings": "Bilateral symmetric corneal changes; diffuse stromal haze more pronounced in the left eye; white limbal girdles of Vogt; frank thinning; irregular and edematous epithelium.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pachymetry",
+            "date": "Not specified",
+            "findings": "Central corneal thickness was 335 μm in the right eye and 330 μm in the left eye.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Corneal Topography",
+            "date": "Not specified",
+            "findings": "Advanced steepening of both corneas confirmed. Keratometry readings were 52.75 D axis 088 and 36.87 D axis 178 in the right eye, and 57.37 D axis 008 and 54.75 D axis 098 in the left eye.",
+            "changes_over_time": "Bilateral steepening of the corneas observed."
+        },
+        {
+            "procedure_name": "Keratometry",
+            "date": "Not specified",
+            "findings": "Keratometry readings of 52.75 D axis 088 (right eye) and 57.37 D axis 008 (left eye).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Specular Biomicroscopy",
+            "date": "Not specified",
+            "findings": "Analysis of the endothelium was prevented due to stromal haze.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Specular Biomicroscopy",
+            "date": "Not specified",
+            "findings": "Endothelium showed small diameter filaments staining positively for cytokeratin, with marked modifications.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Motility Examination",
+            "date": "Not specified",
+            "findings": "Right exotropia of 60 prism diopters.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Applanation Tonometry",
+            "date": "Not specified",
+            "findings": "Tonometry readings were 14 mmHg in the right eye and 12 mmHg in the left eye.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ophthalmic evaluation",
+            "date": "Not specified",
+            "findings": "Best-corrected visual acuity of 20/160 in the right eye and 20/125 in the left. Pachymeter readings were 335 μm (right eye) and 330 μm (left eye). Advanced steepening of both corneas confirmed by topography. Light microscopy revealed attenuated endothelium and thickened Descemet's membrane with posterior nodularity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Penetrating keratoplasty",
+            "date": "Not specified",
+            "findings": "Performed for visual rehabilitation of the left eye without complications. Histopathologic examination of the host button revealed thickened Descemet's membrane and abnormalities consistent with posterior polymorphous dystrophy.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

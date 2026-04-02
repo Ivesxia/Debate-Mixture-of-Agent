@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum glucagon level",
+            "date": "Not specified",
+            "findings": "744 pg/mL (normal range: 40-130 pg/mL)",
+            "changes_over_time": "Subsequent tests revealed an increase in the serum glucagon level to 2570 pg/mL (normal range: 50-200 pg/mL). Increased glucagon levels were noted over time."
+        },
+        {
+            "procedure_name": "Complete blood count, serum glucose, total bilirubin, lactate dehydrogenase, liver transaminases, alkaline phosphatase, cholesterol, triglycerides",
+            "date": "Not specified",
+            "findings": "All within normal limits.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chromogranin A",
+            "date": "Not specified",
+            "findings": "Increased at 8.6 ng/mL (normal values: 1.6 to 5.6 ng/mL)",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography of the abdomen",
+            "date": "Not specified",
+            "findings": "5-cm mass in the tail of the pancreas.",
+            "changes_over_time": "Mass surgically removed; no recurrence of the tumor has been reported for 6 months."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Histologic sections demonstrated psoriasiform hyperplasia of the epidermis with overlying parakeratosis. Scattered neutrophils were seen within the stratum corneum. Mild lymphocytic infiltrate was present in the papillary dermis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

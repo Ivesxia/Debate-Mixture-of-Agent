@@ -1,0 +1,134 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Iron saturation test",
+            "date": "Not specified",
+            "findings": "Iron saturation was 3 percent (normal range, 15 to 40 percent).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "On admission",
+            "findings": "Blood cultures remained sterile.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine test",
+            "date": "7 days before admission",
+            "findings": "Creatinine level was 1.4 mg per deciliter.",
+            "changes_over_time": "Creatinine level increased from 1.4 mg per deciliter (7 days before admission) to 2.1 mg per deciliter (on admission) and then to 2.0 mg per deciliter."
+        },
+        {
+            "procedure_name": "Creatinine test",
+            "date": "On admission",
+            "findings": "Creatinine level was 2.1 mg per deciliter.",
+            "changes_over_time": "Creatinine level increased from 1.4 mg per deciliter (7 days before admission) to 2.1 mg per deciliter (on admission) and then to 2.0 mg per deciliter."
+        },
+        {
+            "procedure_name": "Creatinine test",
+            "date": "Seventh hospital day",
+            "findings": "Creatinine level was 2.0 mg per deciliter (177 µmol per liter).",
+            "changes_over_time": "Creatinine level increased from 1.4 mg per deciliter (7 days before admission) to 2.1 mg per deciliter (on admission) and then to 2.0 mg per deciliter."
+        },
+        {
+            "procedure_name": "CBC (Complete Blood Count)",
+            "date": "7 days before admission",
+            "findings": "Hematocrit 28.3%; white cell count 22,900 per mm³; neutrophils 58%.",
+            "changes_over_time": "White cell count fluctuated; increased from 22,900 to a peak of 22,100 per mm³, then decreased to 9,700 per mm³."
+        },
+        {
+            "procedure_name": "CBC (Complete Blood Count)",
+            "date": "On admission",
+            "findings": "Hematocrit 34.4%; white cell count 14,400 per mm³; neutrophils 87%.",
+            "changes_over_time": "White cell count fluctuated; increased from 22,900 to a peak of 22,100 per mm³, then decreased to 9,700 per mm³."
+        },
+        {
+            "procedure_name": "CBC (Complete Blood Count)",
+            "date": "Third hospital day",
+            "findings": "White cell count 16,500 per mm³; neutrophils 87%.",
+            "changes_over_time": "White cell count fluctuated; increased from 22,900 to a peak of 22,100 per mm³, then decreased to 9,700 per mm³."
+        },
+        {
+            "procedure_name": "CBC (Complete Blood Count)",
+            "date": "Fifth hospital day",
+            "findings": "White cell count 22,100 per mm³; neutrophils 91%.",
+            "changes_over_time": "White cell count fluctuated; increased from 22,900 to a peak of 22,100 per mm³, then decreased to 9,700 per mm³."
+        },
+        {
+            "procedure_name": "CBC (Complete Blood Count)",
+            "date": "Sixth hospital day",
+            "findings": "White cell count 9,700 per mm³; neutrophils 72%.",
+            "changes_over_time": "White cell count fluctuated; increased from 22,900 to a peak of 22,100 per mm³, then decreased to 9,700 per mm³."
+        },
+        {
+            "procedure_name": "Urea nitrogen test",
+            "date": "7 days before admission",
+            "findings": "Urea nitrogen 29 mg/dL.",
+            "changes_over_time": "No change in urea nitrogen levels; remained stable at 29 mg/dL."
+        },
+        {
+            "procedure_name": "Urea nitrogen test",
+            "date": "On admission",
+            "findings": "Urea nitrogen 29 mg/dL.",
+            "changes_over_time": "No change in urea nitrogen levels; remained stable at 29 mg/dL."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "On admission",
+            "findings": "Dense consolidation in the right upper lobe; blunted costophrenic angles; right-upper-lobe pneumonia; small bilateral pleural effusions; indistinct pulmonary vessels suggestive of edema.",
+            "changes_over_time": "On the second hospital day, there was partial clearing of the consolidation in the right upper lobe and smaller pleural effusions. On the third hospital day, consolidation in the right upper lobe had improved, but persistent interstitial edema and bilateral pleural effusions were present. On the sixth hospital day, persistent right-upper-lobe consolidation was observed with worsening diffuse interstitial opacities and unchanged pleural effusions. Finally, on the day of discharge, consolidations had resolved with small bilateral pleural effusions remaining."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Second hospital day",
+            "findings": "Partial clearing of the consolidation in the right upper lobe and smaller pleural effusions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Third hospital day",
+            "findings": "Consolidation in the right upper lobe had improved, with persistent interstitial edema and bilateral pleural effusions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Sixth hospital day",
+            "findings": "Persistent right-upper-lobe consolidation; worsening diffuse interstitial opacities; pleural effusions unchanged.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Day of discharge",
+            "findings": "Consolidations had resolved; small bilateral pleural effusions remained.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Seventh hospital day",
+            "findings": "Bilateral ground-glass opacities and consolidations mostly confluent in the right upper lobe, moderate-to-large bilateral pleural effusions, and bilateral atelectasis in dependent areas of the lung.",
+            "changes_over_time": "CT scan performed around one month later showed resolution of the consolidation in the right upper lobe, except for a small focal area of bronchiectasis, with no pleural effusions present."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Around one month later",
+            "findings": "Resolution of the consolidation in the right upper lobe, except for a small focal area of bronchiectasis, with no pleural effusions present.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thoracoscopic biopsy",
+            "date": "Not specified",
+            "findings": "Histopathological examination showed organizing pneumonia with lymphocytic and histiocytic infiltrate filled alveoli. Cultures and stains negative for legionella, chlamydia, mycoplasma, and mycobacteria.",
+            "changes_over_time": "After treatment with corticosteroids, the patient's pulmonary function rapidly improved and chest radiograph taken on the day of discharge showed that consolidations had resolved."
+        },
+        {
+            "procedure_name": "Bronchoscopic examination",
+            "date": "Not specified",
+            "findings": "Minimal secretions and no visible endobronchial lesions. Examination of a bronchoalveolar-lavage specimen showed no fungi or other microorganisms.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

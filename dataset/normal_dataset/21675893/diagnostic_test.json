@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CD4 T-lymphocyte count",
+            "date": "Not specified",
+            "findings": "211 cells per cubic millimeter.",
+            "changes_over_time": "CD4 T-lymphocyte count remained consistently above 200 cells per cubic millimeter after initiation of antiretroviral therapy."
+        },
+        {
+            "procedure_name": "Plasma HIV RNA level",
+            "date": "Not specified",
+            "findings": "476,000 viral copies per milliliter.",
+            "changes_over_time": "Fall in the plasma HIV load to less than 400 RNA copies per milliliter after antiretroviral treatment."
+        },
+        {
+            "procedure_name": "Cerebrospinal fluid (CSF) analysis",
+            "date": "Not specified",
+            "findings": "Lymphocytic pleocytosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebrospinal fluid (CSF) analysis",
+            "date": "2 years before admission",
+            "findings": "Lymphocytic pleocytosis.",
+            "changes_over_time": "The headaches gradually resolved during a 2-month period."
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "1 year before admission",
+            "findings": "Opening pressure of 38 cm of water.",
+            "changes_over_time": "On follow-up 1 month later, the opening pressure was 20 cm of water and the headaches improved further."
+        },
+        {
+            "procedure_name": "CSF analysis",
+            "date": "2 weeks after first admission",
+            "findings": "Opening pressure: 38 cm of water; White cells: 76 per mm3; Protein: 85 mg/dl; Glucose: 57 mg/dl.",
+            "changes_over_time": "Persistent lymphocytosis and abnormal results of imaging despite clinical recovery."
+        },
+        {
+            "procedure_name": "Repeat lumbar puncture",
+            "date": "On admission",
+            "findings": "Opening pressure: 20 cm of water; White cells: 33 per mm3; Neutrophils: 2%; Lymphocytes: 97%; Protein: 102 mg/dl; Glucose: 64 mg/dl.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Prominent areas of low attenuation in both hemispheres, without contusions or hemorrhage.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Diffuse leptomeningeal enhancement, extensive asymmetric hyperintensity on T2-weighted and fluid-attenuated inversion recovery (FLAIR) images of the subcortical and deep white matter of the cerebral hemispheres, basal ganglia, and dorsal pons.",
+            "changes_over_time": "MRI performed 4 months later revealed extensive diffuse signal abnormality within the white matter, with some areas of improvement but new abnormalities in other areas."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "4 months before admission",
+            "findings": "Diffuse leptomeningeal enhancement and extensive asymmetric hyperintensity.",
+            "changes_over_time": "New abnormalities in other areas compared to previous MRI."
+        },
+        {
+            "procedure_name": "Follow-up MRI of the head",
+            "date": "Not specified",
+            "findings": "Resolution of pachymeningeal enhancement but persistence of extensive confluent signal abnormalities in the white matter of both hemispheres.",
+            "changes_over_time": "MRI performed 2 years after initial examination revealed progression of white-matter signal abnormalities, with more extensive involvement of the cerebrum and especially the contents of the posterior fossa."
+        },
+        {
+            "procedure_name": "MRI of the head after treatment",
+            "date": "Not specified",
+            "findings": "Multifocal regions of hyperintense T2-weighted and FLAIR signal abnormalities, far less extensive than initial imaging studies.",
+            "changes_over_time": "Most of the white-matter abnormalities had resolved after treatment with glucocorticoids. Improvement of imaging abnormalities after glucocorticoid treatment."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram",
+            "date": "Not specified",
+            "findings": "Diffuse theta-range slowing and intermittent delta-range slowing over the anterior regions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "After the sixth hospital day",
+            "findings": "Thin leptomeninges with no inflammatory infiltrate; perivascular inflammatory-cell infiltrates predominantly composed of CD3 and CD8 T cells; no evidence of encephalitis or vasculitis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

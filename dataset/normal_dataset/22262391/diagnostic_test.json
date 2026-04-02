@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Electromyography and nerve conduction studies",
+            "date": "Not specified",
+            "findings": "Severe right spinal accessory nerve injury with ongoing denervation of the trapezius muscle.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs",
+            "date": "Not specified",
+            "findings": "Moderate arthritic changes at the superior aspect of the glenohumeral joint and a high-riding (superiorly subluxated) humeral head.",
+            "changes_over_time": "At the time of final follow-up thirty months post-surgery, radiographs showed persistent high-riding humeral head. Persistence of the humeral head elevation observed at the final follow-up at 26 months post-surgery."
+        },
+        {
+            "procedure_name": "anteroposterior radiograph of the shoulder",
+            "date": "Not specified",
+            "findings": "Humeral head elevation with narrowing of the subacromial space as well as glenohumeral arthritis in the superior aspect of the joint.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "axillary lateral radiograph",
+            "date": "Approximately 9.5 months postoperative",
+            "findings": "Stress fracture in the lateral portion of the scapular spine and persisted high-riding humeral head.",
+            "changes_over_time": "The stress fracture fully resolved after a two-month cessation of active shoulder motion."
+        },
+        {
+            "procedure_name": "anteroposterior radiograph",
+            "date": "Twenty-six months after surgery",
+            "findings": "Arthritic changes and the persistence of the high-riding humeral head.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Modified Eden-Lange Procedure",
+            "date": "Not specified",
+            "findings": "Eliminated scapular winging and significantly improved pain and function scores postoperatively.",
+            "changes_over_time": "At 30 months post-surgery, scapular winging was eliminated, pain was negligible, and subacromial crepitation was greatly reduced; however, a high-riding humeral head remained."
+        }
+    ]
+}

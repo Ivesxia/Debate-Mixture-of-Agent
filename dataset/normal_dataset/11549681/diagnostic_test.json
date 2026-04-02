@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum AMH concentration",
+            "date": "Not specified.",
+            "findings": "Serum AMH concentrations were 327 pmol/liter in S1 (10 yr), 36 pmol/liter in S2 (7 yr), and 380 pmol/liter in S3 (5 yr). Expectedly normal for S1 and S3, but unexpectedly low for S2.",
+            "changes_over_time": "S2 was unexpectedly low for AMH; unfortunately, the assay could not be repeated."
+        },
+        {
+            "procedure_name": "Serum T concentration post hCG",
+            "date": "Not specified.",
+            "findings": "27.0 nmol/liter in S1 and 40.0 nmol/liter in S2 following hCG treatment.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "LH-releasing hormone test",
+            "date": "Not specified",
+            "findings": "The LH-releasing hormone test was normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "pelvic ultrasonogram",
+            "date": "Not specified",
+            "findings": "Normal pelvic ultrasonogram in the youngest sibling (S3).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "laparoscopy",
+            "date": "Not specified (performed at 7 years of age)",
+            "findings": "A left testis was identified in the pelvis, surrounded by a Fallopian tube.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "laparotomy",
+            "date": "Not specified (performed at 4 years of age)",
+            "findings": "Bilateral gonads were found on the pelvic wall, connected to a lumbar pedicle attached to bilateral Fallopian tubes and vasa deferentia, associated with a midline hypoplastic uterus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy showed immature testicular tissue with seminiferous tubules but no Leydig cells.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

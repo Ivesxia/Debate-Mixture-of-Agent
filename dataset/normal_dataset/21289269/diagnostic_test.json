@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Electrolytes and Calcium",
+            "date": "7 days of life",
+            "findings": "Ionized calcium 12.4 mg/dL (9.0–11.0); serum total calcium 11.9 mg/dL (2.98 mmol/L); serum PTH 663 pg/ml (10–71); albumin 2.9 g/dL (3.8–5.4); alkaline phosphatase 355 U/L (80–270); phosphate 4.8 mg/dL (4.5–6.7); magnesium 2.4 mg/dL (1.6–2.3); 25(OH)D3 10 ng/mL (20–100); 1,25(OH)D3 126 pg/ml (30–170).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes and Calcium after Pamidronate",
+            "date": "2 weeks of age",
+            "findings": "Ionized calcium 7.0 mg/dL (4.5–5.3); serum PTH 563 pg/ml.",
+            "changes_over_time": "Hypocalcemia occurred after pamidronate treatment, leading to a rise in PTH to 1261 pg/ml within 36 hours."
+        },
+        {
+            "procedure_name": "Serum PTH and Calcium Levels after Cinacalcet",
+            "date": "3 weeks of age",
+            "findings": "Serum PTH 98 pg/ml; ionized calcium 5.4 mg/dL (1.35 mmol/L) at 24 h.",
+            "changes_over_time": "Serum PTH levels decreased post-cinacalcet dose. Normal levels of ionized calcium maintained for 96 hours."
+        },
+        {
+            "procedure_name": "Total Alkaline Phosphatase",
+            "date": "13 months of age",
+            "findings": "Total alkaline phosphatase 316 IU/L (80–270).",
+            "changes_over_time": "Slightly above normal."
+        },
+        {
+            "procedure_name": "Bone-Specific Alkaline Phosphatase",
+            "date": "17 months of age",
+            "findings": "Bone-specific alkaline phosphatase 111 g/L (25–124).",
+            "changes_over_time": "Normal result."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "Not specified",
+            "findings": "Diffuse osteopenia with coarse trabecular changes of the long bones and thinning of the diaphyseal cortices but no fractures.",
+            "changes_over_time": "On repeat skeletal survey at 17 months, osteopenia was greatly decreased, and no fractures or architectural abnormalities were detected, although metaphyseal sclerosis of the long bones was also noted."
+        },
+        {
+            "procedure_name": "Skeletal Survey",
+            "date": "17 months of age",
+            "findings": "Osteopenia greatly decreased; no fractures or architectural abnormalities detected; metaphyseal sclerosis noted.",
+            "changes_over_time": "From previous findings indicating diffuse osteopenia."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CASR gene mutation analysis",
+            "date": "Not specified",
+            "findings": "A heterozygous mutation (R185Q, CGA/H11022CAA) in exon 4 of the CASR gene was identified in the proband.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Pamidronate treatment",
+            "date": "At 2 weeks of age",
+            "findings": "The infant experienced hypocalcemia following treatment, and further increase in PTH levels occurred.",
+            "changes_over_time": "Hypercalcemia recurred within 1 week after the initial dose."
+        },
+        {
+            "procedure_name": "Cinacalcet treatment",
+            "date": "At 3 weeks of age",
+            "findings": "Single oral dose resulted in decreased PTH levels within 2 hours; blood ionized calcium reached a nadir at 10 hours.",
+            "changes_over_time": "After daily administration began, normalization of ionized calcium was achieved, and the suppression of serum PTH and reduction in total serum calcium was maintained long term."
+        }
+    ]
+}

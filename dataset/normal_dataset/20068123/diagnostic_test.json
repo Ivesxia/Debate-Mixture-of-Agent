@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Routine laboratory studies",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serology for syphilis and HIV",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Non-contrast brain MRI",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroconvulsive Therapy (ECT) - Initial ECT treatments",
+            "date": "Hospital day 18 after admission in June 2007 and June 2008",
+            "findings": "Immediate improvement after the first treatment; by the sixth ECT on hospital day 30, the patient was euthymic and free of psychotic symptoms. Some improvement after the first treatment; complete remission of symptoms by the sixth treatment.",
+            "changes_over_time": "Progressed positively, with rapid improvement over the course of treatment. Responded to ECT on two separate occasions. Symptoms resolved rapidly during both hospitalizations."
+        },
+        {
+            "procedure_name": "Electroconvulsive Therapy (ECT) - Second course of ECT",
+            "date": "Hospital day 3 during the second admission in June 2008.",
+            "findings": "Symptoms resolved entirely after four treatments.",
+            "changes_over_time": "Progressed positively, with symptom resolution after ECT. Patient returned to baseline functioning after the course of ECT."
+        }
+    ]
+}

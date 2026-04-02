@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum alanine aminotransferase",
+            "date": "September 20, 1999",
+            "findings": "850 U/L (elevated; reported as 850 U per liter).",
+            "changes_over_time": "Normalized several weeks later."
+        },
+        {
+            "procedure_name": "HCV RNA",
+            "date": "August 6, 1999",
+            "findings": "Reactive (690,000 copies/ml)",
+            "changes_over_time": "Nonreactive in February 2000."
+        },
+        {
+            "procedure_name": "IgG antibody to B. microti on IFA",
+            "date": "August 1999",
+            "findings": "Reactivity: 1:1024",
+            "changes_over_time": "Stronger IgG reactivity in August sample than July sample."
+        },
+        {
+            "procedure_name": "IgM antibody to B. microti on Western blotting",
+            "date": "July 1999",
+            "findings": "Positive",
+            "changes_over_time": "Stronger IgM reactivity in July sample than August sample."
+        },
+        {
+            "procedure_name": "Serologic test for B. microti",
+            "date": "August 6, 1999",
+            "findings": "Positive for B. microti on PCR.",
+            "changes_over_time": "Stronger IgG reactivity in the August sample compared to July, with IgM reactivity stronger in the July sample."
+        },
+        {
+            "procedure_name": "Wound culture",
+            "date": "Not specified",
+            "findings": "Recovered methicillin-resistant Staphylococcus aureus, Pseudomonas aeruginosa, and skin bacteria.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph of the forearm",
+            "date": "Not specified",
+            "findings": "Marked periosteal reaction, with changes consistent with a diagnosis of osteomyelitis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Blood donation",
+            "date": "July 9, 1999",
+            "findings": "Negative for all markers of infectious diseases.",
+            "changes_over_time": "Positive for anti-HCV antibodies and HCV RNA during subsequent tests in December 1999."
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes, Glucose, Total Protein, Albumin, Globulin, Calcium, Ceruloplasmin tests",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear Antibody Test",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing for PARK8 (LRRK2) and PARK2 (parkin) Genes",
+            "date": "Not specified",
+            "findings": "Normal results",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing for PARK8 and PARK2",
+            "date": "One year after onset of anarthria",
+            "findings": "Negative results for PARK8; one silent mutation in a coding region and various SNPs for PARK2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing for ATP1A3 Gene",
+            "date": "Not specified",
+            "findings": "Known mutation G829A identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour Urine Test for Copper",
+            "date": "Not specified",
+            "findings": "Normal, ruling out Wilson's disease",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the cervical, thoracic, and lumbar spine",
+            "date": "Not specified",
+            "findings": "Unremarkable",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Six months after initial evaluation",
+            "findings": "Slightly low-lying cerebellar tonsils; otherwise normal",
+            "changes_over_time": "No changes over time are specified"
+        },
+        {
+            "procedure_name": "MRI of the brain after administration of gadolinium",
+            "date": "One month after the onset of anarthria",
+            "findings": "Unchanged",
+            "changes_over_time": "Unchanged from previous MRI"
+        },
+        {
+            "procedure_name": "Positron-emission tomography (PET) scans of the brain",
+            "date": "Not specified",
+            "findings": "Mildly decreased metabolism in the bilateral thalamus and cerebellum",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Modified Barium Swallow Examination / Barium swallow examination and fluoroscopy with videography",
+            "date": "Not specified",
+            "findings": "Significant oropharyngeal dysmotility; pronounced problems with coordination in the oral cavity and bolus preparation; pharyngeal and laryngeal motions during swallow intact.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Nerve-Conduction Studies",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyographic Examination / Electromyography",
+            "date": "Not specified",
+            "findings": "Normal results in both legs and left leg lumbosacral paraspinal muscles; normal for the left leg and lumbosacral paraspinal muscles.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Flexible Nasolaryngoscopy",
+            "date": "Not specified",
+            "findings": "Vocal folds had full range of motion during vegetative tasks; during phonation, vocal folds were held immobile.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Botulinum Toxin Injection into Larynx",
+            "date": "Not specified",
+            "findings": "Marked improvement in speech after injection.",
+            "changes_over_time": "Continued benefit noted with several injections at intervals of 4 to 6 months."
+        }
+    ]
+}

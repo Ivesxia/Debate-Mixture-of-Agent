@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma ACE level",
+            "date": "Not specified",
+            "findings": "380 U/L (normal < 155 U/L) - increased",
+            "changes_over_time": "After 1 year of treatment: 161 U/L - still increased"
+        },
+        {
+            "procedure_name": "CSF ACE level",
+            "date": "Not specified",
+            "findings": "7.3 U/L (normal < 11.5 U/L) - increased. There was no evidence of (neuro)sarcoidosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Multiple signal alterations on T2-weighted images without contrast enhancement.",
+            "changes_over_time": "MRI lesions were widely unchanged."
+        },
+        {
+            "procedure_name": "FLAIR MRI",
+            "date": "Performed when the patient was aged 25 years",
+            "findings": "Diffuse hyperintense white matter with multiple foci of decreased signal intensity affecting the deep portions bilaterally.",
+            "changes_over_time": "At age 27 years, marked increase of the deep hypointense areas, which are now merging, consistent with progressive cystic degeneration."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Nerve Conduction Study (NCS)",
+            "date": "2 weeks after extubation",
+            "findings": "Amplitudes and latencies recorded; first NCS showed abnormal amplitudes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nerve Conduction Study (NCS)",
+            "date": "10 weeks after extubation",
+            "findings": "Follow-up NCS showed similar amplitudes with absent H reflexes from bilateral tibial nerves.",
+            "changes_over_time": "Follow-up NCS shows some amplitude and latency changes across various nerves."
+        }
+    ]
+}

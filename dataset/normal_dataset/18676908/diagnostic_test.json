@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Gram stain",
+            "date": "Not specified",
+            "findings": "Negative, with fewer than five white blood cells per high-powered field.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Aerobic and anaerobic cultures of aspirate",
+            "date": "Not specified",
+            "findings": "Demonstrated no bacterial growth.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Final bacterial cultures",
+            "date": "Not specified",
+            "findings": "Showed no growth.",
+            "changes_over_time": "Final bacterial cultures showed no growth at multiple time points prior to the final operation."
+        },
+        {
+            "procedure_name": "Final bacterial cultures (after irrigation and debridement)",
+            "date": "Not specified",
+            "findings": "Showed no growth.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intraoperative cultures from aspirated joint fluid",
+            "date": "Final operation",
+            "findings": "Grew methicillin-resistant Staphylococcus aureus, susceptible to vancomycin, gentamicin, clindamycin, and sulfamethoxazole-trimethoprim; resistant to nafcillin and erythromycin.",
+            "changes_over_time": "Previously negative cultures not showing growth during multiple tests. Final bacterial cultures showed no growth at multiple time points prior to the final operation. At the final operation, methicillin-resistant Staphylococcus aureus was grown from aspirated joint fluid."
+        },
+        {
+            "procedure_name": "Viability staining (LIVE/DEAD BacLight kit)",
+            "date": "Final operation",
+            "findings": "Presence of viable cocci ranging from single cells to large aggregates of clusters.",
+            "changes_over_time": "Distribution of biofilm was patchy, similar to that seen in tissue samples."
+        },
+        {
+            "procedure_name": "Reverse Transcriptase-Polymerase Chain Reaction",
+            "date": "Final operation",
+            "findings": "Presence of Staphylococcus aureus mRNA detected, no presence of Staphylococcus epidermidis; confirmed the presence of metabolically active Staphylococcus aureus.",
+            "changes_over_time": "Indicated viable bacteria present at the time of explant."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "Radiograph demonstrating nonunion of the distal part of the humerus and loose hardware. There is no evidence of periosteal reaction.",
+            "changes_over_time": "Lateral radiograph of elbow thirteen months after total elbow arthroplasty showed evidence of loosening about the ulnar component."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "Lateral radiograph of elbow following total elbow arthroplasty with placement of an intercalary tibial allograft.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Thirteen months after the total elbow arthroplasty",
+            "findings": "Lateral radiograph showed an area of lucency surrounding the ulnar component.",
+            "changes_over_time": "The humeral component appeared to be well-fixed."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Confocal microscopy",
+            "date": "Not specified",
+            "findings": "Viable Staphylococcus aureus in biofilm aggregates present on fluid, tissue, and cement samples.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

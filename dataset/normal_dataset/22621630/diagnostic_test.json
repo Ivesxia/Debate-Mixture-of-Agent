@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count was 3800 per cubic millimeter (reference range, 4500 to 11,000); the rest of the complete blood count and differential count were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Blood levels of electrolytes, glucose, total protein, albumin, and globulin tests were all normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Mammography",
+            "date": "Not specified",
+            "findings": "Heterogeneous spiculated mass, approximately 2 cm in diameter, in the right breast, with thickening of the skin.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Large area of hyperechogenicity in the region of the palpable mass.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Dense breasts with marked enhancement, area of decreased attenuation (2 cm in diameter with spiculated borders) in the upper outer quadrant of the right breast, and low enhancement compared with adjacent breast parenchyma, suggestive of peripheral rim enhancement; possible second mass of 1.6 cm in diameter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "2 days after MRI",
+            "findings": "Additional, more anterior hypoechoic mass, 1.6 cm by 1.1 cm by 2 cm, in the upper outer quadrant, with irregular borders and increased vascular flow.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Positron-Emission Tomographic (PET) scanning",
+            "date": "6 days before presentation",
+            "findings": "Extensive metabolic activity in the right breast and two small foci of activity in the right axilla, indicative of metastases to lymph nodes; subtle focus of increased metabolic activity involving the tip of the left scapula.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "No evidence of metastatic disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) of the chest",
+            "date": "One week later / 1 week after admission",
+            "findings": "Marked enlargement of the right breast and thickening of the overlying skin; small right axillary lymph nodes (<1 cm in diameter); a nonspecific nodule (2 mm in diameter) in the lower lobe of the left lung; mixed lucency and patchy sclerosis in the inferior tip of the right scapula.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "One week later / 1 week after admission",
+            "findings": "Multiple solid hepatic lesions (≤1.6 cm in diameter), thought to be metastases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "One year after the initiation of treatment / 1 year after initiation of treatment",
+            "findings": "Resolution of all hepatic lesions except for a single lesion in the left lobe.",
+            "changes_over_time": "Resolved the enhancing liver lesions / Complete resolution of previous hepatic lesions."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of the breasts",
+            "date": "One year after the initiation of treatment / 1 year after initiation of treatment",
+            "findings": "Irregular area of enhancement, up to 5.4 cm in greatest dimension, extending from the upper outer quadrant to the upper inner quadrant of the right breast.",
+            "changes_over_time": "Enhanced area reflects combination of residual tumor and inflammatory response to neoadjuvant therapy / Residual tumor and inflammatory response to neoadjuvant therapy."
+        },
+        {
+            "procedure_name": "Repeat mammogram",
+            "date": "1 year after initiation of treatment",
+            "findings": "Extensive pleomorphic calcifications associated with a vague mass involving most of the upper outer quadrant of the right breast.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "hypointense on T1-weighted images, hyperintense on T2-weighted images, and nonenhancing features consistent with a simple cyst",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "core needle biopsy",
+            "date": "Not specified",
+            "findings": "invasive ductal carcinoma (moderately differentiated, without lymphatic-vessel invasion) and ductal carcinoma in situ (intermediate-to-high nuclear grade with involvement of the lobules)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mastectomy Pathology Examination",
+            "date": "14 months after diagnosis / 14 months after initial biopsy",
+            "findings": "residual invasive ductal carcinoma, grade 3 of 3, spanning an area of at least 2.5 cm; extensive ductal carcinoma in situ, grade 3 of 3",
+            "changes_over_time": "No lymphatic or blood-vessel invasion was identified; ten axillary lymph nodes were negative for carcinoma."
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathological examination of excisional biopsy",
+            "date": "Not specified",
+            "findings": "Compound melanocytic proliferation (involving both the epidermis and the dermis), tumor thickness 0.91 mm, vertical growth phase, dermal mitoses absent, and no residual melanoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Punch Biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination showed an atypical Spitz tumor.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Re-excision",
+            "date": "Not specified",
+            "findings": "Pathological examination disclosed a superficial, spreading malignant melanoma, 0.91 mm in thickness, with a vertical growth phase and dermal mitoses, extending to within 1.5 mm of the nearest margin.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sentinel Lymph Node Biopsy",
+            "date": "Three weeks after re-excision",
+            "findings": "Metastatic melanoma was identified in one of the two sampled sentinel nodes on immunohistochemical staining.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

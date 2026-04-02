@@ -1,0 +1,18 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Audiometry",
+            "date": "Not specified",
+            "findings": "Bilateral symmetric moderate to severe sensorineural hearing loss, more pronounced in the higher frequencies.",
+            "changes_over_time": "Progressive worsening of hearing difficulties over 2-3 years. Progression of hearing loss documented two years ago. Recommendations for hearing aid fitting were made twice (once two years ago and again one year later), and one year later the audiologist recommended a hearing aid consultation. Two months after the initial fitting of her hearing aid, Mrs N did not feel that her quality of life had improved."
+        },
+        {
+            "procedure_name": "Hearing Aid Fitting",
+            "date": "Not specified",
+            "findings": "Mrs N was fitted with a hearing aid for her left ear, programmed for two settings: one for normal wear and one for public settings.",
+            "changes_over_time": "Despite initial dissatisfaction and struggling with the adaptation, she noted improvement in hearing. A new hearing aid fitting was performed for better volume control."
+        }
+    ]
+}

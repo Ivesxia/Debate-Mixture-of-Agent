@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the neck",
+            "date": "Not specified",
+            "findings": "Reportedly normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT Angiography of the Head and Neck",
+            "date": "Not specified",
+            "findings": "Irregular narrowing of the cervical right internal carotid artery; pseudoaneurysm near the base of the skull; presence of an intimal flap.",
+            "changes_over_time": "Persistent pseudoaneurysm that decreased in size on follow-up imaging at 8 months, with apparent resolution of narrowing of the proximal cervical internal carotid artery."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Angiography",
+            "date": "8 months after initial presentation",
+            "findings": "Persistent pseudoaneurysm that had decreased in size from the initial imaging, and apparent resolution of the narrowing of the proximal cervical internal carotid artery.",
+            "changes_over_time": "Decreased size of the pseudoaneurysm."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm; rate of 66 beats per minute, with incomplete right-bundle-branch block.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neurologic Examination",
+            "date": "Two months after discharge",
+            "findings": "Horner’s syndrome had essentially resolved, mild ptosis remained; the patient could phonate normally, was no longer hoarse, and reported no dysphagia.",
+            "changes_over_time": "Five months after initial presentation, results of the neurologic examination were completely normal."
+        },
+        {
+            "procedure_name": "Neurologic Examination",
+            "date": "Five months after initial presentation",
+            "findings": "Results of the neurologic examination were completely normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

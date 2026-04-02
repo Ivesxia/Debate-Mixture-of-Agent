@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "Normal white blood cell count of 9.6.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Puriﬁed Protein Derivative Test",
+            "date": "Not specified",
+            "findings": "Strongly positive.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Opacity in the left lung.",
+            "changes_over_time": "Lesion persisted on repeat imaging; enlarging mass was seen on repeat imaging; the lesion persisted and enlarged despite antibiotic treatment for presumed pneumonia."
+        },
+        {
+            "procedure_name": "Chest CT",
+            "date": "Not specified",
+            "findings": "2.7 x 2.7 x 2-cm solid nodular opacity in the left upper lobe; an ectatic bronchus passing through the superior aspect of the lesion and multiple small vessels coursing through the periphery.",
+            "changes_over_time": "Repeat imaging showed an enlarging mass; the lesion persisted and enlarged despite antibiotic treatment for presumed pneumonia."
+        },
+        {
+            "procedure_name": "CT",
+            "date": "6-month follow-up",
+            "findings": "No evidence of recurrent tumor.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Flexible bronchoscopy",
+            "date": "Not specified",
+            "findings": "No abnormalities observed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histologically, the tumor had a diffuse growth pattern of polygonal cells with abundant clear cytoplasm, strongly positive for periodic acid–Schiff and sensitive to diastase. No significant mitotic activity was seen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Left muscle-sparing thoracotomy and left upper lobectomy",
+            "date": "Not specified",
+            "findings": "A 4-cm firm mass in the left upper lobe extending toward the hilum was found.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

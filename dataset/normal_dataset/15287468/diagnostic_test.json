@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Diffuse hyperostosis with thickened calvaria, measuring up to 3.8 cm in some areas. All foramina were significantly narrowed, and occlusion of the shunt catheter was observed.",
+            "changes_over_time": "Significant increase in the size of the frontal horns of the lateral ventricles compared with the last CT scan acquired a few months earlier."
+        },
+        {
+            "procedure_name": "Postoperative CT scan",
+            "date": "After shunt revision; date not specified",
+            "findings": "Demonstrated drained ventricles after revision of the shunt.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ventriculoperitoneal Shunt Placement",
+            "date": "Not specified",
+            "findings": "Opening pressure during the procedure was more than 40 cm H2O.",
+            "changes_over_time": "After resetting the valve to a low pressure, an opening pressure of 45 cm H2O was measured following revision of the shunt. Opening pressure increased from more than 40 cm H2O to 45 cm H2O after revision."
+        },
+        {
+            "procedure_name": "Rescue Operation for Optic Canal Decompression",
+            "date": "6 months after VP shunt placement",
+            "findings": "The procedure failed to save his vision.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

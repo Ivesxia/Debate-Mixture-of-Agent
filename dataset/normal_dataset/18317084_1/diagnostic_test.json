@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Endocrine Workup",
+            "date": "Not specified",
+            "findings": "Normal endocrine workup; no patients had an abnormal endocrine metabolic workup.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical excision of breast lesions",
+            "date": "Not specified",
+            "findings": "Neurofibromatous change with elements of giant cell fibroblastoma in the left breast.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Direct excision of right breast mass",
+            "date": "Not specified",
+            "findings": "Tender mass beneath the right breast associated with neurofibromatous changes; right breast nipple-areola neurofibroma; pathologic examination revealed a neurofibroma of the right breast; S-100 stain negative.",
+            "changes_over_time": "Patient returned 3 years later with neurofibroma-related gynecomastia of the right breast, excised; normal texture and appearance six months postoperatively."
+        },
+        {
+            "procedure_name": "Direct excision of both breast masses",
+            "date": "Not specified",
+            "findings": "Bilateral breast enlargement with firm fibrous tissue and tenderness on palpation/deep palpation; firm masses localized to the nipple-areola complex bilaterally; diffuse cafe au lait spots; left side greater than right; pathologic examination revealed neurofibromatosis of the left and right breast tissue.",
+            "changes_over_time": "Postoperatively remained pain-free."
+        },
+        {
+            "procedure_name": "Direct excision of neurofibroma",
+            "date": "Not specified",
+            "findings": "Bilateral gynecomastia, left breast larger than right; tissue showed hyalinized collagenous stroma without ducts, consistent with pseudogynecomastia.",
+            "changes_over_time": "Follow-up examination 9 years later demonstrated progression of cutaneous lesions over the truncal region consistent with neurofibromatosis type I; no evidence of recurrent gynecomastia."
+        }
+    ]
+}

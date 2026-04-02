@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Gamma-globulin measurement",
+            "date": "Not specified",
+            "findings": "Elevated gamma-globulin to 1.63 g/dL (normal; 0.73–1.57)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum interleukin-2 receptor measurement",
+            "date": "Not specified",
+            "findings": "Elevated serum interleukin-2 receptor to 659 U/mL (normal: 124–466)",
+            "changes_over_time": "Normalization of serum interleukin-2 receptor observed during follow-up"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "F-18 FDG PET/CT",
+            "date": "Not specified",
+            "findings": "Maximum standardized uptake value (SUVmax) ranging from 1.4 to 2.7; multifocal abnormal FDG uptake in the right thorax; abnormal FDG uptake also seen in the chest wall; faint infiltrative opacities noted in both lungs; no FDG-avid hilar/mediastinal lymphadenopathy or extrathoracic lesions.",
+            "changes_over_time": "Gradual and spontaneous regression of lung lesions observed in follow-up CT images."
+        },
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Multiple lung nodules with various sizes from 0.6 to 3 cm and faint infiltrative opacities observed.",
+            "changes_over_time": "Several nodules appeared 1 month later on a chest radiograph."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Follow-up at 3-, 6-, and 1-year intervals after VATS",
+            "findings": "Latest CT images showed disappearance or shrinkage of the lesions.",
+            "changes_over_time": "Follow-up images showed gradual and spontaneous regression of lung lesions; normalization of the serum interleukin-2 receptor."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Video-assisted thoracoscopic surgical biopsy",
+            "date": "Not specified",
+            "findings": "Circumscribed mass of lymphoid tissue with numerous reactive germinal centers; immunohistochemical analysis showed a mixture of B and T cells.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

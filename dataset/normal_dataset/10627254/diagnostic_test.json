@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lung function tests",
+            "date": "Not specified",
+            "findings": "Partial oxygen tension of 57; widespread pulmonary parenchymal infiltrates",
+            "changes_over_time": "Increased and retreated infiltrates, with each relapse costing him strength"
+        },
+        {
+            "procedure_name": "Node biopsy",
+            "date": "Not specified",
+            "findings": "Node biopsy revealed noncaseating granulomata consistent with sarcoidosis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Documented widespread cystic disease and bilateral hilar adenopathy",
+            "changes_over_time": "The extremely widespread pulmonary parenchymal infiltrates increase and retreat and then increase again, each relapse costing him strength."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual field tests",
+            "date": "Not specified",
+            "findings": "Alteration between red and black and green visual field targets",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dementia work-ups",
+            "date": "Not specified",
+            "findings": "No treatable problem, confirming suspicion of probable Alzheimer disease",
+            "changes_over_time": "Dementia progressed to the point where he mistook the doctor for a niece"
+        },
+        {
+            "procedure_name": "Pleural effusion evaluation",
+            "date": "Not specified",
+            "findings": "The patient developed pleural effusions and severe desquamating dermatitis.",
+            "changes_over_time": "Patient's condition was treatable but sapping."
+        },
+        {
+            "procedure_name": "treatment for papillary squamous-cell carcinoma",
+            "date": "1993",
+            "findings": "The patient developed papillary squamous-cell carcinoma of the glans penis.",
+            "changes_over_time": "Upon recurrence of the lesion, patient underwent distal penectomy."
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urine Porphyria Screen",
+            "date": "Not specified",
+            "findings": "First episode: creatinine 27.1 mmol/L (normal 5–20 mmol/L); porphobilinogen (PBG) 12 µmol/L (normal 0–10 µmol/L); PBG/creatinine ratio 0.4 (normal 0–1.5); total porphyrins 1183 nmol/L (normal 0–300 nmol/L); porphyrins/creatinine ratio 43.7 (normal 0–35); uroporphyrin 47 nmol/L (normal 0–40 nmol/L). Second episode: creatinine 9.2 mmol/L; PBG 3 µmol/L; PBG/creatinine ratio 0.3; total porphyrins 318 nmol/L; porphyrins/creatinine ratio 34.6; uroporphyrin 13 nmol/L.",
+            "changes_over_time": "Creatinine decreased from 27.1 to 9.2 mmol/L; PBG decreased from 12 to 3 µmol/L; PBG/creatinine ratio decreased from 0.4 to 0.3; total porphyrins decreased from 1183 to 318 nmol/L; porphyrins/creatinine ratio decreased from 43.7 to 34.6; uroporphyrin decreased from 47 to 13 nmol/L. Symptoms resolved after intravenous haematin administration."
+        },
+        {
+            "procedure_name": "Faecal Porphyrin Screen",
+            "date": "Not specified",
+            "findings": "Coproporphyrin: 1124 nmol/L in the first episode (normal 0–150 nmol/L) and 305 nmol/L in the second episode.",
+            "changes_over_time": "Coproporphyrin decreased from 1124 to 305 nmol/L."
+        },
+        {
+            "procedure_name": "Blood Porphyrin Screen",
+            "date": "Not specified",
+            "findings": "Red blood cell porphyrin: 0.9 (normal 0–1.8).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biochemical screen for porphyria",
+            "date": "Not specified",
+            "findings": "Results consistent with acute intermittent porphyria (AIP). Elevated faecal copro-porphyrins; porphobilinogen (PBG) deaminase in the low normal range.",
+            "changes_over_time": "Vomiting stopped abruptly 8 days after admission but another episode commenced before discharge and lasted 4 days."
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "normal findings on the MRI scan of the head",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Botulinum toxin injections",
+            "date": "December 1999 to August 2000",
+            "findings": "Marked improvement following the injections, including fewer headaches and less disability.",
+            "changes_over_time": "She noted a substantial decrease in her use of other medications and was able to discontinue taking leuprolide."
+        }
+    ]
+}

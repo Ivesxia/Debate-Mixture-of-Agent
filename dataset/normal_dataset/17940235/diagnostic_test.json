@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Sweat Test",
+            "date": "Not specified",
+            "findings": "Sweat chloride level greater than 60 mEq/L indicating cystic fibrosis; diagnosis of cystic fibrosis due to elevated sweat chloride levels.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary Function Testing (Spirometry)",
+            "date": "Multiple dates in August 2003",
+            "findings": "Forced expiratory volume in the first second (FEV1) was recorded; FEV1 percent predicted was decreased prior to aggressive treatment; specific values not provided.",
+            "changes_over_time": "The percentage predicted of FEV1 function improved after treatment with intravenous antibiotics and aggressive chronic therapy for cystic fibrosis beginning in September 2003; significant improvement in FEV1 was noted over time."
+        },
+        {
+            "procedure_name": "Pulmonary Function Testing (Spirometry)",
+            "date": "Multiple occasions from 2000 to 2007",
+            "findings": "Forced expiratory volume in first second (FEV1) showed significant improvement post aggressive therapy; FEV1 percent predicted was decreased prior to aggressive treatment; specific values not provided.",
+            "changes_over_time": "Initial decline, improved after aggressive treatment in August 2003 and maintained benefit over the next 7 years; after aggressive treatment started in September 2003, significant improvement in FEV1 was noted over time."
+        },
+        {
+            "procedure_name": "Intravenous Antibiotic Therapy",
+            "date": "August 2003",
+            "findings": "Improvement in symptoms and lung function after the first course.",
+            "changes_over_time": "Sustained improvements; patient reported feeling significantly better and remained stable over 3 years."
+        },
+        {
+            "procedure_name": "Airway Clearance and Mucolytic Therapy",
+            "date": "Not specified",
+            "findings": "Regular use reported as beneficial, with patient stating it has 'given him his life back'.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

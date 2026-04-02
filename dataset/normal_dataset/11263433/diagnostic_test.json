@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemoglobin test",
+            "date": "Not specified",
+            "findings": "Hemoglobin level of 6.7 g/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Not specified",
+            "findings": "Platelet count of 141,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin time test",
+            "date": "Not specified",
+            "findings": "Prothrombin time of 16.1 seconds.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Bilateral atrial tumors arising from the interatrial septum protruding into the left ventricle during diastole.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Small nodular liver and multiple varices in the anterior abdominal wall, with a large varix adjacent to the ileal stoma.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cystoscopy",
+            "date": "Not specified",
+            "findings": "The mucosa appeared normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transjugular intrahepatic portosystemic shunt",
+            "date": "Not specified",
+            "findings": "Stopped hematuria immediately.",
+            "changes_over_time": "Patient has had no further bleeding during six months of follow-up."
+        }
+    ]
+}

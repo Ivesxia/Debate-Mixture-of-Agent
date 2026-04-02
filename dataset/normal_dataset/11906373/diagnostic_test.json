@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Latex radioallergosorbent assay (CAP RAST)",
+            "date": "Not specified",
+            "findings": "Positive, showing a high concentration of specific IgE for latex (90.2 KU/l).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin prick test (SPT) for cypress",
+            "date": "Not specified",
+            "findings": "Observed +++ wheal/reaction to cypress 3 minutes after prick test execution, accompanied by diffused urticaria, dysphonia, dyspnoea, and itching hands.",
+            "changes_over_time": "The reaction completely faded within 1 hour of therapy with intravenous chlorphenamine, intravenous bethamethasone, and subcutaneous epinephrine."
+        }
+    ]
+}

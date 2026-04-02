@@ -1,0 +1,9 @@
+```json
+{
+  "diagnosis": {
+    "final_diagnosis": "Huntington's disease with hyperglycemic chorea-ballism",
+    "differential_diagnosis": "Not specified",
+    "diagnostic_reasoning": "The patient exhibited severe involuntary movements and was diagnosed with diabetic ketoacidosis (DKA) and hyperglycemic chorea-ballism. Brain imaging revealed atrophy of the caudate nucleus, characteristic of Huntington's disease (HD). DNA analysis confirmed the presence of HD. The acute onset of chorea-ballism in the context of DKA and the patient's family history of HD supported the diagnosis."
+  }
+}
+```

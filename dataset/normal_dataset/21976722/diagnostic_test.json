@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Growth Hormone (GH)",
+            "date": "Not specified",
+            "findings": "Random serum GH levels were 138 ng/ml, elevated compared to normal range.",
+            "changes_over_time": "Elevated GH levels persisted despite interventions, with a decrease to normal levels after surgical removal of pituitary gland."
+        },
+        {
+            "procedure_name": "Serum Prolactin (PRL)",
+            "date": "Not specified",
+            "findings": "Serum PRL levels were 520–795 ng/ml, elevated compared to normal range (0–11 ng/ml).",
+            "changes_over_time": "PRL levels persisted elevated until after surgery, when they decreased to low normal levels (6 ng/ml)."
+        },
+        {
+            "procedure_name": "Serum Insulin-Like Growth Factor (IGF-I)",
+            "date": "Not specified",
+            "findings": "Serum IGF-I ranged from 300–350 ng/ml, elevated compared to normal range.",
+            "changes_over_time": "Normal age-adjusted levels reached by postoperative day 3."
+        },
+        {
+            "procedure_name": "GHRH Serum Levels (Growth Hormone-Releasing Hormone)",
+            "date": "Not specified",
+            "findings": "Serum GHRH levels ranged from 21 to 23 pg/ml, below the reference range (5–18 pg/ml).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Growth Hormone (GH) after Surgery",
+            "date": "Post-surgery",
+            "findings": "GH decreased to 1.6 ng/ml, within the normal range.",
+            "changes_over_time": "Rapid decline to low normal levels was observed by the first postoperative day."
+        },
+        {
+            "procedure_name": "Serum Prolactin (PRL) after Surgery",
+            "date": "Post-surgery",
+            "findings": "PRL decreased to 6 ng/ml, within the low normal range.",
+            "changes_over_time": "A rapid decline to low normal levels occurred by the first postoperative day."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI/MR)",
+            "date": "Not specified",
+            "findings": "Imaging revealed a homogeneously enlarged pituitary gland; reports also described a symmetrically and slightly enlarged pituitary gland, with no evidence of a tumor or adenoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MR)",
+            "date": "2005",
+            "findings": "No evidence of tumor; serum GH and PRL were 1.3 and 24 ng/ml, respectively.",
+            "changes_over_time": "GH and PRL suppressed upon oral glucose load."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Hypophysectomy",
+            "date": "Not specified",
+            "findings": "The pituitary gland of both boys revealed diffuse mammosomatotroph hyperplasia of the entire pituitary gland without evidence of adenoma. Prolactin and GH were secreted by the same cells within the same secretory granules.",
+            "changes_over_time": "After surgery, both morning GH and PRL rapidly decreased to low normal levels by the first postoperative day. IGF-I reached normal, age-adjusted levels by postoperative day 3."
+        },
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Histopathology showed diffuse hyperplasia of mammosomatotrophs without evidence of adenoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "TRH stimulation test",
+            "date": "Not specified",
+            "findings": "There was stimulation of PRL and GH by TRH.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Insulin challenge test",
+            "date": "Not specified",
+            "findings": "An exaggerated insulin response was observed and GH levels increased significantly during hypoglycemia; GH levels increased in response to the insulin challenge, reaching up to 200 ng/ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Oral glucose suppression test",
+            "date": "Not specified",
+            "findings": "GH did not suppress during the oral glucose suppression test.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endocrine evaluation",
+            "date": "Not specified",
+            "findings": "Elevated random serum GH and prolactin levels were observed in both boys.",
+            "changes_over_time": "Post-surgery assessment revealed that both boys had normalized hormone levels."
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Methylation studies",
+            "date": "At age 14 years",
+            "findings": "Showed no functional component of the paternally donated imprinting centre of chromosome 15q11–13.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chromosome banding study",
+            "date": "At age 6 years",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fasting glucose test",
+            "date": "Not specified",
+            "findings": "Normal concentrations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glycosylated haemoglobin (HbA1c)",
+            "date": "Not specified",
+            "findings": "Normal concentrations.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "At age 6 years",
+            "findings": "Patchy erythema and mucosal edema up to the hepatic flexure.",
+            "changes_over_time": "At age 8 years and 8 months, a repeat colonoscopy showed a mass in the rectum consistent with digital trauma, described as granulomatous in one report and agranulomatous in another."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "At age 8 years and 8 months",
+            "findings": "A granulomatous mass in the rectum consistent with digital trauma; elsewhere described as an agranulomatous mass.",
+            "changes_over_time": "Has had quiescent disease since."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Carboxyhemoglobin level",
+            "date": "Not specified",
+            "findings": "Carboxyhemoglobin level 28 percent.",
+            "changes_over_time": "Decreased to 7.0 percent on Day 2, 3.2 percent on Day 3, and 1.3 percent at the end of operation."
+        },
+        {
+            "procedure_name": "Arterial-Blood Gas Analysis",
+            "date": "Day 1 (various times)",
+            "findings": "pH 7.1; PCO2 36 mm Hg; PO2 274 mm Hg; bicarbonate 12 mmol/liter; oxygen saturation 98.9%.",
+            "changes_over_time": "pH improved to 7.35 by Day 3."
+        },
+        {
+            "procedure_name": "Hematologic Laboratory Data",
+            "date": "Day 1",
+            "findings": "Hematocrit 44.0%; Hemoglobin 15.0 g/dl; White cells 19,200 per mm3; Platelets 359,000 per mm3.",
+            "changes_over_time": "Hematocrit decreased to 43.5 on Day 3, 31.4 on Day 5, and 26.9 on Day 6. Hemoglobin decreased to 14.9 on Day 3, 10.5 on Day 5, and 9.1 on Day 6. White cells increased to 28,100 on Day 3, then decreased to 16,500 on Day 5 and 9,800 on Day 6. Platelets decreased to 209,000 on Day 3, 125,000 on Day 5, and 59,000 on Day 6."
+        },
+        {
+            "procedure_name": "Blood Chemical Values",
+            "date": "Day 1",
+            "findings": "Glucose 246 mg/dl; Bilirubin total 1.0 mg/dl and direct 1.1 mg/dl; Sodium 135 mmol/liter; Potassium 4.2 mmol/liter; Creatinine 1.5 mg/dl.",
+            "changes_over_time": "Glucose decreased to 105 by Day 26. Bilirubin total peaked at 2.9 on Day 26, then decreased to 0.8 on Day 47. Creatinine decreased to 1.0 on Day 26 and 0.4 on Day 47."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Bilateral, predominantly central lung opacities, compatible with early pulmonary edema or inhalation injury.",
+            "changes_over_time": "By day 3, the pulmonary opacities have worsened and are more diffuse, indicating the development of acute respiratory distress syndrome. By day 7, there is progressive clearing of pulmonary opacities."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Diffuse bilateral interstitial infiltrates, consistent with the development of acute respiratory distress syndrome.",
+            "changes_over_time": "During the second week after the fire, there was clearing of the infiltrates on the chest radiographs."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Improvement of pulmonary opacities without evidence of developing air-space disease.",
+            "changes_over_time": "Despite a sputum culture positive for Pseudomonas aeruginosa, the radiograph showed improvement by day 18."
+        },
+        {
+            "procedure_name": "Radiograph of the right elbow",
+            "date": "During the second month after the fire",
+            "findings": "Large area of heterotopic bone posterior to the distal humerus.",
+            "changes_over_time": "After surgery, the radiograph shows that the heterotopic bone has disappeared, indicating resection."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Carbonaceous material in the airways leading to all lobes of the lungs; tracheobronchial mucosa was inflamed and friable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Doppler Ultrasonography",
+            "date": "Not specified",
+            "findings": "Pulses in the digits were minimal or absent initially; blood flow was detectable in the palmar arch and digital pulp after surgery.",
+            "changes_over_time": "Blood flow was detectable by Doppler ultrasonography after skin graft surgeries."
+        },
+        {
+            "procedure_name": "Escharotomies and fasciotomies",
+            "date": "Not specified",
+            "findings": "Skin of the arms and hands was charred and leathery with thrombosed vessels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tracheostomy",
+            "date": "Day 30 after the fire",
+            "findings": "Performed to assist with ventilation post burn injury.",
+            "changes_over_time": "Good return of voice after decannulation."
+        },
+        {
+            "procedure_name": "Ophthalmologic examination",
+            "date": "Not specified",
+            "findings": "3+ edema of both lower lids, bilateral conjunctival chemosis, small epithelial defect in the right cornea, indicating thermal keratitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical release of contractures",
+            "date": "Two months after discharge",
+            "findings": "Released contracture of the posterior surface of the neck.",
+            "changes_over_time": "Substantial improvement in neck mobility post-surgery."
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathology",
+            "date": "Not specified",
+            "findings": "Granulomas with no cause identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gram stain",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ziehl-Neelsen stain",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Giemsa stain",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fungal stain",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Rapid Plasma Ragin Test",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Treponema Pallidum Hemagglutination Assay",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Samples Culture",
+            "date": "Not specified",
+            "findings": "Microscopically negative and culture-negative for mycobacteria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Culture on Löwenstein-Jensen medium",
+            "date": "Not specified",
+            "findings": "Mycobacterium tuberculosis that was susceptible to isoniazid, rifampicin, pyrazinamide, streptomycin, and ethambutol. Biopsy specimen culture also yielded M. tuberculosis that was susceptible to isoniazid, rifampicin, pyrazinamide, streptomycin, and ethambutol.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "3 mm/h.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive Protein Level",
+            "date": "Not specified",
+            "findings": "< 8 mg/L (normal, < 8 mg/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine Dipstick Test",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vaginal Swabs Culture",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "A calciﬁed granuloma in the left apex with no active lesions seen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasound",
+            "date": "Not specified",
+            "findings": "Normal findings.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Punch biopsy",
+            "date": "Not specified",
+            "findings": "Histopathology report showed granulomas with no cause identified. Gram, Ziehl-Neelsen, Giemsa, and fungal stains all yielded negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Excision biopsy",
+            "date": "Not specified",
+            "findings": "Histopathology report showed caseating granulomas with no cause identified. Microbiology stains yielded negative results.",
+            "changes_over_time": "The excision biopsy site healed with no recurrence of the skin lesion."
+        },
+        {
+            "procedure_name": "Endometrial biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy specimen revealed multiple caseating granulomas with no cause identified.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

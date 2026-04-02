@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial Blood Gas",
+            "date": "Not specified",
+            "findings": "Chronic respiratory alkalosis with a compensatory metabolic acidosis. Arterial pH 7.48, PaCO2 23 mm Hg, PaO2 45 mm Hg, HCO3 17 mMol/L, Arterial oxygen saturation 72%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematology",
+            "date": "Not specified",
+            "findings": "Hemoglobin 16.2 g/dL, Hematocrit 47.2%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coagulation Panel",
+            "date": "Not specified",
+            "findings": "International normalized ratio 1.0, Partial thromboplastin time 26.9 seconds.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Creatinine 0.85 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin I",
+            "date": "Not specified",
+            "findings": "Troponin I 0.01 ng/mL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "B-type natriuretic peptide",
+            "date": "Not specified",
+            "findings": "B-type natriuretic peptide 36.9 pg/mL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Computed Tomography Angiography",
+            "date": "Not specified",
+            "findings": "Normal lung parenchyma and no pulmonary embolus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal Echocardiography",
+            "date": "Not specified",
+            "findings": "Significant thickening of the bioprosthetic tricuspid valve leaflets with severely restricted leaflet motion; severe reduction in valve orifice area with a slit-like appearance; large mass of low echo density. Confirmed a significant right-to-left interatrial shunt through a large patent foramen ovale (PFO).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Confirmed the interatrial shunt and demonstrated a significant tricuspid valve mass.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Findings suggested paradoxical embolism through the patent foramen ovale (PFO).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Mean pressure gradient of 9 mm Hg across the tricuspid valve; significant thickening of the bioprosthetic tricuspid valve leaflets with severely restricted leaflet motion; large mass of low echo density.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Right Heart Catheterization",
+            "date": "Not specified",
+            "findings": "Confirmed a 9 mm Hg gradient consistent with severe tricuspid valve stenosis; arterial desaturation without left-to-right shunt.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Oximetry Saturation Run",
+            "date": "Not specified",
+            "findings": "Saturation levels: Superior vena cava 53%, Inferior vena cava 60%, High right atrium 57%, Low right atrium 58%, Right ventricle 58%, Pulmonary artery 56%, Femoral artery 84%.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

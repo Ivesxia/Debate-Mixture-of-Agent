@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Exhaled Carbon Monoxide Measurement",
+            "date": "Not specified",
+            "findings": "Initial exhaled carbon monoxide level was 21 ppm; after relapse level was 25 ppm; after 7 weeks of continuous abstinence from smoking, carbon monoxide level increased to 25 ppm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Expired Carbon Monoxide",
+            "date": "From 2003 to 2006",
+            "findings": "Expired carbon monoxide readings consistently less than 3 ppm during visits; as of 2006, expired carbon monoxide readings consistently less than 3 ppm, confirming smoking abstinence.",
+            "changes_over_time": "Significant reductions in carbon monoxide levels over the next year with multiple attempts to quit; Reduced carbon monoxide levels were observed over the next year after several quit attempts."
+        },
+        {
+            "procedure_name": "Serum Blood Nicotine and Cotinine Levels",
+            "date": "Not specified",
+            "findings": "Serum blood nicotine level was 28 ng/ml and cotinine level was 337 ng/ml at the outset.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Nicotine Nasal Spray Usage",
+            "date": "Started treatment in the next year after initial visit",
+            "findings": "Preferred nicotine nasal spray with 40 doses per day, consuming significant amounts exceeding recommended limits.",
+            "changes_over_time": "Reported no nicotine toxicity or symptoms, but increased attempts to quit were observed over an 18-month period."
+        },
+        {
+            "procedure_name": "Monitoring of Nasal Mucosa",
+            "date": "Not specified",
+            "findings": "Evaluation was normal after long-term use of nicotine nasal spray.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follow-up Visits to Tobacco Program",
+            "date": "As of 2006",
+            "findings": "Expired carbon monoxide readings consistently less than 3 ppm, confirming smoking abstinence.",
+            "changes_over_time": "Significant improvements in mental status and functioning noted since 2003."
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood pressure and pulse measurements",
+            "date": "Day 1 and Day 2 of the study",
+            "findings": "Blood pressure on Day 1: 120–140/80–90; Day 2: 136/84; Pulse on Day 1: 68–82; Day 2: 84.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Auditory Hallucination Rating Scale",
+            "date": "Not specified",
+            "findings": "Initial score: 34 before the first transcranial magnetic stimulation course; 35% reduction after the first course.",
+            "changes_over_time": "Score stabilized, with no change over the next several months; further improvement observed after the second course followed by maintenance therapy, with scores remaining at 0 more than 1 year later."
+        },
+        {
+            "procedure_name": "Scale for the Assessment of Positive Symptoms (SAPS)",
+            "date": "Not specified",
+            "findings": "Initial score: Not specified; general SAPS severity improved by 30%.",
+            "changes_over_time": "After a second course, SAPS score decreased from 38 to 16; stabilization at 10 over the next 6 months."
+        },
+        {
+            "procedure_name": "Transcranial Magnetic Stimulation",
+            "date": "Not specified",
+            "findings": "Moderate improvement of auditory hallucinations with a 35% reduction in Auditory Hallucination Rating Scale score after the first course. General SAPS score improved, with a 30% reduction in severity.",
+            "changes_over_time": "After a second course, auditory hallucinations improved by 80%, and SAPS score decreased from 38 to 16, with stabilization of SAPS scores at 10 over the next 6 months."
+        },
+        {
+            "procedure_name": "Emergency Department Evaluation",
+            "date": "Not specified",
+            "findings": "Chest tightness, nausea, anxiety, and palpitations observed without electrocardiogram changes or cardiac-enzyme elevation.",
+            "changes_over_time": "Symptoms resolved within 2 hours; no further incidents reported with lower doses of modafinil."
+        }
+    ]
+}

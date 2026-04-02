@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "WBC count of 150 cells/mm3 with 0 neutrophils, hemoglobin level of 9.5 g/dL, and platelet count was Not specified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Day 22 of voriconazole treatment",
+            "findings": "Serum potassium level was 3.2 mmol/L; calcium and magnesium levels were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Voriconazole Concentration",
+            "date": "After last dose of voriconazole",
+            "findings": "Voriconazole concentrations were 4.6 mg/mL (4 h after last dose) and 0.8 mg/mL (27 h after last dose).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Pansinusitis with purulent sinusitis",
+            "changes_over_time": "Progressive pansinusitis with bone erosions and multiple bilateral pulmonary infiltrates with pleural effusion developed."
+        },
+        {
+            "procedure_name": "chest radiography",
+            "date": "Not specified",
+            "findings": "New infiltrates",
+            "changes_over_time": "Infiltrates progressed over time."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Marked improvement in all locations.",
+            "changes_over_time": "Full and sustained resolution of fungal infection was noted upon repeated CT scans."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "3 months prior to Day 22 of voriconazole treatment",
+            "findings": "Normal sinus rhythm with a QTc of 0.412 seconds.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Day 22 of voriconazole treatment",
+            "findings": "Asymptomatic bradycardia (heart rate, 28 beats per minute) with QTc prolongation to 0.57 seconds.",
+            "changes_over_time": "Previously recorded ECG showed normal QTc of 0.412 seconds 3 months prior."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "After discontinuation of voriconazole",
+            "findings": "QTc normalized to 0.43 seconds.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Holter electrocardiogram",
+            "date": "Day 22 of voriconazole treatment",
+            "findings": "Several asymptomatic episodes of polymorphic, nonsustained ventricular tachycardia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone marrow aspiration",
+            "date": "Not specified",
+            "findings": "Findings consistent with early remission.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

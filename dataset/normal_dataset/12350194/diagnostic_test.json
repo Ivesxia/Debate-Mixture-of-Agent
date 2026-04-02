@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White blood cell count: 28700/H1100310³/µL (elevated); Hematocrit: 33.7% (not specified if normal or abnormal); Platelet count: 285000 /H1100310³/µL (normal).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Creatinine",
+            "date": "Not specified",
+            "findings": "Creatinine level: 1.0 mg/dL (88 µmol/L) (normal).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Protein: 1+ (abnormal); Cells: no cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "ESR: 40 mm/h (elevated).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear Antibodies (ANA)",
+            "date": "Not specified",
+            "findings": "Result: Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anticardiolipin Antibodies",
+            "date": "Not specified",
+            "findings": "Result: Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Russell Viper Venom Test",
+            "date": "Not specified",
+            "findings": "Result: 35.1 seconds (normal: 27.0-45.0 seconds).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rapid Plasma Reagin Test",
+            "date": "Not specified",
+            "findings": "Result: Nonreactive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Immunofluorescence Assay for ANCA",
+            "date": "Not specified",
+            "findings": "Result: Negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hepatitis B and C Tests",
+            "date": "Not specified",
+            "findings": "Result: Negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Revealed vasculitis of medium-sized arteries with fibrinoid necrosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sural nerve biopsy",
+            "date": "Not specified",
+            "findings": "Revealed vasculitis of medium-sized arteries with fibrinoid necrosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastrocnemius muscle biopsy",
+            "date": "Not specified",
+            "findings": "Revealed vasculitis of medium-sized arteries with fibrinoid necrosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cyclophosphamide therapy",
+            "date": "Not specified",
+            "findings": "Daily prednisone dose increased to 40 mg; ulcers healed for the first time in years.",
+            "changes_over_time": "By 6 months, prednisone was tapered from 40 mg to 15 mg."
+        }
+    ]
+}

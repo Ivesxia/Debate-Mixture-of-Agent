@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Toxicology Screen",
+            "date": "Not specified",
+            "findings": "Positive for methamphetamines.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "Dysplastic bone demonstrated the typical histopathologic appearance of fibrous dysplasia.",
+            "changes_over_time": "After autoclaving, significant deformation of dysplastic cells without destruction of the noncellular frame was observed. Histopathologic examination of a piece of the previously placed autoclaved dysplastic bone graft three years after indicated fibrovascular connective tissue with viable osteocytes; no signs of recurrence."
+        },
+        {
+            "procedure_name": "DNA analysis",
+            "date": "Not specified",
+            "findings": "Both twins were shown to have the same alleles for 13 different loci.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographic examination",
+            "date": "Not specified",
+            "findings": "Duplicated right thumb at the level of the metacarpal phalangeal joint consistent with Wassel type IV duplication.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Aphthous pustular lesions (2 to 5 mm) with central ulceration and erythema",
+            "changes_over_time": "Regressed and disappeared without any scarring after 5 days"
+        },
+        {
+            "procedure_name": "Skin graft",
+            "date": "Not specified",
+            "findings": "Total union of the graft to the surrounding bone was seen with viable osteocytes and vascular structures.",
+            "changes_over_time": "New bone formation was observed 3 years after implantation"
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Used as an aid for nipple positioning.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intraoperative findings recording",
+            "date": "Not specified",
+            "findings": "Accurate record of injuries and structures during hand trauma surgery.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

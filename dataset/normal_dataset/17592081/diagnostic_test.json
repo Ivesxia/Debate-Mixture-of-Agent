@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic Mutational Analysis",
+            "date": "Not specified",
+            "findings": "Negative results for 9 established LQTS-susceptibility genes; identified L179F (C535T) missense mutation in SCN4B; cosegregated properly throughout a 3-generation pedigree; absent in 800 reference alleles.",
+            "changes_over_time": "No further mutations found in 262 genotype-negative LQTS patients."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "12-lead ECG",
+            "date": "Not specified",
+            "findings": "Profound QT prolongation with a corrected QT interval (QTc) of 712 ms and intermittent 2:1 atrioventricular (AV) block. During 1:1 conduction, macroscopic T-wave alternans were observed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Holter evaluation",
+            "date": "Not specified",
+            "findings": "T wave alternans during 1:1 conduction.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic testing for RB1 gene mutation",
+            "date": "Not specified",
+            "findings": "g.153211T/H11022A (p.Tyr606X) mutation was found in the RB1 gene.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anterior Chamber Tap",
+            "date": "August 1992",
+            "findings": "Specimen showed retinoblastoma cells; IOP measured at 28 mmHg.",
+            "changes_over_time": "Pseudohypopyon was seen to rise to 2.2 mm; VA decreased to 0.63."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "No abnormalities, apart from the prosthesis on the left side.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual Acuity assessment",
+            "date": "1983",
+            "findings": "Best-corrected right VA of 2.0 (40/20)",
+            "changes_over_time": "Dropped to counting fingers by 1985, to 0.25 in 1988, and further decreased to light perception by November 1994."
+        },
+        {
+            "procedure_name": "Intraocular Pressure measurement",
+            "date": "Not specified",
+            "findings": "Varied between 12 and 15 mmHg until end of 1991, rose to 28 mmHg in August 1992, 20 mmHg in January 1993, and 17 mmHg in November 1993.",
+            "changes_over_time": "Increased gradually over time, peaking at 43 mmHg by the end of February 1995."
+        },
+        {
+            "procedure_name": "Irradiation",
+            "date": "August 1984",
+            "findings": "Irradiation of the right eye with 8 mega electron volts administered with a total dose of 45 Gy in 15 fractions of 3 Gy over 5 weeks.",
+            "changes_over_time": "Developed proliferative radiation retinopathy with cotton-wool spots, cystoid macular edema, and intraretinal and vitreous hemorrhages."
+        },
+        {
+            "procedure_name": "Trans–pars plana vitrectomy",
+            "date": "May 1986",
+            "findings": "Removal of vitreous hemorrhages with endolaser photocoagulation and freeze-thaw cryocoagulation applied to tumors.",
+            "changes_over_time": "Resulted in visual acuity improvement to 1.0."
+        },
+        {
+            "procedure_name": "Neodymium:yttrium–aluminum–garnet laser capsulotomy",
+            "date": "September 1989",
+            "findings": "Marked fibrotic after-cataract with Elschnig’s pearls.",
+            "changes_over_time": "Performed to address growing retinoblastomas."
+        },
+        {
+            "procedure_name": "Second Irradiation",
+            "date": "March 1993",
+            "findings": "Irradiation for the second time with a total dose of 45 Gy.",
+            "changes_over_time": "Increased pseudohypopyon height and worsening of visual acuity due to recurrent vitreous hemorrhages."
+        },
+        {
+            "procedure_name": "Enucleation",
+            "date": "February 1995",
+            "findings": "Histopathology showed microcellular retinoblastoma cells in the anterior chamber angle and trabecular meshwork.",
+            "changes_over_time": "Performed due to tumor recurrences and increasing IOP."
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "Fetus was in the birth canal in breech position.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Confirmed severe respiratory distress syndrome.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cranial ultrasound",
+            "date": "Not specified",
+            "findings": "Never showed intracranial hemorrhage or periventricular leukomalacia; Ultrasounds of her head never showed intraventricular hemorrhage or periventricular leukomalacia (PVL).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Retinal examination",
+            "date": "Not specified; during follow-up",
+            "findings": "Stage 1 retinopathy of prematurity; likely to subside.",
+            "changes_over_time": "Resolved by 4.5 months after discharge; Retinopathy of prematurity has resolved."
+        },
+        {
+            "procedure_name": "Abdominal Operation (Stricture Resection)",
+            "date": "Day 53",
+            "findings": "Underwent stricture resection and a temporary ileostomy due to necrotizing enterocolitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intensive Care Assessment",
+            "date": "During first days after birth",
+            "findings": "Noelle was intubated and responsive to surfactant, weaning to room air within 1 day.",
+            "changes_over_time": "By day 5, she was extubated to continuous positive airway pressure."
+        }
+    ]
+}

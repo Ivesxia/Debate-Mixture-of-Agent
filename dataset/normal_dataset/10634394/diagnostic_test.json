@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Mutation Screening for SHOX",
+            "date": "Not specified",
+            "findings": "No mutations were detected by single-strand conformational polymorphism analysis of the PCR-amplified SHOX; identified one case with complete SHOX deletion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GH (Growth Hormone) levels testing",
+            "date": "Not specified",
+            "findings": "Low spontaneous GH secretion of 1.6 ng/mL (B) and 2.7 ng/mL (G) with maximum peaks 4.3 ng/mL (B) and 9.2 ng/mL (G); low mean GH levels of spontaneous night secretion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arginine infusion stimulation test",
+            "date": "Not specified",
+            "findings": "GH peak serum levels of 5.3 ng/mL in the boy and 10.0 ng/mL in the girl.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum analysis for IGF-I and IGFBP-3",
+            "date": "Not specified",
+            "findings": "Normal IGF-I and IGFBP-3 serum levels in both children: 62 ng/mL and 2713 ng/mL (B) and 110 ng/mL and 2449 ng/mL (G).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "Not specified",
+            "findings": "Bone age was 12 years, in agreement with pubertal status.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographic evaluation",
+            "date": "Not specified",
+            "findings": "Mild triangulation of the carpal bones was observed.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Recombinant hGH Treatment",
+            "date": "First 12 months of treatment, exact date not specified",
+            "findings": "Significant acceleration of growth. Height increased from -23.5 SDS to -22.5 SDS (girl) and from -22.5 SDS to -21.6 SDS (boy). Height increased from -3.5 SD to -2.5 SD (girl) and from -2.5 SD to -1.6 SD (boy) over 12 months.",
+            "changes_over_time": "Growth of the lower extremities was weaker than in the trunk and arms. Height velocity increased from -2.3 SD to -1.9 SD (9.5 cm/yr) (girl) and from -2.0 SD to -1.4 SD (9.4 cm/yr) (boy)."
+        }
+    ]
+}

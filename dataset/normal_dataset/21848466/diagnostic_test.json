@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "3 Mo Earlier",
+            "findings": "28.2% (normal range: 36.0-46.0%)",
+            "changes_over_time": "Decreased from 31.3% (15 Mo Earlier) to 29.3% (3 Mo Earlier), to 28.2%."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "3 Mo Earlier",
+            "findings": "8.8 g/dL (normal range: 12.0-16.0 g/dL)",
+            "changes_over_time": "Decreased from 9.7 g/dL (15 Mo Earlier) to 8.7 g/dL (3 Mo Earlier), to 8.8 g/dL."
+        },
+        {
+            "procedure_name": "Red-cell count",
+            "date": "Not specified",
+            "findings": "5,380,000 per mm3 (normal range: 4,000,000–5,200,000 per mm3)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mean corpuscular volume",
+            "date": "3 Mo Earlier",
+            "findings": "52 fL (normal range: 80–100 fL)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "On Evaluation, This Hospital",
+            "findings": "7300 per mm3 (normal range: 4500–11,000 per mm3)",
+            "changes_over_time": "Increased from 5400 (17 Days Earlier) to 7300."
+        },
+        {
+            "procedure_name": "Absolute eosinophil count",
+            "date": "On Evaluation, This Hospital",
+            "findings": "15 per mm3 (normal range: 100–300 per mm3)",
+            "changes_over_time": "Increased from 432 (15 Mo Earlier) to 1080 (3 Mo Earlier), to 15."
+        },
+        {
+            "procedure_name": "Ferritin",
+            "date": "3 Mo Earlier",
+            "findings": "302 ng/ml (normal range: 8–26 ng/ml)",
+            "changes_over_time": "Increased from 302 (15 Mo Earlier) to 325 (3 Mo Earlier)."
+        },
+        {
+            "procedure_name": "Total iron-binding capacity",
+            "date": "3 Mo Earlier",
+            "findings": "229 μg/dl (normal range: 250–450 μg/dl)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemoglobin electrophoresis",
+            "date": "Not specified",
+            "findings": "Abnormal fast-moving double peak characteristic of HbH disease.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Paraspinal mass in the right lower thorax.",
+            "changes_over_time": "The paraspinal mass was unchanged on repeat chest radiograph done two months later."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Two months later",
+            "findings": "Clear lung fields; the paraspinal mass was unchanged.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the chest",
+            "date": "Not specified",
+            "findings": "Well-marginated paraspinal mass (3 cm by 5 cm by 5 cm) on the right, extending from the T9 vertebral body to T11. No extension into or widening of the neural foramina; no expansion or cortical erosion of ribs or vertebral bodies. Additional masses (1.2 cm and 1.0 cm) adjacent to the right posterior eighth rib and left posterior ninth rib.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the thoracic spine",
+            "date": "Not specified",
+            "findings": "Paraspinal mass (3 cm by 5 cm) on the right, extending from T9 to T11, with heterogeneous pattern and mild enhancement. No effect on the neural foramina; no expansion of the ribs or vertebral bodies; no evidence of signal suppression on fat-suppressed sequences.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Percutaneous CT-guided needle biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination revealed maturing myeloid and erythroid precursors and megakaryocytes, features consistent with extramedullary hematopoiesis (myeloid metaplasia).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow aspiration and biopsy",
+            "date": "Not specified",
+            "findings": "Normocellular marrow with erythroid hyperplasia and marked dyserythropoiesis; no increase in reticulin deposition, and normal B and T cells.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

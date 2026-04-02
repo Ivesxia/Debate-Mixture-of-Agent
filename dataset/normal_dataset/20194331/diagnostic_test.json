@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete blood cell count",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive protein level",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rheumatoid factor",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Anteroposterior radiograph of the shoulder",
+            "date": "Not specified",
+            "findings": "Varus deformity of the proximal part of the humerus; erosions involving the scapular neck and proximal part of the humerus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging of the shoulder",
+            "date": "Not specified",
+            "findings": "Demonstrated distension of the glenohumeral joint with a low signal on T1-weighted images, a high signal on T2-weighted images, and uniformly bright enhancement on post-gadolinium-injection images; well-defined erosions involving the anatomic neck of the humerus; enhancing material encasing the scapular neck and proximal part of the humerus; a 1.5-cm subcutaneous mass over the superolateral aspect of the shoulder.",
+            "changes_over_time": "At five years after the initial presentation, no substantial change was noted."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "The biopsy sample suggested that the tissue was of nerve origin and confirmed the absence of infection or malignancy. The histological analysis revealed a moderately cellular spindle-cell proliferation set in a fine fibrillary collagen background, compatible with a diagnosis of neurofibroma.",
+            "changes_over_time": "The symptoms and neurovascular findings were unchanged following surgery. At five years after the initial presentation, no substantial change was noted."
+        },
+        {
+            "procedure_name": "Electrophysiologic studies of the axillary nerve",
+            "date": "Not specified",
+            "findings": "The results of electrophysiologic studies of the axillary nerve were entirely normal.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

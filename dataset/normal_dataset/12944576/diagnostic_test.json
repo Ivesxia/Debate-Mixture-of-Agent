@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Amylase Test",
+            "date": "Not specified",
+            "findings": "349 U per liter (normal, 25 to 115); 355 U per liter",
+            "changes_over_time": "Increasing from 349 U per liter to 355 U per liter"
+        },
+        {
+            "procedure_name": "Lipase Test",
+            "date": "Not specified",
+            "findings": "79.6 U per liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Creatinine Test",
+            "date": "Not specified",
+            "findings": "3.36 mg per milliliter (297 µmol per liter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Amylase Test",
+            "date": "Not specified",
+            "findings": "4258 U per liter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit Test",
+            "date": "Not specified",
+            "findings": "41.5%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-Cell Count",
+            "date": "Not specified",
+            "findings": "10,700 per cubic millimeter",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "382,000 per cubic millimeter",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal radiographs",
+            "date": "Not specified",
+            "findings": "No evidence of bowel obstruction or perforation",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasonographic study",
+            "date": "Not specified",
+            "findings": "No gallstones",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic (CT) scan",
+            "date": "Not specified",
+            "findings": "Enlargement of head and body of the pancreas; slight stranding and inflammatory changes in the fat around the body and tail of the pancreas; no dilatation of pancreatic duct or common bile duct",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Upper gastrointestinal series with small-bowel examination",
+            "date": "Not specified",
+            "findings": "No abnormalities",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Lungs and heart normal; unfolding of the descending thoracic aorta",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endoscopic ultrasound examination",
+            "date": "Not specified",
+            "findings": "Pancreatic parenchymal abnormalities consisting of hyperechoic strands, hypoechoic foci, lobularity, and shadowing foci, suggestive of inflammatory or malignant infiltration",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endoscopic retrograde cholangiopancreatographic examination (ERCP)",
+            "date": "Sixteen weeks before admission",
+            "findings": "Diffuse attenuation of the common bile duct; smooth stricture, 3 mm in length, in the distal third of the duct; possible stricture at the origin of the left hepatic duct; focal narrowing at the origin of the left hepatic duct; pancreatic duct not optimally visualized",
+            "changes_over_time": "Stricture appeared to have resolved in follow-up nine weeks later"
+        },
+        {
+            "procedure_name": "Endoscopic retrograde cholangiopancreatographic examination (ERCP)",
+            "date": "Seven weeks before admission (nine weeks after initial examination)",
+            "findings": "Resolution of the stricture in the common bile duct; persistent irregularity of the pancreatic duct in the head; complete obstruction of the main pancreatic duct at the neck of the pancreas",
+            "changes_over_time": "Resolution of the previously seen stricture in the distal third of the common bile duct compared to the prior examination"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Fine-needle aspiration of the pancreas",
+            "date": "Not specified",
+            "findings": "Specimen contained many benign acini and few ducts; thick bands of dense collagen; little inflammation; no malignant cells",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Duodenopancreatectomy (Whipple resection)",
+            "date": "Not specified",
+            "findings": "A rock-hard pancreas with an enlarged head, moderate inflammatory changes outside the pancreas, stenosis of the common bile duct, and a stenotic main pancreatic duct",
+            "changes_over_time": "Histologic examination revealed a marked, chronic lymphoplasmacytic infiltrate around the main duct and medium-sized interlobular ducts"
+        }
+    ]
+}

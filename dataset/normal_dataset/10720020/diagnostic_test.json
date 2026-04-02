@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HbA1c",
+            "date": "Not specified",
+            "findings": "Values between 7.5–8% at diagnosis of diabetes; between 7.1–7.3% during the previous year.",
+            "changes_over_time": "Decreased from 7.5-8% to 7.1-7.3% over time."
+        },
+        {
+            "procedure_name": "Fibrinogen Test",
+            "date": "Not specified",
+            "findings": "High fibrinogen levels (612 mg/dL), normal prothrombin, APTT, antithrombin III, and protein S.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Protein C Activity",
+            "date": "Not specified",
+            "findings": "Low activity of protein C (60% vs. 98615%), reverted to normal after a year.",
+            "changes_over_time": "Improved to normal after a year."
+        },
+        {
+            "procedure_name": "Homocysteine Test",
+            "date": "Not specified",
+            "findings": "Homocysteine concentration in the normal range.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Small area of edema at the right cerebral hemisphere; ischemic area involving the territory of the right middle cerebral artery.",
+            "changes_over_time": "24 hours later, ischemic area involving the right middle cerebral artery became manifest."
+        },
+        {
+            "procedure_name": "Magnetic Resonance (MR) imaging and angiography",
+            "date": "Not specified",
+            "findings": "Severely reduced blood flow in the right middle cerebral artery; large ischemic area in the corresponding territory; absence of flow in the distal internal carotid arteries; slight compensatory hypertrophy of the basilar artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "X-Ray digital arteriography",
+            "date": "Not specified",
+            "findings": "Confirmed MR findings and showed narrowing of the left superficial femoral and popliteal arteries.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

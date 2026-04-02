@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White-cell count of 13,600 cells per cubic millimeter (96% neutrophils, 3% lymphocytes, and 1% monocytes); other routine hematologic tests were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebrospinal Fluid (CSF) Analysis",
+            "date": "Not specified",
+            "findings": "Opening pressure 23 cm of water; increased white cell count: Tube 1 - 131, Tube 4 - 80; differential count: Neutrophils 68%, Lymphocytes 11%, Monocytes 6%; Glucose 35 mg/dL; Protein 42 mg/dL.",
+            "changes_over_time": "CSF findings showed neutrophilic pleocytosis with a white cell count progressing from 7 to 131 (Tube 1) over 6 months prior to the last admission."
+        },
+        {
+            "procedure_name": "Lumbar Puncture and CSF Culture",
+            "date": "Not specified",
+            "findings": "No oligoclonal bands or malignant cells; all cultures were sterile; cultures of cerebrospinal fluid and blood negative for infectious agents.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "10 months before admission",
+            "findings": "Enhancement of the genu and rostrum of the corpus callosum; T2-weighted signal abnormality in the white matter and cortex of the left frontal, temporal, and parietal lobes.",
+            "changes_over_time": "Resolution of these findings occurred 4 months later; however, imaging from the second admission showed edema on FLAIR images of the left anterior and medial temporal lobe and extensive enhancement in the left frontal lobe."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "3 weeks before admission",
+            "findings": "New white-matter changes in the internal capsule on the right; multifocal left hemispheric white-matter changes; stable encephalomalacia of the left frontal and temporal lobes; diffuse cerebral volume loss.",
+            "changes_over_time": "MRI showed progression of previous signal abnormalities over the course of treatment; new areas of patchy enhancement and signal abnormalities were observed at the time of second admission."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Progression of previous signal abnormalities seen on T2-weighted and FLAIR images; new areas of patchy enhancement in the left temporal lobe and diffuse cord enhancement.",
+            "changes_over_time": "Continued progression of signal abnormalities noted."
+        },
+        {
+            "procedure_name": "CT",
+            "date": "Not specified",
+            "findings": "Showed no evidence of venous obstruction.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT",
+            "date": "Not specified",
+            "findings": "Patchy consolidation of the posterior segment of the right upper lobe and consolidation of the right lower lobe.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Approximately 2 years after initial presentation",
+            "findings": "Superficial and deep lymphocytic infiltrate, perineural inflammation, mucin deposition, and lymphocytic vasculitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalography (EEG)",
+            "date": "Not specified",
+            "findings": "Diffuse slowing of delta and theta waves with no spikes or sharp-wave activity.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "Not specified",
+            "findings": "Fibrotic leptomeninges with inflammatory infiltration, perivascular inflammation, and small focus of white-matter necrosis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

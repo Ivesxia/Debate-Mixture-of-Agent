@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Bone marrow biopsy revealed a relapse of leukemia.",
+            "changes_over_time": "A repeat bone marrow biopsy 6 months later revealed relapse after achieving initial remission."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Bone marrow biopsy showed persistent disease.",
+            "changes_over_time": "A month later, after a second round of chemotherapy, bone marrow biopsy continued to show persistent disease."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "2007",
+            "findings": "Persistent disease; relapse of leukemia.",
+            "changes_over_time": "Not specified; persistent disease following chemotherapy."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "do-not-resuscitate–do-not-intubate (DNR/DNI) order",
+            "date": "Not specified",
+            "findings": "patient agreed to DNR/DNI",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "palliative care service (PCS) consultation",
+            "date": "Not specified",
+            "findings": "patient had been in respiratory distress and discussed goals of care",
+            "changes_over_time": "patient became less able to engage in discussions due to somnolence"
+        }
+    ]
+}

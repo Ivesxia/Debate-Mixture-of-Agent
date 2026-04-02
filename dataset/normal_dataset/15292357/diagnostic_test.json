@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum calcium",
+            "date": "Not specified",
+            "findings": "2.69 mmol/liter (normal range, 2.12–2.61 mmol/liter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PTH midfraction",
+            "date": "Not specified",
+            "findings": "2,000 ng/liter (normal value, 600 ng/liter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastrin level",
+            "date": "Not specified",
+            "findings": "290 pg/ml (normal value, 200 pg/ml) - Mild elevation in one relative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "RT-PCR MEN1 mRNA",
+            "date": "Not specified",
+            "findings": "An abnormal mRNA of greater size (829 bp) was present due to retention of unspliced intron 9 in the mutated MEN1 gene, confirmed by detection of an abnormal fragment (829 bp) compared with the normal transcript (629 bp); performed on patient’s blood.",
+            "changes_over_time": "The normal fragment (629 bp) was present alongside the mutant fragment (829 bp) in affected family members, including an affected subject (II-5)."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "No evidence of other MEN1-related endocrinopathies.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasound",
+            "date": "Not specified",
+            "findings": "No typical renal lesions (bilateral renal cysts, Wilms’ tumor, or renal hamartomas) found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Orthopantography of the jaw",
+            "date": "Not specified",
+            "findings": "No jaw lesions identified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Parathyroidectomy",
+            "date": "Not specified",
+            "findings": "Single enlarged parathyroid gland was removed.",
+            "changes_over_time": "Ten years later, the patient had a recurrence of hyperparathyroidism and three enlarged parathyroid glands."
+        },
+        {
+            "procedure_name": "Total parathyroidectomy, thyroidectomy, thymectomy, and parathyroid autograft",
+            "date": "Not specified",
+            "findings": "Three enlarged parathyroid glands were noted.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gastroscopy",
+            "date": "Not specified",
+            "findings": "Mild elevation of gastrin level (290 pg/ml) was detected in relative II-2, attributed to atrophic gastritis.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

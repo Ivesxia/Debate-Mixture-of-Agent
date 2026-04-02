@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Vitreous biopsy",
+            "date": "Not specified",
+            "findings": "Presence of multiple Coccidioides sp. microorganisms; cell-block preparation showed chronic granulomatous vitritis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Culture",
+            "date": "Not specified",
+            "findings": "Cultures were negative for bacteria and fungi.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Microscopic examination of the right eye after enucleation",
+            "date": "Not specified",
+            "findings": "Chronic granulomatous endophthalmitis with multiple Coccidioides sp. microorganisms seen in granulomas.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fluorescein angiography",
+            "date": "Not specified",
+            "findings": "Disc leakage, diffuse venular staining, and hypoﬂuorescence of the chorioretinal lesions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "Negative for infectious, inflammatory, or neoplastic disease.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pars plana vitrectomy",
+            "date": "Not specified",
+            "findings": "Chronic granulomatous vitritis and the presence of multiple Coccidioides sp. spherules.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intravitreal injection",
+            "date": "Not specified",
+            "findings": "Initial improvement of best-corrected visual acuity to 20/80.",
+            "changes_over_time": "Intraocular inflammation progressed and vision decreased despite repeated treatments."
+        },
+        {
+            "procedure_name": "Enucleation",
+            "date": "Not specified",
+            "findings": "Collapsed anterior chamber filled with fibrotic mass and multiple Coccidioides sp. microorganisms seen.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

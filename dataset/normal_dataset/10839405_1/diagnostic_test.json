@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic Scan",
+            "date": "Not specified",
+            "findings": "Clearly visible ossifications in the transposed temporal muscles near the zygomatic arcs. Calcifications in the transposed temporal muscles near the zygomatic arcs.",
+            "changes_over_time": "Bilateral ectopic ossifications were first noticed in November of 1996, approximately 4 years after surgery, and slowly progressed."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bilateral Transposition of the Temporal Muscles",
+            "date": "October 1992",
+            "findings": "Surgical procedure performed to transpose the anterior half of the temporal musculofascial flaps to the oral commissures and sling suspension of the lower lip.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Observation of Ectopic Ossifications",
+            "date": "November 1996",
+            "findings": "Bilateral ectopic ossifications noticed subcutaneously in the zygomatic region.",
+            "changes_over_time": "Ectopic ossifications slowly progressed over time."
+        }
+    ]
+}

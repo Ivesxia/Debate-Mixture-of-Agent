@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Comprehensive Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "16 mm/hr (initial), 3 mm/hr (after treatment)",
+            "changes_over_time": "Initially elevated at 16 mm/hr, then decreased to 3 mm/hr after treatment"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Infrarenal abdominal aortic aneurysm with extensive soft tissue surrounding the aorta and inflammation extending into the peri-aortic fat.",
+            "changes_over_time": "Marked decrease in the retroperitoneal inflammation noted in a follow-up CT scan performed about 2 months after the initiation of prednisone."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Fusiform dilatation of the infrarenal abdominal aorta measuring up to 3.1 cm and thickening of the anterior wall of the aorta up to 8 mm.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

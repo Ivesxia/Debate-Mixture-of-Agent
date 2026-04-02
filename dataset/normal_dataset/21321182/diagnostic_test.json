@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "D-dimer test",
+            "date": "Not specified",
+            "findings": "D-dimer was low-normal (243 ng/mL with normal range <500 ng/mL)",
+            "changes_over_time": "Three months later, the patient presented with recurrent leg discomfort and imaging evidence of acute right common femoral vein thrombosis."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Venous ultrasound",
+            "date": "Two years after initial DVT",
+            "findings": "Recanalization of the right popliteal and calf veins observed",
+            "changes_over_time": "Two years after the initial DVT, the repeat venous ultrasound showed recanalization."
+        },
+        {
+            "procedure_name": "Venous ultrasound",
+            "date": "3 months after D-dimer test",
+            "findings": "Acute right common femoral vein thrombosis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest computed tomography scan",
+            "date": "Not specified",
+            "findings": "Diagnosed pulmonary embolism",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,85 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma HIV-1 RNA Level",
+            "date": "July 1996",
+            "findings": "<500 copies/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4 T Cell Count",
+            "date": "July 1996",
+            "findings": "474 cells/mm3",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4 T Cell Count",
+            "date": "December 1996",
+            "findings": "1400 cells/mm3",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Audiologic test",
+            "date": "5 Jun 1985",
+            "findings": "Right ear: 53 dBHL, Left ear: 38 dBHL (mild to moderate loss)",
+            "changes_over_time": "Hearing worsened to 70 dBHL (moderate loss) in 1997."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "20 August 1986",
+            "findings": "Right ear: 25 dBHL, Left ear: 25 dBHL (normal limits)",
+            "changes_over_time": "Increased to 92 dBHL (right) and 77 dBHL (left) by 22 July 1996; hearing declined to severe bilateral sensorineural hearing loss by 1998."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "6 Jun 1991",
+            "findings": "Right ear: 30 dBHL, Left ear: 30 dBHL (normal limits)",
+            "changes_over_time": "Hearing further declined to severe loss by 1998."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "22 Jul 1996",
+            "findings": "Right ear: 92 dBHL, Left ear: 77 dBHL (severe loss)",
+            "changes_over_time": "Progressive hearing loss, measured 110 dBHL in Right ear by 1998."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "24 Dec 1997",
+            "findings": "Right ear: 70 dBHL, Left ear: 58 dBHL (moderate loss)",
+            "changes_over_time": "Progressed from 53 dBHL (right) and 38 dBHL (left) on 5 June 1985; moderately severe loss found by 1999."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "28 May 1998",
+            "findings": "Right ear: 71 dBHL, Left ear: 60 dBHL",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "12 Jun 1998",
+            "findings": "Right ear: 110 dBHL, Left ear: 80 dBHL (profound and severe loss)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "27 Sep 1999",
+            "findings": "Right ear: 28 dBHL, Left ear: 58 dBHL (mild to moderate loss)",
+            "changes_over_time": "Improved to 26 dBHL (right) and 61 dBHL (left) by 22 December 1999; no significant progression noted during the next 2 years."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "22 Dec 1999",
+            "findings": "Right ear: 26 dBHL, Left ear: 61 dBHL (normal to mild loss)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Audiologic test",
+            "date": "20 Dec 1999",
+            "findings": "Right ear: 75 dBHL and 108 dBHL; Left ear: 63 dBHL and 83 dBHL; severe/profound hearing loss reported.",
+            "changes_over_time": "Severe hearing loss without significant progression during the past 2 years."
+        }
+    ]
+}

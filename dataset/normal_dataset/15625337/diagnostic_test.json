@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "20 to 50 red cells per high-power field and 1+ proteinuria. Microscopic examination disclosed dysmorphic red cells and two cellular casts thought to be red-cell casts.",
+            "changes_over_time": "Intermittent hematuria and mild proteinuria persisted; two years after the diagnostic biopsy, continuing with microscopic hematuria and stable mild proteinuria."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC), Electrolyte Levels, Renal Function Tests",
+            "date": "Not specified",
+            "findings": "Results were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serological Tests for Hepatitis B",
+            "date": "Not specified",
+            "findings": "Positive for hepatitis B antibody, negative for hepatitis B antigen and hepatitis C antibodies.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour Urine Collection",
+            "date": "Not specified",
+            "findings": "Contained 1152 mg of creatinine and 160 mg of protein.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Intravenous pyelogram",
+            "date": "Not specified",
+            "findings": "Showed a urethral stricture.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal ultrasonography",
+            "date": "Not specified",
+            "findings": "Normal-size kidneys, no hydronephrosis, and no evidence of renal stones.",
+            "changes_over_time": "Another renal ultrasonogram was obtained and showed the right kidney to be 9.3 cm long and the left kidney to be 9.4 cm long without hydronephrosis. No residual fluid was seen within the urinary bladder after voiding."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Urinary Cytology",
+            "date": "Not specified",
+            "findings": "Normal, no malignant cells found.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Percutaneous renal biopsy",
+            "date": "Not specified",
+            "findings": "Glomeruli were normal except for focal, mild mesangial hypercellularity. Slight segmental linear staining for IgG and albumin. Diffusely thin glomerular basement membranes with focal areas of thickening and scalloping. Electron microscopy showed diffusely thin glomerular basement membranes.",
+            "changes_over_time": "Two years after the diagnostic biopsy, the patient remained well, with no evidence of progressive renal disease, continuing with microscopic hematuria and stable mild proteinuria."
+        }
+    ]
+}

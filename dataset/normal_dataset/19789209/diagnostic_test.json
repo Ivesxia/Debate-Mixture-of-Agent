@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "At age 2 years: 13 mg/dL (3.25 mmol/L).",
+            "changes_over_time": "Remained elevated over time, with slight declines noted at specific ages."
+        },
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "At age 5 years: 12.1 mg/dL.",
+            "changes_over_time": "Remained elevated over time, with slight declines noted at specific ages."
+        },
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "At age 11 years: 3.15 mmol/L.",
+            "changes_over_time": "Remained elevated over time, with slight declines noted at specific ages."
+        },
+        {
+            "procedure_name": "Serum Phosphate",
+            "date": "Not specified",
+            "findings": "At age 2 years: 1.13 mmol/L (normal pediatric reference values 1.5–2.1 mmol/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Intact PTH",
+            "date": "Not specified",
+            "findings": "At age 2 years: 53 pg/mL (normal reference values 12–65 pg/mL).",
+            "changes_over_time": "Slight decrease over time, remaining within normal range; subsequently elevated serum PTH levels were observed, and the relationship between serum calcium and PTH levels demonstrated suppressibility of PTH as serum calcium levels spontaneously increased."
+        },
+        {
+            "procedure_name": "Intact PTH",
+            "date": "Not specified",
+            "findings": "At age 11 years: 50 pg/mL.",
+            "changes_over_time": "Slight decrease over time, remaining within normal range; subsequently elevated serum PTH levels were observed, and the relationship between serum calcium and PTH levels demonstrated suppressibility of PTH as serum calcium levels spontaneously increased."
+        },
+        {
+            "procedure_name": "Fractional Excretion of Calcium (FeCa)",
+            "date": "Not specified",
+            "findings": "At age 2 years: 0.0008.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "1,25 Dihydroxyvitamin D",
+            "date": "Not specified",
+            "findings": "At age 2 years: 89 pmol/L (normal reference values 43–156 pmol/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "25-Hydroxyvitamin D",
+            "date": "Not specified",
+            "findings": "At age 2 years: 87.5 nmol/L (normal reference values 25–125 nmol/L).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Renal Ultrasound",
+            "date": "Not specified",
+            "findings": "No nephrocalcinosis or nephrolithiasis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic analysis of CASR gene",
+            "date": "Not specified",
+            "findings": "A novel inactivating mutation (Q459R) was identified in exon 4 of both alleles of the CASR in the proband, who presented with asymptomatic hypercalcemia and hypocalciuria at age 2 years.",
+            "changes_over_time": "Subsequent levels of serum PTH were elevated in the proband, which in the context of hypercalcemia raised the possibility of primary hyperparathyroidism."
+        },
+        {
+            "procedure_name": "Functional studies of CaSR",
+            "date": "Not specified",
+            "findings": "The Q459R mutant CaSR exhibited normally expressed protein at the cell membrane but retained only 30-50% of the calcium-dependent activity of the wild-type CaSR.",
+            "changes_over_time": "The Q459R mutant demonstrated a significant decrease in responsiveness to extracellular calcium compared to wild-type CaSR."
+        }
+    ]
+}

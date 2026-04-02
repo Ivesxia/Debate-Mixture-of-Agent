@@ -1,0 +1,91 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Anteroposterior radiograph of the pelvis",
+            "date": "1976",
+            "findings": "Advanced arthritis of the left hip and mild arthritis of the right hip.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anteroposterior radiograph of the left hip",
+            "date": "1977",
+            "findings": "Following low-friction arthroplasty with cement.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Not specified",
+            "date": "1984",
+            "findings": "Postoperative cement mantles were graded A bilaterally despite extensive sclerosis of the cortex.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "X-ray evaluation",
+            "date": "1993",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "X-ray evaluation",
+            "date": "2002",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Not specified",
+            "date": "2005",
+            "findings": "Wear of both acetabular components and deformed femur bilaterally from malunited fractures; no evidence of loosening or migration of the components.",
+            "changes_over_time": "Wear of the polyethylene noted on both sides. Progression of arthritis noted over the years; wear of acetabular components observed at last follow-up."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Merle d’Aubigné and Postel score evaluation (hip function)",
+            "date": "Initially assessed in 1976; last follow-up in 2005",
+            "findings": "Left side improved from 7 points preoperatively to 14 points at ten years, then decreased to 8 points. Right side improved from 6 points preoperatively to 13 points at ten years, then decreased to 9 points.",
+            "changes_over_time": "Left side score improved over ten years and then declined; right side score improved over ten years and then declined."
+        },
+        {
+            "procedure_name": "Total Hip Arthroplasty with Cement (Left Side)",
+            "date": "1977",
+            "findings": "The procedure was noted to be particularly difficult. The osseous surfaces were devoid of any cancellous bone. The cortex was sclerotic and brittle. The acetabulum was small with a deficient anterior wall.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total Hip Replacement with Cement (Right Side)",
+            "date": "1984",
+            "findings": "The procedure was technically challenging, resulting in shattering of the cortex on the lateral aspect of the femur distal to the greater trochanter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sequestrectomy",
+            "date": "1984",
+            "findings": "Chronic osteomyelitis of the right tibia developed, requiring treatment.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Managing Pathological Fractures",
+            "date": "1990",
+            "findings": "Pathological fractures developed in both tibiae, treated nonoperatively in plaster casts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nonoperative Management for Stress Fractures",
+            "date": "1993",
+            "findings": "A stress fracture of the right femur developed distal to the tip of the prosthesis.",
+            "changes_over_time": "Healed with varus deformity."
+        },
+        {
+            "procedure_name": "Nonoperative Management for Second Stress Fracture",
+            "date": "2002",
+            "findings": "A second stress fracture developed proximal to the tip of the prosthesis on the right side.",
+            "changes_over_time": "Resulted in a further varus deformity."
+        },
+        {
+            "procedure_name": "Nonoperative Management for Stress Fracture",
+            "date": "2003",
+            "findings": "A stress fracture of the left femur developed at the tip of the prosthesis.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

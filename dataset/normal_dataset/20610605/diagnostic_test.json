@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "September 2001",
+            "findings": "TSH 2.5 mU/liter (normal range, 0.3–4.6); free T4 by analog method 3.0 ng/dl (normal range, 0.7–1.5); free T3 1070 pg/dl (normal range, 200–440).",
+            "changes_over_time": "Yearly thyroid function tests remained consistent with RTH."
+        },
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "At 16 years 1 month old",
+            "findings": "Total T4 14.6 µg/dl and 19.6 µg/dl; Total T3 204 ng/dl; rT3 19.3 ng/dl; Free T4I 1.2; TSH 0.9 mU/liter; TG 44 ng/dl.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "At 17 years 8 months old",
+            "findings": "Total T4 23.7 µg/dl; Total T3 314 ng/dl; rT3 19.2 ng/dl; Free T4I 1.5; TSH 54 mU/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "Not specified",
+            "findings": "Cord blood T4 10.7 µg/dl; cord blood T3 73 ng/dl; cord blood rT3 47.6 ng/dl; cord blood Free T4I 8.9; venous T4 10.5 µg/dl; venous T3 169 ng/dl; venous rT3 23.7 ng/dl; venous Free T4I 10.5; TSH 30.8 mU/liter on the fourth day.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound",
+            "date": "September 2001",
+            "findings": "Confirming a diffusely enlarged thyroid gland.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "The patient was found to be heterozygous for a TR/H9252 gene mutation (A317T). Both parents had normal thyroid function tests and had no TR/H9252 gene mutation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Amniocentesis",
+            "date": "Not specified",
+            "findings": "Amniotic fluid demonstrated that the fetus did not carry the mutant maternal TR/H9252 gene (A317T).",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

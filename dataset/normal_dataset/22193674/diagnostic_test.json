@@ -1,0 +1,36 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Obsessive-Compulsive Scale Assessment",
+            "date": "Before DBS surgery",
+            "findings": "Score was 32 while on medications.",
+            "changes_over_time": "After DBS, score decreased to 10."
+        },
+        {
+            "procedure_name": "Obsessive-Compulsive Scale Assessment",
+            "date": "After DBS",
+            "findings": "Score was 10 after DBS.",
+            "changes_over_time": "Decreased from 32 prior to DBS to 10 after treatment, indicating significant improvement in OCD symptoms."
+        },
+        {
+            "procedure_name": "Cambridge Neuropsychological Test Automated Battery (CANTAB)",
+            "date": "Baseline (pre-stimulation)",
+            "findings": "Stop-signal test reaction time was 211.58 msec; performance was impaired (z=1.0). Other tests show slight variations.",
+            "changes_over_time": "Minimal change observed at follow-up compared with baseline (stop-signal reaction time change was minimal; z decreased from 1.0 to 0.8). Despite significant improvement in OCD symptoms, the stop-signal reaction time performance had minimal change."
+        },
+        {
+            "procedure_name": "Cambridge Neuropsychological Test Automated Battery (CANTAB)",
+            "date": "8 months after DBS",
+            "findings": "Stop-signal test reaction time was 204.70 msec; post-treatment z=0.8. Other tests show slight variations.",
+            "changes_over_time": "Minimal change from baseline (pre-DBS z 1.0 to post-DBS z 0.8)."
+        },
+        {
+            "procedure_name": "Deep Brain Stimulation (DBS)",
+            "date": "Not specified",
+            "findings": "Impacts on obsessive-compulsive disorder symptoms, with significant therapeutic benefits post-treatment. Yale-Brown Obsessive Compulsive Scale (Y-BOCS) score decreased from 32 to 10 after treatment.",
+            "changes_over_time": "Y-BOCS score decreased from 32 prior to DBS to 10 after DBS."
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "1.52 mmol/liter",
+            "changes_over_time": "During follow-up, serum calcium levels varied between 1.4–1.8 mmol/liter after injection of rhPTH1-34."
+        },
+        {
+            "procedure_name": "Phosphorus",
+            "date": "Not specified",
+            "findings": "2.69 mmol/liter",
+            "changes_over_time": "Phosphatemia remained in the upper normal range for age."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "Not specified",
+            "findings": "5 pg/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "1.01 mmol/liter",
+            "changes_over_time": "P2 showed a decrease in hypocalcemic seizures and iv calcium loads over the years."
+        },
+        {
+            "procedure_name": "Phosphorus",
+            "date": "Not specified",
+            "findings": "2.46 mmol/liter",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "Not specified",
+            "findings": "12 pg/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "1.6 mmol/liter",
+            "changes_over_time": "On CSPI, P3 had no more episodes of hypocalcemic seizures."
+        },
+        {
+            "procedure_name": "Phosphorus",
+            "date": "Not specified",
+            "findings": "2.25 mmol/liter",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PTH",
+            "date": "Not specified",
+            "findings": "2 pg/ml",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnesium",
+            "date": "Not specified",
+            "findings": "0.79 mmol/liter before CSPI; levels remained between 0.72 and 0.87 mmol/liter during follow-up.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary calcium/creatinine ratio",
+            "date": "Not specified",
+            "findings": "Greater than 2 mmol at the beginning; remained below 0.5 mmol during CSPI.",
+            "changes_over_time": "Decreased after starting vitamin D supplementation."
+        },
+        {
+            "procedure_name": "Fecal Chymotrypsin Activity Test",
+            "date": "Not specified",
+            "findings": "Low fecal chymotrypsin activity at 3.2 U/g indicates digestive malabsorption.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Elastase Level Test",
+            "date": "Not specified",
+            "findings": "Low elastase level at 49 µg/g indicates digestive malabsorption.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "bone mineral density measurement by tomodensitometry",
+            "date": "18 months after starting CSPI",
+            "findings": "P1 had a value of -1.5 SD score; P2 had a value of -1 SD score adjusted for age and gender. P1 had a Z-score of -1.5 SD and P2 had a Z-score of -1 SD.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "bone mineral density measured by dual-energy x-ray absorptiometry",
+            "date": "24 months after starting CSPI",
+            "findings": "P3 had a Z-score of -0.8 SD score. P3 had a Z-score of -0.8 SD.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Continuous Subcutaneous Recombinant PTH (1-34) Infusion",
+            "date": "Not specified",
+            "findings": "Effective in maintaining near-normal serum and urinary calcium levels; reduction in clinical events related to hypocalcemia.",
+            "changes_over_time": "Significant reduction in hypocalcemic seizures and emergency hospitalizations over the first three years of treatment."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood test",
+            "date": "Not specified",
+            "findings": "Severe nasal airway problems due to prior septal operation; history of skin ulcerations consistent with Behçet disease.",
+            "changes_over_time": "After surgery, widespread small aphthous pustular lesions developed on the fourth postoperative day but regressed within five days without scarring."
+        },
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Dysplastic bone exhibited typical histopathological appearance; after autoclaving, significant deformation of dysplastic cells with no destruction of the noncellular frame.",
+            "changes_over_time": "Histopathological examination after three years showed fibrovascular connective tissue and viable osteocytes, indicating normal bone healing."
+        },
+        {
+            "procedure_name": "Histopathological examination (biopsy of autoclaved dysplastic bone graft)",
+            "date": "Three years post-operation",
+            "findings": "Presence of fibrovascular connective tissue within the graft and viable osteocytes without signs of recurrence.",
+            "changes_over_time": "Initially, dysplastic cells were deformed but not destroyed after autoclaving, evolution to new bone formation noted over three years."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Preoperative Radiographic Examination",
+            "date": "Not specified",
+            "findings": "Significant nasal airway problems due to severe collapse of the nose.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative Radiographic Examination",
+            "date": "Not specified",
+            "findings": "Widespread small aphthous pustular lesions (2 to 5 mm) with central ulceration and erythema on the nasal dorsum.",
+            "changes_over_time": "All lesions regressed and disappeared without scarring five days post-operation."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liposuction",
+            "date": "Not specified",
+            "findings": "Necrotizing subcutaneous tissue infection post-operation.",
+            "changes_over_time": "Initially presented with bleeding and erythema, followed by improvement after débridement and skin grafting."
+        },
+        {
+            "procedure_name": "Electrocardiographic electrode placement",
+            "date": "Night before operation",
+            "findings": "Patients could decide the exact position for reconstructed nipple.",
+            "changes_over_time": "High patient satisfaction; no complications reported."
+        },
+        {
+            "procedure_name": "Skin grafting",
+            "date": "Not specified",
+            "findings": "Skin graft healed uneventfully with satisfactory results.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Rhinoplasty",
+            "date": "Not specified",
+            "findings": "Widespread small aphthous pustular lesions with central ulceration and erythema observed four days post-operation.",
+            "changes_over_time": "Lesions regressed and disappeared within five days without scarring."
+        }
+    ]
+}

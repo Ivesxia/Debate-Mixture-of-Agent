@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hepatitis C IgG antibody",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete blood cell count (CBC)",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Large deep ulcer with thick necrotic tissue near Achilles tendon on right posterior distal leg; ulcers covering entire left ankle.",
+            "changes_over_time": "After 9 months of treatment, ulcer on right posterior distal leg was completely epithelialized; large proportion of ulcers on the left ankle was also epithelialized."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "vulvar biopsy",
+            "date": "Not specified",
+            "findings": "Squamous hyperplasia with hyperkeratosis, parakeratosis, spongiosis, and a lichenoid lymphocytic infiltrate.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "biopsy specimens of tongue and vulva",
+            "date": "Not specified",
+            "findings": "Benign, slightly acanthotic, squamous epithelium with a few necrotic keratinocytes, focal mild lymphocytic exocytosis, subepithelial dense band-like lymphocytic infiltrates, and minimal interface vacuolar change.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

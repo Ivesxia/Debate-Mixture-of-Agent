@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma Lipid Analysis",
+            "date": "February 2006",
+            "findings": "Triglycerides 2400 mg/dl (27.1 mmol/liter); Total cholesterol 374 mg/dl (9.67 mmol/liter); HDL cholesterol 44 mg/dl (1.14 mmol/liter).",
+            "changes_over_time": "Plasma TG levels fluctuated between 696 and 2400 mg/dl (7.86 and 27.1 mmol/liter) due to poor compliance with treatment."
+        },
+        {
+            "procedure_name": "Postheparin LPL and HL Assay",
+            "date": "Not specified",
+            "findings": "LPL activity 53.7 mU/ml; LPL mass 322 ng/ml; HL activity 181 mU/ml.",
+            "changes_over_time": "LPL activity reduced by 76% and LPL mass reduced by 50% compared with normolipidemic controls; HL activity reduced by 27% compared to normolipidemic controls. At times of better compliance, plasma triglycerides showed fluctuations ranging from 696 mg/dl to 2400 mg/dl."
+        },
+        {
+            "procedure_name": "Follow-up Plasma Triglycerides Measurement",
+            "date": "Not specified",
+            "findings": "Triglycerides 195 mg/dl (2.2 mmol/liter).",
+            "changes_over_time": "Improved lipid profile after starting insulin therapy along with hypolipidemic treatment."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Genetic analysis of LMF1 gene",
+            "date": "Not specified",
+            "findings": "The proband was found to be homozygous for a G/H11022A substitution in exon 9 of LMF1 gene (W464X).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Functional analysis of LMF1",
+            "date": "Not specified",
+            "findings": "The mutation W464X significantly reduced the activity of Lmf1.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

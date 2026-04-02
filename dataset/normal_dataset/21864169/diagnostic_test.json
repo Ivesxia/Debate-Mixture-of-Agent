@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count and Tests of Renal and Liver Function",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Renal ultrasound",
+            "date": "At 4 months of age",
+            "findings": "Enlarged kidneys with multiple simple cysts, larger than normal for the patient’s age.",
+            "changes_over_time": "Repeat renal ultrasonography revealed enlarging, multicystic kidneys at 6 months of age (right kidney, 14.8 cm; left kidney, 15.7 cm)."
+        },
+        {
+            "procedure_name": "Ultrasound of the kidneys",
+            "date": "Not specified",
+            "findings": "Enlarged kidneys (right 7.5 cm; left 9.3 cm) with multiple large bilateral cysts (up to 4 cm), no solid mass.",
+            "changes_over_time": "Enlarging multicystic kidneys at 6 months (right 14.8 cm; left 15.7 cm)."
+        },
+        {
+            "procedure_name": "Renal ultrasonography",
+            "date": "6 months of age",
+            "findings": "Enlarging, multicystic kidneys (right kidney, 14.8 cm in length; left kidney, 15.7 cm).",
+            "changes_over_time": "Gradually enlarging polycystic kidneys with 50 to 100 cysts and distortion of the renal architecture."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "At 4 months of age",
+            "findings": "Multiple subependymal nodules along the lateral ventricular margins and cortical tubers.",
+            "changes_over_time": "Serial MRI revealed stable cerebral tubers over time."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Multiple subependymal nodules and cortical tubers bilaterally, low signal on T2-weighted images, high signal on T1-weighted images, no notable enhancement after contrast.",
+            "changes_over_time": "Stable cerebral tubers."
+        },
+        {
+            "procedure_name": "Renal MRI",
+            "date": "5 years 7 months",
+            "findings": "Innumerable cysts throughout both kidneys; largest cyst approximately 10.5 cm; a slightly complex cyst in the lower pole of the left kidney had a thin septation (2.3 cm); no solid lesions.",
+            "changes_over_time": "Increase in the size of the complex cyst, a change in appearance, and development of an irregular enhancing solid component (3.3 cm) at 6 years 8 months."
+        },
+        {
+            "procedure_name": "MRI of Kidneys",
+            "date": "6.5 years of age",
+            "findings": "Complex cyst in the lower pole of the left kidney had an increase in the number and thickness of septations (from 1.8 cm to 3.0 to 3.4 cm).",
+            "changes_over_time": "Continued slight enlargement of the complex cyst four months later, with increasingly conspicuous enhancement of a stellate central component."
+        },
+        {
+            "procedure_name": "MRI of Kidneys",
+            "date": "One month after 6.5 years of age",
+            "findings": "No increase in the size of the complex cyst; cystic areas were smaller compared to previous study, and the central component appeared more solid and enhanced.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal MRI",
+            "date": "4 months after 6 years 8 months",
+            "findings": "Enlarging solid component with no increase in size of the complex cyst; cystic areas were smaller, central component more solid and enhanced.",
+            "changes_over_time": "Continued slight enlargement of the complex cyst; progressive increase in solid enhancing component noted."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Multiple intracardiac masses involving the right ventricle, right atrium, septum, and possibly the left ventricle, consistent with rhabdomyomas.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Shortened PR interval",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalogram",
+            "date": "Not specified",
+            "findings": "Attenuation of the background amplitude and slowing in the left hemisphere, with focal spikes in the right temporal region.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fine-needle aspirate",
+            "date": "Not specified",
+            "findings": "Diagnosis of renal-cell carcinoma with papillary and oncocytic features.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Core biopsy",
+            "date": "Not specified",
+            "findings": "Diagnosis of renal-cell carcinoma with papillary and oncocytic features.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

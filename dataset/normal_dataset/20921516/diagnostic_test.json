@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase (CK) Level",
+            "date": "Not specified",
+            "findings": "Up to 58,000 U/L (normal 47–222 U/L). Second episode: 42,000 U/L; Third episode: 141,000 U/L; Asymptomatic episode after anesthesia: 73,000 U/L.",
+            "changes_over_time": "CK levels varied significantly with episodes of rhabdomyolysis."
+        },
+        {
+            "procedure_name": "Plasma Pristanic Acid Level",
+            "date": "Not specified",
+            "findings": "Markedly elevated at 130 µmol/L (normal 0.00–1.74).",
+            "changes_over_time": "Decreased to 21 µmol/L six months after dietary restriction of phytanic acid."
+        },
+        {
+            "procedure_name": "Biochemical analysis on cultured skin fibroblasts",
+            "date": "Not specified",
+            "findings": "Impaired rate of pristanic acid oxidation (46% of the mean control), in line with AMACR deficiency.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Enzymatic Analysis of Respiratory Chain (Complex I to V)",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CSF analyses",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral MRI",
+            "date": "1997",
+            "findings": "T2-weighted increased signal in both thalami, the pons, and cerebral peduncles.",
+            "changes_over_time": "After the first stroke-like episode (in 2007), MRI showed edema involving the entire hemicortex of the left cerebral hemisphere, except for the mesiotemporal regions. After the second event (in 2008), MRI showed new cortical edema with contrast enhancement of the right hemisphere."
+        },
+        {
+            "procedure_name": "Cerebral MRI",
+            "date": "April 2007",
+            "findings": "Edema involving the entire hemicortex of the left cerebral hemisphere, except for the mesiotemporal regions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebral MRI",
+            "date": "August 2007",
+            "findings": "Cortical necrosis of the left hemisphere, sparing the mesiotemporal cortex.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cerebral MRI",
+            "date": "2008",
+            "findings": "Left cortical sequelae and cortical edema of the right hemisphere, with cortical enhancement.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Not specified",
+            "findings": "No structural abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electromyography",
+            "date": "Not specified",
+            "findings": "Mild axonal sensory polyneuropathy, consistent with absent ankle reflexes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy of the right frontal cortex",
+            "date": "Not specified",
+            "findings": "Discrete edema, hyperplasia of endothelial cells, microglial activation, and axonal ballooning surrounded by a reactional gliosis, consistent with acute ischemia without inflammation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Immunofluorescence microscopy analysis",
+            "date": "Not specified",
+            "findings": "Reduced number of peroxisomes in skin fibroblasts, which were increased in size.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Molecular analysis of the AMACR gene",
+            "date": "Not specified",
+            "findings": "Identified a homozygous c.559G > A (G187R) mutation which was absent in more than 100 tested controls.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

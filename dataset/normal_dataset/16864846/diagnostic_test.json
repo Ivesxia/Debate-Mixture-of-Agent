@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Tests (various tests)",
+            "date": "Not specified",
+            "findings": "Normal prothrombin and partial thromboplastin times, normal aPTT, and platelet count at different times (e.g., declined from 159 to 40 and back to 168 cells/uL).",
+            "changes_over_time": "Platelet count decreased after surgery but returned to normal after transfusion."
+        },
+        {
+            "procedure_name": "Biochemical studies",
+            "date": "Not specified",
+            "findings": "Calcium 9.9 mg/dL, phosphorus 1.4 mg/dL, alkaline phosphatase 318 U/L, and elevated FGF-23 1,640 RU/mL.",
+            "changes_over_time": "Post-operative serum phosphorus and FGF-23 returned to normal within 3 days."
+        },
+        {
+            "procedure_name": "CSF analysis / 14-3-3 protein assay",
+            "date": "Not specified",
+            "findings": "Slightly positive for 14-3-3 protein in the CSF.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cranial CT",
+            "date": "Not specified",
+            "findings": "Hypointense region in the left basal ganglia suggestive of an ischemic stroke.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI (brain)",
+            "date": "Not specified",
+            "findings": "Acute infarct in the left caudate head, internal capsule, and putamen; confirmed the presence of an acute infarct in the left caudate head, internal capsule, and putamen; cerebral infarction involving left striatum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRA",
+            "date": "Not specified",
+            "findings": "Absent basilar artery with vertebral arteries terminating in the posterior inferior cerebellar arteries; occlusion of the first segment of the left middle cerebral artery; occlusion of left middle cerebral artery; stenoses at the origins of the brachiocephalic, anterior cerebral, and middle cerebral arteries; extreme tortuosity of the carotid and vertebral arteries; striking tortuosity of major arteries; tortuosity of the internal mammillary arteries; anomalies in posterior circulation.",
+            "changes_over_time": "An arteriogram confirmed the MRA findings."
+        },
+        {
+            "procedure_name": "Pelvic MRI",
+            "date": "Not specified",
+            "findings": "3-cm soft tissue mass inferior to the right ischial tuberosity.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Angiography / Arteriogram",
+            "date": "Not specified",
+            "findings": "Occlusion of the horizontal portion of the right middle cerebral artery; right anterior cerebral artery intact.",
+            "changes_over_time": "Thrombus formation during the procedure; confirmed MRA findings."
+        },
+        {
+            "procedure_name": "Diffusion-weighted MRI",
+            "date": "Not specified",
+            "findings": "Hyperintense lesions in the right MCA and ACA territories.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG",
+            "date": "Not specified",
+            "findings": "Baseline recording showed no abnormalities; during intermittent photic stimulation (IPS), bradycardia was time-locked to the onset of visual stimuli and evolved into an 8-second asystole accompanied by high-amplitude theta-delta activity; high-amplitude theta-delta activity during stimuli at 12 flashes/s concurrent with asystole; generalized slowing; serial EEGs have failed to show any epileptiform abnormalities and demonstrated persistent visually triggered EKG changes.",
+            "changes_over_time": "A reproducible response with progressive bradycardia and decrease in arterial blood pressure was seen over time with stimuli at 4 to 6 and 8 flashes/s; persistent visually triggered EKG changes on serial EEGs."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG/12-lead EKG)",
+            "date": "Not specified",
+            "findings": "Baseline sinus rhythm at 74 beats/min and a normal Q-T interval; normal baseline; elevated heart rate indicative of stress/disease.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Increased insertional activity with rapid recruitment of short duration motor unit potentials; elevated creatine kinase at 5,000 U/L.",
+            "changes_over_time": "Creatine kinase rose in response to suspected myopathy."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tilt test",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tremor Scale Assessment",
+            "date": "Not specified",
+            "findings": "Mild tremor at admission, completely resolved 3 weeks later.",
+            "changes_over_time": "Writing tremor disappeared after striatal infarction."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Benign phosphaturic mesenchymal tumor, mixed connective tissue variant.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

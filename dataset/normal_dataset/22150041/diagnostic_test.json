@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Electrolytes and Calcium",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Tests of Renal Function",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Testing for Influenza, Parainfluenza, Adenovirus, and Respiratory Syncytial Virus",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Testing for Influenza, Parainfluenza, Adenovirus, and Respiratory Syncytial Virus",
+            "date": "7.5 months of age",
+            "findings": "Positive for influenza A virus antigen (H1N1 presumed).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Testing for Influenza, Parainfluenza, Adenovirus, and Respiratory Syncytial Virus",
+            "date": "9 months of age",
+            "findings": "Positive for respiratory syncytial virus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Culture",
+            "date": "Not specified",
+            "findings": "Sterile.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "Initial admission (5.5 months of age)",
+            "findings": "Mildly increased lung volumes, bilateral perihilar interstitial opacities, peribronchial cuffing.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Subsequent admission (11 days later)",
+            "findings": "Hyperinflated lungs with peribronchial thickening.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest CT Scan",
+            "date": "9 months of age",
+            "findings": "Bilateral, symmetric paramedias -ntal ground-glass opacities, with scattered regions of air trapping, areas of atelectasis in dependent portions of the lungs, and a few small parenchymal nodules.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "2 weeks later",
+            "findings": "Hyperinflated lungs and increasing perihilar patchy opacities in the right lung.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lung biopsy",
+            "date": "Not specified",
+            "findings": "Examination revealed normal alveoli, but prominent bronchioles due to epithelial thickening and a layer of clear neuroendocrine cells.",
+            "changes_over_time": "Increased numbers of neuroendocrine cells in many bronchioles compared to normal lung specimens."
+        }
+    ]
+}

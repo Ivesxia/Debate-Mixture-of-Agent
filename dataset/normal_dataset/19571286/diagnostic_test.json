@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "White cell count: 7710 per cubic millimeter; hematocrit: 41.5%; mean corpusal volume: 60 μm3; platelet count: 233,000 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Basic Metabolic Panel",
+            "date": "Not specified",
+            "findings": "Blood urea nitrogen: 15 mg per deciliter (5.4 mmol per liter); creatinine: 1.1 mg per deciliter (97 μmol per liter); calcium: 8.8 mg per deciliter (2.2 mmol per liter); albumin: 4.5 g per deciliter; phosphate: 3.6 mg per deciliter (1.2 mmol per liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Aspartate amino transferase: 53 U per liter (normal range, 7 to 52).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vitamin D Level",
+            "date": "Not specified",
+            "findings": "25-hydroxyvitamin D: 35 ng per milliliter (87 nmol per liter) (normal range, 25 to 80 ng per milliliter [62 to 200 nmol per liter]).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Parathyroid Hormone Level",
+            "date": "Not specified",
+            "findings": "Parathyroid hormone: 56 pg per milliliter (normal range, 11 to 80).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Testosterone Level",
+            "date": "Initial Measurement Not Specified; Repeat Measurement Not Specified",
+            "findings": "Initial testosterone: 1569 pg per milliliter (5440 pmol per liter) (normal range, 2220 to 6650 pg per milliliter [7697 to 23,056 pmol per liter]); repeat testosterone: 3356 pg per milliliter (11,635 pmol per liter).",
+            "changes_over_time": "Initial testosterone level was low, repeat measurement was normal."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Shoulder radiographs",
+            "date": "Not specified",
+            "findings": "Impacted fracture of the left humerus and evidence of osteopenia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dual-energy X-ray Absorptiometry",
+            "date": "Post-surgery",
+            "findings": "T scores of −4.4 in the spine, −2.7 in the hip, and −3.1 in the neck of the femur, indicating osteoporosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dual-energy X-ray Absorptiometry",
+            "date": "Ten months after bisphosphonate treatment",
+            "findings": "No significant change in the spine, femoral neck, or total hip but a 4.3% improvement in the trochanter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "Not specified",
+            "findings": "Multiple compression fractures of the thoracic spine without any lytic lesions.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone biopsy",
+            "date": "Not specified",
+            "findings": "Bone marrow contained fat necrosis, reactive-appearing spindle cells, and granulation tissue, findings consistent with reactive changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Decreased production of type 1 procollagen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for osteogenesis imperfecta",
+            "date": "Not specified",
+            "findings": "Initial sequencing showed negative results for mutations associated with osteogenesis imperfecta but detected mutations in COL1A1 and COL1A2.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

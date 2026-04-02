@@ -1,0 +1,176 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "9 Mo before Admission",
+            "findings": "34.4% (normal range: 41.0–53.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "5 Mo before Admission",
+            "findings": "39.4% (normal range: 41.0–53.0)",
+            "changes_over_time": "Increased from 34.4% to 39.4%"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "On 1st Admission",
+            "findings": "41.5% (normal range: 41.0–53.0)",
+            "changes_over_time": "Increased from 39.4% to 41.5%"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "4 Days after Discharge",
+            "findings": "34.3% (normal range: 41.0–53.0)",
+            "changes_over_time": "Decreased from 41.5% to 34.3%"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "On 2nd Admission",
+            "findings": "34.5% (manual, normal range: 41.0–53.0)",
+            "changes_over_time": "Slight increase from 34.3% to 34.5%"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "9 Mo before Admission",
+            "findings": "10.8 g/dl (normal range: 13.5–17.5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "5 Mo before Admission",
+            "findings": "13.1 g/dl (normal range: 13.5–17.5)",
+            "changes_over_time": "Increased from 10.8 g/dl to 13.1 g/dl"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "On 1st Admission",
+            "findings": "13.5 g/dl (normal range: 13.5–17.5)",
+            "changes_over_time": "Increased from 13.1 g/dl to 13.5 g/dl"
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "4 Days after Discharge",
+            "findings": "11.6 g/dl (normal range: 13.5–17.5)",
+            "changes_over_time": "Decreased from 13.5 g/dl to 11.6 g/dl"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "9 Mo before Admission",
+            "findings": "11,100 (normal range: 4500–11,000)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "5 Mo before Admission",
+            "findings": "10,700 (normal range: 4500–11,000)",
+            "changes_over_time": "Decreased from 11,100 to 10,700"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "On 1st Admission",
+            "findings": "12,300 (normal range: 4500–11,000)",
+            "changes_over_time": "Increased from 10,700 to 12,300"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "4 Days after Discharge",
+            "findings": "15,300 (normal range: 4500–11,000)",
+            "changes_over_time": "Increased from 12,300 to 15,300"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "On 2nd Admission",
+            "findings": "18,000 (normal range: 4500–11,000)",
+            "changes_over_time": "Increased from 15,300 to 18,000"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "9 Mo before Admission",
+            "findings": "472,000 (normal range: 150,000–400,000)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "5 Mo before Admission",
+            "findings": "358,000 (normal range: 150,000–400,000)",
+            "changes_over_time": "Decreased from 472,000 to 358,000"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "On 1st Admission",
+            "findings": "717,000 (normal range: 150,000–400,000)",
+            "changes_over_time": "Increased from 358,000 to 717,000"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "4 Days after Discharge",
+            "findings": "685,000 (normal range: 150,000–400,000)",
+            "changes_over_time": "Decreased from 717,000 to 685,000"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "On 2nd Admission",
+            "findings": "722,000 (normal range: 150,000–400,000)",
+            "changes_over_time": "Increased from 685,000 to 722,000"
+        },
+        {
+            "procedure_name": "Ferritin",
+            "date": "9 Mo before Admission",
+            "findings": "8 ng/ml (normal range: 30–300)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ferritin",
+            "date": "5 Mo before Admission",
+            "findings": "53 ng/ml (normal range: 30–300)",
+            "changes_over_time": "Increased from 8 ng/ml to 53 ng/ml"
+        },
+        {
+            "procedure_name": "Ferritin",
+            "date": "On 1st Admission",
+            "findings": "110 ng/ml (normal range: 30–300)",
+            "changes_over_time": "Increased from 53 ng/ml to 110 ng/ml"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen and pelvis",
+            "date": "First admission",
+            "findings": "Diffusely dilated loops of fluid-filled small and large bowel with mucosal hyperemia and bowel-wall thickening. No transition point identified to suggest mechanical bowel obstruction. Marked atherosclerotic calcification of the abdominal aorta. Chronic non-united left pelvic fracture through which a loop of large bowel had herniated, without evidence of strangulation.",
+            "changes_over_time": "Findings on CT performed during the second admission are unchanged."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Second admission",
+            "findings": "Increased linear opacities in the lungs.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Duodenal-biopsy specimens showed villous blunting, active inflammation, and intraepithelial lymphocytes, consistent with celiac disease.",
+            "changes_over_time": "Findings indicated extensive inflammation in the small and large bowel on subsequent admissions, consistent with strongyloides hyperinfection."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Colonic-biopsy specimens showed marked chronic inflammatory changes, without granulomas.",
+            "changes_over_time": "Findings transitioned to extensive areas of inflammation in the entire colon with deep, serpiginous ulcerations indicating progression in the pathology."
+        },
+        {
+            "procedure_name": "Stool Examination",
+            "date": "Second hospital day",
+            "findings": "Numerous rhabditiform larvae and a few filariform larvae of S. stercoralis.",
+            "changes_over_time": "Initial stool examinations 4 years prior had no detectable parasitoid presence, indicating a significant increase in the parasitic load."
+        },
+        {
+            "procedure_name": "Endoscopy",
+            "date": "Fifth hospital day",
+            "findings": "Marked erythema, edema, and villous blunting in the distal duodenum and jejunum; extensive inflammation in the colon.",
+            "changes_over_time": "Findings progressed from earlier biopsies indicating inflammation to severe involvement of the intestines suggesting hyperinfection."
+        }
+    ]
+}

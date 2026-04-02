@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Ultrasound-guided core needle biopsy",
+            "date": "Not specified",
+            "findings": "All four tissue cores showed involvement by infiltrating ductal carcinoma. Invasive ductal carcinoma, grade 2, in four of four cores. Tumor cells expressed estrogen and progesterone receptors and did not overexpress HER2/neu.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Needle biopsy of T6 vertebral lesion",
+            "date": "Twelve days after the visit to the oncologist",
+            "findings": "Pathological examination showed metastatic carcinoma. Contained metastatic adenocarcinoma with features similar to those in the breast-biopsy specimen.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mammography",
+            "date": "Not specified",
+            "findings": "An ill-defined mass in the upper outer quadrant of the left breast.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonographic examination",
+            "date": "Not specified",
+            "findings": "A cluster of cysts between the 12 o’clock position and the 1 o’clock position; a thick-walled cyst, 1.8 cm in diameter, between the 11 o’clock position and the 12 o’clock position.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonographic examination",
+            "date": "3 weeks before the current evaluation",
+            "findings": "Showed a suspicious solid mass.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonographic examination",
+            "date": "Not specified",
+            "findings": "An ill-defined, hypoechoic, lobulated mass, 3.5 cm by 2.7 cm by 2.0 cm, at the 2 o’clock position.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the breasts",
+            "date": "Not specified",
+            "findings": "An ill-defined, lobulated, enhancing mass, 2.9 cm by 2.7 cm by 2.5 cm, in the upper outer quadrant of the left breast.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography (CT) of the thoracic spine",
+            "date": "2 days after the MRI",
+            "findings": "A lytic destructive lesion, 1.8 cm by 1.6 cm by 1.5 cm, in the right side of the T6 vertebral body.",
+            "changes_over_time": "The bone lesion remained stable over time."
+        },
+        {
+            "procedure_name": "Radionuclide bone scan",
+            "date": "The day after chest radiograph",
+            "findings": "A focus of increased uptake in the right aspect of the T6 vertebral body, suggesting the possibility of a metastasis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scans",
+            "date": "18 months after initial presentation",
+            "findings": "Showing enlarging axillary nodes from approximately 2 cm to 5 cm in diameter.",
+            "changes_over_time": "Grew rapidly over a period of several weeks."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Axillary dissection",
+            "date": "Approximately 18 months after initial presentation",
+            "findings": "Five of 11 axillary lymph nodes contained cancer cells, positive for estrogen and progesterone receptors, negative for HER2/neu.",
+            "changes_over_time": "Bone lesion remained stable, no new metastases."
+        }
+    ]
+}

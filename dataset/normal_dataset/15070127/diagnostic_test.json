@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Karyotyping",
+            "date": "1993",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hormonal assays",
+            "date": "1993",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Screening for Wilson disease",
+            "date": "1993",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "1993",
+            "findings": "Negative (results were negative)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography (CT) scans of the brain",
+            "date": "1993",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "An area of low signal intensity in the GP consistent with iron deposition; anteromedial area of high signal intensity (eye-of-the-tiger sign); multiple irregular hyperintense lesions indicating ischemia in the periventricular cerebral white matter and pons.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Postoperative MRI",
+            "date": "Not specified",
+            "findings": "Placement of DBS electrodes at the GPi/GP externus junction.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Deep Brain Stimulation (DBS)",
+            "date": "2002",
+            "findings": "Marked improvement in motor functioning and dystonic symptoms; BFM score improved from 112 to 22.5 points (80% improvement) at 3 months postsurgery.",
+            "changes_over_time": "Dystonia was still well suppressed with the same stimulation parameters at the last follow-up review 1 year after surgery."
+        },
+        {
+            "procedure_name": "Burke-Fahn-Marsden Dystonia Rating Scale",
+            "date": "Prior to surgery",
+            "findings": "112 (maximum 120 points)",
+            "changes_over_time": "Improved to 22.5 points (80% improvement) at 3 months postsurgery"
+        }
+    ]
+}

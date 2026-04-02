@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Scanning electron microscopy",
+            "date": "Not specified",
+            "findings": "Distinguished between hair samples from Emily and her mother based on width and surface scaling patterns.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal ultrasound",
+            "date": "Not specified",
+            "findings": "No evidence of any abnormalities; technician noted the stomach was full.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Demonstrated a free-floating mass that filled the entire stomach and was surrounded by a thin rim of contrast material.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Abdominal ultrasound or simple abdominal X-rays after swallowing barium",
+            "date": "Biannually after surgery",
+            "findings": "Biannual follow-up tests to ensure no hair reaccumulation; findings not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Gastrotomy",
+            "date": "Not specified",
+            "findings": "Mass found to be a trichobezoar, or hairball, 45 cm long and 8 cm in diameter.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Amniocentesis and DNA analysis for PAX6 mutation",
+            "date": "Not specified",
+            "findings": "DNA from the fetus demonstrated the same banding pattern as the affected father and firstborn infant; the fetus carried the mutated PAX6 allele, confirming the presence of the aniridia mutation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "PCR-based Ava1 restriction analysis and SSCP",
+            "date": "16 weeks’ gestation",
+            "findings": "Only one band in the lane containing DNA from the mother, consistent with the normal allelic banding pattern. An additional band was present (band shift on SSCP) in the lanes containing DNA from the father, firstborn son, and the amniocentesis (fetal) sample, confirming the presence of the aniridia mutation and indicating a heterozygous PAX6 mutation.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmic examination",
+            "date": "1 week after birth",
+            "findings": "Confirmed the diagnosis of aniridia in the newborn.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

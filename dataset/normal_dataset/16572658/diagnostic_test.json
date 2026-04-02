@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bacterial, fungal, and mycobacterial cultures",
+            "date": "Not specified",
+            "findings": "No growth.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan (axial)",
+            "date": "Not specified",
+            "findings": "A 4-cm osteolytic lesion in the right frontoparietal skull, hyperdense epidural fluid collection, and a low-density lesion within the right frontal lobe surrounded by vasogenic edema.",
+            "changes_over_time": "Subsequent CT scan three days after surgery showed complete resection of the lesion; subsequent CT scan obtained 6 months after surgery showed no recurrence of the disease."
+        },
+        {
+            "procedure_name": "MR imaging",
+            "date": "Not specified",
+            "findings": "Right frontal lobe lesion involving the scalp and skull, with intracranial extension.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest radiography and CT scanning",
+            "date": "Not specified",
+            "findings": "Right lower lobe cavitary lesion with hilar adenopathy.",
+            "changes_over_time": "Serial CT scanning was performed to monitor the status of the lung lesion, which had nearly resolved at 9 months."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "3 days after surgery",
+            "findings": "Complete resection of the lesion.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "6 months after initial surgery",
+            "findings": "Repair of the cranial defect with custom-fabricated implant and no recurrence of contrast-enhancing lesion; no recurrence of the disease.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serial CT scanning",
+            "date": "9 months after surgery",
+            "findings": "Lung lesion had nearly resolved.",
+            "changes_over_time": "Patient clinically stable without evidence of disease recurrence."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Incision and drainage",
+            "date": "Not specified",
+            "findings": "Gross purulence was revealed during the procedure.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Endobronchial biopsy",
+            "date": "Not specified",
+            "findings": "Reactive squamous metaplasia with submucosal proliferation of macrophages; Michaelis–Guttmann bodies consistent with malacoplakia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transbronchial biopsy",
+            "date": "Not specified",
+            "findings": "Reactive squamous metaplasia with submucosal proliferation of macrophages, containing Michaelis–Guttmann bodies.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Surgical resection",
+            "date": "Not specified",
+            "findings": "Complete resection of the lesion was achieved according to subsequent CT scans.",
+            "changes_over_time": "At 6 months post-surgery, no recurrence of the contrast-enhancing lesion was observed."
+        },
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Presence of histiocytes and macrophages with Michaelis–Guttmann bodies.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "WBC Count",
+            "date": "Not specified",
+            "findings": "4800/L (76% neutrophils, 5% band forms, 13% lymphocytes, 3% monocytes, 3% eosinophils)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "33%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate (ESR)",
+            "date": "Not specified",
+            "findings": "100 mm/h",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bartonella IgG EIA",
+            "date": "Day 15",
+            "findings": "1120 EIA U (reference range, <12 EIA U); IgM antibody negative; to Bartonella henselae",
+            "changes_over_time": "Confirmed IgG seropositivity on follow-up"
+        },
+        {
+            "procedure_name": "EIA for Coxiella burnetii",
+            "date": "Day 17",
+            "findings": "Marked levels of IgG and IgM antibodies to Coxiella burnetii phases I and II (titers of IgG antibody to phases I and II, 1:16,192; titer of IgM antibody to phase I, 1:256; titer of IgM antibody to phase II, 1:16).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coxiella burnetii Antibody Testing",
+            "date": "Day 29",
+            "findings": "IgG antibody titers: Phase I 1:131,032, Phase II 1:16,384; IgM antibody titers: Phase I 1:256, Phase II 1:16",
+            "changes_over_time": "Titers of IgG changed from Phase II 1:65,536 to 1:16,384"
+        },
+        {
+            "procedure_name": "Serologic Testing for Rickettsia rickettsii",
+            "date": "Day 15",
+            "findings": "1:128",
+            "changes_over_time": "Decreased from 1:128 to 1:64"
+        },
+        {
+            "procedure_name": "Serologic Testing for Rickettsia rickettsii",
+            "date": "Day 29",
+            "findings": "1:64",
+            "changes_over_time": "Decreased from 1:128 to 1:64"
+        },
+        {
+            "procedure_name": "Serologic Testing for Ehrlichia chaffeensis",
+            "date": "Not specified",
+            "findings": "1:256 (no change over time)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serological Testing for Bartonella quintana",
+            "date": "Day 29",
+            "findings": "1:15,647",
+            "changes_over_time": "Increased from 1:512 on Day 15 to 1:15,647 on Day 29"
+        },
+        {
+            "procedure_name": "Serological Testing for Bartonella henselae",
+            "date": "Day 29",
+            "findings": "1:15,688",
+            "changes_over_time": "Increased from 1:8192 on Day 15 to 1:15,688 on Day 29"
+        },
+        {
+            "procedure_name": "Serological testing for pathogens",
+            "date": "Not specified",
+            "findings": "Seropositivity to a broad range of pathogens, including R. rickettsii, Ehrlichia chaffeensis, Bartonella quintana, B. henselae, and the agent of human granulocytic ehrlichiosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "severe aortic regurgitation, severe mitral regurgitation, and a well-seated mitral valve bioprosthesis without vegetations",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

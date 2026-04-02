@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Absolute Neutrophil Count",
+            "date": "Not specified",
+            "findings": "Day of admission: 2.3 x 10^9 cells/L; 48 hours later: 0.5 x 10^9 cells/L (indicating neutropenia). Less than 1.0 x 10^9 cells/L reported.",
+            "changes_over_time": "Dropped from 2.3 to 0.5 x 10^9 cells/L within 48 hours; indicated neutropenia with clinical presentation."
+        },
+        {
+            "procedure_name": "Anticardiolipin IgM Antibody and Plasma Serine IgM Levels",
+            "date": "Not specified",
+            "findings": "Anticardiolipin IgM levels low- to medium-positive; anticardiolipin IgM antibody elevated; plasma serine IgM levels elevated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Perinuclear Antineutrophil Cytoplasmic Antibody (P-ANCA)",
+            "date": "Not specified",
+            "findings": "Positive (titer 1:2560).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complement and Protein C and S Levels",
+            "date": "Not specified",
+            "findings": "Moderately low.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Small-vessel vasculitis with associated multiple intravascular thrombi consistent with leukocytoclastic vasculitis; organizing thrombi in small-caliber vessels associated with perivascular lymphocytic inflammatory cell infiltrates.",
+            "changes_over_time": "Skin lesions resolved spontaneously, and neutropenia was corrected by treatment with filgrastim."
+        }
+    ]
+}

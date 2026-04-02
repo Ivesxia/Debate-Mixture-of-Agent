@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT myelography",
+            "date": "Not specified",
+            "findings": "Opening pressure of 8 cm H2O and an extensive thoracic CSF leak.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Diffuse pachymeningeal enhancement and sagging of the brain.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Parietal homogenously enhancing dural-based mass consistent with meningioma.",
+            "changes_over_time": "MRI 6 months later showed the appearance of diffuse pachymeningeal enhancement."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "6 months later",
+            "findings": "Appearance of diffuse pachymeningeal enhancement.",
+            "changes_over_time": "Gradual resolution of the pachymeningeal enhancement observed in MRIs performed at 6 and 12 months later."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "12 months later",
+            "findings": "Not specified",
+            "changes_over_time": "Gradual resolution of the pachymeningeal enhancement."
+        },
+        {
+            "procedure_name": "Magnetic resonance myelography",
+            "date": "Not specified",
+            "findings": "Numerous large thoracic spinal meningeal diverticula.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Carotid ultrasonography",
+            "date": "Not specified",
+            "findings": "90% ipsilateral extracranial internal carotid artery stenosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar epidural blood patch",
+            "date": "Not specified",
+            "findings": "No improvement noted; postprocedural back pain resolved over a 10-day period.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

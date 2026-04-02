@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematologic Laboratory Data",
+            "date": "Not specified",
+            "findings": "Hematocrit 32.9%; white cells 2700 per mm^3; neutrophils 52%; lymphocytes 41%; monocytes 5%; eosinophils 11%; basophils not specified; platelets 285000 per mm^3; mean corpuscular volume 114 µm^3; prothrombin time normal; partial-thromboplastin time normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Chemical Values",
+            "date": "Not specified",
+            "findings": "Bilirubin (total) 5.0 mg/dl; bilirubin (conjugated) 0.5 mg/dl; total protein 8.1 g/dl; albumin 3.1 g/dl; globulin 5.0 g/dl; sodium 135 mmol/liter; potassium 5.2 mmol/liter; chloride not specified; carbon dioxide 26.7 mmol/liter; lactate dehydrogenase 1330 U/liter; total cholesterol 109 mg/dl; triglycerides 103 mg/dl.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Left ventricular ejection fraction 60 percent; right atrial mass size 4.3 by 3.1 cm; moderate pericardial effusion; trace-to-mild tricuspid insufficiency.",
+            "changes_over_time": "After chemotherapy, the mass decreased in size to 1.7 by 3.0 cm and no longer obstructed the tricuspid valve."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Four months before the main examination",
+            "findings": "Segmental left ventricular apical hypokinesis or akinesis; small pericardial effusion.",
+            "changes_over_time": "Showed a multilobular mass of echoes (4.3 by 3.1 cm) invading the tricuspid annulus and right ventricular free wall with moderate pericardial effusion three and a half months later."
+        },
+        {
+            "procedure_name": "Cardiac ultrasonographic examination",
+            "date": "Six months after initial visit",
+            "findings": "Segmental left ventricular apical hypokinesis or akinesis; hypokinetic areas in anterior and midseptal regions; echodense areas in the left ventricular apex indicative of trabeculations; left ventricular ejection fraction 60 percent; small circumferential pericardial effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Doppler ultrasonography",
+            "date": "Six weeks after new symptoms developed",
+            "findings": "Trace-to-mild tricuspid insufficiency; multilobular mass of echoes, 4.3 by 3.1 cm, invading the tricuspid annulus; segmental right ventricular dysfunction without dilatation; normal left ventricular cavity size; moderate pericardial effusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Large, lobulated, slightly oblong mass projecting into the right atrial cavity, with maximal diameter ranging from 5.9 to 7.0 cm, merging with myocardium of the right and left ventricles.",
+            "changes_over_time": "The mass appeared to protrude partially into the tricuspid orifice without thrombus formation."
+        },
+        {
+            "procedure_name": "Radionuclide scanning with technetium-99m–labeled sestamibi",
+            "date": "Not specified",
+            "findings": "Possible small, fixed, apical–inferior myocardial infarct surrounded by an area of mild ischemia; a small, posterobasal septal, nontransmural infarct with apical hypokinesis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Trans-thoracic echocardiography",
+            "date": "Eight weeks after the start of chemotherapy",
+            "findings": "The pedunculated, lobulated right atrial mass decreased in size to 1.7 by 3.0 cm, no longer obstructing the tricuspid valve; pericardium appeared free of disease; left ventricular ejection fraction 45 percent.",
+            "changes_over_time": "Ejection fraction decreased from 60 percent to 45 percent after chemotherapy."
+        },
+        {
+            "procedure_name": "Transesophageal echocardiography",
+            "date": "Eight weeks after start of chemotherapy",
+            "findings": "The right atrial mass had decreased in size to 1.7 by 3.0 cm; it still extended into the tricuspid valve but no longer obstructed it; pericardium appeared free of disease; ejection fraction decreased from 60 percent to 45 percent.",
+            "changes_over_time": "Size of tumor decreased post-chemotherapy, though ejection fraction decreased."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Normal rhythm with small inferior-lead Q waves of uncertain clinical significance and no acute changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transvenous endomyocardial biopsy",
+            "date": "Not specified",
+            "findings": "Dense infiltrate of large, atypical lymphoid cells with appearance of centroblasts and immunoblasts; tumor cells were CD20-positive and CD3-negative, consistent with B-cell lymphoma; approximately 95% of tumor cells were positive for Ki-67; findings consistent with aggressive B-cell non-Hodgkin's lymphoma and diffuse large-B-cell lymphoma; EBV-positive.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

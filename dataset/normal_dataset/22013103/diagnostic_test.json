@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "ACTH level measurement",
+            "date": "Not specified",
+            "findings": "Undetectable ACTH in all patients; undetectable ACTH concentrations, confirming ACTH deficiency.",
+            "changes_over_time": "Sequential measurements under basal or stimulated conditions showed consistent lack of response."
+        },
+        {
+            "procedure_name": "Cortisol level measurement",
+            "date": "Not specified",
+            "findings": "Cortisol was undetectable on several occasions, indicating cortisol deficiency; complete cortisol deficiency confirmed later.",
+            "changes_over_time": "Cortisol concentrations were low during hypoglycemic episodes and undeclared before hydrocortisone treatment; persistently low cortisol levels during hypoglycemic episodes."
+        },
+        {
+            "procedure_name": "IGF-I",
+            "date": "Not specified",
+            "findings": "Very low IGF-I level of 38 ng/ml at age 5 yr in one patient.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunological investigation",
+            "date": "Not specified",
+            "findings": "Low levels of IgG, IgA, and IgM, which were below normal ranges.",
+            "changes_over_time": "One patient developed slightly decreased levels of IgG, IgA, and IgM after five years."
+        },
+        {
+            "procedure_name": "Thyroid and Pituitary Antibody Assay",
+            "date": "Not specified",
+            "findings": "Negative results for antipituitary autoantibodies as well as thyroid antibodies.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic Testing for TPIT, LIF, IKAROS, EOS",
+            "date": "Not specified",
+            "findings": "No pathogenic allelic variation identified; normal coding sequence.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal pituitary MRI in patient A1; hypoplastic anterior pituitary and thin stalk in patient B1; hypoplastic anterior pituitary in patient C1; normal in patient C2; pituitary was either normal or hypoplastic; unremarkable MRI in one patient.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

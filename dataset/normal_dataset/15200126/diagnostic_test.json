@@ -1,0 +1,67 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "January 2003",
+            "findings": "The STN was localized on computerized tomography scans.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Yale–Brown Obsessive–Compulsive Scale",
+            "date": "1 Mo Preop",
+            "findings": "Score 32 (obsessions 15, compulsions 17).",
+            "changes_over_time": "OCD symptoms significantly improved from a score of 32 to 1 one month preoperatively to six months postoperatively."
+        },
+        {
+            "procedure_name": "Yale–Brown Obsessive–Compulsive Scale",
+            "date": "6 Mos Postop",
+            "findings": "Score 1 (obsessions 0, compulsions 1).",
+            "changes_over_time": "OCD symptoms significantly improved from a score of 32 to 1 one month preoperatively to six months postoperatively."
+        },
+        {
+            "procedure_name": "Unified Parkinson’s Disease Rating Scale (UPDRS) III",
+            "date": "1 Mo Preop",
+            "findings": "Score 29.",
+            "changes_over_time": "Motor symptoms of PD improved from a UPDRS III score of 29 to 7 at six months postoperatively."
+        },
+        {
+            "procedure_name": "Unified Parkinson’s Disease Rating Scale (UPDRS) III",
+            "date": "6 Mos Postop",
+            "findings": "Score 7.",
+            "changes_over_time": "Motor symptoms of PD improved from a UPDRS III score of 29 to 7 at six months postoperatively."
+        },
+        {
+            "procedure_name": "Unified Parkinson’s Disease Rating Scale (UPDRS) IV",
+            "date": "1 Mo Preop",
+            "findings": "Score 2.",
+            "changes_over_time": "Dyskinesias assessed by UPDRS IV improved from a score of 2 to 0 at six months postoperatively."
+        },
+        {
+            "procedure_name": "Unified Parkinson’s Disease Rating Scale (UPDRS) IV",
+            "date": "6 Mos Postop",
+            "findings": "Score 0.",
+            "changes_over_time": "Dyskinesias assessed by UPDRS IV improved from a score of 2 to 0 at six months postoperatively."
+        },
+        {
+            "procedure_name": "Cognitive assessments",
+            "date": "1 Mo Preop",
+            "findings": "Mattis score: 143. Frontal score: 47. Trail Making Test A: 43 secs. Trail Making Test B: 60 secs.",
+            "changes_over_time": "Cognitive function scores showed little significant change; however, the time on Trail Making Test A decreased while time on Test B increased."
+        },
+        {
+            "procedure_name": "Cognitive assessments",
+            "date": "6 Mos Postop",
+            "findings": "Mattis score: 141. Frontal score: 48. Trail Making Test A: 32 secs. Trail Making Test B: 85 secs.",
+            "changes_over_time": "Cognitive function scores showed little significant change; however, the time on Trail Making Test A decreased while time on Test B increased."
+        },
+        {
+            "procedure_name": "Bilateral Subthalamic Nucleus Stimulation",
+            "date": "January 2003",
+            "findings": "Symptoms of OCD began to improve 1 week after surgery; dramatic improvement in PD and OCD symptoms 6 months post-surgery. Preoperative Yale-Brown Obsessive-Compulsive Scale score was 32, which reduced to 1 postoperatively.",
+            "changes_over_time": "Motor and OCD symptoms improved dramatically after surgery. The improvements remained stable 1 year post-surgery; no additional antiparkinsonian drugs were administered."
+        }
+    ]
+}

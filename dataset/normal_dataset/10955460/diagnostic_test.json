@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "PCR-based HPV typing",
+            "date": "Not specified",
+            "findings": "HPV 11 DNA detected in both benign papillomas and invasive squamous cell carcinoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchial washing",
+            "date": "At age 22",
+            "findings": "Invasive squamous cell carcinoma identified.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiographs",
+            "date": "Not specified",
+            "findings": "Enlarging right upper lobe mass noted.",
+            "changes_over_time": "Continuing enlargement of the mass observed, which seemed to compress the right main bronchus."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "Blood glucose level was 140 mg/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete blood count and levels of electrolytes and glucose",
+            "date": "Not specified",
+            "findings": "All within normal ranges.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatine kinase",
+            "date": "Not specified",
+            "findings": "Rapid qualitative test of creatine kinase was borderline positive.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "Rapid qualitative test of troponin T was negative.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph of the chest",
+            "date": "Not specified",
+            "findings": "Endotracheal tube correctly placed; no obvious pulmonary lesions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the brain and cervical spine",
+            "date": "Not specified",
+            "findings": "No intracranial hemorrhage; no fracture of the skull or cervical spine; subgaleal hematoma over the left parietal bone.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of abdomen",
+            "date": "Not specified",
+            "findings": "Normal aorta; no sign of injury to the liver, kidneys, or spleen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Hypertrophic cardiomyopathy with asymmetric septal hypertrophy; normal systolic function; mild mitral regurgitation; no dynamic outflow obstruction.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "No provocable gradient across the outflow tract.",
+            "changes_over_time": "Study repeated two days later; peak outflow tract gradient at rest was 12 mm Hg, and with Valsalva maneuver it was 15 mm Hg, indicating no provocable gradient."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm, left ventricular hypertrophy, right bundle-branch block, ST-segment depression in leads I, V4, V5, and V6, T-wave inversion in leads I, aVL, and V4 to V6.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

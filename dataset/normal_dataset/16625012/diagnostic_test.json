@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal, with no increase in eosinophils.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Urea Nitrogen and Creatinine Levels",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Total Bilirubin",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Total Protein",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Albumin",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Aspartate Aminotransferase",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Alanine Aminotransferase",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Alkaline Phosphatase",
+            "date": "Not specified",
+            "findings": "Normal levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Glucose Level",
+            "date": "Not specified",
+            "findings": "133 mg/dL (7.4 mmol/L), outside normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "12 mm/hour, within normal range.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Induced sputum for smears and culture",
+            "date": "Not specified",
+            "findings": "First induced-sputum specimen was negative for acid-fast organisms. Culture became positive for M. tuberculosis complex on day 14.",
+            "changes_over_time": "The smear remained negative while the culture became positive, indicating progression to confirmed diagnosis of tuberculosis."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Three years earlier",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Opacity, 3.8 by 2.3 cm, in the posterior segment of the right lower lobe of the lung that abutted the pleura, contained air bronchograms, and was suggestive of cancer.",
+            "changes_over_time": "A CT scan obtained three years earlier had been normal. Follow-up CT scans showed the nodule decreased to 1.5 by 2.4 cm, then continued diminishing in size, and ultimately resolved. New nodules and thickening were noted three months later."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Three weeks after biopsy cancellation",
+            "findings": "Nodule in the right lower lobe had decreased further in size and was almost linear in configuration, consistent with a resolving inflammatory process.",
+            "changes_over_time": "The prior nodule decreased in size, showing improvement."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Three months later",
+            "findings": "Two new nodules, each 7 mm in diameter, one in the posterior basal segment of the right lower lobe and the other in the inferior right hilum; patchy parenchymal opacities and mild peribronchial thickening were present, suggestive of recurrent bronchopneumonia.",
+            "changes_over_time": "The original lesion had resolved, indicating progression to new nodules."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CT-guided needle biopsy",
+            "date": "Not specified",
+            "findings": "Scheduled CT-guided needle biopsy of the lung lesion was canceled because the lesion had decreased in size to 1.5 by 2.4 cm.",
+            "changes_over_time": "Lesion decreased in size from 3.8 by 2.3 cm to 1.5 by 2.4 cm."
+        },
+        {
+            "procedure_name": "Tuberculin skin test (PPD)",
+            "date": "Two days before final examination",
+            "findings": "Positive result with induration of 20 mm, later increased to 38 mm.",
+            "changes_over_time": "Induration increased from 20 mm to 38 mm."
+        }
+    ]
+}

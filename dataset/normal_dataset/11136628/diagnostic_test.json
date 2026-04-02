@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Pregnancy Test",
+            "date": "Not specified",
+            "findings": "Result was positive, indicating pregnancy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound Examination",
+            "date": "Not specified",
+            "findings": "Identified the baby's sex as male.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

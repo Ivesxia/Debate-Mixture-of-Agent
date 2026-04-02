@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Muscle Biopsy",
+            "date": "1991",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Function Tests",
+            "date": "1991",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatine Phosphokinase",
+            "date": "1991",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunoprotein Electrophoresis",
+            "date": "1991",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid Testing",
+            "date": "October 1998",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Metabolic Studies",
+            "date": "October 1998",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "1991",
+            "findings": "More prominent cortical atrophy than would be expected for the patient’s age.",
+            "changes_over_time": "Atrophy noted again in October 1998."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "October 1998",
+            "findings": "Remarkable for atrophy; atrophy consistent with previous findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FDG Positron Emission Tomography",
+            "date": "Not specified",
+            "findings": "Diffuse hypometabolism throughout the cortex; bilateral moderate to severe temporal and parietal cortical hypometabolism, worse on the left than the right hemisphere; hypometabolism of the visual cortex; diffuse hypometabolism including the visual occipital cortex; hypermetabolism of the putamen; marked bilateral hypermetabolism of the basal ganglia. Quantitative metrics: mean putamen-to-whole-brain ratio: 2.09; mean thalamus-to-whole-brain ratio: 1.80.",
+            "changes_over_time": "Hypometabolism of entire brain, including visual cortex and cerebellum; classically not seen in Alzheimer’s disease. Basal ganglia hypermetabolism noted, consistent with Parkinson-like symptoms."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalogram",
+            "date": "1991",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Nerve Conduction Studies",
+            "date": "1991",
+            "findings": "Normal findings",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neuropsychiatric Testing",
+            "date": "1991",
+            "findings": "Depression noted; no specific measurements given",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Spinal Puncture",
+            "date": "October 1998",
+            "findings": "Normal findings; within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

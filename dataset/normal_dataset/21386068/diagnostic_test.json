@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "D-dimer test",
+            "date": "4 weeks after discontinuation of anticoagulation",
+            "findings": "Elevated at 812 ng/mL after she had not taken warfarin for 4 weeks.",
+            "changes_over_time": "Remained elevated at this level when rechecked several months later."
+        },
+        {
+            "procedure_name": "Factor V Leiden and Prothrombin gene mutation testing",
+            "date": "Not specified",
+            "findings": "Negative for both Factor V Leiden and Prothrombin gene mutations.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lupus anticoagulant testing",
+            "date": "Not specified",
+            "findings": "Not detected.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cardiolipin antibodies test",
+            "date": "Not specified",
+            "findings": "Within normal limits.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Protein C, Protein S, and Antithrombin levels testing",
+            "date": "Several weeks after warfarin was discontinued",
+            "findings": "Functional levels of Protein C, Protein S, and Antithrombin were normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT angiography",
+            "date": "May 2008",
+            "findings": "Multiple emboli in bilateral subsegmental and segmental pulmonary arteries.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "May 2008",
+            "findings": "Thrombosis in the left peroneal vein.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "May 2008",
+            "findings": "Elevated right-sided filling pressures, hypokinesis of the right ventricle, and moderate pulmonary hypertension.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "No evidence of malignancy.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

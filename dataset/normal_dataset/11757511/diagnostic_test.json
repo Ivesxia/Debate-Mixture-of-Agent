@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Hematocrit (%): 41.8; White-cell count (per mm3): 7,300; Platelet count (per mm3): 104,000",
+            "changes_over_time": "Hematocrit (%): 41.8 to 38.2; White-cell count (per mm3): 7,300 to 8,700; Platelet count (per mm3): 104,000 to 167,000"
+        },
+        {
+            "procedure_name": "Blood Chemical Values",
+            "date": "Not specified",
+            "findings": "Bilirubin (mg/dl): 1.4 total, 0.6 conjugated; Aspartate aminotransferase (U/liter): 98; Alanine aminotransferase (U/liter): 87; Creatinine (mg/dl): Not specified",
+            "changes_over_time": "Bilirubin: 1.4 to 1.9 (total); 0.6 to 1.1 (conjugated); Aspartate aminotransferase (U/liter): 98 to 155 to 62; Alanine aminotransferase (U/liter): 87 to 142 to 71"
+        },
+        {
+            "procedure_name": "Serologic test for Ehrlichia",
+            "date": "One day before admission",
+            "findings": "IgM antibody level: 2.2 U (normal level, < 1); IgG antibody level: 5.2 U (normal level, < 1)",
+            "changes_over_time": "IgM antibody level: 2.2 U to > 11.4 U; IgG antibody level: 5.2 U to 15.5 U; Three weeks later, levels showed increased IgM greater than 11.4 U and IgG 15.5 U, indicating recent infection by human granulocytic ehrlichia."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "No abnormalities except for the presence of tiny pleural effusions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeated chest radiograph",
+            "date": "Not specified",
+            "findings": "Increased interstitial markings with air-space opacities in the middle and lower regions of both lungs.",
+            "changes_over_time": "Progression from normal findings to increased interstitial markings and air-space opacities."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Patchy interstitial opacities and air-space opacities in the middle and lower regions of both lungs and small, bilateral pleural effusions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Second hospital day",
+            "findings": "Moderate pleural effusions, a small pericardial effusion, and patchy air-space opacities in the lower lobes, the lingula, and the right upper lobe, suggesting pneumonia and basilar atelectasis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Repeated thoracic CT scan",
+            "date": "Not specified",
+            "findings": "Same bilateral pleural effusions, small pericardial effusion, and right-upper-lobe and lingular opacities; basilar atelectasis slightly improved.",
+            "changes_over_time": "Slight improvement in basilar atelectasis."
+        },
+        {
+            "procedure_name": "CT scan of the head",
+            "date": "Not specified",
+            "findings": "Periventricular areas of low attenuation, consistent with small-vessel disease, and generalized prominence of the ventricles, sulci, and subarachnoid spaces, suggestive of moderate atrophy.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Atrial fibrillation at a ventricular rate of 130 beats per minute, without evidence of ischemic changes.",
+            "changes_over_time": "The ECG later revealed atrial fibrillation at a ventricular rate of 100 beats per minute, without evidence of myocardial infarction."
+        },
+        {
+            "procedure_name": "Stress test",
+            "date": "Eighth hospital day",
+            "findings": "Normal rhythm while at rest, with atrial premature beats and nonspecific ST-segment and T-wave abnormalities.",
+            "changes_over_time": "At a deliberately submaximal work load, no evidence of ischemia or infarction was seen."
+        }
+    ]
+}

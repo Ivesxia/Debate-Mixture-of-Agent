@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coagulation Profile",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) of the Brain",
+            "date": "Not specified",
+            "findings": "Acute left subdural hematoma in patient 1; simple parietal skull fracture and small acute subdural hemorrhage (described as underlying) in patient 2; small acute subdural hematoma over the convexities and falx in patient 3. Demonstrated subdural hematoma in all patients; in one patient, a simple parietal skull fracture was noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skeletal Survey",
+            "date": "Not specified",
+            "findings": "Patient 1: abnormalities consistent with Osteogenesis Imperfecta (OI) and a healing nondisplaced oblique fracture of the distal left tibia and each ulna. Patient 2: generalized osteopenia; left posterior rib described as healed or healing; femur fractures; previous fractures. Patient 3: normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmologic Examination",
+            "date": "Not specified",
+            "findings": "Retinal hemorrhages were present in all children: multiple large flame-shaped, dot blot, and preretinal hemorrhages in one; vitreous and retinal hemorrhages in another; and scattered intraretinal hemorrhages in the third.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

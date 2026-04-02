@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urine drug screen",
+            "date": "Not specified",
+            "findings": "Positive for amphetamines; attributed to medications in cousin's medicine cabinet.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Psychiatric Evaluation",
+            "date": "Not specified",
+            "findings": "Diagnosis of major depressive disorder, recurrent, severe without psychotic features, and cannabis dependence",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Citalopram Prescription",
+            "date": "Not specified",
+            "findings": "20 mg/day prescribed",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

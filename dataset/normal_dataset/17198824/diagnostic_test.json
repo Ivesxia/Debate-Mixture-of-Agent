@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histology",
+            "date": "Not specified",
+            "findings": "Fewer elastic lamellae, fewer and shorter structures in the aortic wall.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "February 2004",
+            "findings": "Aortic annulus, sinus portion of the ascending aorta, sinotubular junction, and ascending aorta measured 25, 38, 27, and 30 mm, respectively.",
+            "changes_over_time": "In January 2005, progressive dilation in the sinus portion and sinotubular junction was observed (44 mm and 29 mm, respectively)."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "March 2005",
+            "findings": "Further dilation of aortic sinus from 44 to 48 mm with moderate aortic valve incompetence.",
+            "changes_over_time": "Progressive dilation observed from previous measurements in January 2005."
+        },
+        {
+            "procedure_name": "Aortic angiography",
+            "date": "March 2005",
+            "findings": "Confirmed echocardiographic data.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "March 2005",
+            "findings": "Dilation of the aortic sinus tract and aneurysm of the right pulmonary artery; narrowing of the descending aorta.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Doppler ultrasonography",
+            "date": "March 2005",
+            "findings": "Extreme narrowing and tortuosity of the arteries observed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Doppler ultrasonography",
+            "date": "Not specified",
+            "findings": "Extreme narrowing and tortuosity of the arteries observed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "One year after surgery (exact date not specified)",
+            "findings": "Aortic valve function is perfect.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,67 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Abnormal vessels between bone trabeculae; no signs of mitosis; compatible with benign vertebral hemangiomas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histological examination of thyroid specimen",
+            "date": "Not specified",
+            "findings": "Presence of a nodule 3.5 cm in diameter consistent with follicular carcinoma with minimal invasion.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Plain radiographs",
+            "date": "3 years before the onset of paraparesis",
+            "findings": "Normal findings.",
+            "changes_over_time": "Review revealed signs of vertebral hemangiomas (honeycomb aspect of the vertebral body) present at levels T6–7 and L-5; signs had already been present at these levels."
+        },
+        {
+            "procedure_name": "Cerebral MR imaging",
+            "date": "6 days before admission",
+            "findings": "Normal; did not show any signs of Lhermitte–Duclos disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar MR imaging",
+            "date": "Not specified",
+            "findings": "Lesion involving the vertebral body of L-5 with anterior compression of the cauda equina.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EMERGENCY cervicodorsal MR imaging",
+            "date": "Not specified",
+            "findings": "Lesions at multiple levels involving the vertebral bodies of C-6 and T-2; less extensive involvement at T-3 and T-4; severe involvement at T-6 and T-7 with spinal cord compression.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI) of the spine",
+            "date": "6 days before admission",
+            "findings": "Vertebral hemangiomas at multiple levels with stenosis and compression maximal at level T5–6.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiographic study",
+            "date": "2 days after surgery",
+            "findings": "Vascularized lesions of the vertebral body at the C-6 and T-2 levels, T5–8 levels, and L-5 level; confirmed multiple vertebral hemangiomas.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "8 days after surgery",
+            "findings": "Good decompression of the spinal cord at the T5–7 level; confirmed good decompression.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the spine",
+            "date": "15 months after surgery",
+            "findings": "Lesions were stable; spinal cord compression at C-6 and L-5 levels almost completely eliminated.",
+            "changes_over_time": "Indication of improvement compared to previous levels; slight regression of the cervical and lumbar hemangiomas; stability of the hemangioma at T-6; no progression of thoracic vertebral hemangioma."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,36 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Coagulation parameters test",
+            "date": "Not specified",
+            "findings": "Bilirubin level: 314 mmol/L (reference range, 0–20 mmol/L); Alanine aminotransferase: 87.5 mkat/L (reference range, 0–0.8 mkat/L); Prothrombin time: 21.3 s (reference range, 10.9–15.3 s); International normalized ratio: 1.85 (reference range, 0.80–1.20); D-dimer: 1380.0 ng/mL (reference range, 0–250 ng/mL); Antithrombin III level: 31% (reference range, 81%–130%).",
+            "changes_over_time": "Biochemical and coagulation test results were normal 5 weeks later."
+        },
+        {
+            "procedure_name": "Hepatitis B Surface Antigen Test",
+            "date": "1 month after lamivudine therapy started",
+            "findings": "Undetectable",
+            "changes_over_time": "Biochemical and coagulation test results were normal 5 weeks after initial therapy."
+        },
+        {
+            "procedure_name": "Hepatitis B surface antigen test",
+            "date": "2 months after treatment",
+            "findings": "Hepatitis B surface antigen was undetectable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Seroconversion test for hepatitis B e antigen",
+            "date": "11th day of lamivudine therapy",
+            "findings": "Seroconversion to antibody against hepatitis B e antigen was recorded.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MTHFR gene mutation test",
+            "date": "Not specified",
+            "findings": "Two mutations (C677T and A1298C) in the gene for methylenetetrahydrofolate reductase (MTHFR) were detected.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

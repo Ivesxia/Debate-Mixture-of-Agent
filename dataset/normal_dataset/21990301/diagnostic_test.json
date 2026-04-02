@@ -1,0 +1,55 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "26%",
+            "changes_over_time": "Decreased from low 30s to 26% over time."
+        },
+        {
+            "procedure_name": "Mean Corpuscular Volume (MCV)",
+            "date": "Not specified",
+            "findings": "78 fL",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ferritin",
+            "date": "Not specified",
+            "findings": "7.2 ng/mL (low)",
+            "changes_over_time": "Iron level increased into the normal range with supplementation."
+        },
+        {
+            "procedure_name": "Tissue Transglutaminase (tTG) IgA",
+            "date": "Not specified",
+            "findings": "Normal tissue transglutaminase (tTG) IgA level at 14 units (reference range, 0-19).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anti-Deamidated Gliadin Peptide (DGP)",
+            "date": "Not specified",
+            "findings": "Elevated anti-deamidated gliadin peptide (DGP) level (IgA/IgG) at 104 units (reference range, 0-19).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "endoscopy",
+            "date": "Not specified",
+            "findings": "villous shortening and an increased number of intraepithelial lymphocytes, consistent with celiac disease; biopsy taken showed villous shortening and increased intraepithelial lymphocytes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "colonoscopy",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Villous shortening and an increased number of intraepithelial lymphocytes, consistent with celiac disease.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

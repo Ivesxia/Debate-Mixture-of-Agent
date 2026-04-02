@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-hour urine collection",
+            "date": "8 months earlier",
+            "findings": "Albumin level of 3.6 mg per liter (reference range, 0 to 15)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "On Admission",
+            "findings": "Hematocrit 23.8%, Hemoglobin 7.6 g/dL",
+            "changes_over_time": "Hematocrit decreased from 36.2% (3 months earlier) to 23.8% on admission."
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "On Admission",
+            "findings": "Creatinine level of 10 mg/dL (884 μmol/L)",
+            "changes_over_time": "Creatinine rose from 0.91 mg/dL (8 months earlier) to 10 mg/dL on admission."
+        },
+        {
+            "procedure_name": "Serum Erythropoietin",
+            "date": "On Admission",
+            "findings": "Erythropoietin level was 11.4 mIU/mL (reference range, 4.1 to 19.5 for persons with a normal hematocrit and hemoglobin)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "On Admission",
+            "findings": "Mild proteinuria with a few red and white cells, normoglycemic glycosuria, elevated sodium excretion.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "On Admission",
+            "findings": "Normal, with no free air under the diaphragm.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed tomographic scan of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Irregularity in the wall of the rectum but otherwise normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiographic survey of the skeleton",
+            "date": "Not specified",
+            "findings": "No lytic or blastic lesions.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Renal biopsy",
+            "date": "6th day of hospitalization",
+            "findings": "Acute and chronic tubular interstitial nephritis, involving 60% of the biopsy specimen.",
+            "changes_over_time": "Original biopsy showed evidence of tubulointerstitial nephritis."
+        },
+        {
+            "procedure_name": "Follow-up renal biopsy",
+            "date": "Not specified (subsequent biopsy conducted approximately 60 days after initial presentation)",
+            "findings": "Follow-up biopsy showed chronic, active tubulointerstitial nephritis with an increase in fibrosis involving approximately 80% of the interstitium.",
+            "changes_over_time": "Initial biopsy showed acute and chronic tubulointerstitial nephritis involving 60% of the biopsy specimen."
+        },
+        {
+            "procedure_name": "Follow-up renal biopsy",
+            "date": "Approximately 17 months after initial diagnosis",
+            "findings": "Chronically active tubulointerstitial nephritis with increased fibrosis (approximately 80% of the interstitium).",
+            "changes_over_time": "Progression in interstitial fibrosis. Creatinine level declined to 3.4 mg/dL after treatment but later plateaued and began to rise again."
+        },
+        {
+            "procedure_name": "Biopsy of abdominal subcutaneous fat",
+            "date": "6th day of hospitalization",
+            "findings": "Pathological examination with Congo red staining showed no evidence of amyloid.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ophthalmologic examination",
+            "date": "After initial biopsy",
+            "findings": "Anterior uveitis, more severe on the left than the right.",
+            "changes_over_time": "Condition was addressed with topical prednisolone and intravenous methylprednisolone, leading to improvement."
+        }
+    ]
+}

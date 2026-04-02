@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Glucose level",
+            "date": "September 2006",
+            "findings": "70 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin A1c",
+            "date": "September 2006",
+            "findings": "5.4%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemoglobin level",
+            "date": "September 2006",
+            "findings": "8.8 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Iron level",
+            "date": "September 2006",
+            "findings": "19 µg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ferritin level",
+            "date": "September 2006",
+            "findings": "1.8 ng/mL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Measurement of creatinine clearance and urinary protein excretion",
+            "date": "Not specified",
+            "findings": "Recommended to rule out nephropathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Baseline electrocardiogram recommended.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dilated retinal examination",
+            "date": "Not specified",
+            "findings": "Recommended to rule out diabetic retinopathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stress testing (Electrocardiogram or echocardiogram)",
+            "date": "Not specified",
+            "findings": "Recommended if baseline ECG is abnormal or if there is evidence of vascular disease.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

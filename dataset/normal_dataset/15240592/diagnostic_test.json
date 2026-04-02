@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Baseline gonadotropin secretion assessment",
+            "date": "Not specified",
+            "findings": "LH levels ranged from 1.3 – 2.3 IU/liter, mean LH 1.78 IU/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "GnRH stimulation test",
+            "date": "Age 22",
+            "findings": "Induced a marked increase in LH (baseline: 0.9 IU/liter; peak: 19.3 IU/liter at 30 min) and FSH (baseline: 3.8 IU/liter; peak: 20.9 IU/liter at 60 min).",
+            "changes_over_time": "At age 22, the patient responded to pulsatile GnRH with increased levels of LH and FSH."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Normal hypothalamic-pituitary region.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CloMiphene citrate challenge test",
+            "date": "Age 16",
+            "findings": "Demonstrated no increase in LH, FSH, or estradiol levels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Pulsatile GnRH therapy",
+            "date": "Age 26",
+            "findings": "Failed to normalize LH/FSH ratio; with doses ranging from 75 to 500 ng/kg, resulted in increased follicle size but inadequate estradiol rise and absence of ovulation. Hormonal responses by dose: At 75 ng/kg: LH 0.31 IU/liter, FSH 24 IU/liter; At 100 ng/kg: LH 0.42 IU/liter, FSH 13 IU/liter; At 150 ng/kg: Peak estradiol 256 pg/ml; At 250 ng/kg: LH 0.53 IU/liter; At 500 ng/kg: LH 0.64 IU/liter, Peak estradiol 126 pg/ml.",
+            "changes_over_time": "At doses of 100 ng/kg, 150 ng/kg, and 250 ng/kg, partial follicular development occurred, but estradiol remained low and failed to induce ovulation. Increase in LH and FSH responses was observed at increased doses of GnRH, but LH levels remained low compared to IHH controls."
+        }
+    ]
+}

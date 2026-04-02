@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HIV-1 RNA load (plasma HIV-1 RNA level determination)",
+            "date": "August 2000",
+            "findings": "Plasma HIV-1 RNA levels before therapy began ranged from approximately 561.2 to undetectable copies/mL. Plasma HIV-1 RNA levels before therapy began also were reported to range from approximately 100,000 to several million copies/mL.",
+            "changes_over_time": "After 6 months (day 200) of STI-based treatment, all 3 children had a several-log-fold reduction in plasma HIV-1 RNA levels. After 14 months (day 410), levels remained less than pretreatment levels in 2 of 3 children; an increase in the virus load in subject 3 was noted."
+        },
+        {
+            "procedure_name": "CD4 T cell quantification",
+            "date": "August 2000",
+            "findings": "CD4 T lymphocyte counts were low before treatment, including initial counts of less than 20 cells/mL.",
+            "changes_over_time": "A sustained increase of 18 CD4+ T lymphocytes/mL per month was observed after initiation of therapy over the next 14 months."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Structured Treatment Interruption (STI) regimen",
+            "date": "Not specified",
+            "findings": "After 6 months of STI-based treatment, all 3 children had a several-log-fold reduction in the plasma HIV-1 RNA level. After 14 months, these values remained less than pretreatment levels in 2 of 3 children, and a sustained increase in CD4+ T lymphocytes was observed at a rate of 18 cells/mL per month.",
+            "changes_over_time": "No clinically significant adverse events were noted. During the 14 months after the initiation of therapy, the children were seen fewer times for sick visits, and there were no documented CDC C3 opportunistic infections. The most recent evaluation after 26 months revealed regular school attendance and fewer missed days due to illness."
+        }
+    ]
+}

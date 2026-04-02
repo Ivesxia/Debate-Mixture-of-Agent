@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Growth Hormone (GH)",
+            "date": "At diagnosis",
+            "findings": "9.0 /H9262g/liter",
+            "changes_over_time": "6.2 after surgery, 6.3 after octreotide LAR 20 mg, 6.5 after octreotide LAR 30 mg, 4.1 after cabergoline"
+        },
+        {
+            "procedure_name": "Insulin",
+            "date": "At diagnosis",
+            "findings": "8.4 /H9262U/mliter",
+            "changes_over_time": "6.1 after surgery, 7.2 after octreotide LAR 20 mg, 6.1 after octreotide LAR 30 mg, 9.4 after cabergoline"
+        },
+        {
+            "procedure_name": "Insulin (OGTT)",
+            "date": "At diagnosis",
+            "findings": "6.8",
+            "changes_over_time": "7.6 after surgery"
+        },
+        {
+            "procedure_name": "IGF-1",
+            "date": "At diagnosis",
+            "findings": "128 nmol/liter",
+            "changes_over_time": "84 nmol/liter after surgery, 80 nmol/liter after octreotide LAR 20 mg, 114 nmol/liter after octreotide LAR 30 mg, 48 nmol/liter after cabergoline"
+        },
+        {
+            "procedure_name": "Hormonal Determinations",
+            "date": "Not specified",
+            "findings": "No changes in serum insulin concentrations during treatment.",
+            "changes_over_time": "Serum insulin levels were 5196 /H9262 U/min pre-therapy and 4743 /H9262 U/min during therapy."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "1997",
+            "findings": "10-mm pituitary adenoma.",
+            "changes_over_time": "No shrinkage of the tumor remnant was observed at magnetic resonance imaging after 6 months of therapy."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pituitary Surgery",
+            "date": "1997",
+            "findings": "Partial removal of a 10-mm pituitary adenoma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Somatostatin analog therapy (Octreotide LAR)",
+            "date": "Not specified",
+            "findings": "Initially treated with 20 mg every 28 days for 6 months, then increased to 30 mg; no reduction in GH or IGF-I levels and no tumor shrinkage observed.",
+            "changes_over_time": "No modifications of GH and IGF-I levels during treatment, and after 6 months, no shrinkage of the tumor remnant was observed."
+        },
+        {
+            "procedure_name": "Cabergoline Treatment",
+            "date": "Not specified",
+            "findings": "Cleared reduction of GH and IGF-I levels.",
+            "changes_over_time": "Reduction of GH and IGF-I levels after 6 months at the dose of 3 mg/week."
+        }
+    ]
+}

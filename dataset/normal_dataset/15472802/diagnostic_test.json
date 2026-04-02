@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Sputum Microscopy",
+            "date": "December 2000",
+            "findings": "Positive for acid-fast bacilli.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sputum Culture",
+            "date": "December 2000",
+            "findings": "Positive for M. bovis resistant to isoniazid, rifampin, pyrazinamide, ethambutol, streptomycin, para-aminosalicylic acid, clarithromycin, cycloserine, ethionamide, ofloxacin, capreomycin, and amikacin.",
+            "changes_over_time": "Six weeks later, Löwenstein culture of a sputum specimen was negative for mycobacteria."
+        },
+        {
+            "procedure_name": "Löwenstein Culture",
+            "date": "6 weeks after December 2000",
+            "findings": "Negative for mycobacteria.",
+            "changes_over_time": "Demonstrated a change from positive to negative."
+        },
+        {
+            "procedure_name": "Hematologic Analysis",
+            "date": "February 2002",
+            "findings": "Hematocrit: 31%, Mean corpuscular volume: 86 mm3, WBC count: 5300 cells/mm3 (68% neutrophils, 26% lymphocytes, and 6% monocytes), Platelet count: 291,000 cells/mm3.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "December 2000",
+            "findings": "Cavitary infiltrate (2 cm in diameter) in the left upper lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "February 2002",
+            "findings": "Nodule measuring 3 cm in diameter in the left upper lobe without lymphadenopathy and a low-attenuation image measuring 9 cm in diameter suggestive of a purulent collection in the thoracic wall.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "February 2002",
+            "findings": "Revealing a purulent collection in the thoracic wall.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thoracic Mass Puncture",
+            "date": "February 2002",
+            "findings": "Ziehl-Nielsen staining revealed M. bovis.",
+            "changes_over_time": "The same M. bovis strain was isolated at baseline."
+        },
+        {
+            "procedure_name": "Surgical Resection",
+            "date": "February 2002",
+            "findings": "Underwent surgical resection of the lung nodule (posterior segmentectomy) and the thoracic mass.",
+            "changes_over_time": "No clinical or radiological signs of relapse during the 20 months after discharge."
+        }
+    ]
+}

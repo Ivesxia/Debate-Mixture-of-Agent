@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA sequencing",
+            "date": "Not specified",
+            "findings": "A missense mutation, Arg531Gly, was identified in all affected individuals but was absent in 150 unrelated individuals.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "2D echocardiography",
+            "date": "Not specified",
+            "findings": "Normal left ventricular (LV) function, interventricular septal thickness of 9 mm, and maximal LV free wall thickness of 11 mm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "2D echocardiography",
+            "date": "Recent",
+            "findings": "Normal left ventricular (LV) function, interventricular septal thickness of 9 mm, and maximal LV free wall thickness of 11 mm.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "Resting ECG noted at age 2; Preexcited atrial fibrillation at age 10.",
+            "findings": "Ventricular preexcitation diagnosed on the basis of a short PR interval and widened QRS interval. Thresholds reported as short PR interval (<120 ms) and widened QRS interval (>110 ms).",
+            "changes_over_time": "Paroxysms of atrial fibrillation were observed with progression leading to high-grade conduction disease."
+        }
+    ]
+}

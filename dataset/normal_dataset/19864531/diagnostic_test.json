@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "11.2 /H11003109/L (normal range, 4.5–10.8 /H11003109/L); otherwise, the results were unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C1 Esterase Inhibitor Level Test",
+            "date": "Not specified",
+            "findings": "Functional C1 esterase inhibitor level of 27% (normal level is more than 30%)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Intravenous Contrast Material–Enhanced CT of the Abdomen and Pelvis",
+            "date": "Not specified",
+            "findings": "Diffuse circumferential thickening of the gastric antrum and all segments of the duodenum with marked 1.0–1.5-cm thickening and low attenuation in the submucosa, compatible with edema; dilated loops of proximal jejunum; adjacent fat stranding and inflammatory changes surrounding the descending and transverse duodenum; no abnormally enlarged lymph nodes.",
+            "changes_over_time": "Axial contrast-enhanced CT performed at the level of the transverse duodenum in 2005 revealed no duodenal thickening or inflammatory change. Two months before the current image, there was mild diffuse thickening of the transverse duodenum. Compared to prior CT images taken in January and March 2005, the current examination revealed increased and more extensive edematous thickening of the small bowel and gastric antrum."
+        }
+    ],
+    "other_examinations": []
+}

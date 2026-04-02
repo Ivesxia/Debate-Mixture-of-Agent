@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood lead concentration",
+            "date": "Not specified",
+            "findings": "9.4 µmol/L; also reported as 9.4 µgmol/L.",
+            "changes_over_time": "Serum lead concentration returned to normal after chelation; also described as after chelation therapy."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral computed tomography",
+            "date": "Not specified",
+            "findings": "Oedema in the posterior fossa; suspected cerebellar tumour.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cerebral magnetic resonance",
+            "date": "Not specified",
+            "findings": "Severe cerebellar oedema, herniation of cerebellar tonsils through the foramen magnum, compression of the fourth ventricle, and secondary supratentorial hydrocephaly; no tumour visible.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography",
+            "date": "Not specified",
+            "findings": "Absence of signal flow in the straight sinus.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plain abdominal radiograph",
+            "date": "Not specified",
+            "findings": "Not done.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ventriculostomy",
+            "date": "Not specified",
+            "findings": "Performed to manage severe cerebellar oedema and herniation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "gastro-oesophageal fibroscopy",
+            "date": "10 days later",
+            "findings": "Two ulcers in the oesophagus and several metallic foreign bodies in the gastric antrum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "sural nerve biopsy",
+            "date": "Not specified",
+            "findings": "Predominantly motor axonal polyneuropathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "nerve conduction studies",
+            "date": "Not specified",
+            "findings": "Predominantly motor axonal polyneuropathy.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hematocrit: 33% (suggestive of anemia of chronic disease); Platelet count: 157,000/µL; White blood cell count: 7900/µL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolyte Levels",
+            "date": "Not specified",
+            "findings": "Normal electrolyte levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Urea Nitrogen",
+            "date": "Not specified",
+            "findings": "15 mg/dL (5.35 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Creatinine",
+            "date": "Not specified",
+            "findings": "1.1 mg/dL (97.24 µmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Albumin",
+            "date": "Not specified",
+            "findings": "4.1 g/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Carcinoembryonic Antigen",
+            "date": "Not specified",
+            "findings": "11 ng/mL (normal values 0-4)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Hyperinflation with flattening of the diaphragms; mediastinal clips and sternotomy sutures.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "December 2005",
+            "findings": "Malignant-appearing, friable infiltrative sigmoid mass.",
+            "changes_over_time": "Previous routine colonoscopy in 2001 revealed only 2 small polyps."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "2004",
+            "findings": "Mild biventricular hypertrophy with preserved ventricular function and no wall motion abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MIBI Stress Test",
+            "date": "2001",
+            "findings": "Mild, reversible defects in the inferior wall and inferior portion of the apex and anterior wall.",
+            "changes_over_time": "Clinically stable since 2001 without change in infrequent angina."
+        },
+        {
+            "procedure_name": "Spirometry",
+            "date": "September 14, 2004",
+            "findings": "FVC: 3.90 L (91% predicted); FEV1: 1.30 L (44% predicted); MMF: 0.43 L/sec (15% predicted); FEV1/FVC: 33",
+            "changes_over_time": "Fluctuated minimally without significant trends."
+        },
+        {
+            "procedure_name": "Spirometry",
+            "date": "January 24, 2006",
+            "findings": "FVC: 4.22 L (101% predicted); FEV1: 1.34 L (47% predicted); MMF: 0.33 L/sec (12% predicted); FEV1/FVC: 32",
+            "changes_over_time": "Fluctuated minimally without significant trends."
+        }
+    ]
+}

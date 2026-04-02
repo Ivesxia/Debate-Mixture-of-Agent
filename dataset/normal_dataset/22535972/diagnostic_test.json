@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "TSH",
+            "date": "At birth",
+            "findings": "Normal TSH level was noted at birth.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "TSH",
+            "date": "At age 21",
+            "findings": "TSH was 160 U/ml (also reported as 160 /H9262U/ml).",
+            "changes_over_time": "TSH levels showed severe hypothyroidism at 17–21 years, previously normal at birth."
+        },
+        {
+            "procedure_name": "free T4",
+            "date": "At birth",
+            "findings": "Free T4 levels were normal at birth.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "free T4",
+            "date": "At 17–21 years",
+            "findings": "Free T4 was 10.5 ng/dl; normal levels at birth.",
+            "changes_over_time": "Free T4 levels indicative of severe hypothyroidism at 17–21 years; normal at birth."
+        },
+        {
+            "procedure_name": "free T4",
+            "date": "At age 21",
+            "findings": "Free T4 was 0.5 ng/dl after a period of missed follow-ups.",
+            "changes_over_time": "Observed deterioration in thyroid function over time, correlating with missed treatment compliance."
+        },
+        {
+            "procedure_name": "Urinary MIT and DIT levels",
+            "date": "Not specified",
+            "findings": "Elevated monoiodotyrosine (MIT) and diiodotyrosine (DIT) excretion in the homozygous sister compared to heterozygous siblings and controls.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary iodine measurements",
+            "date": "Not specified",
+            "findings": "Urinary iodine levels were normal for the Moroccan population living in Brussels.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Thyroid ultrasonography",
+            "date": "Not specified",
+            "findings": "Multinodular goiter with estimated volume of both lobes at 59 ml each (index case).",
+            "changes_over_time": "Thyroid volume increased from 59 ml (each lobe) to 92 ml (left) and 133 ml (right) after a break from treatment; later estimated at 235 ml (right) and 224 ml (left) at the last assessment."
+        },
+        {
+            "procedure_name": "Thyroid ultrasonography",
+            "date": "At 17–21 years",
+            "findings": "Left lobe volume at 92 ml and right lobe volume at 133 ml.",
+            "changes_over_time": "Increased size of the goiter observed, with a subsequent volume estimation of 235 ml for the right lobe and 224 ml for the left lobe at the last assessment."
+        },
+        {
+            "procedure_name": "Thyroid CT",
+            "date": "At 24 years",
+            "findings": "Volume estimated by CT was 235 ml for the right lobe and 224 ml for the left lobe.",
+            "changes_over_time": "Increase in lobe volume noted from 17–21 years to 24 years."
+        },
+        {
+            "procedure_name": "Technetium-99m scan",
+            "date": "Not specified",
+            "findings": "Several cold nodules.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "123I thyroid scan",
+            "date": "Not specified",
+            "findings": "Heterogeneous uptake indicative of multinodular goiter; uptake was calculated at 43% after 3 hours.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Iodine perchlorate discharge test",
+            "date": "Not specified",
+            "findings": "Negative discharge indicating that organification was not impaired.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

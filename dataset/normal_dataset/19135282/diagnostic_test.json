@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood culture",
+            "date": "August 2007",
+            "findings": "Klebsiella pneumoniae, hypermucoviscous strain, resistant only to ampicillin.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "March 2008",
+            "findings": "Klebsiella pneumoniae, hypermucoviscous, resistant only to ampicillin, genotype magA negative and rmpA positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood culture and liver abscess drainage culture",
+            "date": "April 2008",
+            "findings": "Klebsiella pneumoniae, hypermucoviscous, both rmpA and magA positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT-guided liver abscess drainage culture",
+            "date": "May 2008",
+            "findings": "Klebsiella pneumoniae, hypermucoviscous, magA negative and rmpA positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Showed pyuria and bacteruria.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Chemistry Tests",
+            "date": "Not specified",
+            "findings": "Revealed diabetic ketoacidosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "March 2008",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "March 2008",
+            "findings": "Pyelonephritis, renal vein thrombosis, left-lung lower lobe consolidation and effusion",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal CT",
+            "date": "April 2008",
+            "findings": "Fluid collection in the liver",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal CT",
+            "date": "May 2008",
+            "findings": "Large fluid collection in the liver, cholelithiasis, and biliary duct dilatation",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "May 2008",
+            "findings": "Gallstones, small pericholecystic fluid, sonographic Murphy’s sign",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "String test",
+            "date": "Not specified",
+            "findings": "Positive string test indicating hypermucoviscous phenotype.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

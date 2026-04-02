@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histological examination",
+            "date": "Not specified",
+            "findings": "Features characteristic of meningioma with infiltration of soft tissues, moderate nuclear atypia, mitotic figures, and areas of necrosis.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Heterogeneously enhancing T1–3 extramedullary lesion, eccentric to the left, with dumbell-like extension out of the neural foramina at T-1 and T-2, encasing the left subclavian artery and brachial plexus, extending locally into the apex of the left lung; multilobular T-2 hyperintense heterogeneously enhancing mass filling the left hemithorax, encasing the left subclavian artery and brachial plexus, and involving the left supraclavicular fossa.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Multilobular T-2 hyperintense heterogeneously enhancing mass that filled the left hemithorax, extended superiorly to encase the left subclavian artery and brachial plexus, involved the left supraclavicular fossa, extending from C-6 to T-2, displacing the trachea and mediastinum to the right with massive compression of the left lung.",
+            "changes_over_time": "Tumor continued to enlarge despite chemotherapy and radiotherapy."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Demonstrated no intracranial disease other than an incidental small left posterior fossa arachnoid cyst.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Radiotherapy",
+            "date": "Not specified",
+            "findings": "Total dose of 4500 rads in 25 fractions administered to the left brachial plexus and C3–T3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chemotherapy (Ifosfamide with Mesna and Interferon Alpha therapy)",
+            "date": "Not specified",
+            "findings": "Little response noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fractionated Stereotactic Radiosurgery",
+            "date": "Not specified",
+            "findings": "Completed an eight-session course of fractionated stereotactic radiosurgery of 4000 cGy; ongoing tumor enlargement noted.",
+            "changes_over_time": "Tumor continued to enlarge despite radiosurgery treatment."
+        },
+        {
+            "procedure_name": "Decompressive laminectomy",
+            "date": "Not specified",
+            "findings": "Extensive tumor resection within and immediately adjacent to the spinal canal.",
+            "changes_over_time": "Postoperatively, a marked left pleural effusion and significant residual left thoracic tumor was observed."
+        },
+        {
+            "procedure_name": "Thoracentesis",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radical resection",
+            "date": "Not specified",
+            "findings": "Massive tumor occupying the entire left hemithorax.",
+            "changes_over_time": "Postoperative course complicated by respiratory distress syndrome."
+        }
+    ]
+}

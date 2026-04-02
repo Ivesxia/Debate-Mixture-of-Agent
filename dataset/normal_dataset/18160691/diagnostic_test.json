@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urea Nitrogen",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyrotropin",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tests for Antineutrophil Cytoplasmic Antibody",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-GM1 Antibody",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rheumatoid Factor",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lyme Antibody",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinary Bence Jones Protein Level",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Protein Electrophoresis",
+            "date": "Not specified",
+            "findings": "Marked diffuse increase in gamma globulin, with a normal pattern",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA Tests for Neuromuscular Disorders",
+            "date": "Not specified",
+            "findings": "Negative for X-linked, recessive spinal–bulbar muscular atrophy, spinal muscular atrophy, and hereditary neuropathy with susceptibility to pressure palsies",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Antinuclear Antibody Test",
+            "date": "Not specified",
+            "findings": "Positive at a titer of 1:160, with a speckled pattern",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-Citrullinated Peptide Antibody",
+            "date": "Not specified",
+            "findings": "189 units (normal value, less than 20)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of Cervical Spine",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electromyography (EMG)",
+            "date": "Not specified",
+            "findings": "Conduction block in multiple motor-conduction studies; conduction delay and dispersion of motor responses. Electromyogram findings indicated evidence of a diffuse-anterior horn-cell disorder or motor neuron dysfunction; findings were suggestive but not diagnostic of motor neuron disease. Specifically, 53% conduction block in the forearm for the right radial nerve and 56% block between the axilla and the spinal roots for the ulnar nerve. Three conduction blocks were noted, with some only apparent with cervical-root stimulation.",
+            "changes_over_time": "Development of new conduction blocks observed; improvement in motor conduction noted in other nerves (e.g., right median). After two years of treatment, all conduction variables returned to normal values."
+        },
+        {
+            "procedure_name": "Electrophysiological Assessment during Treatment",
+            "date": "8 months after initial diagnosis",
+            "findings": "Improvement in motor function with new conduction blocks in proximal segments.",
+            "changes_over_time": "New conduction blocks developed, but motor conduction was observed to improve in other nerves, especially the right median."
+        }
+    ]
+}

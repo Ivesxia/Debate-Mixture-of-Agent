@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hemoglobin 13.7 g/dL; WBC count 8.5 cells/mm3; platelets 185 cells/mm3; erythrocyte sedimentation rate 45 mm/h.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Not specified",
+            "findings": "Multiple blood cultures positive for Nocardia asteroides.",
+            "changes_over_time": "After initiation of antibiotic therapy, repeat blood cultures yielded negative results."
+        },
+        {
+            "procedure_name": "Cultures of valve specimens",
+            "date": "Seventeen days after initiation of antibiotic therapy",
+            "findings": "Cultures of valve specimens positive for Nocardia asteroides (N. asteroides).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MICs for key antibiotics",
+            "date": "Not specified",
+            "findings": "Cefotaxime: original isolate 0.5 mg/mL, valve tissue 1.0 mg/mL; Amikacin: original isolate 0.5 mg/mL, valve tissue 0.5 mg/mL; TMP-SMZ: original isolate 8 mg/mL, valve tissue 0.032 mg/mL; Imipenem: valve tissue 0.064 mg/mL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Echodense aortic valve with a definite echodense lesion (0.9 cm x 0.9 cm) at the junction of the right and left coronary cusps; jet of aortic regurgitation visible on Doppler sonography.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiography",
+            "date": "Not specified",
+            "findings": "Confirmed presence of an abnormality attached to the left coronary cusp of the aortic valve; on repeat examination, perforated left coronary cusp and an aortic root abscess.",
+            "changes_over_time": "Appearance changed from initial findings to perforation of the left coronary cusp and development of an aortic root abscess on repeat transesophageal echocardiography."
+        }
+    ],
+    "other_examinations": []
+}

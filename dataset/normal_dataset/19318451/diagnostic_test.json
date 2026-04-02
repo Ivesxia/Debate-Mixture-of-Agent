@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Newborn Screening TSH",
+            "date": "Not specified",
+            "findings": "Elevated TSH level, specific value not provided.",
+            "changes_over_time": "Persistently elevated serum TSH levels."
+        },
+        {
+            "procedure_name": "Thyroid Function Test",
+            "date": "Not specified",
+            "findings": "Free T3 and free T4 concentrations were normal, but TSH was elevated.",
+            "changes_over_time": "Subclinical hypothyroidism developed later."
+        },
+        {
+            "procedure_name": "Thyroid Function Test",
+            "date": "Not specified",
+            "findings": "Free T3 concentrations elevated (average 10 ng/liter); free T4 concentrations averaged 30 ng/liter; serum TSH levels were unsuppressed.",
+            "changes_over_time": "RepeatedLY elevated fT3 and fT4 levels over time."
+        },
+        {
+            "procedure_name": "Newborn Screening",
+            "date": "Not specified",
+            "findings": "Elder sister had elevated TSH level; younger sister had normal TSH level at birth.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Thyroid ultrasound (Elder Sister)",
+            "date": "At the age of 12 years",
+            "findings": "Enlarged, multinodular thyroid gland with a total volume of 31 ml.",
+            "changes_over_time": "When last seen at age 14, ultrasound showed a multinodular and multicystic goiter with a total volume of 33 ml."
+        },
+        {
+            "procedure_name": "Thyroid ultrasound (Elder Sister)",
+            "date": "At age 14 years",
+            "findings": "Ultrasound showed a multinodular and multicystic goiter with a total volume of 33 ml.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid ultrasound (Younger Sister)",
+            "date": "At birth",
+            "findings": "Asymmetrically enlarged thyroid gland (thyroid volume 3.88 ml).",
+            "changes_over_time": "Total thyroid volume 23 ml at age 8; progressive in size with a homogeneous structure containing a single small cyst (2.5 mm)."
+        },
+        {
+            "procedure_name": "Thyroid ultrasound (Younger Sister)",
+            "date": "At age 8 years",
+            "findings": "Total thyroid volume 23 ml; homogeneous structure with a small cyst of 2.5 mm.",
+            "changes_over_time": "Progressive increase in thyroid size noted."
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging scan",
+            "date": "Not specified",
+            "findings": "EVA bilaterally.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging scan",
+            "date": "Before cochlear implant at 2 years",
+            "findings": "EVA bilaterally.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Cochlear Implant Surgery (Elder Sister)",
+            "date": "Not specified",
+            "findings": "Confirmed labyrinth dysplasia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cochlear Implant Surgery (Younger Sister)",
+            "date": "Not specified",
+            "findings": "Received cochlear implant due to progressive hearing loss.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing (Younger Sister)",
+            "date": "Not specified",
+            "findings": "Identified a novel de novo mutation in THRB gene.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Testing (Both Sisters)",
+            "date": "Not specified",
+            "findings": "Both had compound heterozygosity for SLC26A4 mutations.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

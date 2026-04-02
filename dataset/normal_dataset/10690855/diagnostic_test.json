@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Sampling for LH and FAS Levels",
+            "date": "Not specified",
+            "findings": "Also referred to as 'Frequent blood sampling for LH and FAS.' Baseline LH and FAS levels were low. Reported mean values: LH 2.0 ± 0.1 mIU/mL (also noted as 2.0 60.1 mIU/mL) and FAS 122.2 ± 1.8 ng/L (also noted as 122.2 61.8 ng/L). Pulse characteristics: LH pulse_count 5 with amplitude 1.2 ± 0.1; FAS pulse_count 4 with amplitude 43.0 ± 4.6. Five LH pulses and four FAS pulses of low amplitude were identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GnRH Administration at 75 ng/kg",
+            "date": "Not specified",
+            "findings": "LH mean_level 12.9 ± 1.2 IU/L; FSH_mean 15.2 ± 0.5 IU/L; E2 mean_value 50.0 ± 2.7 pg/mL; P4 mean_value 0.5 ± 0.0 ng/mL. Response: No evidence of follicular development.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GnRH Administration at 100 ng/kg",
+            "date": "Not specified",
+            "findings": "LH max_peak 71.8 ± 5.9 IU/L (compared to normal 117.5 ± 6.2 IU/L); FSH max_peak 20.3 ± 2.7 IU/L (comparable to normal); E2 max_peak 261 ± 24.7 pg/mL (comparable to normal); P4 mean_value 5.1 ± 2.9 ng/mL (significantly reduced compared to normal). Response: Single dominant follicle recruited; endogenous LH surge occurred.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "GnRH Administration at 250 ng/kg",
+            "date": "Not specified",
+            "findings": "LH mean_level 70.6 ± 11.1 IU/L (below normal but within 1 SD); FSH mean_level 23.3 ± 4.0 IU/L (almost identical to normal); E2 max_peak 329.6 ± 16.7 pg/mL (comparable to normal); P4 max_peak 19.9 ± 2.0 ng/mL (not different from normal). Response: Single dominant follicle emerged; endogenous LH surge occurred in all cycles.",
+            "changes_over_time": "Compared to cycles at 100 ng/kg, integrated P4 value significantly improved (114.7 vs. 29.3, P<0.05)."
+        },
+        {
+            "procedure_name": "FAS Response to Pulsatile GnRH",
+            "date": "Not specified",
+            "findings": "FAS response did not rise above normal range at doses of 75 and 250 ng/kg.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain imaging",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulsatile Gonadotropin-Releasing Hormone (GnRH) therapy",
+            "date": "Not specified",
+            "findings": "At a dose of 75 ng/kg, no follicular development occurred. At 100 ng/kg, a single dominant follicle was recruited, and an endogenous LH surge was elicited. At a dose of 250 ng/kg, gonadotropin and sex steroid dynamics reproduced those of normal ovulatory women, and the proband conceived.",
+            "changes_over_time": "Initial doses of 75 ng/kg showed no response, mid-cycle responses improved at 100 ng/kg, and normal dynamics were achieved at 250 ng/kg."
+        },
+        {
+            "procedure_name": "Exogenous gonadotropin therapy",
+            "date": "Not specified",
+            "findings": "The patient conceived after treatment but suffered recurrent pregnancy loss. An embryo/trophoblast toxic factor was identified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

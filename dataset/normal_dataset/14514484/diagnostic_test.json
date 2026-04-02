@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Chemistries, CBC, and Thyroid Profile",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Cranial MRI demonstrated moderately severe subcortical white matter disease. Initial white matter lesion volume: 15.50 ml; gray matter lesion volume: 1.54 ml; total brain volume: 1352.85 ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Follow-up white matter lesion volume: 37.89 ml; gray matter lesion volume: 2.35 ml; total brain volume: 1333.53 ml.",
+            "changes_over_time": "Increase in white matter lesion volume by 22.39 ml, gray matter lesion volume by 0.81 ml, and decrease in total brain volume by 19.32 ml. Striking increase in both gray and white matter lesion volumes over 4 years; total brain volume remained relatively constant."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "Not specified",
+            "findings": "MMSE score: 28 out of 30 at initial evaluation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "Not specified",
+            "findings": "MMSE score: 16 at 15-month visit.",
+            "changes_over_time": "Declined from 28 to 16 in the first 15 months."
+        },
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "Not specified",
+            "findings": "MMSE score: 21 at 18-month visit.",
+            "changes_over_time": "Improved to 21 at 18 months."
+        },
+        {
+            "procedure_name": "Mini-Mental State Examination (MMSE)",
+            "date": "Not specified",
+            "findings": "MMSE score: 25 at 24-month visit.",
+            "changes_over_time": "Progressive decline in cognitive function observed, with scores dropping from 28 to 16 and then partially improving to 21 and 25."
+        },
+        {
+            "procedure_name": "Vitamin B12 injections",
+            "date": "Not specified",
+            "findings": "Initiated a course of monthly vitamin B12 injections.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

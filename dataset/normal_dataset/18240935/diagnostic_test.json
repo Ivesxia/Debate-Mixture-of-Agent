@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cholesterol Level Test",
+            "date": "Not specified",
+            "findings": "fasting_cholesterol: 9.5 mmol/L; low_density_lipoprotein: 6.25 mmol/L; high_density_lipoprotein: 0.73 mmol/L.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cholesterol Level Test",
+            "date": "14 months postoperatively",
+            "findings": "fasting_cholesterol: 5.86 mmol/L.",
+            "changes_over_time": "Decreased from 7.02 mmol/L to 5.86 mmol/L"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skull radiography",
+            "date": "Not specified",
+            "findings": "A hyperlucent lesion in the right and left temporal bones with osteosclerosis in the area surrounding the lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Destruction of both the inner and outer tables of the skull base in the temporal regions bilaterally; a mass 6.5 cm in diameter extending from the left mastoid region into the left temporal lobe; a similar mass measuring 3 cm on the right side.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Tumors of mixed signal intensity filling the mastoid cavity with intracranial extension into the middle and posterior cranial fossa over the left side, and a smaller extension over the right side.",
+            "changes_over_time": "At 14 months postoperatively, the mass on the left side had minimally increased in size (~0.5 cm) and the lesion remnants on the right side remained unchanged."
+        },
+        {
+            "procedure_name": "Postoperative Imaging (MRI)",
+            "date": "14 months after surgery",
+            "findings": "The mass on the left side had minimally increased in size (~0.5 cm) and the lesion remnants on the right side remained unchanged.",
+            "changes_over_time": "The mass on the left side increased in size, while the right side remained unchanged."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Tumor was a hard, yellowish mass that was entirely extradural and densely adherent to the dural surface.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histological Examination",
+            "date": "Not specified",
+            "findings": "Demonstrated fragments of fibrous tissue infiltrated by large numbers of foamy histiocytes with cholesterol clefts, surrounded by multinucleated giant cells.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

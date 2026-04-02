@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial Blood Gas Analysis",
+            "date": "Not specified",
+            "findings": "Arterial partial pressure of carbon dioxide (PaCO2) of 43 mm Hg and a partial pressure of oxygen (PaO2) of 82 mm Hg.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Preoperative Platelet Count",
+            "date": "Not specified",
+            "findings": "258 /H1100310^9/L (150 –400 /H11003109/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Activated Partial Thromboplastin Time",
+            "date": "Not specified",
+            "findings": "36 s (normal range 23 –35 s)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin Time",
+            "date": "Not specified",
+            "findings": "14 s (normal range 10 –14 s)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Preoperative Platelet Count (Second Patient)",
+            "date": "Not specified",
+            "findings": "225 /H1100310^9/L (150 –400 /H11003109/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Activated Partial Thromboplastin Time (Second Patient)",
+            "date": "Not specified",
+            "findings": "30 s (normal range 23 –35 s)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin Time (Second Patient)",
+            "date": "Not specified",
+            "findings": "12 s (normal range 10 –14 s)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Flattening of the cervical spinal cord at the level of C5–6 and C6–7, where the herniated disc extruded towards the left anterior side of the cord.",
+            "changes_over_time": "Improvement of the cord flattening postoperatively."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "QTc was 470 ms before ziprasidone administration.",
+            "changes_over_time": "QTc increased to 476 ms 5 min after ziprasidone administration and decreased to 436 ms after 4 hours of ziprasidone administration."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Topical Anesthesia",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

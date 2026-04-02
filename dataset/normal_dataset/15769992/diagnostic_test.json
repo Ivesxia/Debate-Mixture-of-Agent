@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "ACTH stimulation test",
+            "date": "Not specified",
+            "findings": "Serum cortisol (basal): 12.0 μg/dL; serum cortisol (post-ACTH): 13.0 μg/dL; ACTH (basal): 170 pg/ml. Additional reported findings in association with this test: low serum aldosterone, elevated serum ACTH, normal basal cortisol.",
+            "changes_over_time": "At 2 years of age after 1 day of hydrocortisone withdrawal, an intravenous ACTH test showed a high basal ACTH with a blunted cortisol response."
+        },
+        {
+            "procedure_name": "ACTH stimulation test",
+            "date": "At 1 year 8 months after 1 dose of hydrocortisone withdrawal",
+            "findings": "No increment in serum cortisol.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum aldosterone",
+            "date": "Not specified",
+            "findings": "Patient 1: b28.0 ng/dL; Patient 4: 30.0 ng/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary calcium to creatinine ratio",
+            "date": "Age 4 months",
+            "findings": "Patient 4: normal during initial assessments (0.1; normal <0.2), elevated during treatment with sodium chloride (0.94).",
+            "changes_over_time": "Elevated while receiving sodium chloride supplements."
+        },
+        {
+            "procedure_name": "Urinary calcium to creatinine ratio",
+            "date": "Not specified",
+            "findings": "Patient 1: 0.03 (normal <0.2).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Spine X-ray",
+            "date": "Not specified",
+            "findings": "Severe scoliosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone age assessment (hand X-ray)",
+            "date": "Age 5 years",
+            "findings": "Marked delayed bone age with pseudoepiphysis in the second, fourth, and fifth metacarpals; slightly flared metaphyses.",
+            "changes_over_time": "At 3.5 years of age, GH tests and serum IGF-I were normal."
+        },
+        {
+            "procedure_name": "Bone age assessment",
+            "date": "Not specified",
+            "findings": "Patient 2 (age 5 years 11 months): bone age was 2.5 years.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Renal ultrasound",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "DAX1 gene sequencing",
+            "date": "Not specified",
+            "findings": "No mutation identified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "IV hydrocortisone treatment",
+            "date": "Not specified",
+            "findings": "In patient 2, after treatment, the patient promptly recovered, and a normal renal ultrasound was noted.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

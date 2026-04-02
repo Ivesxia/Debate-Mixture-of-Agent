@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "20 days before admission",
+            "findings": "Hematocrit: 33.7%; Hemoglobin: 11.0 g/dL; White cells: 32,800 per mm³; Neutrophils: 42%; Lymphocytes: 56%; Monocytes: 1%; Eosinophils: 2%; Basophils: 0%; Platelets: 396,000 per mm³; Mean corpuscular volume: 66 μm³.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "4th hospital day",
+            "findings": "Hematocrit: 26.8%; Hemoglobin: 8.9 g/dL; White cells: 36,400 per mm³; Neutrophils: 39%; Lymphocytes: 47%; Monocytes: 8%; Eosinophils: 0%; Basophils: 1%; Platelets: 319,000 per mm³; Mean corpuscular volume: 67 μm³.",
+            "changes_over_time": "Decline in hematocrit and hemoglobin levels; white cell count increased."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "6th hospital day",
+            "findings": "Hematocrit: Not specified; Hemoglobin: Not specified; White cells: 24,700 per mm³; Neutrophils: 45%; Lymphocytes: 31%; Monocytes: Not specified; Eosinophils: 0%; Basophils: Not specified; Platelets: Not specified; Mean corpuscular volume: Not specified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "20 days before admission",
+            "findings": "75 mm/hr.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "C-reactive Protein",
+            "date": "4th hospital day",
+            "findings": "143.8 mg/liter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastric Aspirate for Acid-Fast Staining and Mycobacterial Culture",
+            "date": "2nd hospital day",
+            "findings": "Acid-fast bacilli not detected on staining; mycobacterial cultures pending.",
+            "changes_over_time": "Additional gastric aspirates (dates not specified) also showed no acid-fast bacilli; cultures were pending."
+        },
+        {
+            "procedure_name": "Urine Culture",
+            "date": "2nd hospital day",
+            "findings": "Few mixed flora grown.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dihydrorhodamine fluorescence assay",
+            "date": "4th hospital day",
+            "findings": "Abnormal oxidative burst activity; the fluorescence response was lower than that of normal neutrophils.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "Bilateral pulmonary infiltrates.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the chest",
+            "date": "On admission",
+            "findings": "Nodular areas of consolidation throughout both lungs, some with calcification. Larger opacities in the upper lobes, up to 2.6 cm by 1.7 cm by 1.9 cm; soft-tissue fullness in the mediastinum, hila, and left axilla suggesting lymphadenopathy.",
+            "changes_over_time": "One week later, CT with contrast showed mild prominence of hilar lymph nodes and large nodules with ill-defined and spiculated margins, some calcified."
+        },
+        {
+            "procedure_name": "chest radiograph",
+            "date": "5 days later",
+            "findings": "Ill-defined nodular infiltrates, predominantly in the middle- and upper-lung zones, and ill-defined hilar markings.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Necrotizing granulomas centered on small airways with extensive necrosis and dystrophic calcifications. Staining revealed fragmented varicose hyphae suggestive of Aspergillus.",
+            "changes_over_time": "During the course of treatment, the patient's condition deteriorated, and no further specific findings from the biopsy were noted after the initial examination."
+        },
+        {
+            "procedure_name": "Tuberculin skin test",
+            "date": "Not specified",
+            "findings": "No induration.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "23.2 x 10^3 /L (normal range, [4 to 11] x 10^3 /L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CA-125",
+            "date": "Not specified",
+            "findings": "CA-125 level was 463 U/mL (normal level, 135 U/mL; normal level <135 U/mL)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT)",
+            "date": "Not specified",
+            "findings": "A large, slightly heterogeneous, solid adnexal mass in the right side of the pelvis adjacent to the fundus of the uterus, small amount of fluid adjacent to the mass, normal appendix, small bilateral pleural effusions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pelvic Sonography",
+            "date": "Not specified",
+            "findings": "Large heterogeneous solid adnexal mass with variable attenuation and multiple edge shadows, suggestive of a fibrous lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Well-circumscribed mass separate from the uterus, predominantly low signal intensity on T1- and T2-weighted images, areas of high signal intensity suggesting necrosis or edema, normal uterus and endometrium, no retroperitoneal adenopathy.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Exploratory laparotomy",
+            "date": "Not specified",
+            "findings": "16-cm-diameter solid right ovarian mass with torsion and 300 mL of ascites removed",
+            "changes_over_time": "Five months after surgery, the patient was asymptomatic and doing well."
+        }
+    ]
+}

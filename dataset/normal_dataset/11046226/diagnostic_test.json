@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial Blood Gases",
+            "date": "Not specified",
+            "findings": "pH 7.39, PaO2 89 mmHg, PaCO2 37 mmHg, HCO3 22 mEq/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial Blood Gases",
+            "date": "Not specified",
+            "findings": "pH 7.49, PaO2 174 mmHg, PaCO2 27 mmHg, Na 124 mEq/L, K 6.8 mEq/L",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial Blood Gases",
+            "date": "Not specified",
+            "findings": "K 6.3 mEq/L 20 min later during surgery, QRS width normalized",
+            "changes_over_time": "K levels decreased from 6.8 mEq/L to 6.3 mEq/L after treatments"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Patent iliac vessels, several femoropopliteal stenoses, occlusion of the right superficial femoral artery, and severe distal atherosclerosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT)",
+            "date": "Not specified",
+            "findings": "A 2-cm-thick acute left subdural hematoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Important mesencephalic and thalamic lesions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transcranial Doppler Ultrasonography",
+            "date": "Not specified",
+            "findings": "Increased intracranial pressure with very low diastolic velocity in the middle cerebral artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT)",
+            "date": "Not specified",
+            "findings": "Lesion in the left posterior cortex suspicious for ganglioneuroma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Lesion indicative of ganglioneuroma or encephalomalacia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arteriography",
+            "date": "Not specified",
+            "findings": "Thrombosis of the initial part of the right external iliac artery and severe distal arteritis with developed collateral branches.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography (ECG)",
+            "date": "Not specified",
+            "findings": "Initially normal; later showed peaked T-waves and a wide QRS complex.",
+            "changes_over_time": "Gradually normalized after potassium correction."
+        },
+        {
+            "procedure_name": "Electrocardiography (ECG)",
+            "date": "Preoperative and intraoperative",
+            "findings": "Normal sinus rhythm preoperatively; intraoperatively showed sinus bradycardia with left bundle-branch block.",
+            "changes_over_time": "No evidence of an acute myocardial ischemic event during VT."
+        },
+        {
+            "procedure_name": "Postoperative Electrocardiography",
+            "date": "Day after surgery",
+            "findings": "K 4.9 mEq/L, no changes compared to preoperative ECG",
+            "changes_over_time": "K levels returned to normal postoperatively"
+        },
+        {
+            "procedure_name": "Spinal anesthesia",
+            "date": "Not specified",
+            "findings": "Successful on the first attempt; postdural puncture headache and subsequent neurologic symptoms.",
+            "changes_over_time": "Initial headache improved and the patient was discharged without sequelae."
+        }
+    ]
+}

@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-h urinary catecholamines and metanephrine excretion",
+            "date": "Not specified",
+            "findings": "Patient 3: metanephrine 3.45 nmol/d (normal 0.26–1.73) and normetanephrine 12 nmol/d (normal 0.48–2.42). Patient 4: epinephrine 226 nmol/d (normal 0–110), norepinephrine 559 nmol/d (normal 0–440), normetanephrine 340 nmol/d (normal 0–240); a separate report described slightly elevated catecholamine levels. Patient 7: norepinephrine 2372 nmol/d (normal 0–440), normetanephrine 10622 nmol/d (normal 0–240), plasma normetanephrine 29.6 nmol/liter (normal 0–10.9).",
+            "changes_over_time": "Patient 3: metanephrine and normetanephrine levels normalized after surgery. Patient 4: twenty-four-hour urinary catecholamines and metanephrines normalized after left adrenalectomy. Patient 7: urinary catecholamines and metabolite levels were normal postoperatively; later, urinary normetanephrine increased to 692 nmol/d reflecting residual tumoral lesions post surgery."
+        },
+        {
+            "procedure_name": "Serum testosterone levels",
+            "date": "Not specified",
+            "findings": "Patient 6: preoperative 5–10 nmol/liter (normal 0–2.0); postoperative 1.1 nmol/liter (normal 0–2.0).",
+            "changes_over_time": "Serum testosterone levels normalized postoperatively."
+        },
+        {
+            "procedure_name": "Plasma metanephrine levels",
+            "date": "Not specified",
+            "findings": "Patient 4: plasma metanephrine 0.50 nmol/liter (normal 0–0.50).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Nonenhanced attenuation of 30 Hounsfield units, well-circumscribed right adrenal mass, 5.2 cm in size.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Nonenhanced attenuation of 26 Hounsfield units, right adrenal lesion, 4.2 cm in size.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Nonenhanced attenuation of 40 Hounsfield units, left adrenal lesion, 1.5 cm in size.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Nonenhanced attenuation of 35 Hounsfield units, right adrenal lesion, 4.3 cm in size.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Low- to iso-intensity on T1-weighted imaging, high-signal intensity on T2-weighted imaging.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "FDG-PET scan",
+            "date": "Not specified",
+            "findings": "Average SUV of 2.4 for adrenal lesions.",
+            "changes_over_time": "SUV of 7.6 for malignant PC mixed with GN."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Nonenhanced attenuation of 25–40 Hounsfield units; calcifications present in 29% of cases.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "10.4 cm right pararenal mass, in contact with the inferior vena cava.",
+            "changes_over_time": "Postoperative urinary normetanephrine increased reflecting residual tumoral lesions."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bilateral adrenal venous sampling",
+            "date": "Not specified",
+            "findings": "Testosterone production from the right adrenal lesion.",
+            "changes_over_time": "Postoperatively, serum testosterone levels were normal (1.1 nmol/liter; normal, 0–2.0)."
+        },
+        {
+            "procedure_name": "Microsatellite instability study",
+            "date": "Not specified",
+            "findings": "Low microsatellite instability in the adrenal ganglioneuroma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Immunohistochemical analysis of MSH2 protein",
+            "date": "Not specified",
+            "findings": "Normal MSH2 protein expression indicative of no link to the patient's MSH2 germline defect.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic testing for RET gene",
+            "date": "Not specified",
+            "findings": "No RET mutations found.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

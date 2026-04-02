@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Examination for DNA Analysis",
+            "date": "Not specified",
+            "findings": "Positive for a defect in chromosome 2p16-21 characteristic of malattia leventinese.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fluorescein Angiography",
+            "date": "Not specified",
+            "findings": "A well-defined classic choroidal neovascular membrane was detected.",
+            "changes_over_time": "Two months later, clinical evidence of subretinal fluid was detected."
+        },
+        {
+            "procedure_name": "Fluorescein Angiography",
+            "date": "Not specified",
+            "findings": "Closure of the neovascular membrane; no evident subretinal fluid was seen at early post-treatment. Subsequently, a microscopic hyperfluorescent spot was noted at the site of previously active CNV with a small area of shallow subretinal fluid. By thirty-four weeks after PDT, subretinal fluid resolved; fluorescein angiography showed no further changes; no signs of active CNV.",
+            "changes_over_time": "Three weeks after treatment visual acuity improved from 20/60 to 20/40. Nine weeks later, visual acuity decreased to 20/50 with a small area of shallow subretinal fluid observed and a microscopic hyperfluorescent spot at the site of previously active CNV. Thirty-four weeks after PDT, visual acuity was 20/60; subretinal fluid resolved; fluorescein angiography showed no further changes; visual acuity remained stable at 20/60 with no significant changes in clinical manifestation or fluorescein angiogram study after 34 weeks."
+        }
+    ],
+    "other_examinations": []
+}

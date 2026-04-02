@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Protein C level",
+            "date": "February 1999",
+            "findings": "Decreased to 66% (normal, 70% - 140%)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Protein S level",
+            "date": "February 1999",
+            "findings": "Decreased to 56% (normal, 70% - 140%)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "February 1999",
+            "findings": "320,000/ml (normal, 150,000 - 350,000/ml)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Laser Doppler retinal blood circulation study",
+            "date": "One month post delivery",
+            "findings": "Left superotemporal vein diameter: 178µm; inferotemporal vein diameter: 176µm (normal, 130 - 160µm); average centerline venous blood velocity: 8.7 mm/second (75% below normal); blood flow: 6.6µL/minute; decreased venous blood flow in the left eye with enlarged diameters of the left superotemporal and inferotemporal veins.",
+            "changes_over_time": "Similar but less severe changes in the right eye; during the hospitalization, the patient showed improvement in visual symptoms."
+        },
+        {
+            "procedure_name": "Laser Doppler retinal blood circulation study",
+            "date": "One week after discharge",
+            "findings": "Decreased venous blood velocity to 4.7 mm/second; vessel diameter: 182µm; blood flow: 3.6µL/minute.",
+            "changes_over_time": "Previously, after intervention, visual symptoms and retinal appearance improved and retinal blood flow normalized; however, one week after discharge worsened visual symptoms were noted with increased paracentral scotomata and occasional blurriness, increased tortuosity, and dot hemorrhages in the left fundus; a subsequent study showed further decrease in venous blood velocity."
+        },
+        {
+            "procedure_name": "Laser Doppler retinal blood circulation study",
+            "date": "4 months later",
+            "findings": "Retinal blood circulation study indicated reduction of retinal venous diameters toward normal caliber.",
+            "changes_over_time": "Visual symptoms resolved."
+        },
+        {
+            "procedure_name": "Laser Doppler retinal blood circulation study",
+            "date": "7 months after initial presentation",
+            "findings": "Diameter: 125µm; blood velocity: 23.8 mm/second; blood flow: 8.8µL/minute.",
+            "changes_over_time": "Visual acuity remained 20/20 in both eyes; retinal veins were no longer tortuous and engorged; hemorrhages had resolved."
+        },
+        {
+            "procedure_name": "Fluorescein angiography",
+            "date": "Not specified",
+            "findings": "Unremarkable in the right eye; significant decrease in venous return from the superotemporal and superonasal veins in the left eye.",
+            "changes_over_time": "Initially showed normal findings, later indicated significant slowing of venous return from the affected veins without leakage in the late phase."
+        },
+        {
+            "procedure_name": "Cranial magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Complete ophthalmic examination",
+            "date": "Not specified",
+            "findings": "Left retinal venous thrombosis with scotoma; visual acuity was 20/20 in the right eye and 20/25 in the left eye; normal anterior segments.",
+            "changes_over_time": "Initial visual symptoms improved with a decrease in the size of the scotoma during anticoagulation therapy. However, symptoms worsened shortly after starting warfarin treatment, but subsequently improved over the next 4 months."
+        }
+    ]
+}

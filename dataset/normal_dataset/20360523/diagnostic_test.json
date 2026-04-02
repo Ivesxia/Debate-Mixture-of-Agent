@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Ankle-brachial index calculation",
+            "date": "Not specified",
+            "findings": "Perfusion was pulsatile and estimated to be adequate to support healing at the midfoot level.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Preoperative contrast arteriography",
+            "date": "Not specified",
+            "findings": "Showed diffuse arteriosclerotic lesions, good collateral circulation, and an intact posterior tibial artery with flow of the vascular foot arcade.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Plain radiographs",
+            "date": "Six weeks postoperatively",
+            "findings": "Callus formation observed.",
+            "changes_over_time": "Partial weight-bearing was started. At three months, full weight-bearing was allowed; at seven months, the patient had a good clinical result with no need for a temporary prosthesis."
+        },
+        {
+            "procedure_name": "Plain radiographs",
+            "date": "Seven months postoperatively",
+            "findings": "Good clinical result.",
+            "changes_over_time": "No need for a temporary prosthesis; a definitive prosthesis could be fitted."
+        }
+    ],
+    "other_examinations": []
+}

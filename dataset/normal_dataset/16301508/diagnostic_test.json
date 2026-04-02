@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CSF analysis",
+            "date": "Not specified",
+            "findings": "Increased protein content (82 mg/dL) with normal cell count; oligoclonal IgG bands restricted to CSF detected.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "Peak troponin T was 0.06 ng/mL (normal range 0.00 to 0.09 ng/mL).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "At presentation",
+            "findings": "Multiple T2-hyperintense lesions in the pons, paraventricular region, and corpus callosum without gadolinium enhancement.",
+            "changes_over_time": "Increased T2-lesion load and one gadolinium-enhancing lesion in the pons at 3-year follow-up."
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "2 days after craniotomy",
+            "findings": "Typical features of herpes simplex encephalitis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Before neurosurgery",
+            "findings": "Meningioma of the right sphenoid wing.",
+            "changes_over_time": "Beginning tentorial herniation was noted after the onset of symptoms post-surgery."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "10 days after resection",
+            "findings": "Right-sided edema with diffuse contrast enhancement.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Previous day to admission",
+            "findings": "Tachycardia to the 130s.",
+            "changes_over_time": "Resolved within 2 hours after administration of Parkinson's medications."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Next afternoon after admission",
+            "findings": "Tachycardia to the 130s, ejection fraction of 42% with segmental left ventricular dysfunction.",
+            "changes_over_time": "Tachycardia normalized approximately 2 hours after the onset, following medication."
+        },
+        {
+            "procedure_name": "Ictal SPECT",
+            "date": "Not specified",
+            "findings": "Increased perfusion in the right temporo-parieto-occipital area during seizure.",
+            "changes_over_time": "Interictal SPECT showed localized hypoperfusion in the same area."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual evoked potentials (VEP)",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Marked prolongation of P100 wave latency noted during a follow-up assessment/later evaluation."
+        },
+        {
+            "procedure_name": "Brainstem auditory evoked potentials (BAEP)",
+            "date": "Not specified",
+            "findings": "Alterations bilaterally; another BAEP study reported normal with no abnormalities of absolute or interwave latencies.",
+            "changes_over_time": "Unchanged during follow-up; not specified for the report with normal findings."
+        },
+        {
+            "procedure_name": "Audiogram",
+            "date": "Not specified",
+            "findings": "Normal hearing on the left side; on the right side, 30 dB loss at 8 kHz with linear sloping loss from 1.5 kHz reaching 40 dB at 8 kHz.",
+            "changes_over_time": "None specified, but hearing loss fluctuations were noted."
+        },
+        {
+            "procedure_name": "EMG",
+            "date": "Not specified",
+            "findings": "Demyelinating sensorimotor neuropathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Sural nerve biopsy",
+            "date": "Not specified",
+            "findings": "Moderate loss of myelinated fibers; thinly myelinated fibers; multi-layered onion bulbs; onion bulbs and loss of myelinated fibers without inflammatory infiltrates; consistent with chronic inflammatory demyelinating polyneuropathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Brain biopsy",
+            "date": "Not specified",
+            "findings": "Confirmed Herpes Simplex Encephalitis via HSV PCR.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

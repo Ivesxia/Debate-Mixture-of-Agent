@@ -1,0 +1,7 @@
+{
+    "diagnosis": {
+        "final_diagnosis": "Caffeine hypersensitivity presenting as dose-dependent generalized urticaria",
+        "differential_diagnosis": "Aspirin hypersensitivity/intolerance; Paracetamol hypersensitivity; Rofecoxib hypersensitivity; Coffee allergy to non-caffeine components; IgE-mediated type I allergy versus nonallergic hypersensitivity mechanism",
+        "diagnostic_reasoning": "The patient had a history of recurrent generalized urticaria after coffee intake. Skin prick testing with freshly brewed coffee was negative, and oral challenges with aspirin, paracetamol, and rofecoxib were negative, helping exclude these agents. Oral challenge with encapsulated caffeine was tolerated up to 100 mg but induced generalized pruritus and confluent wheals at 150 mg, confirming a dose-dependent reaction. Skin prick testing with caffeine citrate showed wheal formation at higher concentrations (≥10 mg/ml) with increasing wheal size, while controls were negative, supporting specific hypersensitivity. CAST-ELISA demonstrated enhanced leukotriene release from the patient’s leukocytes compared to controls. Western blot for caffeine-specific IgE was negative, leaving the mechanism (IgE-mediated vs nonallergic hypersensitivity) unresolved, but the clinical and provocation data supported the diagnosis of caffeine-induced urticaria."
+    }
+}

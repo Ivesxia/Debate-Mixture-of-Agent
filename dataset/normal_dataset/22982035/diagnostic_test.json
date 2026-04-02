@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Peak white cell count of 18.39 310 k/mL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatinine level",
+            "date": "Not specified",
+            "findings": "Elevated creatinine level that peaked at 3.3 mmol/L from a preoperative baseline of 1.7 mmol/L.",
+            "changes_over_time": "Increased from 1.7 mmol/L to 3.3 mmol/L."
+        },
+        {
+            "procedure_name": "Potassium level",
+            "date": "Not specified",
+            "findings": "Increasing potassium level with a peak at 5.1 mmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Creatine phosphokinase (CPK)",
+            "date": "Not specified",
+            "findings": "Creatine phosphokinase peaked at 1406 U/L.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "The lung parenchyma was disease-free except for an aspergilloma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ventilation-perfusion scan",
+            "date": "Not specified",
+            "findings": "Lung perfusion was uniformly homogeneous in both lungs.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Spirometry",
+            "date": "Not specified",
+            "findings": "FEV1 was still 13%, vital capacity was 25% (1350 mL), and diffusing capacity of the lung for carbon monoxide was 37%.",
+            "changes_over_time": "No improvement noted after 2 weeks in a pulmonary prehabilitation program."
+        },
+        {
+            "procedure_name": "Electroencephalography",
+            "date": "Not specified",
+            "findings": "Slowing of electrocerebral function, consistent with encephalopathy resulting from toxic, metabolic, or pharmacologic changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar Puncture",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs",
+            "date": "Three years postoperatively",
+            "findings": "22° of valgus angulation of the ulnar component; no evidence of loosening; patient was asymptomatic.",
+            "changes_over_time": "X-ray indicated polyethylene wear."
+        },
+        {
+            "procedure_name": "Radiographs",
+            "date": "Four years postoperatively",
+            "findings": "Axle assembly had come apart due to a fracture of the tongs on the inner pin; fragmented hinge assembly lying within the olecranon bursa.",
+            "changes_over_time": "Confirmed significant elbow pain and decreased range of motion."
+        },
+        {
+            "procedure_name": "Radiographs",
+            "date": "Two months post-hinge assembly revision",
+            "findings": "Unremarkable findings and satisfactory coronal plane alignment; active range of motion from 0° to 130°.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiographs",
+            "date": "One year after hinge assembly revision",
+            "findings": "Fixation of the implants remained secure; static coronal alignment measured 6° of valgus.",
+            "changes_over_time": "Patient reported no pain but noted weakness of extension."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "Nonunion of the medial and lateral epicondylar fragments.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Stress Radiographs",
+            "date": "Not specified",
+            "findings": "Not performed.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Open Reduction and Internal Fixation",
+            "date": "Not specified",
+            "findings": "Nonunion of the distal humerus was evident six months following the injury.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Coonrad-Morrey Elbow Replacement",
+            "date": "Not specified",
+            "findings": "Evidence of triceps insufficiency three years post-arthroplasty; active flexion to 135°, passive extension to 20°, with 22° of valgus angulation of the ulnar component.",
+            "changes_over_time": "No changes over time were noted regarding this condition, and the patient was asymptomatic."
+        },
+        {
+            "procedure_name": "Re-exploration of the elbow",
+            "date": "One month after pain presentation",
+            "findings": "The axle assembly had come apart with a fracture of the tongs on the inner pin. The fragmented hinge assembly was found in the olecranon bursa.",
+            "changes_over_time": "Postoperatively, the triceps was intact, and the elbow's active range of motion was from 0° to 130°."
+        }
+    ]
+}

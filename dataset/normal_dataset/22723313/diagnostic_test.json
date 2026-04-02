@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "LH",
+            "date": "Not specified",
+            "findings": "Not detectable",
+            "changes_over_time": "Remained undetectable after treatment."
+        },
+        {
+            "procedure_name": "FSH",
+            "date": "Not specified",
+            "findings": "Normal (Baseline: 8.7 mIU/ml; Peak: 10.7 mIU/ml after GnRH administration)",
+            "changes_over_time": "Increased from 8.7 to 10.7 mIU/ml after GnRH administration."
+        },
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "Low (Baseline: 0.49 ng/ml; Peak: 4.32 ng/ml after hCG administration)",
+            "changes_over_time": "Increased to 4.32 ng/ml after hCG treatment; maintained normal range (4.92 ± 0.98 ng/ml) during follow-up."
+        },
+        {
+            "procedure_name": "Estradiol",
+            "date": "Not specified",
+            "findings": "Normal (30 pg/ml during testosterone treatment)",
+            "changes_over_time": "Remained within the normal range throughout treatment."
+        },
+        {
+            "procedure_name": "Inhibin B",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Prolactin",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cortisol",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "TSH",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Semen analysis",
+            "date": "Not specified",
+            "findings": "Azoospermia with low volume (0.2 ml)",
+            "changes_over_time": "Became oligospermic (0.38 x 10^6 spermatozoa per ejaculate; semen volume: 0.38 ml) after treatment."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "No abnormalities of the brain and pituitary gland.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Testicular biopsy",
+            "date": "Not specified",
+            "findings": "Heterogeneous seminiferous tubules separated by fibrous tissue; few Leydig cells; half the tubuli were hyalinized or hypoplastic; immature Sertoli cells and spermatogonia; some tubules showed greatly reduced spermatogenesis.",
+            "changes_over_time": "After 12 months of therapy with chorionic gonadotropin, testicular volume was 18.6 ml, testosterone secretion was maintained within the normal adult range, and the patient became oligospermic, although spermatozoa predominantly had abnormal shape and motility."
+        },
+        {
+            "procedure_name": "GnRH stimulation test",
+            "date": "Not specified",
+            "findings": "LH level remained undetectable; FSH rose from 8.7 to 10.7 mIU/ml at 60 min.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Human chorionic gonadotropin administration",
+            "date": "Not specified",
+            "findings": "Serum testosterone increased from 0.49 to 4.32 ng/ml.",
+            "changes_over_time": "Testosterone secretion was maintained within normal adult range after switching to chorionic gonadotropin treatment."
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hemoglobin A1c of 8.8%, total cholesterol 246 mg/dL, LDL cholesterol 163 mg/dL, HDL cholesterol 38 mg/dL, triglycerides 209 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet function testing (VerifyNow P2Y12 assay)",
+            "date": "Not specified",
+            "findings": "Elevated residual platelet reactivity with a PRU of 280 U.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet function testing (VerifyNow P2Y12 assay)",
+            "date": "Not specified",
+            "findings": "Follow-up testing in 2 weeks confirmed appropriate levels of platelet inhibition with a PRU of 147 U.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "Troponin T peaked at 5 ng/mL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatine kinase-MB",
+            "date": "Not specified",
+            "findings": "Creatine kinase-MB at 125 ng/mL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Exercise myocardial perfusion imaging stress test",
+            "date": "Not specified",
+            "findings": "Patient exercised for 8 minutes and 8 seconds, achieving 10.1 METS and a peak heart rate of 150 beats/min. Blood pressure response from 148/92 mm Hg to 168/100 mm Hg. ECG revealed 1-mm ST depressions with T-wave inversions in leads V2 through V4. Myocardial perfusion imaging showed a moderate-sized, medium-intensity, reversible perfusion defect involving the anterior wall. Left ventricular ejection fraction of 61%.",
+            "changes_over_time": "ECG findings are consistent with symptoms and a high likelihood of flow-limiting coronary artery disease."
+        },
+        {
+            "procedure_name": "Coronary angiography",
+            "date": "Not specified",
+            "findings": "80% stenosis in the left anterior descending coronary artery at the first diagonal; 80% complex lesion in the left circumflex artery; discrete 60% stenosis in the proximal right coronary artery.",
+            "changes_over_time": "Demonstrates progression of coronary artery disease; findings indicate progression to 3-vessel CAD of moderate severity."
+        },
+        {
+            "procedure_name": "Coronary angiography (Post-PCI)",
+            "date": "Not specified",
+            "findings": "Complete thrombotic occlusion of the left anterior descending coronary artery at the site of the previous PCI.",
+            "changes_over_time": "Indicates a complication of stent thrombosis post-PCI."
+        },
+        {
+            "procedure_name": "Echocardiography (follow-up echocardiogram)",
+            "date": "Not specified",
+            "findings": "Anterior hypokinesis and an estimated ejection fraction of 45%.",
+            "changes_over_time": "Demonstrates a decrease in ejection fraction compared to pre-stent data."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with normal axis and intervals, no evidence of chamber enlargement, and no ST-segment or T-wave abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ECG (during emergency department visit)",
+            "date": "Not specified",
+            "findings": "3- to 4-mm ST-segment elevation in leads V1 through V4, with reciprocal ST-segment depression in the inferior leads.",
+            "changes_over_time": "Indicates stent thrombosis and procedure-related ST-segment elevation myocardial infarction."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "1.3 mg/dL",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "WBC count",
+            "date": "Not specified",
+            "findings": "10.6 x 10^9/L",
+            "changes_over_time": "Increased to 11.4 x 10^9/L"
+        },
+        {
+            "procedure_name": "Valproic acid level",
+            "date": "Not specified",
+            "findings": "42.2 µg/mL (subtherapeutic)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum troponin level",
+            "date": "Not specified",
+            "findings": "Elevated at 4.9 ng/mL (initially <0.3 ng/mL upon admission); peaked at 38.6 ng/mL",
+            "changes_over_time": "Decreased to 0.5 ng/mL after treatment (over the next week)"
+        },
+        {
+            "procedure_name": "Eosinophil percentage",
+            "date": "Not specified",
+            "findings": "0% to 4% increase, later reached 13%",
+            "changes_over_time": "Increased from baseline to 13%"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Showed signs of congestive heart failure upon return to the ICU."
+        },
+        {
+            "procedure_name": "Trans-thoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Initially interpreted as normal, except for mild left ventricular hypertrophy and trace pericardial effusion.",
+            "changes_over_time": "Subsequent echocardiogram demonstrated a decreased ejection fraction of 45% and a segmental wall motion abnormality."
+        },
+        {
+            "procedure_name": "Repeat trans-thoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Recovered ejection fraction of 55%, within normal limits.",
+            "changes_over_time": "Ejection fraction improved from 45% to 55%."
+        },
+        {
+            "procedure_name": "Cardiac catheterization",
+            "date": "Not specified",
+            "findings": "Normal coronary arteries, severe diffuse hypokinesis, and a markedly reduced left ventricular ejection fraction of 30%.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "ECG was within normal limits.",
+            "changes_over_time": "A repeat ECG demonstrated sinus tachycardia with T-wave inversion in lead III."
+        },
+        {
+            "procedure_name": "ECG (repeat)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia with T-wave inversion in lead III.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "ECG (repeat)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia but otherwise unchanged from baseline.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lumbar puncture (spinal tap)",
+            "date": "Not specified",
+            "findings": "Protein level of 41 mg/dL; CSF culture and Gram stain results were negative.",
+            "changes_over_time": "The subsequent spinal tap on hospital day 3 revealed clear fluid with a WBC count of 2 cells/mL, chloride level of 127 mg/dL, glucose level of 123 mg/dL, and protein level of 39 mg/dL. CSF culture and Gram stain results negative; oligoclonal band and myelin basic protein negative, and tests for anti-GQ1b antibodies and anti-acetylcholinergic receptor antibodies negative."
+        },
+        {
+            "procedure_name": "Lumbar puncture (spinal tap)",
+            "date": "Hospital day 3",
+            "findings": "Clear fluid with a WBC count of 2 cells/mL; chloride level of 127 mg/dL; glucose level of 123 mg/dL; protein level of 39 mg/dL; CSF culture and Gram stain results were negative; oligoclonal band and myelin basic protein results were negative; tests for anti-GQ1b ganglioside antibodies and anti-acetylcholinergic receptor antibodies were negative.",
+            "changes_over_time": "Results of CSF culture and Gram stain were negative; no new changes noted."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "No new cerebral vascular accident.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT",
+            "date": "Not specified",
+            "findings": "Demonstrated the old infarct, but no new changes were noted.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Angiogram",
+            "date": "Not specified",
+            "findings": "No new changes noted.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Nerve conduction and electrodiagnostic studies",
+            "date": "Not specified",
+            "findings": "Acute polyneuropathy with axonal loss.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tensilon test",
+            "date": "On multiple occasions (specifically mentioned twice)",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "B12, folate, thiamine, CBC, electrolytes, blood urea nitrogen, creatinine, cortisol, ammonia level, rapid plasma reagin, thyroid function tests, liver function tests",
+            "date": "Not specified",
+            "findings": "All tests were within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Brain MRI showed NPH secondary to aqueductal stenosis, no ischemic changes, minimal microvascular changes, without cortical abnormality.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "10 days after ventriculostomy",
+            "findings": "Post Third Ventriculostomy MRI demonstrated enlarged ventricles with a band of dark flow-related T2 signal void indicative of functioning third ventriculostomy.",
+            "changes_over_time": "Ventricles remained enlarged."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ventriculostomy",
+            "date": "Not specified",
+            "findings": "Improvement in incontinence and ataxia but no resolution of delusions.",
+            "changes_over_time": "No change in cognitive function noted throughout hospitalization."
+        },
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "Not specified",
+            "findings": "Negative for seizure activity and encephalopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Folstein Mini-Mental Status Exam (MMSE)",
+            "date": "Not specified",
+            "findings": "Ms. P scored 21 out of 30, losing points for orientation, recall, and attention/calculation; the median MMSE score for her age group is 28.",
+            "changes_over_time": "No change in cognitive function was noted throughout her hospital stay."
+        },
+        {
+            "procedure_name": "Neuropsychological testing",
+            "date": "Not specified",
+            "findings": "Confirmed presence of cognitive impairment and memory deficits; scored 21 out of 30 on the Folstein Mini-Mental Status Exam (MMSE).",
+            "changes_over_time": "No change in neurological or mental status observed in follow-up evaluation."
+        }
+    ]
+}

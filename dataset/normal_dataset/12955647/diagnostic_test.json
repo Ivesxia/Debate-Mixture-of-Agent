@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Joint aspiration",
+            "date": "October 2000",
+            "findings": "Predominantly neutrophilic inflammation; cultures of aspiration fluid were sterile.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Aspiration of olecranon bursa",
+            "date": "Late October 2000",
+            "findings": "Neutrophilic inflammation; culture of aspirate fluid was sterile.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rheumatoid factor test",
+            "date": "Not specified",
+            "findings": "Weakly positive (titer of 1:4).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of forearm lesion",
+            "date": "Late January 2001",
+            "findings": "Culture of biopsy specimen and pathologic findings revealed Sporothrix schenckii infection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Multiple cultures",
+            "date": "Not specified",
+            "findings": "Yielded Sporothrix schenckii.",
+            "changes_over_time": "Continued to develop new nodular lesions on extremities that began to ulcerate."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scans",
+            "date": "Not specified",
+            "findings": "No pulmonary or other visceral disease was demonstrated.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin grafting",
+            "date": "February 2001",
+            "findings": "Progressive improvement of the lesions was noted.",
+            "changes_over_time": "Patient continued to receive itraconazole following discharge."
+        }
+    ]
+}

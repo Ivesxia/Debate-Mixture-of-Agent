@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Lipid Panel",
+            "date": "June 2, 2000",
+            "findings": "Total cholesterol 421 mg/dl (normal <200); triglycerides 1272 mg/dl (normal <150); LDL 201 mg/dl (normal 65-129); HDL 45 mg/dl (normal >35).",
+            "changes_over_time": "November 3, 2000: total cholesterol 170 mg/dl, triglycerides 527 mg/dl, LDL 80 mg/dl, HDL 34 mg/dl. February 26, 2001: total cholesterol 154 mg/dl, triglycerides 338 mg/dl, LDL 79 mg/dl, HDL 34 mg/dl. July 6, 2001: total cholesterol 142 mg/dl, triglycerides 387 mg/dl, LDL 63 mg/dl, HDL 29 mg/dl."
+        },
+        {
+            "procedure_name": "Thyroid Panel",
+            "date": "June 2, 2000",
+            "findings": "TSH 53.2 IU/ml (normal 0.43-4.6); Free Thyroxine 0.5 ng/dl (normal 0.9-1.6).",
+            "changes_over_time": "November 3, 2000: TSH 0.36 IU/ml, Free Thyroxine 1.1 ng/dl. February 26, 2001: TSH 6.24 IU/ml, Free Thyroxine 1.1 ng/dl. July 6, 2001: TSH 1.12 IU/ml, Free Thyroxine 1.2 ng/dl."
+        },
+        {
+            "procedure_name": "Serum Lipid Panel",
+            "date": "January 8, 2001",
+            "findings": "Total cholesterol 492 mg/dl; HDL 40 mg/dl; triglycerides 908 mg/dl.",
+            "changes_over_time": "February 21, 2001: total cholesterol 165 mg/dl, triglycerides 506 mg/dl, LDL 41 mg/dl, HDL 23 mg/dl."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Funduscopic examination",
+            "date": "June 2000",
+            "findings": "Severe bilateral clinically significant macular edema with signs of marked ischemia, including marked hemorrhages, venous abnormalities, and intraretinal microvascular abnormalities; retinal hard exudate exceeding that shown in the most severe Modified Airlie House standard photograph; high-risk proliferative diabetic retinopathy.",
+            "changes_over_time": "Considerable reduction in retinal hard exudates in each eye observed 3 months after initial examination (November 2000), with further regression noted 11 months after initiation of treatment (July 2001)."
+        },
+        {
+            "procedure_name": "Fluorescein angiography",
+            "date": "June 2000",
+            "findings": "Demonstrated capillary nonperfusion throughout the posterior poles with marked leakage of fluorescein associated with the macular edema.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Funduscopic examination",
+            "date": "September 1998",
+            "findings": "Initial examination showed scattered microaneurysms and small intraretinal hemorrhages. No neovascularization, preretinal or vitreous hemorrhage, or macular edema.",
+            "changes_over_time": "By December 2000, the amount of retinal hard exudate increased and reached its most severe state by January 2001."
+        },
+        {
+            "procedure_name": "Funduscopic examination",
+            "date": "February 2001",
+            "findings": "After plasmapheresis, the visual acuity showed some subjective improvement and the left eye improved to 20/100; funduscopic examination revealed a decrease in retinal thickening and hard exudate.",
+            "changes_over_time": "By September 2001, the amount of hard exudate had decreased significantly."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Histopathology",
+            "date": "Not specified",
+            "findings": "Diffuse lipids and cholesteryl ester in the retina; apolipoprotein B and macrophages colocalized in the perivascular space.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Laser Photocoagulation",
+            "date": "August 2000",
+            "findings": "Focal laser photocoagulation aimed at leaking microaneurysms in both eyes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasmapheresis",
+            "date": "February 2001",
+            "findings": "Reduction in lipid panel: total cholesterol 165 mg/dl, triglycerides 506 mg/dl, LDL 41 mg/dl, HDL 23 mg/dl.",
+            "changes_over_time": "Decreased retinal thickening and hard exudate in the macular area observed."
+        }
+    ]
+}

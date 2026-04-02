@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "3-hour glucagon test",
+            "date": "At the age of 22 months",
+            "findings": "Growth hormone (GH) response: basal 8.3 mU/liter, stimulated 30.4 mU/liter; cortisol response: basal 397 nmol/liter, stimulated 954 nmol/liter; blood glucose: fasting 1.1 mmol/liter and during glucagon stimulation between 1.0 and 1.3 mmol/liter. Report noted adequate GH and cortisol responses.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour blood glucose profile",
+            "date": "When she was 2 years and 9 months old",
+            "findings": "Glucose 1.9 mmol/liter, indicating persistent hypoglycemia.",
+            "changes_over_time": "Persisting hypoglycemia"
+        },
+        {
+            "procedure_name": "Fluorescence in situ hybridization study",
+            "date": "Not specified",
+            "findings": "Case 1: only a single IGF1R gene due to a deletion on chromosome 15q26.2. Case 2: three copies of the IGF1R gene; recombinant chromosome 15 with partial duplication at 15q (q25–qter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mitochondrial activity assay",
+            "date": "Not specified",
+            "findings": "Fibroblasts from Case 1 (one copy of IGF1R) showed slower growth compared with controls; fibroblasts from Case 2 (three copies of IGF1R) showed accelerated growth compared with controls.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western blot for IGF1R phosphorylation",
+            "date": "Not specified",
+            "findings": "Case 1: IGF1R phosphorylation decreased compared with controls. Case 2: IGF1R phosphorylation increased compared with controls.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum IGF-I and IGFBP-3 levels",
+            "date": "5.1 years old",
+            "findings": "IGF-I: 10.0 nmol/liter (normal range: 2.5–20.0 nmol/liter); IGFBP-3: 3.2 mg/liter (normal range: 1.0–3.8 mg/liter).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Not suggestive of any pituitary abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

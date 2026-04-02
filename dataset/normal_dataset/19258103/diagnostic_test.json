@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood Culture",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histology (Patient 1)",
+            "date": "Post-surgical",
+            "findings": "Connective-sclerotic nodules with nuclei of calcification-ossification and absence of tumor cells.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histology (Patient 2)",
+            "date": "Post-mortem",
+            "findings": "Amorphous, calcified, slightly basophilic mass, with areas of mineralization and nuclei of calcification.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Immunohistochemical Staining (Patient 2)",
+            "date": "Post-mortem",
+            "findings": "Positive for desmin and smooth-muscle actin.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Three large (3x35 mm) hyperechogenic masses adherent to the tricuspid valve causing severe tricuspid valve stenosis.",
+            "changes_over_time": "At discharge, echocardiogram showed growth of tricuspid valve masses with moderate stenosis and mild insufficiency; pre-discharge echocardiogram also documented bidirectional shunting at the atrial level and residual mild pulmonary hypertension."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "At 11 months of age",
+            "findings": "No recurrence of cardiac masses, excellent tricuspid valve function.",
+            "changes_over_time": "The child is now a thriving 21-month-old with echocardiographic findings compatible with no mass recurrence."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "A large tricuspid mass (16x318 mm) causing severe stenosis, left-to-right shunting at ductal level, and right-to-left shunting at atrial level.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transesophageal Echocardiogram",
+            "date": "Post-surgical",
+            "findings": "Successful repair with only mild valvular insufficiency.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Balloon Atrial Septostomy",
+            "date": "Not specified",
+            "findings": "Restrictive shunting across the foramen ovale.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical Excision of Tricuspid Valve Masses",
+            "date": "At 11 months of age",
+            "findings": "Intraoperative finding of 3 firm, large masses on the tricuspid valve with dystrophic calcification and ulceration.",
+            "changes_over_time": "Postoperative echocardiogram showed successful repair with mild tricuspid insufficiency and no mass recurrence after 1 year."
+        },
+        {
+            "procedure_name": "Emergency Surgical Resection",
+            "date": "At 21 days of life",
+            "findings": "A huge, crumbly, sclerocalcified mass replacing the whole posterior and one-third of the anterior leaflets of the tricuspid valve.",
+            "changes_over_time": "Patient did not stabilize and ultimately died due to irreversible hypoxic-hypercapnic respiratory failure."
+        }
+    ]
+}

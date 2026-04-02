@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Peripheral Blood Mononuclear Cells (PBMCs) Cytokine Production Test",
+            "date": "17 years of age",
+            "findings": "High levels of lipopolysaccharide-induced production of interleukin-1β and interleukin-6 but impaired release of TNF-α.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic Analysis",
+            "date": "Not specified",
+            "findings": "Identified a 4 bp deletion (c.603–606delCAGA) in exon 5 of ADAM17.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western Blotting for ADAM17 Expression",
+            "date": "Not specified",
+            "findings": "Absence of ADAM17 expression in PBMCs and keratinocytes/keratinocyte lysates from the affected boy; ADAM17 expression present in controls and the unaffected mother.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Immunofluorescence Analysis",
+            "date": "Not specified",
+            "findings": "Paucity of ADAM17 expression in skin and small intestine from the affected boy compared to controls; reduced expression of ADAM17 in the small intestine of affected children.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Paucity of ADAM17 expression in skin from the affected boy.",
+            "changes_over_time": "Marked reduction of ADAM17 expression in skin and small intestine over time."
+        },
+        {
+            "procedure_name": "Biopsy of small intestine",
+            "date": "Not specified",
+            "findings": "Evidence of a mononuclear-cell infiltrate, villus blunting, and lengthening of crypts in the affected girl; similar findings in the affected boy but more variable.",
+            "changes_over_time": "Intestines of the affected children were substantially normal later in life."
+        }
+    ]
+}

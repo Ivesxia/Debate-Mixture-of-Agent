@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White Blood Cell Count",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complete Blood Cell Count with Differential",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiographs",
+            "date": "Not specified",
+            "findings": "Normal chest radiographs; Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Azithromycin Prescription",
+            "date": "Not specified",
+            "findings": "Patient was prescribed azithromycin for a viral illness",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Levofloxacin Prescription",
+            "date": "Not specified",
+            "findings": "Patient was prescribed levofloxacin after azithromycin failed to improve her condition",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchodilator Treatment",
+            "date": "Not specified",
+            "findings": "Patient was started on albuterol and steroid inhalers",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Emergency Department Visit",
+            "date": "Not specified",
+            "findings": "Normal chest radiographs; patient had fever of 101°F and increased cough",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

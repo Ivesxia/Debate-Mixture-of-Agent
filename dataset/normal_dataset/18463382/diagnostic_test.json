@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "Hematocrit was 39% (reference range, 41 to 53)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "5 to 10 white cells per high-power field; other results normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum creatine kinase and troponin levels",
+            "date": "During the course of ECT treatment",
+            "findings": "Indicated no acute ischemic changes",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT angiography",
+            "date": "22 months before current admission",
+            "findings": "Partially thrombosed and calcified infrarenal abdominal aortic aneurysm, measuring 5.0 cm by 5.0 cm by 6.3 cm, extending into both common iliac arteries, without extension of thrombus into the common iliac arteries.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the brain",
+            "date": "6 months before the current admission",
+            "findings": "Nonspecific, periventricular white-matter hypodensities consistent with microangiopathic disease; tiny chronic cerebellar infarct on the right side",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiography (Transthoracic echocardiogram)",
+            "date": "Not specified",
+            "findings": "Dilated left ventricle with diffuse hypokinesis and apical dyskinesia; severe systolic dysfunction; mild-to-moderate mitral regurgitation; left ventricular ejection fraction approximately 20%.",
+            "changes_over_time": "Estimated left ventricular ejection fraction improved to 23% after treatment."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "6 months before the current admission",
+            "findings": "Complete heart block with a slow junctional escape rhythm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroconvulsive therapy (ECT)",
+            "date": "During hospitalization for major depressive disorder (specific dates not provided).",
+            "findings": "Modest improvement in depression symptoms observed after initial treatments.",
+            "changes_over_time": "After 18 treatments, significant improvement in sleep, appetite, energy, and concentration. Reported mild anterograde memory deficits resolved within weeks; permanent retrograde amnesia for events preceding treatment."
+        }
+    ]
+}

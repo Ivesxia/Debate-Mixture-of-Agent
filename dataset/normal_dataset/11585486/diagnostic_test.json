@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Beck Depression Inventory (BDI)",
+            "date": "3 weeks after discharge",
+            "findings": "BDI score of 14, indicating symptoms of at least mild to moderate depression; several symptoms of depression were noted, including depressed mood and low self-esteem.",
+            "changes_over_time": "One month later, BDI score improved to 3, indicating few symptoms of depression."
+        },
+        {
+            "procedure_name": "Beck Depression Inventory (BDI)",
+            "date": "One month later",
+            "findings": "BDI score of 3, indicating few symptoms of depression.",
+            "changes_over_time": ""
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Phase 2 cardiac rehabilitation program",
+            "date": "Not specified",
+            "findings": "Patient participated in the program, which included monitoring of depression symptoms.",
+            "changes_over_time": "Patient noted improvement in symptoms over the next few weeks."
+        }
+    ]
+}

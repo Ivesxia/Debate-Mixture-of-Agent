@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Bacterial and fungal cultures",
+            "date": "Not specified",
+            "findings": "Cultures were reported as negative.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Tonometry",
+            "date": "Not specified",
+            "findings": "Intraocular pressure was 20 mmHg in the right eye and 15 mmHg in the left eye.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Slit-lamp examination",
+            "date": "Not specified",
+            "findings": "Severe bilateral trichiasis, meibomian gland disease, lid notching, cicatricial ectropion, symblephara, and 360° pannus in both corneas with central neovascularization of the left eye. Significant epitheliopathy bilaterally, but no epithelial defect.",
+            "changes_over_time": "Two weeks later, the patient had worsening pain, photophobia, and reduced vision in her left eye with a large descemetocele noted."
+        },
+        {
+            "procedure_name": "Penetrating keratoplasty with amniotic membrane transplantation",
+            "date": "Not specified",
+            "findings": "Severe bilateral trichiasis, meibomian gland disease, cicatricial ectropion, symblephara, conjunctival injection, mild edema, loss of limbal palisades of Vogt, peripheral 360° pannus, central neovascularization of the left eye, significant bilateral epitheliopathy, and formation of a descemetocele.",
+            "changes_over_time": "Left eye vision decreased to unable to be determined due to pain; right eye vision decreased to 20/150 two weeks later."
+        }
+    ]
+}

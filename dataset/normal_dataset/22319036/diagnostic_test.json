@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "1 yr and 8 months of age",
+            "findings": "High serum TSH levels.",
+            "changes_over_time": "Improved with increased /H9252-blockers and calorie intake."
+        },
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "At 7 yr of age",
+            "findings": "Serum concentrations: FT4 was greater than 6.0 ng/dl (normal range, 0.7–1.9 mU/liter); FT3 was greater than 30 pg/ml (normal range, 1.8–4.2 mU/liter); TSH was 14.4 mU/liter.",
+            "changes_over_time": "Dose of TRIAC was doubled after 1 year. At 1 month of age, brainstem-evoked response audiometry showed mild to moderate hearing loss; further TFT suggestive of RTH; increasing goiter size and presence of macronodules leading to thyroidecomy at 8.75 yr of age."
+        },
+        {
+            "procedure_name": "Thyroid Function Test",
+            "date": "Not specified",
+            "findings": "Subject IV-1 had mildly elevated serum TSH, with FT4 and FT3 levels within normal range.",
+            "changes_over_time": "Father had elevated TSH at 28 years despite FT4I above upper limit of normal; the mother had high serum total T4 and FT4 concentrations."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "99m-pertechnetate scan",
+            "date": "Not specified",
+            "findings": "Thyroid gland of normal size, contour, and position with increased uptake.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Brainstem-evoked response audiometry",
+            "date": "1 month of age",
+            "findings": "Moderate mixed hearing loss bilaterally: air and bone conduction at 2000 Hz was 50 and 35, respectively, for both ears.",
+            "changes_over_time": "Subject fitted with hearing aids at age 9 months."
+        },
+        {
+            "procedure_name": "Thyroidectomy",
+            "date": "At 8.75 yr of age",
+            "findings": "Pathological diagnosis was diffuse adenomatous hyperplasia.",
+            "changes_over_time": "Growth was delayed, with height and weight below the 3rd centile."
+        },
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "3 yr and 2 months of age",
+            "findings": "Severe developmental delay noted.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "4 yr and 8 months of age",
+            "findings": "IQ score was 61, height at 92.2 cm, weight at 13 kg.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "At 9 yr and 6 months of age",
+            "findings": "Verbal IQ score was 49, performance IQ score was 50, total IQ score was 46.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Thyroid function test (TFT)",
+            "date": "At 11 yr and 7 months of age",
+            "findings": "Verbal IQ score was 49, performance IQ score was 55, total IQ score was 50.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

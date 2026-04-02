@@ -1,0 +1,134 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyrotropin",
+            "date": "Not specified",
+            "findings": "0.9 μIU/ml (normal range: 0.3–5.5 μIU/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Estradiol",
+            "date": "Not specified",
+            "findings": "<32 pg/ml (normal range: Follicular phase, 0–212 pg/ml; midcycle, 0–480 pg/ml; luteal phase, 0–247 pg/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Follicle-stimulating hormone (FSH)",
+            "date": "Not specified",
+            "findings": "1.6 mIU/ml (normal range: Follicular phase, 2.5–10.2 mIU/ml; midcycle, 3.4–33.4 mIU/ml; luteal phase, 1.5–9.1 mIU/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Insulin (fasting)",
+            "date": "Not specified",
+            "findings": "12.2 μU/ml (normal range: 2–18 μU/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "272 pg/ml (normal range: 100–750 pg/ml for women)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Free testosterone",
+            "date": "Not specified",
+            "findings": "0.54 pg/ml (normal range: Ovulatory, 0.35–3.75 pg/ml; postmenopausal, 0.14–1.7 pg/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DHEA sulfate",
+            "date": "Not specified",
+            "findings": "1.92 μg/ml (normal range: 0.99–3.40 μg/ml for age 25 to 34 years)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Progesterone",
+            "date": "Not specified",
+            "findings": "1.3 ng/ml (normal range: Follicular phase, 0.2–1.5 ng/ml; ovulatory phase, 0.8–3.0 ng/ml; luteal phase, 1.7–27.1 ng/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Luteinizing hormone (LH)",
+            "date": "Not specified",
+            "findings": "2.6 mIU/ml (normal range: Follicular phase, 1.9–12.5 mIU/ml; midcycle, 8.7–76.3 mIU/ml; luteal phase, 0.5–16.9 mIU/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prolactin",
+            "date": "Not specified",
+            "findings": "20.9 ng/ml (normal range: 2.8–26.7 ng/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cortisol",
+            "date": "Not specified",
+            "findings": "10.8 μg/dl (normal range: 5–21 μg/dl)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-1",
+            "date": "Not specified",
+            "findings": "574 ng/ml (normal range: 114 to 492 ng/ml)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IGF-1",
+            "date": "6-week postoperative follow-up",
+            "findings": "369 ng/ml (normal range: 114 to 492 ng/ml)",
+            "changes_over_time": "Normal at 6 weeks postoperatively (previously 574 ng/ml)."
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin",
+            "date": "Before surgery",
+            "findings": "Slightly elevated (no specific value given).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin",
+            "date": "Postoperatively",
+            "findings": "Returned to normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Growth Hormone",
+            "date": "At 10 weeks postoperatively",
+            "findings": "2.5 ng/ml (normal range: <1 ng/ml) after an oral glucose-tolerance test.",
+            "changes_over_time": "Remained elevated after oral glucose-tolerance test."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) of the sinuses",
+            "date": "At age 34",
+            "findings": "Lesion in the sella.",
+            "changes_over_time": "Reportedly showed evidence of left frontal sinusitis two years prior, with expansion of the sella turcica."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "11 days after CT, at age 34",
+            "findings": "A lesion measuring 2.8 cm by 2.4 cm by 2.4 cm isointense to gray matter, extending into the suprasellar region and abutting the optic chiasm with mild compression and possible invasion of the right cavernous sinus. Mild patchy enhancement was evident. The skull was diffusely thickened, and the frontal sinuses were prominent.",
+            "changes_over_time": "No specific changes over time described; the features suggest the lesion had been present for an extended time."
+        },
+        {
+            "procedure_name": "Pituitary MRI",
+            "date": "6 weeks postoperatively",
+            "findings": "No evidence of a tumor.",
+            "changes_over_time": "Normal results of visual-field tests. Rapid diminishing or resolution of signs and symptoms of acromegaly."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Hysterosalpingography",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pelvic Ultrasound",
+            "date": "Not specified",
+            "findings": "Endometrium 8.8 mm thick and homogeneously echogenic; fluid and echogenic material thought to be blood present in the cavity; 5 to 10 simple cysts present in the right ovary.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

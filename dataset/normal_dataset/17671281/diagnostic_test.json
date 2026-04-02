@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Hamilton Depression Rating Scale (HAM-D)",
+            "date": "Not specified",
+            "findings": "Baseline HAM-D score of 31, indicating severe depression.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood pressure measurement",
+            "date": "Not specified",
+            "findings": "Mildly elevated blood pressure noted.",
+            "changes_over_time": "Blood pressure remained slightly elevated throughout the observation period."
+        },
+        {
+            "procedure_name": "Citalopram dosage",
+            "date": "Not specified",
+            "findings": "Initial dose of citalopram was 10 mg, increased to 20 mg after 4 days, and later increased to 60 mg.",
+            "changes_over_time": "Citalopram dosage increased progressively from 10 mg to 60 mg over the treatment period."
+        },
+        {
+            "procedure_name": "Citalopram Treatment",
+            "date": "Not specified",
+            "findings": "Patient experienced severe depression with a baseline HAM-D score of 31.",
+            "changes_over_time": "Patient showed steady improvement in depressive symptoms, return to normal sleep patterns, elevation of mood, and increase in energy during treatment. However, symptoms worsened after family discovered treatment, leading to attrition."
+        },
+        {
+            "procedure_name": "Follow-up Consultation",
+            "date": "Not specified",
+            "findings": "Patient's clinical course included episodes of insomnia and depressed mood which worsened after familial tensions regarding treatment.",
+            "changes_over_time": "Initially improved but later deteriorated leading to discontinuation of treatment 3 days post follow-up."
+        }
+    ]
+}

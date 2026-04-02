@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic Testing",
+            "date": "Not specified",
+            "findings": "Presence of heterozygous single-nucleotide change (617G>A; R206H) in ACVR1 gene; confirmed the same mutation (617G>A; R206H) in the ACVR1 gene.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographic Skeletal Survey",
+            "date": "At the age of eleven months",
+            "findings": "Various malformations in the feet, hands, spine, and extremities. Hallux valgus associated with extra ossification center in the distal end of the first metatarsal bone and marked hypoplasia of the proximal phalanx.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance imaging (MRI)",
+            "date": "At the age of 1.5 years",
+            "findings": "No cartilaginous fusions of the posterior elements of the cervical vertebrae; no inflammatory processes detected in the posterior part of the neck.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographic Examination",
+            "date": "At the age of seven years",
+            "findings": "Monophalanx of the great toes, marked hallux valgus, deformity of the distal end of the first metatarsal, and hypertrophy of the posterior elements of the cervical spine.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Full radiographic skeletal survey",
+            "date": "Not specified",
+            "findings": "Various malformations in the feet, hands, spine, and extremities; hallux valgus with extra ossification center in the distal end of the first metatarsal and marked hypoplasia of the proximal phalanx; shortening of the first metacarpal and proximal phalanx of the thumbs; enlarged posterior elements in the cervical spine; hypertrophy of cervical vertebrae.",
+            "changes_over_time": "Findings seemed to worsen over time in second patient, showing more severe characteristics than in the first patient."
+        },
+        {
+            "procedure_name": "Full radiographic skeletal survey",
+            "date": "Not specified",
+            "findings": "Monophalanx of the great toe, marked hallux valgus, deformity of the distal end of the first metatarsal, extremely short first metacarpals, and hypertrophied posterior elements of the cervical spine with fusions.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

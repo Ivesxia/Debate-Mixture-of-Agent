@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lumbar Puncture and CSF Analysis",
+            "date": "Not specified",
+            "findings": "Lumbar puncture with IT-MTX; CSF analysis showed white blood cells 2/mm3, red blood cells 2/mm3, and unremarkable cytology (a few normal-appearing lymphocytes).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "White blood cells 3,500/mm3, hemoglobin 7.4 g/dL, platelets 58,000/mm3, international normalized ratio 0.92, creatinine 0.4 mg/dL, all stable from prior values. Electrolytes were within normal limits.",
+            "changes_over_time": "Stable from prior values."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT of the head",
+            "date": "Not specified",
+            "findings": "Negative for acute abnormality.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Abnormal hyperintense signal in the right subcortical white matter on diffusion-weighted imaging (DWI) and corresponding low signal on apparent diffusion coefficient (ADC) sequences, confined to the subcortical white matter and did not respect typical vascular territory.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

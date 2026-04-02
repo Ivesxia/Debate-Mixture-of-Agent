@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathologic examination",
+            "date": "Not specified",
+            "findings": "The histopathologic examination revealed 38 Spitz nevi (SN) categorized into three groups: 20 (53%) classic SN (category I), 15 (39%) with atypical features (category II), and 3 (8%) as atypical Spitzoid neoplasms (ASN). Clinically assessed features varied from classic brown and dome-shaped SN to atypical nevi.",
+            "changes_over_time": "The majority of the patients showed gradual development of new nevi without sudden increases in number. One patient initially diagnosed with category II SN developed 80 new nevi over 20 years. None of the 38 SN persisted or recurred after the initial biopsy or re-excision. The follow-up period ranged from 3 to 21 years."
+        },
+        {
+            "procedure_name": "Comparative genomic hybridization",
+            "date": "Not specified",
+            "findings": "Performed on two of the ASN which showed no chromosomal gains or losses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Various biopsies showed a mixture of SN categories: classic SN, atypical nevi, and ASN across multiple patients. Specific lesions varied in size, with some noted at 4 mm, 5 mm, 6 mm, up to 12 mm in different clinical contexts.",
+            "changes_over_time": "Patients had biopsies at different intervals with no reported recurrence of lesions after initial biopsy or re-excision as per follow-up."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Histologic examination demonstrated a compound SN with symmetric proliferation of large epithelioid and polygonal melanocytes arranged in uniform nests.",
+            "changes_over_time": "One year later, two additional nevi were biopsied with similar microscopic features. Several additional nevi developed over time, diagnosed histologically as junctional SN."
+        },
+        {
+            "procedure_name": "biopsy",
+            "date": "Not specified",
+            "findings": "Histopathologic examination revealed SN with atypical features (category II).",
+            "changes_over_time": "The patient has gradually developed new melanocytic nevi over 20 years, with no sudden increases in number."
+        },
+        {
+            "procedure_name": "re-excision",
+            "date": "Not specified",
+            "findings": "In 6 cases, there was a small component of residual SN plus scar in the re-excision specimen; in the remaining 11 cases, there was no residual lesion.",
+            "changes_over_time": "To date, none of the re-excised lesions have recurred."
+        }
+    ]
+}

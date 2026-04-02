@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Cell Count",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Skull films",
+            "date": "Not specified",
+            "findings": "No underlying bony involvement.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasound",
+            "date": "7 months gestation",
+            "findings": "Pedunculated scalp mass on the fetus.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "biopsy",
+            "date": "2 days after birth",
+            "findings": "Multiple sebaceous glands within the superficial papillary dermis. Increased mucin and increased numbers of ectatic vessels. Areas of extramedullary hematopoiesis, including nucleated red cells and myeloid precursors, were seen throughout the mass. Immature adipose tissue and lipoblasts were identified.",
+            "changes_over_time": "At 4 months, immature adipose and hematopoietic elements, as well as vascular changes, had resolved."
+        }
+    ]
+}

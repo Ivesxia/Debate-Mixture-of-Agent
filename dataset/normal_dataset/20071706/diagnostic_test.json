@@ -1,0 +1,158 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "11 days before admission",
+            "findings": "42.2% - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "on admission",
+            "findings": "40.0% - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "2nd hospital day",
+            "findings": "37.0% - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "11 days before admission",
+            "findings": "14.9 g/dl - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "on admission",
+            "findings": "14.6 g/dl - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "2nd hospital day",
+            "findings": "13.5 g/dl - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "11 days before admission",
+            "findings": "20,500 per mm3 - High, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "on admission",
+            "findings": "17,400 per mm3 - High, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "2nd hospital day",
+            "findings": "12,400 per mm3 - High, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "11 days before admission",
+            "findings": "3.5 mmol/liter - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "on admission",
+            "findings": "2.6 mmol/liter - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "2nd hospital day",
+            "findings": "2.5 mmol/liter - Low, outside normal range.",
+            "changes_over_time": "Decreased over time."
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "11 days before admission",
+            "findings": "150 mg/dl - High, outside normal range.",
+            "changes_over_time": "Initial increase followed by a decrease on subsequent day."
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "on admission",
+            "findings": "410 mg/dl - High, outside normal range.",
+            "changes_over_time": "Initial increase followed by a decrease on subsequent day."
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "2nd hospital day",
+            "findings": "286 mg/dl - High, outside normal range.",
+            "changes_over_time": "Initial increase followed by a decrease on subsequent day."
+        },
+        {
+            "procedure_name": "Microalbumin:creatinine ratio",
+            "date": "11 days before admission",
+            "findings": "31.5 - High, outside normal range.",
+            "changes_over_time": "Increased over time."
+        },
+        {
+            "procedure_name": "Microalbumin:creatinine ratio",
+            "date": "2nd hospital day",
+            "findings": "37.0 - High, outside normal range.",
+            "changes_over_time": "Increased over time."
+        },
+        {
+            "procedure_name": "Prostate-specific antigen (PSA)",
+            "date": "Not specified",
+            "findings": "17.0 ng/ml - Elevated, outside normal range.",
+            "changes_over_time": "Rising levels noted."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Multiple low-density lesions throughout the liver suggestive of metastatic disease; bilateral adrenal nodules increased slightly in size.",
+            "changes_over_time": "Adrenal nodules increased slightly in size from previous studies."
+        },
+        {
+            "procedure_name": "Chest CT scan",
+            "date": "Not specified",
+            "findings": "Two nodules in each lung, 2 to 4 mm in diameter, with paratracheal and subcarinal lymph nodes present.",
+            "changes_over_time": "New pulmonary nodules that had not been present on a study 6 years earlier."
+        },
+        {
+            "procedure_name": "Pelvic CT scan",
+            "date": "1 month after admission",
+            "findings": "Mass in the region of the pelvis consistent with recurrent prostatic cancer.",
+            "changes_over_time": "Mass was present on admission but was obscured in initial imaging."
+        },
+        {
+            "procedure_name": "PET scan",
+            "date": "1 month after admission",
+            "findings": "Intense uptake of FDG in the liver metastases and bony metastases.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone scan with technetium-99m",
+            "date": "3 months after initial CT scans",
+            "findings": "Multiple abnormal foci of radiotracer uptake in the bones indicating bony metastases.",
+            "changes_over_time": "Newly seen sclerotic lesions on CT scan consistent with progression of bony disease."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, with nonspecific ST-segment and T-wave abnormalities.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fine-needle aspiration biopsy of the liver",
+            "date": "Not specified",
+            "findings": "Small groups of malignant tumor cells seen in lymphatic channels; tumor cells expressed cytokeratin, TTF-1, and chromogranin A, with many expressing corticotropin.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

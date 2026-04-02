@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "First Hospital Day",
+            "findings": "17.0%",
+            "changes_over_time": "Increased to 19.6% by Second Hospital Day."
+        },
+        {
+            "procedure_name": "White cells",
+            "date": "First Hospital Day",
+            "findings": "9,000 per mm³",
+            "changes_over_time": "Decreased to 8,500 per mm³ by Second Hospital Day."
+        },
+        {
+            "procedure_name": "Platelets",
+            "date": "First Hospital Day",
+            "findings": "504,000 per mm³",
+            "changes_over_time": "Decreased to 492,000 per mm³ by Second Hospital Day."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "First Hospital Day",
+            "findings": "113 mm/hr",
+            "changes_over_time": "Normal after surgery."
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "First Hospital Day",
+            "findings": "141 mmol/liter",
+            "changes_over_time": "Increased to 142 mmol/liter by Second Hospital Day."
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "First Hospital Day",
+            "findings": "4.5 mmol/liter",
+            "changes_over_time": "Decreased to 4.3 mmol/liter by Second Hospital Day."
+        },
+        {
+            "procedure_name": "Chloride",
+            "date": "First Hospital Day",
+            "findings": "114 mmol/liter",
+            "changes_over_time": "Decreased to 103 mmol/liter by Second Hospital Day."
+        },
+        {
+            "procedure_name": "Carbon dioxide",
+            "date": "First Hospital Day",
+            "findings": "20.7 mmol/liter",
+            "changes_over_time": "Increased to 22.5 mmol/liter by Second Hospital Day."
+        },
+        {
+            "procedure_name": "Creatine kinase MB isoenzyme",
+            "date": "First Hospital Day",
+            "findings": "Normal",
+            "changes_over_time": "Remained normal on Second Hospital Day."
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "First Hospital Day",
+            "findings": "Normal",
+            "changes_over_time": "Remained normal on Second Hospital Day."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic (CT) scan of the thorax",
+            "date": "Not specified",
+            "findings": "No evidence of pulmonary embolism but revealed inflammatory changes of the aortic arch, small pericardial effusion, and a pulmonary artery diameter of 3.2 cm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the chest, abdomen, and pelvis",
+            "date": "Second hospital day",
+            "findings": "Soft-tissue linear density of moderate size within the mediastinum consistent with inflammation or hemorrhage; normal aortic contour; streaky density in the mediastinum; area of slightly increased density consistent with extravascular hematoma; the ascending aorta was dilated, with a maximal diameter of 4.5 cm; small pericardial effusion; small bilateral pleural effusions; lungs were clear.",
+            "changes_over_time": "Initial imaging studies did not provide a specific diagnosis, thus additional diagnostic testing was indicated. Not specified."
+        },
+        {
+            "procedure_name": "Transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "Focal linear flap in the proximal ascending aorta and distal to the aortic valve, consistent with presence of a type A dissection; slight dilation of the aorta to about 4.4 cm; eccentric jet of mild-to-moderate aortic insufficiency.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic Doppler Echocardiogram",
+            "date": "Not specified",
+            "findings": "Mild mitral regurgitation without evidence of mitral-valve prolapse. Mild-to-moderate aortic regurgitation with eccentric jet angled at anterior mitral leaflet. Aortic annulus and root were dilated.",
+            "changes_over_time": "Aortic diameter measurements were reported as 40 mm at sinuses of Valsalva, 42 mm at sinotubular junction, and 47 mm at ascending aorta (compared to normal values)."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "No abnormalities except for sinus tachycardia.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

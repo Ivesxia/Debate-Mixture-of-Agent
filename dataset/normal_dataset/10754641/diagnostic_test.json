@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thromboelastography",
+            "date": "Not specified",
+            "findings": "Reaction time: 6.0 mm; clot formation time: 2.0 mm; maximal amplitude: 76 mm; clot formation rate: 74%.",
+            "changes_over_time": "Mild changes post-delivery: reaction time changed from 3.5-4.0 mm, clot formation time changed from 2.0-2.5 mm, maximal amplitude changed from 63-66 mm, clot formation rate remained 74-76%, and platelet aggregation remained 65-86%."
+        },
+        {
+            "procedure_name": "Thromboelastography",
+            "date": "Postpartum day 2",
+            "findings": "Reaction time: 3.5-4.0 mm; clot formation time: 2.0-2.5 mm; maximal amplitude: 63-66 mm; clot formation rate: 74-76%; platelet aggregation: 65-86%.",
+            "changes_over_time": "Mild changes post-delivery: reaction time (4.0 mm), clot formation time (2.5 mm), maximal amplitude (66 mm), clot formation rate (76%), and platelet aggregation (unreported)."
+        },
+        {
+            "procedure_name": "Hemoglobin measurement",
+            "date": "31 weeks' gestation",
+            "findings": "Hemoglobin was 11.4 g/dl",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "31 weeks' gestation",
+            "findings": "Platelet count was 177,000/~l",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Doppler echocardiography",
+            "date": "Not specified",
+            "findings": "Right atrial diameter of 6.2 cm (normal diameter, 2.2-4.1 cm), right ventricle short-axis end-diastolic diameter of 5.1 cm (normal, 1.9 - 4.0 cm), right ventricle with eccentric hypertrophy and fractional area shortening of 33%.",
+            "changes_over_time": "At 31 weeks' gestation, right atrial diameter increased to 6.3 cm, end-diastolic ventricular diameter increased to 5.4 cm, and fractional area shortening decreased to 25%; continued right-sided heart dilatation (atrial diameter = 6.3 cm, end-diastolic ventricular diameter = 5.4 cm) and decreased right ventricular fractional area shortening to 25% at 32 weeks’ gestation."
+        },
+        {
+            "procedure_name": "Doppler echocardiography",
+            "date": "31 weeks' gestation",
+            "findings": "Right atrial diameter increased to 6.3 cm, end-diastolic ventricular diameter increased to 5.4 cm, and fractional area shortening decreased to 25%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Doppler echocardiography",
+            "date": "32 weeks’ gestation",
+            "findings": "Continued right-sided heart dilatation (atrial diameter = 6.3 cm, end-diastolic ventricular diameter = 5.4 cm) and decreased right ventricular fractional area shortening to 25%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Doppler echocardiography",
+            "date": "6 months after delivery",
+            "findings": "Atrial diameter of 7.4 cm, end-diastolic ventricular diameter of 5.7 cm, low (20%) fractional area shortening of the right ventricle, newly patent foramen ovale with right-to-left shunt.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus rhythm, prominent P waves in V1-V6, and partial right bundle branch block.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Epidural anesthesia",
+            "date": "Not specified",
+            "findings": "Successfully placed lumbar epidural catheter with adequate analgesia.",
+            "changes_over_time": "Epidural catheter remained in situ until 28 hours after insertion."
+        },
+        {
+            "procedure_name": "Continuous oxygen and intermittent iloprost inhalations",
+            "date": "Postpartum",
+            "findings": "Cardiac output decreased to 5.4 l/min and then ranged between 4.1 and 6.4 l/min. Systemic vascular resistance (SVR) increased from 567 to 1,180 dyn.s-1.cm-5 and pulmonary vascular resistance (PVR) increased from 395 to 890 dyn.s-1.cm-5.",
+            "changes_over_time": "Initially, systolic PAP (82-95 mmHg) remained below systolic AP; however, later exceeded AP level without clinical consequences."
+        }
+    ]
+}

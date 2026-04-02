@@ -1,0 +1,103 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiograph",
+            "date": "Not specified",
+            "findings": "Initial fracture alignment was acceptable; 5° varus deformity of the distal part of the right femur; evidence of metaphyseal healing noted; Plain radiographs demonstrated some healing bilaterally.",
+            "changes_over_time": "Bilateral range-of-motion exercises were initiated three days after surgery; the right distal femoral fracture showed further evidence of metaphyseal healing three months after surgery; Six months after surgery, plain radiographs demonstrated 5° of varus deformity of the distal part of the right femur with further evidence of metaphyseal healing."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At twelve weeks postoperatively",
+            "findings": "Stable alignment of the fracture; early evidence of healing noted.",
+            "changes_over_time": "Progressive weight-bearing began twelve weeks postoperatively."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At twelve weeks post-injury",
+            "findings": "Demonstrated stable alignment of the fracture but showed loosening of one distal screw.",
+            "changes_over_time": "Some early fracture-healing was evident, and progressive weight-bearing was started."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At four months post-injury",
+            "findings": "Demonstrated 115° of flexion of the left knee.",
+            "changes_over_time": "The patient began progressive weight-bearing four months after surgery."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At six months postoperatively",
+            "findings": "Demonstrated two broken screws at the distal screw-plate interface and 5° of varus collapse; Plain radiographs demonstrated breakage of two locked screws at the screw-plate interface and lateral displacement of another screw; Radiographs showed two screws that were broken at the distal screw-plate interface and four distal screws backing out; Radiographs demonstrated some healing of the distal femoral fractures with stable alignment.",
+            "changes_over_time": "Patient reported mild pain and stiffness; decrease in pain over the next ten months with additional healing of the fracture; Six months postoperatively, radiographs showed two screws that were broken at the distal screw-plate interface and 5° of varus collapse; Sixteen months after the surgery, the fracture appeared united with a loss of 5° of angular alignment."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At nine months",
+            "findings": "Demonstrated a femoral nonunion, varus collapse, and implant failure; Radiographs demonstrated a nonunion with failure of the plate in the distal femoral metaphysis.",
+            "changes_over_time": "Increased pain and deformity reported nine months after initial surgery; At eighteen months postoperatively, the fracture appeared healed radiographically."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At fourteen months",
+            "findings": "No knee pain and flexion from 0° to 115°, indicating healed nonunion.",
+            "changes_over_time": "Nonunions indicated at nine months treated successfully with a revision to a 95° condylar blade plate."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At eighteen months",
+            "findings": "Fracture appeared healed radiographically, and the patient reported no pain.",
+            "changes_over_time": "115° of knee flexion at eighteen months postoperatively."
+        },
+        {
+            "procedure_name": "Radiograph",
+            "date": "At twenty months",
+            "findings": "Fracture was healed with improved function.",
+            "changes_over_time": "Knee flexion was from 0° to 110° at twenty months postoperatively."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Open reduction and internal fixation",
+            "date": "Not specified",
+            "findings": "Initial fracture alignment assessed with acceptable plain anteroposterior and lateral radiographs; healing with some broken screws noted.",
+            "changes_over_time": "One patient developed deep infection; another had nonunion without recurrence of infection after fourteen months. Additional surgeries were not planned due to comorbidities."
+        },
+        {
+            "procedure_name": "Débridement and irrigation",
+            "date": "Not specified",
+            "findings": "Postoperative course was unremarkable.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone grafting",
+            "date": "Six to ten weeks after initial fixation",
+            "findings": "Cultures of intraoperative specimens were negative, hardware appeared stable.",
+            "changes_over_time": "Fracture appeared healed radiographically eighteen months postoperatively; patient returned to work."
+        },
+        {
+            "procedure_name": "Range-of-motion exercise",
+            "date": "Three days after surgery",
+            "findings": "Early mobilization was initiated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Revision open reduction and internal fixation",
+            "date": "Not specified",
+            "findings": "Fracture of one of the locking screws at screw-plate interface and impending fatigue failure of plate.",
+            "changes_over_time": "Nonunion healed after four months; knee function improved significantly over the following months."
+        },
+        {
+            "procedure_name": "Autogenous iliac crest bone grafting",
+            "date": "Not specified",
+            "findings": "Not explicitly stated.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Provisional external fixation",
+            "date": "Not specified",
+            "findings": "Not explicitly stated.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

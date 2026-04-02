@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hepatitis B and C antigens",
+            "date": "Not specified",
+            "findings": "Negative for both Hepatitis B and C antigens.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Congo red stain",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of amyloid.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy of the new small shiny papules revealed slight acanthosis and the presence of round, homogeneous, eosinophilic material in the superficial papillary dermis, with a sparse superficial perivascular lymphocytic infiltrate. Congo red stain confirmed the presence of amyloid and a diagnosis of lichen amyloidosis was made.",
+            "changes_over_time": "The lesions of lichen amyloidosis showed no change at the last follow-up."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "A second biopsy from a larger plaque revealed marked hyperkeratosis, wedge-shaped hypergranulosis, irregular acanthosis, band-like lymphocytic infiltrate along the dermoepidermal junction and hydropic degeneration of the basal cell layer and necrotic keratinocytes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Treatment with oral etretinate",
+            "date": "Not specified",
+            "findings": "Initially given at 30 mg/d (0.5 mg/kg per day), increased to 40 mg/d after 2 weeks. This led to significant improvement in pruritus and flattening of hypertrophic lichen planus lesions within 2 weeks, with lesions flattening to normal skin level.",
+            "changes_over_time": "Pruritus improved significantly and hypertrophic lichen planus flattened within 2 weeks; no change was observed in the lesions of lichen amyloidosis at the 6-week follow-up or after increasing the dose to 40 mg/d."
+        }
+    ]
+}

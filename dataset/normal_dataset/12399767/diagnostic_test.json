@@ -1,0 +1,19 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Histologic findings confirmed the diagnosis of Hailey-Hailey disease (HHD); characteristic histologic features of HHD were observed.",
+            "changes_over_time": "Two biopsy specimens taken after the second treatment showed normal epidermis."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Photodynamic therapy with 5-aminolevulinic acid (ALA-PDT)",
+            "date": "Not specified",
+            "findings": "Clinical clearing of Hailey-Hailey disease after 2 ALA-PDT sessions. Therapy employed topical 5-aminolevulinic acid. Normal epidermis in biopsy specimens taken after the second treatment.",
+            "changes_over_time": "Clinical remission in the treated areas during follow-up periods of 19 and 25 months; both patients achieved clinical remission during a follow-up period of 19 and 25 months, respectively."
+        }
+    ]
+}

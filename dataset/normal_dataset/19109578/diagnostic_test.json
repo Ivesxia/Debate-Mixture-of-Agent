@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Surgical pathology evaluation",
+            "date": "Post-surgery",
+            "findings": "Presence of edematous polypoid fragments of tissue and infiltrate including eosinophils confirming allergic fungal sinusitis.",
+            "changes_over_time": "Post-surgery, symptoms improved significantly."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Bilateral nasal polypoid lesions consistent with inflammatory polyps; mucosal thickening in all paranasal sinuses; expansion of a left anterior ethmoid air cell indicating a mucocele; elevation of the left aspect of the bony sella with superior displacement of the normal-appearing pituitary gland, which abutted the optic chiasm; no signal abnormality noted in the optic nerves on T2-weighted images; no enhancement along the course of the optic nerves; opacification of the left sphenoid sinus and mucosal thickening; no evidence of a mass lesion or enhancement in the optic nerves.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT)",
+            "date": "Not specified",
+            "findings": "Complete opacification of paranasal sinuses with expansion and erosion along the optic nerve canals; findings consistent with allergic fungal sinusitis; extensive radiodense material in the paranasal sinuses, the ethmoid air cells, and the sphenoid sinuses; expansion of ethmoid air cells and the sphenoid sinuses; erosion of both optic canals, the floor of the sphenoid sinus, and the sella turcica; mass effect on the pituitary gland, which was displaced superiorly and to the right by the expanded left sphenoid sinus.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Right eye 20/50 with eyeglasses, left eye 20/20. Subsequent measurements showed right eye 20/60 + 1 and improved to 20/40, then 20/13 after surgery.",
+            "changes_over_time": "Visual acuity in the right eye decreased from 20/50 to 20/60 + 1 over several days and then improved to 20/13 post-surgery."
+        },
+        {
+            "procedure_name": "Pupil Examination",
+            "date": "Not specified",
+            "findings": "Both pupils were 4 mm in diameter; relative afferent pupillary defect noted in the right eye.",
+            "changes_over_time": "A relative afferent pupillary defect was observed in the right eye, which resolved after surgery."
+        },
+        {
+            "procedure_name": "Applanation tonometry",
+            "date": "Not specified",
+            "findings": "Intraocular pressure was 16 mm Hg in the right eye and 17 mm Hg in the left eye at one point; later showed 17 mm Hg in both eyes.",
+            "changes_over_time": "One report stated no significant changes over time were specified. Measurements later indicated intraocular pressures of 17 mm Hg in both eyes, including post-surgery."
+        },
+        {
+            "procedure_name": "Automated Perimetry (Humphrey Visual-Field Testing)",
+            "date": "Not specified",
+            "findings": "Normal in the left eye; right eye showed a diffusely decreased visual field with relative sparing superonasal.",
+            "changes_over_time": "Visual fields improved post-surgery in the right eye, showing substantially less reduction in sensitivity."
+        },
+        {
+            "procedure_name": "Ishihara color-vision test",
+            "date": "Not specified",
+            "findings": "Colorblind in the right eye; normal color vision in the left eye.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Amsler grid test",
+            "date": "Not specified",
+            "findings": "Diffuse metamorphopsia (distortion of straight lines) in the right eye.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

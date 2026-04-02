@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "29.1% (reference range for nonpregnant women: 36.0 to 46.0)",
+            "changes_over_time": "Decreased from 33.6% to 17.6% post partum; initial hematocrit was 29.1% at the prenatal visit; subsequent readings at 27 weeks showed 29.1% and at 34 weeks 34.3%; after treatment, the preoperative hematocrit was noted to be 34.3% and postoperative day 1 was 26.4%; hematocrit at postoperative day 8 was 31.5%."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "Not specified",
+            "findings": "10.1 g/dL (reference range for nonpregnant women: 12.0 to 16.0)",
+            "changes_over_time": "Postpartum hemoglobin was 9.3 g/dL on postoperative day 1; increased to 10.3 g/dL on postoperative day 8 and to 11.4 g/dL on postoperative day 20."
+        },
+        {
+            "procedure_name": "Iron studies",
+            "date": "Postoperative day 20",
+            "findings": "Ferritin: 66 ng/mL, Iron: 89 μg/dL, Total iron-binding capacity: 273 μg/dL (all within normal range)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathological Examination of Uterus and Placenta",
+            "date": "Post-operative",
+            "findings": "Placenta was strongly adherent to the lower uterine segment, diagnosed as placenta accreta.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "20 weeks 6 days gestation",
+            "findings": "Single active fetus, right lateral complete placenta previa, large echolucencies in the placenta, loss of the myometrial echolucent stripe near the bladder, increased venous structures and flow in the anterior lower uterine segment; features suggestive of placenta accreta.",
+            "changes_over_time": "High risk of placenta accreta increased from 40% to more than 60% after initial ultrasound at 20 weeks; follow-up ultrasound at 27 weeks confirmed complete placenta previa and all previously noted sonographic signs of placenta accreta."
+        },
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "27 weeks gestation",
+            "findings": "Complete placenta previa confirmed with signs of placenta accreta.",
+            "changes_over_time": "Previously noted signs of accreta were unequivocal; prior ultrasound indicated additional evaluation was unnecessary; confirmation of complete placenta previa and all previously noted sonographic signs of placenta accreta."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "TB Skin Test",
+            "date": "8 years earlier",
+            "findings": "Positive for tuberculosis.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Iron Deficiency Management",
+            "date": "Beginning at 28 weeks of gestation",
+            "findings": "Initially prescribed 325 mg of ferrous sulfate daily; later changed to 150 mg of iron polysaccharide twice a day and 300 μg of darbepoetin alfa every 2 weeks due to mild iron-deficiency anemia.",
+            "changes_over_time": "Hemoglobin at postoperative day 8 was 10.3 g/dL and hematocrit was 31.5%."
+        },
+        {
+            "procedure_name": "Cystoscopy with Ureteral Stenting",
+            "date": "Not specified",
+            "findings": "Ureteral stents were placed.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

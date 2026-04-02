@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prothrombin Time (Expressed as the International Normalized Ratio)",
+            "date": "Not specified",
+            "findings": "1.8",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolytes and Other Biochemical Tests",
+            "date": "Not specified",
+            "findings": "Levels of serum electrolytes, calcium, phosphorus, magnesium, creatine kinase, vitamin B12, folate, glycated hemoglobin, thyroid-stimulating hormone, and serum immunoglobulin were normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rapid Plasma Reagin Card Test",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture and Cerebrospinal Fluid (CSF) Analysis",
+            "date": "Not specified",
+            "findings": "Normal cerebrospinal fluid (CSF) pressures, cell counts, protein and glucose determinations, and cytologic studies. Anti-MATA, antineuronal nuclear, and anti-Purkinje cell antibody studies were normal. Detected anti-AB42 peptide antibodies (513 pg per milliliter) and anti-Tau protein antibodies (905 pg per milliliter).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the brain",
+            "date": "Not specified",
+            "findings": "Mild, diffuse nonspecific white-matter changes and a small lacune in the right caudate",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Abdominal aortic aneurysm, 4.7 by 4.6 cm, without evidence of bleeding",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Old lacunar infarct in the right caudate head and a possible old infarct in the right cerebellum",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT angiogram of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Aneurysm of the infrarenal aorta, extending into the right common iliac artery",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the spine",
+            "date": "Not specified",
+            "findings": "Multilevel degenerative disease of the cervical spine, with mild canal stenosis and moderate narrowing of the right neural foramen; multilevel degenerative disk disease and osteoarthritis in the lumbar spine",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "No cardiac ischemic changes",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography (EMG) and Nerve Conduction Studies",
+            "date": "Not specified",
+            "findings": "Motor-nerve conduction studies yielded normal conduction velocities and distal motor latencies, with low amplitude of the compound motor action potentials. Needle electromyographic study showed fibrillations, positive sharp waves, and abundant fasciculations; changes in motor unit potentials were consistent with lower motor neuron involvement. Changes indicated lower motor neuron disease.",
+            "changes_over_time": "Fasciculations developed six weeks after discharge."
+        }
+    ]
+}

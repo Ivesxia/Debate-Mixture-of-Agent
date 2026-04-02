@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Optical coherence tomography (OCT)",
+            "date": "Age 18",
+            "findings": "Reduced thickness of the central retina and reduced thickness of the RPE–outer segment complex measured at 66µm (median of 76µm in 25 normals); significant retinal structure changes correlated with albipunctate dots.",
+            "changes_over_time": "At age 18, central retinal thickness reduction was documented."
+        },
+        {
+            "procedure_name": "Fundus autofluorescence (FAF)",
+            "date": "Age 18",
+            "findings": "Severely reduced FAF intensity in the entire fundus; temporal macula/optic disk ratio of 1.4 (right eye) and 1.6 (left eye).",
+            "changes_over_time": "FAF was homogenously reduced and did not change after prolonged (17 hours) dark adaptation at age 18."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Full-field electroretinogram (ffERG)",
+            "date": "Age 10",
+            "findings": "No recordable rod response after standard dark adaptation; normal combined response and normal cone response.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Full-field electroretinogram (ffERG)",
+            "date": "Age 18",
+            "findings": "Barely recordable rod response after standard dark adaptation, with normalization (increase by more than 700%) after prolonged dark adaptation.",
+            "changes_over_time": "Compared to age 10, rod response normalized after prolonged dark adaptation with an increase by more than 700%; the cone 30-Hz flicker response was reduced after standard dark adaptation and increased by 250% after prolonged dark adaptation."
+        },
+        {
+            "procedure_name": "Multifocal electroretinogram (mfERG)",
+            "date": "Age 18",
+            "findings": "Demonstrated reduced central and peripheral responses.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

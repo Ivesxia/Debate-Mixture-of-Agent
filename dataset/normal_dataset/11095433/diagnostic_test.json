@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinary 17-ketosteroid level",
+            "date": "Not specified",
+            "findings": "Elevated at 7.6 mg/day (normal, <2.3 mg/day)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Kaliemia measurement",
+            "date": "Age 42",
+            "findings": "2.4 mmol/L (normal 3.5–5)",
+            "changes_over_time": "Normalization of kaliemia after surgical intervention"
+        },
+        {
+            "procedure_name": "Serum creatinine measurement",
+            "date": "Age 42",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Adrenal hormone levels measurement",
+            "date": "Preoperative",
+            "findings": "Deoxycorticosterone 27.2 nmol/L; Corticosterone 0.17 nmol/L; Cortisol 20 nmol/L; ACTH 91 pmol/L; Active renin 1.4 ng/L",
+            "changes_over_time": "Deoxycorticosterone and cortisol levels reduced significantly post-bilateral adrenalectomy"
+        },
+        {
+            "procedure_name": "Adrenal hormone levels measurement",
+            "date": "Postoperative (1 week)",
+            "findings": "Deoxycorticosterone 0.62 nmol/L; Corticosterone 0.51 nmol/L; Cortisol 5 nmol/L; ACTH 110 pmol/L; Active renin 41 ng/L",
+            "changes_over_time": "Deoxycorticosterone and cortisol levels reduced significantly post-bilateral adrenalectomy"
+        },
+        {
+            "procedure_name": "Adrenal hormone levels measurement",
+            "date": "Postoperative (1 year)",
+            "findings": "Deoxycorticosterone 2.9 nmol/L; Corticosterone 0.518 nmol/L; Cortisol 12 nmol/L; ACTH 101 pmol/L; Active renin 9 ng/L",
+            "changes_over_time": "Deoxycorticosterone and cortisol levels reduced significantly post-bilateral adrenalectomy"
+        },
+        {
+            "procedure_name": "RT-PCR and sequencing of CYP11B1 mRNA",
+            "date": "Not specified",
+            "findings": "Expression of a shorter mRNA that lacked exon 8 and did not contain the exon 5 mutation or exon 1 and 2 polymorphisms. Very low 11β-hydroxylase activity was shown.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Western blot analysis of adrenal CYP11B",
+            "date": "Not specified",
+            "findings": "Weak expression of a shorter CYP11B immunoreactive band of 43 kDa, consistent with truncation of exon 8.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal computed tomography scan",
+            "date": "Not specified",
+            "findings": "Large bilateral macronodular adrenal hyperplasia (left gland, 5535030 mm; right gland, 48325312 mm)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Age 42 (before surgery)",
+            "findings": "Pronounced concentric ventricular hypertrophy (septum wall, 16–20 mm; posterior wall, 12–14 mm)",
+            "changes_over_time": "Regression of concentric ventricular hypertrophy was noted 18 months post-surgery"
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "18 months post-surgery",
+            "findings": "Regression of concentric ventricular hypertrophy",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Blood pressure measurement",
+            "date": "Not specified",
+            "findings": "Up to 150/90 mmHg in childhood and 200/100 mmHg at age 42",
+            "changes_over_time": "Blood pressure was normalized post-bilateral adrenalectomy to 120/80 mmHg"
+        },
+        {
+            "procedure_name": "Bilateral Laparoscopic Adrenalectomy",
+            "date": "44 years of age (Not specified)",
+            "findings": "Normalization of blood pressure and good compliance with glucocorticoid and androgen substitutive therapies post-surgery.",
+            "changes_over_time": "Blood pressure progressively returned to normal and stayed at 120/80 mm Hg even after removal of antihypertensive medications. Eighteen months post-surgery, a new echocardiogram showed regression of concentric ventricular hypertrophy."
+        }
+    ]
+}

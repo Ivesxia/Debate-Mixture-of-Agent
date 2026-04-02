@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Bilateral malformation of cortical development involving the parietal and occipital lobes, and the posterior parts of the temporal lobes.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "EEG (serial interictal)",
+            "date": "Not specified",
+            "findings": "Serial interictal EEG showed independent bitemporal spikes, and bilateral posterior sharp and slow activity appearing immediately after eye closure.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Preimplantation ictal EEG",
+            "date": "Not specified",
+            "findings": "SPS were associated with fast rhythms over both occipital areas; CPS were accompanied by rhythmic slow activity mainly over the posterior quadrants with variable but more consistent left-sided emphasis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Video EEG telemetry",
+            "date": "Not specified",
+            "findings": "Confirmed increased frequency of habitual seizures with posterior rhythmic slowing evolving into regional spiking. Recorded a new seizure type characterized by thrashing and kicking of all limbs, with pseudorhythmic sharp delta activity over the posterior temporal and occipital areas.",
+            "changes_over_time": "After VNS was switched off (post-VNS), the new seizure type ceased and the patient's habitual seizures settled down to the preimplantation baseline."
+        },
+        {
+            "procedure_name": "Regular VNS follow-up visits",
+            "date": "Not specified",
+            "findings": "Four months post-implantation, seizure frequency of CPS reduced by 40%, and recovery was quicker.",
+            "changes_over_time": "Worsening of epilepsy occurred after increasing the current to 2.5 mA, leading to daily CPS and visual auras, which then subsided after VNS was turned off."
+        }
+    ]
+}

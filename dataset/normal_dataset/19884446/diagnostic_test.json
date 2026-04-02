@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified.",
+            "findings": "Normal hemoglobin level (133 g/L) and white blood-cell count (5.4 · 10^9 cells/L).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Anteroposterior and frog-leg lateral radiographs of the pelvis",
+            "date": "1981",
+            "findings": "Bilateral femoral head osteochondritic lesions.",
+            "changes_over_time": "No changes in the appearance of the lesion in either hip in comparison with the pretreatment radiographs."
+        },
+        {
+            "procedure_name": "Arthrogram of the left hip",
+            "date": "1981",
+            "findings": "Demonstrated a smooth articular rim with no evidence of chondral irregularity.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Anteroposterior radiograph of the pelvis",
+            "date": "December 1999",
+            "findings": "Large osteochondritis dissecans lesion in the right femoral head and a smaller lesion in the left.",
+            "changes_over_time": "Persistence of the bilateral osteochondral lesions and hip joint-space irregularity noted in follow-up radiographs."
+        },
+        {
+            "procedure_name": "Standing anteroposterior radiograph of the pelvis",
+            "date": "2002",
+            "findings": "Subtle, irregular epiphyseal contours in the right femoral head.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Coronal magnetic resonance imaging arthrogram",
+            "date": "2003 (before surgical dislocation)",
+            "findings": "Large osteochondral fragment separated from the underlying subchondral bone.",
+            "changes_over_time": "Hip subluxation and displacement of the osteochondral fragment observed."
+        },
+        {
+            "procedure_name": "Anteroposterior and frog-leg lateral pelvic radiographs, Magnetic resonance imaging",
+            "date": "2007",
+            "findings": "Osteochondritis dissecans lesion of the femoral head bilaterally, left lesion larger than right with likely separation from the femoral head.",
+            "changes_over_time": "No change in comparison with the pretreatment appearance of the lesion."
+        },
+        {
+            "procedure_name": "Anteroposterior radiograph of the pelvis",
+            "date": "2009",
+            "findings": "Bilateral hip osteoarthritis with bilateral femoral head osteochondritis dissecans lesions.",
+            "changes_over_time": "Substantial reduction of the left hip pain noted."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging Arthrogram of Left Hip",
+            "date": "At the age of sixteen",
+            "findings": "Large femoral head osteochondral lesion in association with anterior and posterior labral tears and femoral head chondromalacia.",
+            "changes_over_time": "At six months follow-up, there was a substantial decrease in the activity-related left hip pain."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical Dislocation of Left Hip",
+            "date": "Not specified",
+            "findings": "Intact cartilaginous surface without any obvious areas of subchondral weakness.",
+            "changes_over_time": "At six months follow-up, the patient reported excellent pain relief and demonstrated improved left hip range of motion."
+        },
+        {
+            "procedure_name": "Surgical Dislocation of Right Hip",
+            "date": "Not specified",
+            "findings": "Unstable osteochondral flap with contrast medium tracking below the femoral head lesion and fissuring of the anterolateral acetabular labrum.",
+            "changes_over_time": "Progressive hip subluxation and displacement of the osteochondral fragment."
+        },
+        {
+            "procedure_name": "Pelvic-Femoral Ilizarov Distraction Frame Application",
+            "date": "Not specified",
+            "findings": "Reduction of the right hip noted with deepening of the subchondral lesion.",
+            "changes_over_time": "At eighteen months follow-up, the patient had excellent function overall and was able to participate in sports."
+        }
+    ]
+}

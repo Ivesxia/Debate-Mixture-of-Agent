@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Potassium hydroxide mount",
+            "date": "Not specified",
+            "findings": "Nodules consisting of a mass of arthrospores and hyphae sleeving the hair shaft.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fungal culture",
+            "date": "Not specified",
+            "findings": "Culture on Sabouraud’s dextrose agar grew creamy yellow-white colonies identified as Trichosporon beigelii; fungal culture grew T. beigelii.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bacterial culture",
+            "date": "Not specified",
+            "findings": "Grew Corynebacterium and Brevibacterium species.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathology",
+            "date": "Not specified",
+            "findings": "Revealed masses of bacteria and hyphae sleeving the hair shaft, with hyphae lifting the cuticle in a few sections.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "IgM – fluorescent treponemal antibody test",
+            "date": "Not specified",
+            "findings": "Promptly led to the diagnosis of secondary syphilis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Optical light microscopy",
+            "date": "Not specified",
+            "findings": "Nodules consisting of a mass of arthrospores and hyphae sleeving the hair shaft.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Scanning electron microscopy",
+            "date": "Not specified",
+            "findings": "Masses of bacteria, hyphae sleeving the hair shaft.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

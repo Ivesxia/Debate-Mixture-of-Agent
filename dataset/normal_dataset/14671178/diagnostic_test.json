@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Mutation screening for MC4R mutations",
+            "date": "Not specified",
+            "findings": "In-frame deletion of 15 bp identified in the MC4R gene spanning codons 88–92; a novel in-frame deletion mutation (H900488–92) was identified in the MC4R gene, causing the receptor to be unable to bind ligand.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "SSCP analysis",
+            "date": "Not specified",
+            "findings": "The subject's MC4R gene exhibited an abnormal conformer with a double band derived from the 5/H11032SspI fragment; abnormal conformer was detected in the MC4R gene, indicating a mutation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Functional Analysis of MC4R",
+            "date": "Not specified",
+            "findings": "The /H900488–92 MC4R (mutant receptor) is expressed well on the cell surface, is completely devoid of ligand binding, and does not generate cAMP in response to agonist stimulation.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Confocal imaging",
+            "date": "Not specified",
+            "findings": "Both wild-type (wt) and /H900488–92 myc-MC4Rs are expressed well on the cell surface.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

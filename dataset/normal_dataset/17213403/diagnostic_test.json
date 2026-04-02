@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose",
+            "date": "July 1999",
+            "findings": "177 mg/dL (9.82 mmol/L)",
+            "changes_over_time": "Finger sticks with home glucose monitoring ranged from 113 to 200 mg/dL (6.27-11.10 mmol/L); HbA1C fluctuated, initially at 8.5%, later ranged from 6.9% to 8.0%."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1C)",
+            "date": "Not specified",
+            "findings": "8.5%",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fasting plasma glucose",
+            "date": "Not specified",
+            "findings": "151 mg/dL (8.38 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1C)",
+            "date": "Before starting Metformin (21 months after diagnosis)",
+            "findings": "8.0%",
+            "changes_over_time": "Increased from previous value; after starting Metformin, HbA1C improved to 7.5% but later rose to 7.8% before adding Rosiglitazone."
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1C)",
+            "date": "Not specified",
+            "findings": "7.5%",
+            "changes_over_time": "Decreased from previous value"
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1C)",
+            "date": "Not specified",
+            "findings": "7.1%",
+            "changes_over_time": "Improved from previous value"
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1C)",
+            "date": "Not specified",
+            "findings": "7.8%",
+            "changes_over_time": "Increased from previous value"
+        },
+        {
+            "procedure_name": "Glycated hemoglobin (HbA1C)",
+            "date": "Six months after addition of Rosiglitazone",
+            "findings": "6.9%",
+            "changes_over_time": "Decreased from previous value; although HbA1C improved, control had deteriorated over time prompting an increase in Rosiglitazone dose."
+        },
+        {
+            "procedure_name": "Total cholesterol",
+            "date": "6 months ago",
+            "findings": "153 mg/dL (3.96 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "High-density lipoprotein cholesterol (HDL-C)",
+            "date": "6 months ago",
+            "findings": "101 mg/dL (2.61 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Low-density lipoprotein cholesterol (LDL-C)",
+            "date": "6 months ago",
+            "findings": "31 mg/dL (0.80 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine albumin–creatinine ratio",
+            "date": "About 2 years ago",
+            "findings": "30.6",
+            "changes_over_time": "Subsequent measurements have been in the 2.6 to 20.0 range"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmologic Examination",
+            "date": "Recent",
+            "findings": "Normal examination findings.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

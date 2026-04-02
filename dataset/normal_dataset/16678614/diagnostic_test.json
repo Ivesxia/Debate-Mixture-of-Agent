@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Not specified",
+            "findings": "Negative, including fungal isolator blood cultures.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fungal cultures",
+            "date": "Day 5 (also described as 'Day 5 after surgery')",
+            "findings": "Grewing mold morphologically identified as Scopulariopsis species.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Susceptibility testing",
+            "date": "Not specified",
+            "findings": "Amphotericin B: 4 µg/mL; Terbinafine: 1 µg/mL; Voriconazole: 8 µg/mL; Itraconazole: >8 µg/mL.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal computed tomography",
+            "date": "Not specified",
+            "findings": "Nonocclusive clot in the right ileac artery.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transesophageal echocardiogram",
+            "date": "Not specified",
+            "findings": "Larger than 12-mm vegetation on the mitral valve with moderate mitral regurgitation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pathology from embolectomy specimen",
+            "date": "Not specified",
+            "findings": "Demonstrated septated hyphae elements.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endoscopy and catheterization",
+            "date": "June 2005",
+            "findings": "Blood oozing around the esophageal prosthesis; identification of a major bleeding source from RESCA.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical intervention (mitral valve replacement)",
+            "date": "Not specified",
+            "findings": "Excision of the infected mitral valve pericardial prosthesis and associated fungal vegetation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Emergency surgery",
+            "date": "Not specified",
+            "findings": "Ostial RESCA ligature and construction of a bypass between the ascending aorta and the axillary artery.",
+            "changes_over_time": "Lesions finally healed after initial bleeding control procedures."
+        }
+    ]
+}

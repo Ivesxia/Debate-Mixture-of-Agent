@@ -1,0 +1,73 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Hematocrit 34.3% (reference range 41.0-53.0); Hemoglobin 11.8 g/dL (reference range 13.5-17.5); White-cell count 9100 per mm3 (reference range 4500-11,000); Platelet count 160,000 per mm3 (reference range 150,000-400,000).",
+            "changes_over_time": "Thrombocytopenia was noted, with platelet counts decreasing from 160,000 to 70,000 over subsequent days."
+        },
+        {
+            "procedure_name": "Serum Electrolytes",
+            "date": "Not specified",
+            "findings": "Sodium 130 mmol/L (reference range 135-145); Other Electrolytes: Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Tests",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Iron Studies",
+            "date": "Not specified",
+            "findings": "Serum Iron: 50 µg/dL (reference range 45-160); Iron-Binding Capacity: 220 µg/dL (reference range 228-429); Ferritin: 540 ng/mL (reference range 30-300).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Cloudy yellow urine; trace protein; 3+ occult blood; 20 to 50 red blood cells per high-power field; 3 to 5 hyaline casts per low-power field.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Dense infiltrate of neutrophils in the dermis; no microorganisms detected.",
+            "changes_over_time": "Lesions worsened and expanded despite treatment."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "10th hospital day",
+            "findings": "Pathological examination reportedly showed leukocytoclastic vasculitis and no microorganisms.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Pathological examination revealed a superficial and deep, dense, diffuse neutrophilic infiltrate. Staining for microorganisms was negative, and cultures were sterile.",
+            "changes_over_time": "Partial improvement noted after administration of higher-dose systemic glucocorticoids."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Six days before admission to this hospital",
+            "findings": "Pathological examination reportedly revealed neutrophilic dermatitis, with a suggestion of follicular perforation and folliculitis; no microorganisms were seen.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy and aspiration",
+            "date": "4th hospital day",
+            "findings": "Biopsy specimen was normocellular, showed dysplastic megakaryocytes, and revealed frequent dysplastic myeloid cells. Cytogenetic analysis revealed an abnormal, complex karyotype.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone marrow biopsy",
+            "date": "Not specified",
+            "findings": "Normocellular bone marrow with dysplastic megakaryocytes; no circulating blasts.",
+            "changes_over_time": "Diagnosis confirmed as myelodysplastic syndrome."
+        }
+    ]
+}

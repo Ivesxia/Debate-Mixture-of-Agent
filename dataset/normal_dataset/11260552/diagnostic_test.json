@@ -1,0 +1,24 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Aluminum chloride hexahydrate treatment",
+            "date": "Not specified",
+            "findings": "Dramatic improvement noted within 2 weeks on the treated hand; no pain or palmar swelling after immersion in water.",
+            "changes_over_time": "Untreated hand remained affected. Symptoms recurred on discontinuation of treatment but resolved completely after 3 months of intermittent use; she no longer requires treatment."
+        },
+        {
+            "procedure_name": "Aluminum chloride hexahydrate treatment",
+            "date": "Not specified",
+            "findings": "Partial response with occasional use; improvement within several weeks using aluminum chloride; fewer exacerbations noted while maintained on topical therapy.",
+            "changes_over_time": "Symptoms promptly recurred on discontinuation of treatment."
+        },
+        {
+            "procedure_name": "Aluminum chloride hexahydrate treatment",
+            "date": "Not specified",
+            "findings": "Controlled within 2 weeks using aluminum chloride; remarkable response to treatment with no recurrence of signs and symptoms as long as treatment continued; rechallenge with water immersion demonstrated no recurrence while treatment continued.",
+            "changes_over_time": "Every patient eventually experienced remissions."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

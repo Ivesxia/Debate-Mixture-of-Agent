@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum tryptase / Serum tryptase level measurement",
+            "date": "Not specified",
+            "findings": "Serum tryptase levels were 10 and 8 ng/mL in the two twins, respectively (reference value <20 ng/mL).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Polymerase chain reaction (PCR)",
+            "date": "Not specified",
+            "findings": "Did not reveal any mutation in cutaneous biopsy specimens from both patients; did not reveal any mutation in the c-kit proto-oncogene.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "No evidence of systemic mastocytosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "bone scan",
+            "date": "Not specified",
+            "findings": "No evidence of systemic mastocytosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "computed tomography of the abdomen",
+            "date": "Not specified",
+            "findings": "No evidence of systemic mastocytosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "skeletal survey",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "computed tomography of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Negative results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy of nasal sidewall and left ear / Skin biopsy",
+            "date": "Not specified",
+            "findings": "Dense inflammatory infiltrate consisting of neutrophils, eosinophils, lymphocytes, and histiocytes; atypical cell populations expressed CD1a, CD4, and S-100 protein consistent with Langerhans cell histiocytosis.",
+            "changes_over_time": "Patient had an excellent response to treatment, remained in remission at the time of submission."
+        }
+    ]
+}

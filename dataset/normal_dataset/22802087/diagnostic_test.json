@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Plasma glucose and insulin tests",
+            "date": "20 months",
+            "findings": "Blood glucose was 2.6 mmol/L (47 mg/dL) during hypoglycemic symptoms; inappropriately suppressed hydroxylbutyrate; plasma insulin undetectable.",
+            "changes_over_time": "Hypoglycemia resolved by age 6; no further symptoms of hypoglycemia. By age 6, complete resolution of hyperinsulinism."
+        },
+        {
+            "procedure_name": "Plasma glucose and insulin tests",
+            "date": "3 months",
+            "findings": "Blood glucose was 1.1 mmol/L (20 mg/dL) during a hypoglycemic seizure; suppressed ketone production; positive glucagon stimulation test.",
+            "changes_over_time": "At 10 months, blood glucose increase of 3.3 mmol/L (60 mg/dL) after glucagon. At 42 months, normal adaptation to fasting; no additional evidence of hyperinsulinism."
+        },
+        {
+            "procedure_name": "Plasma insulin level",
+            "date": "During hypoglycemic event at 4 weeks",
+            "findings": "Plasma insulin level was 52 pmol/L (7.5 µU/mL).",
+            "changes_over_time": "Treatment successfully controlled hyperinsulinism on diazoxide."
+        },
+        {
+            "procedure_name": "Alkaline phosphatase",
+            "date": "Not specified",
+            "findings": "Elevated plasma alkaline phosphatase at 1 year.",
+            "changes_over_time": "Elevation persisted despite improvement of rickets."
+        },
+        {
+            "procedure_name": "Blood glucose",
+            "date": "42 months",
+            "findings": "Normal adaptation to fasting; no additional evidence of hyperinsulinism.",
+            "changes_over_time": "Hyperinsulinism was controlled on diazoxide and subsequently resolved."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiological evaluation",
+            "date": "Not specified",
+            "findings": "Radiological evidence of rickets.",
+            "changes_over_time": "The child developed rickets improvement after supplementation."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "3 months",
+            "findings": "Abundant cytoplasmic glycogen with mild portal inflammation and fibrosis (in Case 3).",
+            "changes_over_time": "At age 6, mildly elevated liver transaminases and mild hepatomegaly were still present. Although clinically improved, mildly elevated liver transaminases and mild hepatomegaly were still present by age 6."
+        },
+        {
+            "procedure_name": "Gene sequencing",
+            "date": "Not specified",
+            "findings": "Identified novel MODY3 HNF1A mutation and known MODY1 mutation in HNF4A.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

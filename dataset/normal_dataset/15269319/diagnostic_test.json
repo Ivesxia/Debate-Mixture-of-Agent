@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cells: 7400 per mm³; hematocrit: 38.1%; hemoglobin: 12.9 g/dL; red cell count: 4.19 x 10⁶ per mm³; platelets: 326,000 per mm³; mean corpuscular volume: 91 µm³; mean corpuscular hemoglobin: 30.7 pg/red cell; mean corpuscular hemoglobin concentration: 33.7 g/dL; red cell distribution width: 13.7%; hemoglobin pattern: Normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial Blood Gas Studies",
+            "date": "Not specified",
+            "findings": "Hemoglobin: 12.9%; SpO₂: 94%; fractional saturation: 89%; SaO₂: 98%; pulse: 77 beats/min; pH: 7.43; partial pressure of arterial oxygen: 98 mm Hg; partial pressure of arterial carbon dioxide: 33 mm Hg.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Co-oximetry",
+            "date": "Not specified",
+            "findings": "Methemoglobin concentration: 8.6% (reference range, 0.4 to 1.5%).",
+            "changes_over_time": "Methemoglobin level can decline by 40% per day. The reference laboratory found a methemoglobin concentration of 5.5 percent, consistent with an earlier measurement."
+        },
+        {
+            "procedure_name": "High-Performance Liquid Chromatography",
+            "date": "Not specified",
+            "findings": "Normal hemoglobin pattern found.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Cytochrome b5 reductase Assay",
+            "date": "Not specified",
+            "findings": "Activity: 6.9 IU per gram of hemoglobin; reference range: 10.1 to 19.4.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Clear lungs; a heart of normal size and contour, with no evidence of congestive heart failure; and no abnormalities of the hilar, mediastinal, pleural, or bony structures.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endometrial Biopsy",
+            "date": "Not specified",
+            "findings": "No evidence of cancer.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Normal sinus rhythm with clockwise rotation.",
+            "changes_over_time": "No change from the electrocardiogram that had been obtained 14 years earlier."
+        },
+        {
+            "procedure_name": "Pulmonary Function Tests",
+            "date": "Five days after the outpatient examination",
+            "findings": "Normal lung volumes, normal single-breath carbon monoxide diffusion capacity, reduced SpO2 (91 percent).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Normal left and right ventricular function; trace mitral regurgitation; slight calcification of the posterior mitral annulus; left atrial dilatation; no evidence of a shunt.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

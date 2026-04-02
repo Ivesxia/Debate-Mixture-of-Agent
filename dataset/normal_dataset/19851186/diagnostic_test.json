@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CRP",
+            "date": "Not specified",
+            "findings": "Slightly raised CRP",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Large pulmonary lesion (15.6 mm) in the left hilus, atelectasis of the left upper lobe, multiple smaller nodules in the left lung suspect for metastatic lesions.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "PET/CT scan",
+            "date": "Not specified",
+            "findings": "Avid F-18 FDG uptake in the pulmonary lesions (max SUV 26.85), large abdominal mass (5 x 10 cm, SUV 24.91; also noted as '5/H110036 cm'), and multiple smaller mesenteric nodules with significant metabolic activity.",
+            "changes_over_time": "Second/follow-up PET/CT scan 2 months after presentation showed regression of all lesions; only the large abdominal lesion took up F-18 FDG with a much lower intensity (SUV 3.57)."
+        },
+        {
+            "procedure_name": "PET/CT scan",
+            "date": "Not specified",
+            "findings": "On follow-up PET/CT scan 2 months after presentation, all lesions showed regression; only the large abdominal lesion took up F-18 FDG with much lower intensity (SUV 3.57).",
+            "changes_over_time": "Compared to the prior PET/CT, all lesions regressed; only the large abdominal lesion retained uptake at a much lower intensity (SUV 3.57)."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CT-guided needle aspiration",
+            "date": "Not specified",
+            "findings": "Pathology showed inflammation and no malignant cells.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of a tumor in the left main bronchus; cytologic examination showed no malignancy.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

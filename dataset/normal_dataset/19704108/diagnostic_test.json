@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Normal configuration of the pulmonary veins with no evidence of pulmonary vein stenosis. An accessory left atrial appendage was identified on the anterior left atrial wall, measuring 2 cm in maximal diameter and 1.5 cm in depth; 9 mm medial to the ostium of the right superior pulmonary vein.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiogram of the Left Atrium",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of an accessory left atrial appendage arising from the anterior wall of the left atrium.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrophysiological mapping",
+            "date": "Not specified",
+            "findings": "Demonstrated premature atrial contractions arising from the left superior and inferior pulmonary veins and another separate source from within the accessory left atrial appendage. An accessory left atrial appendage was identified on the anterior left atrial wall.",
+            "changes_over_time": "Radiofrequency ablation of the appendage orifice resulted in cessation of the arrhythmia. At 3-month follow-up, the patient remained symptom-free with no evidence of recurrent atrial fibrillation."
+        },
+        {
+            "procedure_name": "Radiofrequency ablation",
+            "date": "Not specified",
+            "findings": "Radiofrequency ablation of the accessory left atrial appendage resulted in cessation of the arrhythmia.",
+            "changes_over_time": "At 3-month follow-up, the patient remained symptom-free with no evidence of recurrent atrial fibrillation."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histopathological Examination",
+            "date": "Not specified",
+            "findings": "Invasive ductal carcinoma grade 2 of 3, estrogen-receptor protein positive.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemical Staining",
+            "date": "Not specified",
+            "findings": "Positive for estrogen-receptor protein and faintly positive for progesterone-receptor protein, no overexpression of HER2/neu.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunohistochemical staining for cytokeratin",
+            "date": "Not specified",
+            "findings": "Detected positive tumor cells on three slides from deeper levels of the tissue block.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Screening mammography",
+            "date": "Four months earlier",
+            "findings": "Ill-defined nodule, 0.8 cm in diameter, containing a few calcifications, in the upper outer quadrant of the right breast.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Mammography (mediolateral oblique and craniocaudal images; magnification views)",
+            "date": "Not specified",
+            "findings": "Somewhat irregularly shaped mass, 0.8 cm in diameter, in the upper portion of the right breast, suspicious for cancer; irregular mass seen in the lateral portion of the breast; 1-cm mass in the outer quadrant of the right breast with pleomorphic calcifications suggestive of a neoplasm.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Core biopsy",
+            "date": "Not specified",
+            "findings": "Infiltrating ductal carcinoma, grade 2 of 3, involving most of all five cores.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Right partial mastectomy and sentinel lymph node biopsy",
+            "date": "Not specified",
+            "findings": "Invasive ductal carcinoma measuring 0.9 cm by 0.8 cm by 0.5 cm, classified as grade 2 of 3, with invasion of lymphatic vessels but not blood vessels. Several nests of metastatic ductal carcinoma in the sentinel lymph node, less than 0.02 cm in diameter, without extracapsular extension.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic Testing for MYH7, TNNT2, and TPM1 mutations (Genotyping for benign mutations)",
+            "date": "October 2000",
+            "findings": "Among 293 patients, 5 (1.7%) possessed benign mutations: 2 with R719Q-MYH7 and 3 with L908V-MYH7. All 5 had severe HCM requiring surgical myectomy.",
+            "changes_over_time": "All 5 subjects with a benign mutation had already manifested clinically severe expression of HCM."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "Not specified",
+            "findings": "Extreme hypertrophy with a maximal septal thickness of 29 mm and a gradient of 75 mm Hg at rest.",
+            "changes_over_time": "Progressive dyspnea, angina, and presyncope unresponsive to pharmacological therapy over the next 2 years."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG, comprehensive echocardiography, and hemodynamic catheterization",
+            "date": "Not specified",
+            "findings": "Demonstrated severe residual diastolic dysfunction (in one patient).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Surgical myectomy",
+            "date": "Various dates (specific dates not provided)",
+            "findings": "All 5 individuals harboring a benign mutation have required surgical myectomy.",
+            "changes_over_time": "One individual underwent orthotopic heart transplantation at age 16 after myectomy."
+        }
+    ]
+}

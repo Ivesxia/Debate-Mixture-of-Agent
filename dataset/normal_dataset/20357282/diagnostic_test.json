@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum creatine kinase",
+            "date": "Not specified",
+            "findings": "54 (Normal range: 48–402)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum creatine kinase-MB",
+            "date": "Not specified",
+            "findings": "7 (Normal range: <5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum troponin T",
+            "date": "Not specified",
+            "findings": "0.05 (Normal range: <0.03)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "N-terminal pro–brain natriuretic peptide",
+            "date": "Not specified",
+            "findings": "392 (Normal range: <93)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid-function tests",
+            "date": "Not specified",
+            "findings": "Thyrotropin: 3.0 mIU/liter (Normal range: 0.3–4.2); Free thyroxine: 13 pmol/liter (Normal range: 12–22)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fasting blood glucose",
+            "date": "Not specified",
+            "findings": "4.6 (Normal range: 4.2–6.3)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glycated hemoglobin",
+            "date": "Not specified",
+            "findings": "3.9 (Normal range: 3.6–5.0)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Oral glucose-tolerance test",
+            "date": "Not specified",
+            "findings": "Plasma glucose at 0 min: 5.6 (Normal range: <6.9); Plasma glucose at 30 min: 6.8 (Normal range: <8.8)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western blot analysis of glycogenin-1",
+            "date": "Not specified",
+            "findings": "Only unglucosylated glycogenin-1 detected in muscle and cardiac tissue.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Left ventricular end-diastolic volume: 170 ml (Normal range: 58–182); Septal-wall thickness: 1.3 cm (Normal range: 0.6–1.4); Posterior-wall thickness: 1.3 cm (Normal range: 0.4–1.1); Ejection fraction: 50% (Normal range: 48–72); Slightly increased posterior-wall thickness; Preserved ejection fraction of 50%; Normal left ventricular end-diastolic volume of 170 ml.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Catheterization",
+            "date": "Not specified",
+            "findings": "Normal coronary arteries.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Areas with late enhancement, slightly increased left ventricular volume and mass, and slightly decreased left ventricular ejection fraction.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Abnormal ECG with T-wave inversions in inferior leads and ST-segment elevations in leads V2 and V3.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy (muscle)",
+            "date": "Not specified",
+            "findings": "Profound deficit of glycogen in the patient’s muscle fibers, predominance of slow-twitch, oxidative muscle fibers, and mitochondrial proliferation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endomyocardial biopsy",
+            "date": "Not specified",
+            "findings": "Hypertrophic cardiomyocytes with enlarged nuclei and large vacuoles containing PAS-positive material.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography (needle)",
+            "date": "Not specified",
+            "findings": "Slight myopathic changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Molecular genetic analysis",
+            "date": "Not specified",
+            "findings": "Identified two heterozygous mutations in GYG1: a missense mutation (Thr83Met) and a nonsense mutation (487delG).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

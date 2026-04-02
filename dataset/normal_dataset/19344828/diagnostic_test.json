@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Folate and Cystathionine Serum Analysis",
+            "date": "9 days old",
+            "findings": "Folate: 16.7 nmol/L (decreased), Cystathionine: 0.41 /H9262mol/L (decreased), Methionine: 24.2 /H9262mol/L (increased), Vitamin B12: 322 pmol/L (normal), Fasting total homocysteine (FtHcy): 6.9 /H9262mol/L (normal)",
+            "changes_over_time": "After methionine load test, abnormal elevation of homocysteine occurred (408% increase from baseline)."
+        },
+        {
+            "procedure_name": "DNA Genotyping",
+            "date": "Not specified",
+            "findings": "Two heterozygous mutations were identified: MTHFR C677T and CBS T833C/844ins68.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain magnetic resonance imaging",
+            "date": "Not specified",
+            "findings": "Large infarcted area in the left hemisphere, involving the fronto-temporoparietal cortico-subcortical region and the left lenticular nucleus, corresponding to the whole vascular territory supplied by the left middle cerebral artery.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic resonance angiography",
+            "date": "Not specified",
+            "findings": "Complete occlusion of the left internal carotid artery with normal appearance of the right carotid bifurcation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain echography",
+            "date": "Not specified",
+            "findings": "Large area of irregular hyperechogenicity along the middle cerebral artery territory",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmologic examination",
+            "date": "Not specified",
+            "findings": "Marked pallor of the left optic nerve head",
+            "changes_over_time": "No vision in the left eye; persistence of optic disc pallor and absence of foveal reflex"
+        },
+        {
+            "procedure_name": "Electroencephalography",
+            "date": "Not specified",
+            "findings": "Abnormal tracings generated from the left hemisphere",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neurological evaluation",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Monthly ophthalmologic checks",
+            "date": "9-month follow-up",
+            "findings": "No vision in the left eye; persistence of optic disc pallor and absence of foveal reflex",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

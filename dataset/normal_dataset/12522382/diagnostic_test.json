@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete blood cell count with differential",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood urea nitrogen",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatinine",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver function tests",
+            "date": "Not specified",
+            "findings": "Within normal limits",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fungal cultures",
+            "date": "Not specified",
+            "findings": "Grew B dermatitidis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Multiple small cavitary lesions of the left upper and left lower lobes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography of the chest",
+            "date": "Not specified",
+            "findings": "Multiple thin- and thick-walled cavities in the left upper and left lower lobes.",
+            "changes_over_time": "After 8 weeks of treatment, noted a decrease in the size of the masses, inflammation, and pleural involvement."
+        },
+        {
+            "procedure_name": "Chest tomography",
+            "date": "After 8 weeks of treatment",
+            "findings": "Decreased size of the masses, inflammation, and pleural involvement.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bronchoscopy with transbronchial biopsy",
+            "date": "Not specified",
+            "findings": "Fibrosis and neutrophilic infiltration.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Granulomatous inflammatory changes with ulceration; rare organisms thought to be Cryptococcus were identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Deep skin biopsy",
+            "date": "Not specified",
+            "findings": "Mixed granulomatous and acute polymorphonuclear infiltrate; budding yeasts with broad bases consistent with Blastomyces dermatitidis were observed.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

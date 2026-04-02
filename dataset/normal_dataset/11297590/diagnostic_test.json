@@ -1,0 +1,146 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum TSH measurement",
+            "date": "75 days before L-T4 treatment",
+            "findings": "TSH: 3.74 mU/L (normal range: 0.3–5.0 mU/L)",
+            "changes_over_time": "TSH levels decreased to 0.30 mU/L at 21 months of age, 1.18 mU/L at 7 years, and 1.16 mU/L at 8 years."
+        },
+        {
+            "procedure_name": "Serum TSH measurement",
+            "date": "21 months of age",
+            "findings": "TSH: 0.30 mU/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum TSH measurement",
+            "date": "7 years",
+            "findings": "TSH: 1.18 mU/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum TSH measurement",
+            "date": "8 years",
+            "findings": "TSH: 1.16 mU/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free T4 measurement",
+            "date": "75 days before L-T4 treatment",
+            "findings": "FT4: 2.6 pmol/L (normal range: 9.0–20.0 pmol/L)",
+            "changes_over_time": "FT4 increased to 12.9 pmol/L at 21 months, 14.1 pmol/L at 7 years, and decreased to 2.1 pmol/L at 8 years after L-T4 withdrawal."
+        },
+        {
+            "procedure_name": "Free T4 measurement",
+            "date": "21 months",
+            "findings": "FT4: 12.9 pmol/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free T4 measurement",
+            "date": "7 years",
+            "findings": "FT4: 14.1 pmol/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free T4 measurement",
+            "date": "8 years",
+            "findings": "FT4: 2.1 pmol/L after L-T4 withdrawal",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free T3 measurement",
+            "date": "75 days before L-T4 treatment",
+            "findings": "FT3: 1.1 pmol/L (normal range: 4.0–8.0 pmol/L)",
+            "changes_over_time": "FT3 increased to 6.4 pmol/L at 21 months, decreased to 4.6 pmol/L at 7 years, and dropped to 1.5 pmol/L at 8 years."
+        },
+        {
+            "procedure_name": "Free T3 measurement",
+            "date": "21 months",
+            "findings": "FT3: 6.4 pmol/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free T3 measurement",
+            "date": "7 years",
+            "findings": "FT3: 4.6 pmol/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Free T3 measurement",
+            "date": "8 years",
+            "findings": "FT3: 1.5 pmol/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Circulating free glycoprotein a-subunit measurement",
+            "date": "75 days",
+            "findings": "a-GSU: 4.9 mg/L (normal range: 0.1–1.0 mg/L) at 75 days",
+            "changes_over_time": "Significantly elevated a-GSU levels were noted over time, indicating inadequate L-T4 therapy."
+        },
+        {
+            "procedure_name": "Circulating free glycoprotein a-subunit measurement",
+            "date": "21 months",
+            "findings": "a-GSU: 9.4 mg/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Circulating free glycoprotein a-subunit measurement",
+            "date": "7 years",
+            "findings": "a-GSU: 22.5 mg/L",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Prolactin (PRL) measurement",
+            "date": "21 months",
+            "findings": "Basal PRL: 294 mU/L (normal range: 100–500 mU/L)",
+            "changes_over_time": "PRL reached 508 mU/L (normal range: 100–500 mU/L) at age 8, indicating increased levels."
+        },
+        {
+            "procedure_name": "Prolactin (PRL) measurement",
+            "date": "8 years",
+            "findings": "PRL: 508 mU/L (normal range: 100–500 mU/L), indicating increased levels.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound",
+            "date": "Not specified",
+            "findings": "Hypoplastic thyroid gland.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "Hyperplastic pituitary gland.",
+            "changes_over_time": "Normalization of pituitary size noted during follow-up."
+        },
+        {
+            "procedure_name": "Computed tomography (CT) scan",
+            "date": "21 months",
+            "findings": "Completely normalized pituitary size at 21 months.",
+            "changes_over_time": "Sella computed tomography scan had completely normalized at 21 months of age."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "TRH test",
+            "date": "Not specified",
+            "findings": "Impaired TSH response to TRH; low basal TSH levels; normal prolactin response.",
+            "changes_over_time": "At 8 years old, showed impaired TSH response in two immunoassays; serum TSH immunoreactivity was undetectable in two methods."
+        },
+        {
+            "procedure_name": "TRH test",
+            "date": "8 years old",
+            "findings": "Impaired TSH response in two immunoassays; serum TSH immunoreactivity was undetectable in two methods.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Acoustic evoked potentials",
+            "date": "Not specified",
+            "findings": "Modest impairment of hearing function.",
+            "changes_over_time": "Hearing function was normalized noted at age 7."
+        }
+    ]
+}

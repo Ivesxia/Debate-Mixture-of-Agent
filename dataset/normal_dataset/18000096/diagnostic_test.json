@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Karyotype",
+            "date": "Not specified; performed twice",
+            "findings": "Daughter: blood 46,XY (100%); skin 46,XY (100%); gonad 46,XY (99.25%), 45,X (0.75%). Mother: blood 46,XY (100%); skin 46,XY (80%)/45,X (20%).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "LHRH stimulation test",
+            "date": "Not specified",
+            "findings": "Daughter: LH (135.7 mIU/ml), FSH (194.6 mIU/ml). Mother: LH (22.9 mIU/ml), FSH (48.9 mIU/ml). Interpretation: consistent with gonadal failure/absent gonads.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "hCG stimulation test",
+            "date": "Not specified",
+            "findings": "Daughter: baseline testosterone 90 ng/dl. Mother: baseline testosterone 25 ng/dl. Interpretation: high baseline testosterone with little response to hCG.",
+            "changes_over_time": "Daughter's testosterone levels after hCG on 24h: 110 ng/dl, 48h: 85 ng/dl; Mother's testosterone 24h: 46 ng/dl, 48h: 30 ng/dl"
+        },
+        {
+            "procedure_name": "ACTH stimulation test",
+            "date": "Not specified",
+            "findings": "Daughter: 17OHP (36 ng/dl). Mother: 17OHP (19 ng/dl). Interpretation: no evidence of a steroidogenic defect was demonstrated.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum testosterone",
+            "date": "Not specified",
+            "findings": "Post-gonadectomy: 51.8 ng/dl (normal range, 23.0–69.1 ng/dl).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Pelvic ultrasound",
+            "date": "Not specified",
+            "findings": "Normal kidneys and a left extrarenal pelvis. The uterus was hypoplastic. A small left gonad was present. No gonad was noted on the right.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of pelvis",
+            "date": "Not specified",
+            "findings": "The uterus appeared mildly atrophic and had a mildly thickened endometrial stripe. There were probable small myomas in the lower uterine segment. Both ovaries were atrophic with no follicles or masses noted.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical pathology",
+            "date": "Not specified",
+            "findings": "No gonadal tissue identified on the right; a normal fallopian tube was present. On the left, there was a small fragment of fibrous tissue with a small focus of ovarian stroma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Histology",
+            "date": "Not specified",
+            "findings": "Positive inhibin staining confirming the presence of ovarian stroma in the left gonad.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Ficolin-3 Serum Level Measurement",
+            "date": "Not specified",
+            "findings": "0 μg per milliliter (homozygous patient); 14.1 μg per milliliter (heterozygous patients; median concentration); 27.5 μg per milliliter (normal genotype patients). No detectable levels of ficolin-3 in the homozygous patient.",
+            "changes_over_time": "Heterozygous patients exhibited approximately 50% of ficolin-3 serum levels compared to wild-type FCN3 patients."
+        },
+        {
+            "procedure_name": "Immunoglobulin Levels Measurement",
+            "date": "Not specified",
+            "findings": "IgM level was 0.24 g per liter (reference range: 0.29 to 2.0), normal levels for IgG, IgG subclasses, and IgA.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Complement Pathway Activity Measurement",
+            "date": "Not specified",
+            "findings": "Normal activity of classical, MBL, and alternative complement pathways.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Leukocyte Count",
+            "date": "Not specified",
+            "findings": "Leukocytes: 4.8 x 10^6/ml; Neutrophils: 4.8 x 10^6/ml; Lymphocytes: 3.9 x 10^6/ml.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "C4 deposition analysis",
+            "date": "Not specified",
+            "findings": "No C4 deposition in the patient's serum; normal C4 deposition observed when serum was reconstituted with recombinant ficolin-3.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "computed tomographic scan",
+            "date": "Not specified",
+            "findings": "severe bronchiectasis and pulmonary fibrosis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary Function Tests",
+            "date": "Over a period of 6 years",
+            "findings": "Progressively decreased lung capacity and obstructive lung disease.",
+            "changes_over_time": "Decreased lung capacity observed over time despite treatment."
+        },
+        {
+            "procedure_name": "Vaccination response testing",
+            "date": "Not specified",
+            "findings": "Low response to pneumococcal polysaccharide vaccine; normal responses to H. influenzae type b, diphtheria, and tetanus vaccines.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Normal hematocrit (39.9%), white cells (7,100/mm³), neutrophils (59%), and platelets (229,000/mm³). Hemoglobin was 10.7 g/dl.",
+            "changes_over_time": "Hematocrit decreased from 39.9% to 33.1% and 33.3% leading up to admission."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Initially revealed turbid urine with 6 to 8 white cells per high-power field.",
+            "changes_over_time": "Decreased white cell count from 6 to 8 to 2 to 4 white cells per high-power field."
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Five days before admission",
+            "findings": "Electrolyte levels and liver-function tests were normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serologic Tests for Leptospira, Salmonella typhi, Toxoplasma, HIV, Hepatitis B, and Hepatitis C",
+            "date": "Five days before admission",
+            "findings": "All negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serologic Testing for Bartonella",
+            "date": "After admission",
+            "findings": "IgG titers to B. henselae and B. quintana exceeded 1:1024; IgM titers for both were less than 1:20.",
+            "changes_over_time": "Follow-up two months later showed continued IgG positivity and a B. henselae IgM titer of 1:80."
+        },
+        {
+            "procedure_name": "Serologic Testing for Bartonella",
+            "date": "Two months later",
+            "findings": "IgG titers remained positive at greater than 1:1024; B. henselae IgM antibody titer increased to 1:80.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasonography",
+            "date": "Not specified",
+            "findings": "Hepatomegaly, a normal spleen and kidneys, and no masses.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) of the abdomen",
+            "date": "Two and a half weeks before admission",
+            "findings": "Hepatomegaly with multiple hypodense nodules in the spleen and liver.",
+            "changes_over_time": "Follow-up CT two months later showed nearly complete resolution of the lesions in the liver and spleen and resolution of the abdominal lymphadenopathy."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) of the abdomen",
+            "date": "Two months later",
+            "findings": "Nearly complete resolution of the lesions in the liver and spleen and resolution of the abdominal lymphadenopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest Radiography",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver Biopsy",
+            "date": "Not specified",
+            "findings": "Needle biopsy showed chronic lymphocytic inflammation with no granulomas, extending across the limiting plate of an adjacent hepatic lobule. Warthin–Starry silver stain revealed extracellular bacilli.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

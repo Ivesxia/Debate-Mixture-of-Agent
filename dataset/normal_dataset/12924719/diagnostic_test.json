@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic Analysis for KRIT1/CCM1 gene mutation",
+            "date": "Not specified",
+            "findings": "A point mutation was found in exon 7 corresponding to nucleotide 409, with a guanine changed to a cytosine (D137H). Also reported as a novel mutation in the KRIT1/CCM1 gene (D137H).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Large intramedullary, heterogeneous-appearing, hemorrhagic lesion at the C4–5 level consistent with a cavernous malformation. Two smaller lesions present at the C6–7 and T1–2 levels. Multiple large cavernous malformations throughout the brain with more than 100 distinct lesions noted.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Endoscopic carpal tunnel release",
+            "date": "Not specified",
+            "findings": "Temporary abatement of symptoms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Microsurgical resection",
+            "date": "Not specified",
+            "findings": "Removed a large C4–5 intramedullary cavernous malformation.",
+            "changes_over_time": "Patient recovered motor strength and sensation in his right hand after removal of the malformation."
+        }
+    ]
+}

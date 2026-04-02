@@ -1,0 +1,26 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Triglycerides",
+            "date": "Not specified",
+            "findings": "Improvement noted after starting fish oil and exercising.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Patient underwent surgeries in November 2010 to remove excess fat in specific areas."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liposuction",
+            "date": "November 2010",
+            "findings": "Removal of fat deposits including buffalo hump and extra fat on stomach, underarms, and back of neck.",
+            "changes_over_time": "Improvement in emotional state and medication adherence; ongoing management of triglyceride levels through diet and exercise."
+        }
+    ]
+}

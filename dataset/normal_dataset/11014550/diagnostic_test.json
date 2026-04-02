@@ -1,0 +1,26 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Orbital Needle Biopsy",
+            "date": "Not specified",
+            "findings": "Findings on orbital needle biopsy sampling were nondiagnostic.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral Angiography",
+            "date": "Not specified",
+            "findings": "Demonstrated a left-sided direct carotid-cavernous fistula (CCF). The internal carotid arteries were severely dysplastic bilaterally. The cavernous sinus drained anteriorly to the ophthalmic vein.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Transvenous occlusion",
+            "date": "Not specified",
+            "findings": "Complete occlusion of the CCF; good filling of the carotid artery and its distal branches.",
+            "changes_over_time": "Improvement in the cerebral blood flow in the left hemisphere noted postoperatively; significant improvement in exophthalmos and disappearance of periorbital pain immediately afterward."
+        }
+    ]
+}

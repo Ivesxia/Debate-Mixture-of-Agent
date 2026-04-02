@@ -1,0 +1,49 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "14 months of age",
+            "findings": "Four struts of methyl methacrylate covered with Marlex mesh, wired to the ribs to reconstruct the sternal defect.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "11 years of age",
+            "findings": "Incorporation of struts in the anterior chest wall without migration or fracture. The four methyl methacrylate struts are less visible.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Chest Radiograph",
+            "date": "February 1992",
+            "findings": "The central cardiac shadow with visible methyl methacrylate struts.",
+            "changes_over_time": "Overall, the patient exhibits good growth, with no apparent interference from the alloplastic struts."
+        },
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "The central cardiac shadow with visible methyl methacrylate struts.",
+            "changes_over_time": "At age 11 years, radiographs show incorporation of struts in the anterior chest wall without migration or fracture."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Chest wall reconstruction",
+            "date": "14 months of age",
+            "findings": "Recurring impairment in pulmonary function, heart anterior to the plane of the chest wall, approximately 6.5 cm chest wall defect.",
+            "changes_over_time": "Significant improvement in pulmonary function post-operatively."
+        },
+        {
+            "procedure_name": "Postoperative surgical drainage",
+            "date": "Postoperative day 4",
+            "findings": "Development of a seroma in the left side of the chest wall.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Follow-up examination",
+            "date": "At age 11 years",
+            "findings": "Patient asymptomatic; anterior chest wall demonstrates normal development; struts incorporated in the chest wall without migration or fracture.",
+            "changes_over_time": "Good growth with no apparent interference from the alloplastic struts."
+        }
+    ]
+}

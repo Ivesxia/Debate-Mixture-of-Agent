@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial blood gas analysis",
+            "date": "Not specified",
+            "findings": "pH 7.2; bicarbonate 8.8 mmol/L; partial pressure of carbon dioxide 26 mm Hg; anion gap 15.4 mmol/L; lactate 6.9 mmol/L; creatinine 1.8 mg/dL.",
+            "changes_over_time": "Four days later: pH 6.9; bicarbonate 6.2 mmol/L; anion gap 17.8 mmol/L; lactate 4.5 mmol/L; creatinine 1.7 mg/dL."
+        },
+        {
+            "procedure_name": "Serum osmolality measurement",
+            "date": "Not specified",
+            "findings": "Serum osmolality 462 mOsm/L; osmolal gap 165 mOsm/L.",
+            "changes_over_time": "After hemodialysis: osmolal gap 40 mOsm/L; serum osmolality not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cranial CT",
+            "date": "Not specified",
+            "findings": "Cerebral complications of meningitis observed on the initial cranial CT scan included brain edema in 17 patients, hydrocephalus in 8, and ischemic infarction in 4.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiography",
+            "date": "Not specified",
+            "findings": "Angiography revealed complete occlusion of the popliteal artery; arteriography also revealed complete occlusion of the popliteal artery.",
+            "changes_over_time": "After thrombolysis, angiography showed restored patency of the artery; post-thrombolysis, arteriography showed complete patency of the artery."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "CT scans showing a severe mass effect prompted the decision not to perform lumbar puncture in four patients. However, cerebral herniation occurred in 10 patients, and it could not be predicted by the presence of cerebral abnormalities on CT.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hemodialysis",
+            "date": "Not specified",
+            "findings": "After three hemodialysis sessions, the patient’s pH and bicarbonate level had improved (7.37 and 26 mmol per liter respectively), and her osmolal gap had decreased to 40 mOsm per liter.",
+            "changes_over_time": "Improved pH and bicarbonate levels after treatment."
+        }
+    ]
+}

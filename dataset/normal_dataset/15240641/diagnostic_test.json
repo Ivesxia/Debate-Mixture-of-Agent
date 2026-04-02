@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Calcitonin",
+            "date": "Not specified",
+            "findings": "Elevated serum calcitonin level of 509 ng/liter [509 pg/ml; normal range, < 110 ng/liter (< 110 pg/ml)]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Calcium",
+            "date": "Not specified",
+            "findings": "Serum calcium level of 2.225 mmol/liter (8.9 mg/dl); normal range, 2.1 –2.55 mmol/liter (8.4 –10.2 mg/dl)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Post-surgical Calcitonin",
+            "date": "Not specified",
+            "findings": "Post-surgical calcitonin level was 4 ng/liter [4 pg/ml; reference range, < 18 ng/liter (< 18 pg/ml)]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Calcium (postsurgical)",
+            "date": "Not specified",
+            "findings": "Normal serum calcium level of 2.175 mmol/liter [8.7 mg/dl; normal range, 2.1 –2.55 mmol/liter (8.4 –10.2 mg/dl)]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intact PTH",
+            "date": "Not specified",
+            "findings": "Normal intact PTH level of 31 ng/liter [31 pg/ml; reference range, 10 –65 ng/liter (10 –65 pg/ml)]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour urine collection for catecholamines and metanephrines",
+            "date": "Not specified",
+            "findings": "Normal urinary excretion of catecholamines and metanephrines",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Calcium infusion test",
+            "date": "Not specified",
+            "findings": "The patient's baseline serum calcitonin was less than 0.7 ng/liter, with a peak of 28 ng/liter after a calcium infusion test.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Ultrasound examination",
+            "date": "Not specified",
+            "findings": "Enlarged inhomogeneous thyroid gland with no discrete nodules; in patient II-13.",
+            "changes_over_time": "The patient's baseline serum calcitonin was less than 0.7 ng/liter, with a peak of 28 ng/liter after a calcium infusion test."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Total thyroidectomy and left modified radical neck dissection",
+            "date": "1967",
+            "findings": "Pathological findings were consistent with lymphocytic thyroiditis and multifocal Medullary Thyroid Carcinoma (MTC) involving the left lobe, isthmus, and right lobe of the thyroid with evidence of metastatic disease in 39 out of 44 lymph nodes.",
+            "changes_over_time": "At last follow-up, 30 years after initial diagnosis, there was no radiological evidence of recurrent or metastatic disease."
+        },
+        {
+            "procedure_name": "Slit-lamp examination",
+            "date": "Not specified",
+            "findings": "No corneal nerve thickening suggestive of MEN2B.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Fine-needle aspiration",
+            "date": "Not specified",
+            "findings": "Consistent with a colloid adenoma.",
+            "changes_over_time": "Post-surgical calcitonin level was 4 ng/liter."
+        },
+        {
+            "procedure_name": "Pathological examination",
+            "date": "Post right thyroid lobectomy",
+            "findings": "Showed two foci of microscopic MTC and extensive C cell hyperplasia in the background of Hashimoto's thyroiditis.",
+            "changes_over_time": "Thirteen lymph nodes removed were found to be negative for metastatic MTC."
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CD3+CD4+ lymphocytes",
+            "date": "7 Years Earlier",
+            "findings": "786 cells/mm3",
+            "changes_over_time": "Decreased to 454 cells/mm3 at the evaluation."
+        },
+        {
+            "procedure_name": "HIV RNA",
+            "date": "7 Years Earlier",
+            "findings": "300 copies/ml",
+            "changes_over_time": "Increased to 6810 copies/ml at the evaluation."
+        },
+        {
+            "procedure_name": "Cytomegalovirus antibody",
+            "date": "Not specified",
+            "findings": "Positive",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Toxoplasma antibody",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Rapid plasma reagin",
+            "date": "Not specified",
+            "findings": "Nonreactive",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hepatitis B surface antigen",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hepatitis C antibody",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV-resistance genotype",
+            "date": "Not specified",
+            "findings": "Reverse transcriptase None; Protease L63P.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "HIV RNA",
+            "date": "35 weeks' gestation",
+            "findings": "Less than 50 copies/ml",
+            "changes_over_time": "Decreased from 6810 copies/ml at evaluation."
+        },
+        {
+            "procedure_name": "CD3+CD4+ lymphocytes",
+            "date": "35 weeks' gestation",
+            "findings": "482 cells/mm3",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "At delivery",
+            "findings": "Positive for group B streptococcus",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Infant's HIV RNA",
+            "date": "Discharge",
+            "findings": "Less than 50 copies/ml",
+            "changes_over_time": "Remained undetectable at six months."
+        },
+        {
+            "procedure_name": "Culture",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of herpes simplex virus type 2.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Fetal ultrasonographic survey",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Colposcopy",
+            "date": "Not specified",
+            "findings": "Chronic cervicitis; chronic cervicitis with squamous metaplasia and focal reactive cytologic atypia, but no evidence of dysplasia.",
+            "changes_over_time": "Repeated examinations showed similar findings. Repeated Pap smears showed a low-grade squamous intraepithelial lesion with cellular changes consistent with HPV infection."
+        },
+        {
+            "procedure_name": "Pap smear",
+            "date": "Not specified",
+            "findings": "Low-grade squamous intraepithelial lesion (mild dysplasia) with cellular changes consistent with HPV infection.",
+            "changes_over_time": "Dysplasia with recurrent disease may occur despite surgical excision. Colposcopy nine months and again six months before the current evaluation showed chronic cervicitis."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Cervical intraepithelial neoplasia grade 1 with changes consistent with HPV infection.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Pelvic Examination",
+            "date": "Not specified",
+            "findings": "A tender, ulcerated lesion, 1 cm in diameter, noted on the left labium, confirmed to be herpes simplex virus type 2.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

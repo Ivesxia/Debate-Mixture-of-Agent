@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hemoglobin level",
+            "date": "4/15/1997",
+            "findings": "9.3 g/dL",
+            "changes_over_time": "Decreased to 5.0 g/dL on 8/14/1997, rose to 12.1 g/dL on 12/5/1997, dropped to 3.5 g/dL on 2/18/1998, rose to 12.8 g/dL on 1/2/1999."
+        },
+        {
+            "procedure_name": "CD4 cell count",
+            "date": "4/15/1997",
+            "findings": "38 cells/mm³",
+            "changes_over_time": "Dropped to 4 cells/mm³ on 10/22/1997, rose to 139 cells/mm³ on 1/2/1999, then 231 and 312 cells/mm³ on 4/6/1999 and 7/20/1999 respectively."
+        },
+        {
+            "procedure_name": "HIV-1 load",
+            "date": "4/15/1997",
+            "findings": "387 copies/mL",
+            "changes_over_time": "Decreased to 172 copies/mL on 10/22/1997, returned to 1.18 copies/mL on 11/30/1998, then below detection limit (!0.4 copies/mL) on 1/2/1999 onwards."
+        },
+        {
+            "procedure_name": "B19 IgM ELISA",
+            "date": "8/26/1998",
+            "findings": "Not detected (!20 U)",
+            "changes_over_time": "Became detectable on 30/11/1998 with a result of 36 U."
+        },
+        {
+            "procedure_name": "B19 IgG ELISA",
+            "date": "8/26/1998",
+            "findings": "Optical density 0.220",
+            "changes_over_time": "Rose to 1.72 on 11/30/1998 and decreased slightly to 1.59 on subsequent tests."
+        },
+        {
+            "procedure_name": "Parvovirus B19 load",
+            "date": "Not specified",
+            "findings": "1 x 10⁹ on 6/14/1998.",
+            "changes_over_time": "Reported to spike again in July 1998 before slowly decreasing with salvage therapy."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT of the head",
+            "date": "Not specified",
+            "findings": "Multiple lesions with decreased density and abnormal enhancement in right basal ganglion and periventricular areas.",
+            "changes_over_time": "Resolution of the previously noted lesions in follow-up MRI performed in July 1998."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Nested polymerase chain reaction (PCR)",
+            "date": "June 1998",
+            "findings": "Circulating B19 DNA was detectable.",
+            "changes_over_time": "The parvovirus B19 load rebounded to its original level when salvage therapy was started in June 1998. The suppression of HIV-1 replication achieved by salvage therapy resulted in gradual control of parvovirus B19 infection."
+        },
+        {
+            "procedure_name": "Enzyme-linked immunosorbent assay (ELISA)",
+            "date": "Not specified",
+            "findings": "Immunoglobulin G and immunoglobulin M antibodies against B19 were not detected when anemia initially resolved but were detected after salvage therapy.",
+            "changes_over_time": "Initially, no antibodies were detected after the initial remission, but strong IgM and IgG antibodies against parvovirus B19 were detectable after the patient commenced salvage therapy."
+        },
+        {
+            "procedure_name": "IgG and IgM immunoblot",
+            "date": "28 September 1998",
+            "findings": "Weak reactivity to VP-C and VP-N was seen, strong reactivity against NS-1 and VP2 was detected.",
+            "changes_over_time": "Reactivity to VP1 linear epitopes remained weak throughout the follow-up period of 10 months."
+        }
+    ]
+}

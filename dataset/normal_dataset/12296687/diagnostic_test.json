@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Biological workup",
+            "date": "Not specified",
+            "findings": "No inflammatory syndrome suggestive of chronic infection.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Spinal radiography",
+            "date": "1989",
+            "findings": "Normal muscle strength; spinal radiography revealed correct interbody graft fusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Spinal radiography",
+            "date": "1998",
+            "findings": "Demonstrated correct interbody graft fusion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT scan at L-4",
+            "date": "1998",
+            "findings": "Intradural, periradicular ossifications at L-4 (CT scanning and axial CT scan); extensive periradicular calcification (CT reconstructions); suggested previous dural sac opening with enlarged subarachnoid space.",
+            "changes_over_time": "Calcifications were extensive and sheathed the nerve roots, but symptoms were mild and well controlled."
+        },
+        {
+            "procedure_name": "Gadolinium-enhanced T1-weighted MR imaging",
+            "date": "1998",
+            "findings": "Pathological intradural periradicular enhancement below L-4.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sagittal and axial T2-weighted MR imaging",
+            "date": "1998",
+            "findings": "Enlarged subarachnoid space near the L-4 vertebral body, suggesting that the dural sac had been previously opened; heterogeneous intradural hyposignal observed caudally.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgery (Partial L-4 vertebral body resection)",
+            "date": "3 months after August 1982",
+            "findings": "Postoperative lumbar symptoms improved; patient was free of lumbar symptoms after one month.",
+            "changes_over_time": "Intermittent left-sided sciatica was spontaneously relieved."
+        },
+        {
+            "procedure_name": "Surgery (L3–5 pedicle screw posterior fixation and laminectomy)",
+            "date": "February 1998",
+            "findings": "Chronic low-back pain and intermittent left-sided sciatica. Neurological status improved postoperatively.",
+            "changes_over_time": "Sequelae were limited to intermittent lumbar backache and moderate left-sided sciatica."
+        }
+    ]
+}

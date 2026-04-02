@@ -1,0 +1,128 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Two months before admission",
+            "findings": "43.9%",
+            "changes_over_time": "Decreased to 41.1% on admission"
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "Two months before admission",
+            "findings": "44 mm/hr",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "White-cell count",
+            "date": "Two months before admission",
+            "findings": "9,200 per mm3",
+            "changes_over_time": "Decreased to 7,500 per mm3 on admission"
+        },
+        {
+            "procedure_name": "Differential count",
+            "date": "Two months before admission",
+            "findings": "Neutrophils 78%, Lymphocytes 17%, Monocytes 4%, Eosinophils 1%",
+            "changes_over_time": "Neutrophils 72%, Lymphocytes 23%, Monocytes 3%, Eosinophils 2% on admission"
+        },
+        {
+            "procedure_name": "Platelet count",
+            "date": "Two months before admission",
+            "findings": "218,000 per mm3",
+            "changes_over_time": "Increased to 260,000 per mm3 on admission"
+        },
+        {
+            "procedure_name": "D-dimer",
+            "date": "On admission",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CA-125",
+            "date": "Two months before admission",
+            "findings": "42 U/ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anticardiolipin IgM antibodies",
+            "date": "On admission",
+            "findings": "30 U/ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Angiotensin-converting enzyme",
+            "date": "On admission",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial-blood gases",
+            "date": "On admission",
+            "findings": "Partial pressure of oxygen 65 mm Hg; Partial pressure of carbon dioxide 33 mm Hg; pH 7.46",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Impaired inspiration and an ill-defined, patchy density, 1.5 cm in diameter, in the middle lobe of the right lung.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Posteroanterior Chest Film",
+            "date": "Not specified",
+            "findings": "Diffuse hazy opacities in both lungs, with indistinct vessels and poorly defined nodular opacities in the right lung.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "High-resolution CT scan",
+            "date": "Not specified",
+            "findings": "Bilateral nodular opacities, the largest of which was 2 cm in diameter in the right lower lobe; bilateral ground-glass opacities and septal thickening; diffuse ground-glass opacification throughout both lungs; bilateral diffuse interlobular septal thickening; irregular nodular opacities in the right upper and lower lung zones.",
+            "changes_over_time": "Pulmonary nodules appeared to have increased in size in the right upper and lower lobes but regressed in the right middle lobe."
+        },
+        {
+            "procedure_name": "Chest CT scan (thoracic)",
+            "date": "Not specified",
+            "findings": "Diffuse ground-glass opacities in both lungs and diffuse septal thickening, with irregular pulmonary nodules in the right upper and lower lobes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radionuclide ventilation–perfusion scan",
+            "date": "Not specified",
+            "findings": "Abnormal perfusion with irregular distribution of the tracer and several segmental and subsegmental perfusion defects; abnormal perfusion with very irregular distribution and several segmental and subsegmental perfusion defects.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Vaginal cytologic examination",
+            "date": "13 months before admission",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiographic stress test",
+            "date": "13 months before admission",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Right-sided cardiac catheterization",
+            "date": "Not specified",
+            "findings": "Normal right atrial, right ventricular, pulmonary arterial and pulmonary-capillary wedge pressures; arterial oxygen saturation was 94%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Open-lung biopsy",
+            "date": "Not specified",
+            "findings": "Pulmonary-capillary hemangiomatosis associated with ectatic arteries and veins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Pulmonary-function tests",
+            "date": "On admission",
+            "findings": "FEV1 2.51 liters (85% of predicted); Total vital capacity 2.9 liters (81% of predicted)",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

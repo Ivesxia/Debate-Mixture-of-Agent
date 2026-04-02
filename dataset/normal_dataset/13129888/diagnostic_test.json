@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Hematologic Workup",
+            "date": "Not specified",
+            "findings": "Normal alkaline phosphatase, serum calcium, and phosphorus.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography",
+            "date": "Not specified",
+            "findings": "Bilateral inferior lateral masses involving the orbital floors producing marked superior displacement of the orbital contents; intrinsic expansile bone lesions involved the inferior and lateral orbital walls with apical compression of the optic nerves.",
+            "changes_over_time": "Eighteen months postoperatively, optic nerve dysfunction, proptosis, and diplopia in upgaze remained. Seven years after initial surgery, there was a recurrence in the left orbital floor with direct compression on the optic nerve, causing a sudden decrease in vision."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Visual Acuity Test",
+            "date": "Not specified",
+            "findings": "Best-corrected visual acuity was 20/25-2 in the right eye and 20/20 in the left eye (decreased from 20/15 in both eyes 4 years earlier).",
+            "changes_over_time": "Decreased vision from 20/15 four years earlier."
+        },
+        {
+            "procedure_name": "Automated Perimetry",
+            "date": "Not specified",
+            "findings": "Demonstrated bilateral superonasal defects.",
+            "changes_over_time": "Not specified. Visual field defects resolved after surgical intervention."
+        },
+        {
+            "procedure_name": "Histopathologic Examination",
+            "date": "Not specified",
+            "findings": "The histopathologic examination of the masses revealed scattered giant cells in a fibroblastic stroma containing small vascular channels. The lesion was interpreted as giant cell reparative granuloma.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical Excision",
+            "date": "Not specified",
+            "findings": "Large reddish brown, friable, vascular masses surrounded by calcified cortex were excised.",
+            "changes_over_time": "Eighteen months postoperatively, the optic nerve dysfunction, proptosis, and diplopia in upgaze remained. Seven years after her initial orbital surgery, she had a recurrence in the left orbital floor with direct compression on the optic nerve."
+        }
+    ]
+}

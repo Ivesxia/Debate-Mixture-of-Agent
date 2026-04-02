@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood gas analysis",
+            "date": "Not specified",
+            "findings": "Metabolic acidosis compensated by hypocapnia (pH 7.366, PCO2 29 mm Hg, PO2 114 mm Hg, base excess 27.6 mmol/L, and HCO3 16.2 mmol/L).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum lactate and pyruvate levels",
+            "date": "Not specified",
+            "findings": "High serum lactate (66.2 mg/dL, normal range 4–16 mg/dL) and pyruvate (3.72 mg/dL, normal range 0.3–0.9 mg/dL).",
+            "changes_over_time": "Decreased to ranges of lactate 15.9 to 35.3 mg/dL and pyruvate 0.78 to 1.32 mg/dL during the patient’s hospital stay."
+        },
+        {
+            "procedure_name": "Molecular genetic analysis",
+            "date": "Not specified",
+            "findings": "Mutation from A to G at the nucleotide pair 3243 of mitochondrial tRNA Leu(UUR) gene in the blood.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "Bilateral hemispheric atrophy with calcification in the bilateral basal ganglia and an isodense area in the left parietooccipital region.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MR imaging",
+            "date": "Not specified",
+            "findings": "Hyperintense area in the left parietooccipital region, no enhancement after contrast administration.",
+            "changes_over_time": "Reduction of the lesion in the parietooccipital region observed 2 months after admission."
+        },
+        {
+            "procedure_name": "Cerebral Angiography",
+            "date": "Not specified",
+            "findings": "Dilation of the cortical arteries and capillary blush without occlusive lesions in the left parietooccipital region.",
+            "changes_over_time": "Relative hypovascularization and slighter decreased perfusion in the previously hyperperfused area observed 2 months after the initial studies/admission."
+        },
+        {
+            "procedure_name": "Xenon CT scan",
+            "date": "Not specified",
+            "findings": "Increased regional cerebral blood flow in the parietooccipital region (left parietooccipital region) corresponding to the lesion during stroke-like episodes.",
+            "changes_over_time": "Initial hyperperfusion during acute stroke-like episodes followed by hypoperfusion; reduction in uptake in the left parietal region observed 2 months after initial studies; slightly decreased perfusion in the previously hyperperfused area after 2 months; relative hypovascularization confirmed 2 months later."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Muscle Biopsy",
+            "date": "Not specified",
+            "findings": "Ragged-red fibers observed.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

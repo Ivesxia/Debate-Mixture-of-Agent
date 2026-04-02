@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Total serum calcium (S-Ca)",
+            "date": "Not specified",
+            "findings": "4.48 mmol/liter (reference range: 2.15–2.50)",
+            "changes_over_time": "Dropped to 3.65 mmol/liter after treatment and further reduced to 2.28 mmol/liter postoperatively."
+        },
+        {
+            "procedure_name": "Ionized calcium",
+            "date": "Not specified",
+            "findings": "2.75 mmol/liter (reference range: 1.19–1.35)",
+            "changes_over_time": "Reduced to 1.32 mmol/liter postoperatively."
+        },
+        {
+            "procedure_name": "Serum PTH (S-PTH)",
+            "date": "Not specified",
+            "findings": "63 pmol/liter (reference range: 1.1–6.8)",
+            "changes_over_time": "Settled at 7.7 pmol/liter postoperatively."
+        },
+        {
+            "procedure_name": "Alkaline phosphatase",
+            "date": "Not specified",
+            "findings": "485 U/liter (reference range: 80–275)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary calcium/creatinine ratio (Ca/Cr)",
+            "date": "Not specified",
+            "findings": "< 0.01",
+            "changes_over_time": "Remained below 0.01, indicating FHH."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Sesta-MIBI scintigraphy",
+            "date": "Not specified",
+            "findings": "Well-defined hyperactive area of 2.5-cm diameter in the right caudal pole, suggesting a parathyroid adenoma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Ultrasonography of the thyroid gland",
+            "date": "Not specified",
+            "findings": "A 4- to 5-cm cystic process in the left caudal pole and a single nodule in the lower part of the right lobe.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus bradycardia with short QT time.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histopathological examination",
+            "date": "Not specified",
+            "findings": "Confirmed the presence of a 15x10-15 mm parathyroid adenoma at the right caudal pole, a small suppressed parathyroid gland in the upper pole, and colloid cysts without parathyroid tissue in the tissue from left lobe.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

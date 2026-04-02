@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum electrolytes and kidney function test",
+            "date": "Not specified",
+            "findings": "Sodium 139 mmol/L (reference range 135 to 145; within normal range); Potassium 3.3 mmol/L (3.4 to 4.8; outside normal range); Chloride 94 mmol/L (100 to 108; outside normal range); Carbon dioxide 21.2 mmol/L (23.0 to 31.9; outside normal range); Urea nitrogen 32 mg/dL (8 to 25; outside normal range); Creatinine 1.5 mg/dL (0.6 to 1.5; outside normal range); Glucose 136 mg/dL (70 to 110; outside normal range); Amylase 153 U/L (3 to 100; outside normal range).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "16 months before admission",
+            "findings": "Mild scattered periventricular white-matter hyperintensities and a few chronic microhemorrhages.",
+            "changes_over_time": "Not specified in some reports. Other notes: Progressive increase in hyperintensities in the white matter involving temporal and occipital lobes with development of sulcal effacement and edema during the initial admission."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "12 days before admission",
+            "findings": "More extensive white-matter changes compared to previous scanning.",
+            "changes_over_time": "Change from mild scattered hyperintensities to more extensive white matter changes. Progression of the white-matter abnormalities, with development of edema on the MRI during the initial admission."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "On admission",
+            "findings": "Progression of white-matter abnormalities and development of white-matter edema, more pronounced in the temporal lobes (progression noted).",
+            "changes_over_time": "Not specified in some reports. Edema progressively resolved in subsequent MRI studies acquired 7 days after initial admission."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Eighth hospital day (7 days after initial admission)",
+            "findings": "No evidence of acute infarct or new hemorrhage; resolution of edema; improvement in white-matter changes.",
+            "changes_over_time": "Edema progressively resolved with improvement of white-matter changes and resolution of the edema. Prior course included progression of white-matter abnormalities with edema during initial admission, followed by improvement during the second admission."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "On last admission (12 days after discharge)",
+            "findings": "New punctate acute infarcts in the right temporal and left occipital lobes; partial resolution of previously described extensive abnormalities on T2-weighted imaging; increased number of microhemorrhages predominantly in the occipital, posterior temporal, and parietal lobes.",
+            "changes_over_time": "Increased number of microhemorrhages predominantly in the occipital, posterior temporal, and parietal lobes; partial resolution of previously described extensive abnormalities during the second readmission."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "At the time of initial admission",
+            "findings": "Rounded opacity in the right apex measuring approximately 1.0 cm by 0.6 cm; noted as a new finding.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT angiography",
+            "date": "At the time of initial admission",
+            "findings": "More extensive patchy white-matter hypoattenuation in the cerebral hemispheres, most pronounced in the temporal lobes.",
+            "changes_over_time": "Other findings were unchanged."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Clear cerebrospinal fluid; glucose 65 mg/dL (reference range 50 to 75; within normal range); protein 58 mg/dL (5 to 55; outside normal range); no white cells.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram",
+            "date": "Not specified",
+            "findings": "Sinus bradycardia, with borderline first-degree atrioventricular block and nonspecific ST-segment and T-wave changes.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

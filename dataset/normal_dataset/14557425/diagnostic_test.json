@@ -1,0 +1,176 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum calcium",
+            "date": "Not specified",
+            "findings": "1.53 mmol/liter (RR, 2.2–2.7 mmol/liter)",
+            "changes_over_time": "Reported levels ranged between 1.53–2.52 mmol/liter."
+        },
+        {
+            "procedure_name": "Serum phosphate",
+            "date": "Not specified",
+            "findings": "1.9 mmol/liter (RR, 1.1–1.8 mmol/liter)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum parathyroid hormone (PTH)",
+            "date": "Not specified",
+            "findings": "Undetectable serum concentration of PTH.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Urinary calcium/creatinine ratio",
+            "date": "Not specified",
+            "findings": "0.1–0.6 m m/mm (RR, 0.2–0.8)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "9.5 yr",
+            "findings": "9.8 g/dl",
+            "changes_over_time": "Anemia resolved by 16.9 yr."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate (ESR)",
+            "date": "9.5 yr",
+            "findings": "75 mm/h (RR, 3–30)",
+            "changes_over_time": "Still raised at 13.2 yr (41 mm/h) and at 14.2 yr (42 mm/h)."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate (ESR)",
+            "date": "13.2 yr",
+            "findings": "41 mm/h (RR, 3–30)",
+            "changes_over_time": "Still raised relative to the reference range."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate (ESR)",
+            "date": "14.2 yr",
+            "findings": "42 mm/h (RR, 3–30)",
+            "changes_over_time": "Still raised relative to the reference range."
+        },
+        {
+            "procedure_name": "Plasma concentrations of IgG",
+            "date": "9.8 yr",
+            "findings": "46 g/liter (RR, 8.5–13)",
+            "changes_over_time": "Decreased to 31.5 g/liter at 10.2 yr and to 22.6 g/liter at 16.9 yr."
+        },
+        {
+            "procedure_name": "Plasma concentrations of IgG",
+            "date": "10.2 yr",
+            "findings": "31.5 g/liter (RR, 8.5–13)",
+            "changes_over_time": "Decreased to 22.6 g/liter at 16.9 yr; previously 46 g/liter at 9.8 yr."
+        },
+        {
+            "procedure_name": "Plasma concentrations of IgG",
+            "date": "16.9 yr",
+            "findings": "22.6 g/liter (RR, 8.5–13)",
+            "changes_over_time": "Previously 46 g/liter at 9.8 yr and 31.5 g/liter at 10.2 yr."
+        },
+        {
+            "procedure_name": "Plasma concentrations of IgM",
+            "date": "9.8 yr",
+            "findings": "Mildly raised.",
+            "changes_over_time": "Normal at 16.9 yr."
+        },
+        {
+            "procedure_name": "Plasma concentrations of IgM",
+            "date": "10.2 yr",
+            "findings": "Mildly raised.",
+            "changes_over_time": "Normal at 16.9 yr."
+        },
+        {
+            "procedure_name": "Plasma concentrations of IgM",
+            "date": "16.9 yr",
+            "findings": "Normal.",
+            "changes_over_time": "Previously mildly raised at 9.8 yr and 10.2 yr."
+        },
+        {
+            "procedure_name": "Alkaline phosphatase and osteocalcin",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-rays",
+            "date": "7.2 yr",
+            "findings": "Metaphyseal changes in all long bones; irregular, flared, radioopaque regions subjacent to growth plates.",
+            "changes_over_time": "Progressed by 9.5 yr; improvement in radiological appearance of the metaphyses at 15.3 yr."
+        },
+        {
+            "procedure_name": "Skeletal survey",
+            "date": "9.5 years",
+            "findings": "Metaphyseal changes in all long bones, digital phalanges, and the iliac crest, comprising irregular, flared, radioopaque regions subjacent to the growth plates.",
+            "changes_over_time": "The extent of the radiopaque bands in the lower limbs had progressed compared to x-rays taken at 7.2 years."
+        },
+        {
+            "procedure_name": "Bone scan",
+            "date": "Not specified",
+            "findings": "Increased metaphyseal uptake, but no other abnormality.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "11.2 years",
+            "findings": "Increased extent of the metaphyseal radioopaque bands; the diaphyseal bone architecture and density were normal.",
+            "changes_over_time": "Continued progression of the metaphyseal appearance noted until 15.3 years."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Age 13 yr",
+            "findings": "Regression of the metaphyseal abnormalities; progression of genu valgum deformity and metaphyseal abnormality.",
+            "changes_over_time": "At age 17 yr, repeat x-rays showed regression of the metaphyseal abnormalities."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "15.3 years",
+            "findings": "Improvement in the radiological appearance of the metaphyses with some improvement in growth.",
+            "changes_over_time": "Continued regression of the disease observed in subsequent x-rays."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "Age 16.9 yr",
+            "findings": "Radiological resolution of opacities with normal bone density appearing subjacent to the growth plate.",
+            "changes_over_time": "Notable improvement following earlier findings at ages 9.5 and 11.4 yr with measured progression of metaphyseal dysplasia."
+        },
+        {
+            "procedure_name": "X-ray",
+            "date": "At age 17 years",
+            "findings": "Regression of the metaphyseal abnormalities.",
+            "changes_over_time": "Conclusion of radiological improvement over the years."
+        },
+        {
+            "procedure_name": "Bone mineral density",
+            "date": "Not specified",
+            "findings": "Above average for age at lumbar spine, average at femoral neck.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Bone Biopsy",
+            "date": "Age 11.4 yr",
+            "findings": "Islands of hypertrophic chondrocytes surrounded by bone, without evidence of vascular invasion; presence of islands of calcified cartilage within bone, consistent with impaired coupling of cartilage resorption with vascular invasion and ossification.",
+            "changes_over_time": "Regression noted in histopathology by 15.4 yr."
+        },
+        {
+            "procedure_name": "Open Bone Biopsy",
+            "date": "Age 12.6 yr",
+            "findings": "Indications of previous abnormalities in the metaphysis.",
+            "changes_over_time": "Differed from later biopsy at 15.4 yr which showed normal appearance."
+        },
+        {
+            "procedure_name": "Bone Biopsy",
+            "date": "Age 15.4 yr",
+            "findings": "Normal with recognizable metaphyseal growth plate; normal vascular invasion and differentiation in the metaphyseal growth plate; no islands of hypertrophic chondrocytes.",
+            "changes_over_time": "Indicating regression of earlier abnormalities compared to biopsies at 11.4 yr and 12.6 yr."
+        },
+        {
+            "procedure_name": "Knee Stapling",
+            "date": "Age 11.4 yr",
+            "findings": "Initially aimed to correct lower limb deformity.",
+            "changes_over_time": "Did not halt the progression of deformity as intended."
+        }
+    ]
+}

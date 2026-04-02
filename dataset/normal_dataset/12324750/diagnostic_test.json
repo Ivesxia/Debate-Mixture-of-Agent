@@ -1,0 +1,36 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "July 1993",
+            "findings": "No residual aortic regurgitation (AR) after aortic valve replacement.",
+            "changes_over_time": "Three years later, mild AR was noted on echocardiogram; four years postoperatively, moderate AR was observed."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "November 1999",
+            "findings": "Moderate-to-severe aortic regurgitation (AR) observed.",
+            "changes_over_time": "Increased severity of AR from moderate to moderate-to-severe."
+        },
+        {
+            "procedure_name": "Computed Tomographic Angiography",
+            "date": "November 1999",
+            "findings": "Bovine arch anatomy; no evidence of downstream aortic dilatation or dissection; intact ascending aortic graft and coronary anastomoses; normal coronary arteries.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "January 2000",
+            "findings": "Moderate-to-severe aortic regurgitation; moderate left ventricular dilatation and global hypokinesia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "12 months post-reoperation",
+            "findings": "Mild left ventricular hypertrophy without dilatation; normal left ventricular systolic function; no aortic regurgitation (AR); SPV valve leaflets appeared normal; maximal flow velocity across the SPV was 2.2 m/s, corresponding to a peak transvalvular gradient of approximately 19 mm Hg.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatinine level",
+            "date": "Not specified",
+            "findings": "Creatinine levels ranging from 1.2 to 2.4 mg/dL.",
+            "changes_over_time": "Creatinine levels varied with hydration status."
+        },
+        {
+            "procedure_name": "Serum urea nitrogen level",
+            "date": "Not specified",
+            "findings": "Serum urea nitrogen levels ranging from 27 to 63 mg/dL.",
+            "changes_over_time": "Serum urea nitrogen levels depended on her level of hydration."
+        },
+        {
+            "procedure_name": "Hematocrit",
+            "date": "Not specified",
+            "findings": "Hematocrit ranged from 28% to 32%.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "Blood glucose levels ranged from 160 to 220 mg/dL, with intermittent hypoglycemic episodes.",
+            "changes_over_time": "Her hemoglobin A1c hovers around 8%."
+        },
+        {
+            "procedure_name": "Other laboratory tests",
+            "date": "Not specified",
+            "findings": "Other laboratory test results were unremarkable.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Bradycardia with a heart rate of 50/min (paced); holosystolic murmur present.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Implantable Cardioverter-Defibrillator (ICD) Deactivation Discussion",
+            "date": "Not specified",
+            "findings": "Mrs. H may consider deactivating her ICD as part of her end-of-life planning.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Physical Examination",
+            "date": "Not specified",
+            "findings": "Pale, bruised; unsteady while walking using a walker; jugular venous pressure approximately 7 cm; lower extremity pitting edema; neurological evaluation consistent with peripheral neuropathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Palliative Care Consultation",
+            "date": "Not specified",
+            "findings": "Claire to determine symptom management and patient/family support needs.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hospice Enrollment Discussion",
+            "date": "Not specified",
+            "findings": "Mrs. H is considering hospice care but is uncertain about her eligibility and the timing.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

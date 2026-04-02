@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "International Normalized Ratio",
+            "date": "Not specified",
+            "findings": "First sister had INRs of 1.4 and 1.3 at different times.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic resonance angiography",
+            "date": "Not specified",
+            "findings": "Right intrahepatic portal venous thrombus.",
+            "changes_over_time": "Thrombus extended to the superior mesenteric vein; abdominal pain and mesenteric venous thrombus resolved after intravenous heparin. Portal venous thrombus recanalized after 6 months of warfarin therapy."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Warfarin treatment and monitoring",
+            "date": "Not specified",
+            "findings": "Patient with stage II PBC showed worsening liver disease, portal venous thrombus, and was heterozygous for factor V Leiden mutation.",
+            "changes_over_time": "After starting warfarin, patient’s ascites and lower extremity edema disappeared, serum albumin increased to 37 g/L after 6 months, and they remained well for 7 years."
+        },
+        {
+            "procedure_name": "Warfarin treatment and monitoring",
+            "date": "Not specified",
+            "findings": "Second patient with stage II PBC progressing to cirrhosis and developing left leg deep vein thrombosis.",
+            "changes_over_time": "Six months after starting warfarin, her albumin increased to 38 g/L and she has been well for 3 years."
+        },
+        {
+            "procedure_name": "International Normalized Ratio (INR) check",
+            "date": "February 2007",
+            "findings": "For the first patient: serum albumin level was 41 g/L; alkaline phosphatase 94 kat/L; ALT 32 U/L; bilirubin 13.7 μmol/L (0.8 mg/dL); platelet count 157 x 10^9 cells/L.",
+            "changes_over_time": "Albumin increased from 26 g/L (at the start of warfarin therapy) to 37 g/L (6 months later), then to 41 g/L in February 2007. Platelet count increased from 64 x 10^9 cells/L at diagnosis to 157 x 10^9 cells/L in February 2007."
+        },
+        {
+            "procedure_name": "International Normalized Ratio (INR) check",
+            "date": "February 2007",
+            "findings": "For the second patient: serum albumin level was 38 g/L; alkaline phosphatase 98 kat/L; ALT 33 U/L; bilirubin 13.7 μmol/L; platelet count 81 x 10^9 cells/L.",
+            "changes_over_time": "Albumin increased from 30 g/L (prior to warfarin) to 38 g/L after 6 months of therapy. Platelet count increased from 54 x 10^9 cells/L (before starting warfarin) to 81 x 10^9 cells/L."
+        }
+    ]
+}

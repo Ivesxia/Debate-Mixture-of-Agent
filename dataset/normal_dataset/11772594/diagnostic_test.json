@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serologic testing for B. burgdorferi",
+            "date": "Not specified",
+            "findings": "Specific immunoglobulin M antibodies detected, enzyme-linked immunoassay: 4.0 U/ml; Western immunoblot: 60 kDa, 41 kDa, 22 kDa; no immunoglobulin G antibodies.",
+            "changes_over_time": "Serologic testing for borreliosis remained unchanged 6 months after the initial presentation."
+        },
+        {
+            "procedure_name": "Lymphocyte transformation assay",
+            "date": "Not specified",
+            "findings": "Moderate proliferation of the patient’s mononuclear cells against B. burgdorferi antigens, 15,000 cpm; maximum: 22,500 cpm.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Sonography",
+            "date": "Not specified",
+            "findings": "Large intraconal mass (2.9 cm²) with massive scleral thickening and enlargement of the suprachoroidal space.",
+            "changes_over_time": "Therapy resulted in rapid regression of the scleral mass and disappearance of the chorioretinal folds."
+        },
+        {
+            "procedure_name": "Contrast-enhanced axial computed tomography",
+            "date": "Not specified",
+            "findings": "Hyperdense zone confirming extensive posterior scleral thickening.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Echography",
+            "date": "Not specified",
+            "findings": "Rapid regression of the scleral mass and disappearance of chorioretinal folds.",
+            "changes_over_time": "Visual acuity of the left eye increased to 20/25 by day 3."
+        },
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Abdominal ultrasonography",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmic examination",
+            "date": "Not specified",
+            "findings": "Visual acuity increased to 20/25 by day 3 after corticosteroid treatment; no detectable scleritis at final examination 6 months later.",
+            "changes_over_time": "Visual acuity improved from 20/60 to 20/25 by day 3 and became normal at 6-month follow-up, with no detectable scleritis."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Follicle-Stimulating Hormone (FSH)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Luteinizing Hormone (LH)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prolactin",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thyroid-Stimulating Hormone (TSH)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Free Testosterone",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Also reported as normal in the 'Blood Tests' summary."
+        },
+        {
+            "procedure_name": "Dehydroepiandrosterone sulfate (DHEAS)",
+            "date": "Not specified",
+            "findings": "Normal levels",
+            "changes_over_time": "Also reported as normal in the 'Blood Tests' summary."
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Follow-up testing (Not specified)",
+            "findings": "Within normal limits",
+            "changes_over_time": "Earlier testing described as 'Serum testing (Glucose and Glycated Hemoglobin)' and the 'Blood Tests' summary reported glucose within normal limits."
+        },
+        {
+            "procedure_name": "Glycated Hemoglobin",
+            "date": "Follow-up testing (Not specified)",
+            "findings": "Within normal limits",
+            "changes_over_time": "Earlier testing described as 'Serum testing (Glucose and Glycated Hemoglobin)' and the 'Blood Tests' summary reported glycated hemoglobin within normal limits."
+        },
+        {
+            "procedure_name": "Fasting Total Cholesterol Test",
+            "date": "Not specified",
+            "findings": "Total cholesterol value was 167 mg/dL (4.32 mmol/L); HDL-C level was 72 mg/dL (1.86 mmol/L).",
+            "changes_over_time": "Values also reported under separate entries for 'Total Cholesterol' and 'High-Density Lipoprotein Cholesterol (HDL-C)'."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Pelvic Ultrasound",
+            "date": "Not specified",
+            "findings": "Numerous small ovarian cysts.",
+            "changes_over_time": "A repeat transvaginal ultrasound showed normal-sized ovaries with multiple peripheral follicles."
+        },
+        {
+            "procedure_name": "Transvaginal Ultrasound",
+            "date": "Not specified",
+            "findings": "Normal-sized ovaries with multiple peripheral follicles",
+            "changes_over_time": "Initial pelvic ultrasound showed numerous small ovarian cysts"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "ECG",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

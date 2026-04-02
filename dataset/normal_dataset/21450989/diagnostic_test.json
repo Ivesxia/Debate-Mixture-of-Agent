@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "TSH",
+            "date": "Not specified",
+            "findings": "144 /H9262U/ml (elevated)",
+            "changes_over_time": "Confirmed 5 days after birth with serum TSH at 179 /H9262U/ml (still elevated)."
+        },
+        {
+            "procedure_name": "TSH",
+            "date": "Not specified",
+            "findings": "8 mU/liter (mildly elevated)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "T3",
+            "date": "Not specified",
+            "findings": "0.9 nmol/liter (normal 1.2–4)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "T4",
+            "date": "Not specified",
+            "findings": "27 nmol/liter (normal 77–205)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "serum thyroglobulin (TG)",
+            "date": "Not specified",
+            "findings": "5 ng/ml (very low)",
+            "changes_over_time": "Suggests no significant thyroid tissue."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "ultrasound of the neck",
+            "date": "Not specified",
+            "findings": "suggested athyreosis",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Sequencing analysis",
+            "date": "Not specified",
+            "findings": "Heterozygous mutation in the NKX2.5 gene (S265R) and a heterozygous mutation in the PAX8 promoter region (/H11002456C/H11022T).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunofluorescence microscopy",
+            "date": "Not specified",
+            "findings": "Correct nuclear localization of both wild-type and mutant NKX2.5 proteins.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EMSA (Electrophoretic Mobility Shift Assay)",
+            "date": "Not specified",
+            "findings": "Mutant NKX2.5 binds to the NKE_2, DIO2, TG, and TPO promoter elements equally as the wild-type protein, but with 30-40% reduced transactivation of thyroglobulin and thyroid peroxidase promoters.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transfection studies",
+            "date": "Not specified",
+            "findings": "Mutant PAX8 promoter showed a significantly reduced transcriptional activation of a luciferase reporter gene compared to the wild-type promoter.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

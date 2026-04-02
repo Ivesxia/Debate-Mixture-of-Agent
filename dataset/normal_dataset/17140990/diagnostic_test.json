@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histopathology",
+            "date": "Not specified",
+            "findings": "Fibromuscular tissue fragments exhibiting secondary regenerative changes on a myxoid background.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Histopathology",
+            "date": "Not specified",
+            "findings": "Fibromuscular tissue showing spindle-shaped cells with abundant intercellular connective tissue stroma.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Moderate-to-severe subaortic stenosis; large patent ductus arteriosus; mild pericardial effusion; severe left ventricular hypertrophy (LVH); peak pressure gradient 70 mm Hg, mean pressure gradient 45 mm Hg; normal aortic valve; presence of a subaortic membrane.",
+            "changes_over_time": "Follow-up echocardiogram showed moderate LVH. Peak pressure gradient reduced from 70 mm Hg to 51 mm Hg; mean pressure gradient reduced from 45 mm Hg to 32 mm Hg."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Presence of a subaortic membrane; moderate aortic stenosis; moderate left ventricular hypertrophy (LVH); left ventricular outflow tract (LVOT) pressure gradient 90 mm Hg, mean pressure gradient 55 mm Hg.",
+            "changes_over_time": "Postoperative echocardiography showed moderate aortic valvular stenosis with a peak pressure gradient of 72 mm Hg (reduced from 90 mm Hg)."
+        }
+    ],
+    "other_examinations": []
+}

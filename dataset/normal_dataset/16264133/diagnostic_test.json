@@ -1,0 +1,26 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Factor-VIII level",
+            "date": "Not specified",
+            "findings": "Factor-VIII level was 30%.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiographs of the left forearm",
+            "date": "Not specified",
+            "findings": "Soft-tissue swelling with subperiosteal new-bone formation, cortical erosion, and lytic lesions in the distal third of the radius and ulna.",
+            "changes_over_time": "Two and a half years postoperatively, radiographs showed that the pseudotumor had resolved."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgical Intervention (Evacuation of Pseudotumor)",
+            "date": "Not specified",
+            "findings": "The ruptured cyst was evacuated, and a forearm fasciotomy and median nerve decompression were performed.",
+            "changes_over_time": "Two and a half years postoperatively, the patient had only a mild residual fixed flexion contracture of the proximal interphalangeal joint of the index finger. Radiographs showed that the pseudotumor had resolved."
+        }
+    ]
+}

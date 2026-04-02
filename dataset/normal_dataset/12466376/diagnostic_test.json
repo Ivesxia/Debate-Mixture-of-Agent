@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hormonal Evaluation",
+            "date": "Not specified",
+            "findings": "Patient 1: Androgens low; progesterone high; cortisol normal, but rose insufficiently after ACTH. Patient 2: Androgens low-normal; cortisol normal. Patient 3: Androgens low; progesterone elevated; cortisol low-normal, did not respond to ACTH. Patient 4: Androgens extremely low; progesterone elevated; cortisol low-normal, did not rise after ACTH. Patients 5 and 6: Androgens low; cortisol normal. General statement: Basal levels of androgens were low, and progesterone levels were high; basal cortisol was within the normal range, but rose insufficiently after ACTH. In patients 3 and 4 with R347C mutation, basal levels of androgens were low, and ACTH stimulation showed low-normal levels of cortisol that did not rise.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "ACTH Test",
+            "date": "Not specified",
+            "findings": "Patient 1: Cortisol did not rise after ACTH. Patient 3: Cortisol did not respond to ACTH. Patient 4: Cortisol did not rise after ACTH. Patient 5: Cortisol showed an insufficient rise during ACTH. Patient 6: Cortisol showed an insufficient rise during ACTH. General statement: Basal cortisol did not respond to ACTH stimulation.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "In Vitro Expression Studies",
+            "date": "Not specified",
+            "findings": "Confirmed the absence of 17-hydroxylase and 17,20-lyase activities in patient 1; patients with mutations in the steroid-binding domain displayed combined 17-hydroxylase and 17,20-lyase deficiencies.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical Evaluation",
+            "date": "Not specified",
+            "findings": "Patients underwent surgery several times without complications.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

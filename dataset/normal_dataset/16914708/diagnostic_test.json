@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "White-cell count of 17,000 per cubic millimeter, with a normal differential count.",
+            "changes_over_time": "Slightly elevated neutrophil count remains; initially was 17,000 and later noted as 13,500."
+        },
+        {
+            "procedure_name": "Serum Immunoelectrophoresis",
+            "date": "Not specified",
+            "findings": "IgM level of 7 mg per deciliter (normal, 48 to 271), levels of other immunoglobulins were normal.",
+            "changes_over_time": "IgM level increased to 27 mg per deciliter on subsequent testing."
+        },
+        {
+            "procedure_name": "Chemistry Tests",
+            "date": "Not specified",
+            "findings": "Normal results except for alkaline phosphatase level of 127 U per liter (normal range, 30 to 100).",
+            "changes_over_time": "Alkaline phosphatase level rose gradually to 210 U per liter."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiography of the skull and chest",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "No abnormalities. Small lymph nodes in the mediastinum and hilar regions.",
+            "changes_over_time": "Small lymph nodes, 7 mm or less in diameter, in the mediastinum and hilar regions did not change on repeated studies 3, 6, and 10 months later."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "No intracranial abnormalities; a small soft-tissue mass was noted in the left sub-occipital scalp.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of brain",
+            "date": "One month later",
+            "findings": "No intracranial abnormalities; a small soft-tissue mass noted",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Technetium-99m–labeled methylene diphosphonate bone scan",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy of occipital lymph node",
+            "date": "Not specified",
+            "findings": "Reactive lymphoid hyperplasia",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of scalp lesion",
+            "date": "Not specified",
+            "findings": "Normal fibroadipose tissue",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeated biopsies of postauricular and occipital lymph nodes",
+            "date": "20 months before evaluation",
+            "findings": "Mild reactive hyperplasia with normal distribution of T and B cells and polyclonal plasma cells",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsy of nodule on lower back",
+            "date": "One month later",
+            "findings": "Consistent with erythema nodosum",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Biopsies of left occipital region and lower back",
+            "date": "Not specified",
+            "findings": "Reactive lymph node and granulomatous panniculitis with foreign-body reaction",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow biopsy and aspirate",
+            "date": "Nine months later",
+            "findings": "Showed no abnormalities.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

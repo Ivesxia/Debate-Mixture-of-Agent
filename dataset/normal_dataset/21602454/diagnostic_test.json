@@ -1,0 +1,116 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "17-hydroxyprogesterone",
+            "date": "Not specified",
+            "findings": "90 ng/dl (normal range 11-98 ng/dl)",
+            "changes_over_time": "Increased to 114 ng/dl by age 10 9/12 yr, then 121 ng/dl at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Androstenedione",
+            "date": "Not specified",
+            "findings": "66 ng/dl (normal range 10-72 ng/dl)",
+            "changes_over_time": "Increased to 194 ng/dl at age 10 9/12 yr, then 306 ng/dl at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Dehydroepiandrosterone (DHEA)",
+            "date": "Not specified",
+            "findings": "120 ng/dl (exact normal range not specified)",
+            "changes_over_time": "Increased to 237 ng/dl at age 10 9/12 yr, then 282 ng/dl at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "DHEA sulfate (DHEAS)",
+            "date": "Not specified",
+            "findings": "80 μg/dl (normal range 34-129 μg/dl)",
+            "changes_over_time": "Increased to 237 μg/dl at age 10 9/12 yr, then 282 μg/dl at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "8 ng/dl (normal range 7-28 ng/dl)",
+            "changes_over_time": "Increased to 28 ng/dl by age 10 9/12 yr, then 41 ng/dl at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "FSH",
+            "date": "Not specified",
+            "findings": "1 mIU/ml (normal range 1.0-10.8 mIU/ml)",
+            "changes_over_time": "Increased to 2.1 mIU/ml at age 10 9/12 yr, then 5.4 mIU/ml at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "LH",
+            "date": "Not specified",
+            "findings": "0.12 mIU/ml (normal range 0.02-4.7 mIU/ml)",
+            "changes_over_time": "Increased to 4.4 mIU/ml at age 10 9/12 yr, then 19.0 mIU/ml at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Fasting Glucose",
+            "date": "Not specified",
+            "findings": "98 mg/dl (normal range not specified)",
+            "changes_over_time": "Decreased slightly to 94 mg/dl at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Fasting Insulin",
+            "date": "Not specified",
+            "findings": "15 μIU/ml (normal range not specified)",
+            "changes_over_time": "Increased to 22 μIU/ml at age 10 9/12 yr, then 18 μIU/ml at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Fasting Glucose-to-Insulin Ratio (FGIR)",
+            "date": "Not specified",
+            "findings": "6.5 (normal range ≥17)",
+            "changes_over_time": "Decreased to 4.5 at age 10 9/12 yr, then 5.2 at age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Oral Glucose Tolerance Test (oGTT)",
+            "date": "Not specified",
+            "findings": "Shows moderate hyperinsulinemia with fluctuating glucose levels; fasting glucose and insulin levels indicated moderate hyperinsulinemia.",
+            "changes_over_time": "FGIR decreased from 6.5 to 5.2 over the years evaluated."
+        },
+        {
+            "procedure_name": "Lipid Profile",
+            "date": "Age 16 6/12 yr",
+            "findings": "Elevated triglycerides and borderline lipid levels.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Dual-energy X-ray absorptiometry (DEXA)",
+            "date": "Age 10 9/12 yr",
+            "findings": "35% body fat (age, sex, and ethnicity percentile not specified).",
+            "changes_over_time": "Body fat increased to 40% by age 16 6/12 yr."
+        },
+        {
+            "procedure_name": "Dual-energy X-ray absorptiometry (DEXA)",
+            "date": "Age 12 years",
+            "findings": "35% body fat; increases in trunk fat.",
+            "changes_over_time": "Body fat increased to 40% at age 16 years 6 months."
+        },
+        {
+            "procedure_name": "Dual-energy X-ray absorptiometry (DEXA)",
+            "date": "Age 16 6/12 years",
+            "findings": "40% body fat on DEXA.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transabdominal pelvic ultrasound",
+            "date": "Not specified",
+            "findings": "4-cc ovaries with multiple peripheral follicles.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bone Age Assessment",
+            "date": "Not specified",
+            "findings": "Bone age of 5 years 10 months to 6 years 10 months, consistent with height age.",
+            "changes_over_time": "Bone age advanced to 12 years 6 months."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Blood Work",
+            "date": "Not specified",
+            "findings": "17OHP of 90 ng/dl, /H90044-A of 66 ng/dl, DHEA of 120 ng/dl, DHEAS of 80 /H9262g/dl, testosterone of 8 ng/dl, FSH of 1 mIU/ml, and LH of 0.12 mIU/ml.",
+            "changes_over_time": "At age 16 years 6 months: 17OHP of 114 ng/dl, /H90044-A of 194 ng/dl, DHEAS of 237 /H9262g/dl, testosterone of 41 ng/dl, FSH of 5.4 mIU/ml, and LH of 19.0 mIU/ml."
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the petrous temporal bones",
+            "date": "Not specified",
+            "findings": "Bone of the otic capsule is thickened but has much lower than normal attenuation. Described as an 'undemineralized bone pattern' and as 'undermineralized bone.' Bilateral symmetric distribution with extensive involvement around the cochleae, vestibules, and semicircular canals, extending into the distal internal auditory canals, with obliteration of the oval windows.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "6 years prior to CT",
+            "findings": "T1-weighted images show enhancement of the fundus of the distal internal auditory canals and of the bones around the cochleae, vestibules, and semicircular canals bilaterally. No mass lesion is seen.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Conventional radiograph of the tibia and fibula",
+            "date": "Not specified",
+            "findings": "Multiple healed fractures of the tibia transfix by an intramedullary rod, as well as an un-united fracture deformity of the middle fibular shaft. The bones are gracile and osteoporotic.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Audiogram",
+            "date": "Not specified",
+            "findings": "Profound hearing loss on the left side and moderately severe mixed conductive and sensorineural hearing loss on the right side.",
+            "changes_over_time": "Fluctuations in hearing with overall progressive deterioration; steroid treatment was unsuccessful."
+        }
+    ]
+}

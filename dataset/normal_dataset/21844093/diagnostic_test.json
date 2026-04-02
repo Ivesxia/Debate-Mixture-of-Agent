@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Troponin",
+            "date": "Not specified",
+            "findings": "Peak troponin of 4.5 ng/mL (Patient 1); peak troponin of 30 ng/mL (Patient 2).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging",
+            "date": "72 hours after emergent revascularization",
+            "findings": "Patient 1: ejection fraction calculated at 56%; anterior and anteroseptal wall hypokinesis; large anterior and anteroseptal area of late gadolinium enhancement; T2-weighted imaging shows myocardial edema; anterior hyperintensity due to myocardial edema; presence of myocardial edema.",
+            "changes_over_time": "Patient 1's MRI performed 72 hours after emergent revascularization shows chronic myocardial changes."
+        },
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging",
+            "date": "72 hours after emergent revascularization",
+            "findings": "Patient 2: ejection fraction calculated at 45%; two discrete areas of late gadolinium enhancement; anterior wall lesion more intense than inferior wall lesion; presence of myocardial edema; inferior hyperintensity indicating myocardial edema.",
+            "changes_over_time": "Indicates acute myocardial edema in the inferior wall; myocardial edema consistent with acute infarction in the inferior wall and chronic infarction in the anterior wall."
+        },
+        {
+            "procedure_name": "Cardiac Positron Emission Tomography",
+            "date": "Three and a half years after first myocardial infarction",
+            "findings": "Fixed septal defect consistent with chronic myocardial infarction.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

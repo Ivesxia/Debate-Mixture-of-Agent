@@ -1,0 +1,67 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Glucagon stimulation test",
+            "date": "Not specified",
+            "findings": "Subnormal GH and cortisol responses were noted in four of five children; peak GH of 2.3 ng/L (6.8 mU/L) in one child, and peak cortisol responses varied.",
+            "changes_over_time": "Peak serum GH responses were highest in the youngest children and much lower in the older children, indicating possible progression of GH secretion failure."
+        },
+        {
+            "procedure_name": "Standard synacthen test",
+            "date": "Not specified",
+            "findings": "Suboptimal cortisol response was seen in one of three patients tested.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum IGF-I measurement",
+            "date": "Not specified",
+            "findings": "Low IGF-I concentration was observed in all six children.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HCG stimulation test (3-d and 3-wk)",
+            "date": "Not specified",
+            "findings": "Moderate testosterone responses to HCG were noted; peak testosterone levels were 5.48 nmol/L (1.58 g/L) after 3 d, and 13.10 nmol/L (3.74 g/L) after 3 wk.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cranial MRI",
+            "date": "Not specified",
+            "findings": "Severe hypoplasia of the anterior pituitary and corpus callosum, with decreased white matter bulk.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Thin corpus callosum, mild generalized lack of white matter, and a hypoplastic anterior pituitary gland with a thin infundibulum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Small anterior pituitary, thin corpus callosum, dilated horns of lateral ventricles, and decreased white matter bulk with delayed myelination.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Generalized lack of white matter bulk and delay in myelin maturation; anterior pituitary and corpus callosum were markedly hypoplastic.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Pronounced microcephaly with reduced white matter bulk and delayed myelination; severe hypoplasia of the anterior pituitary with a normal posterior pituitary and a hypoplastic infundibulum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Identical findings to the sister: hypoplastic anterior pituitary and corpus callosum, reduced white matter bulk.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

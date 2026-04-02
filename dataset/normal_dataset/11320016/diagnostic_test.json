@@ -1,0 +1,12 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroretinogram (ERG)",
+            "date": "Not specified",
+            "findings": "Parameters of the best-fit Naka-Rushton function (Vmax, K, h) were recorded at baseline, 1 hour, and 2 hours relative to oral ingestion of 100 mg sildenafil. Baseline: right eye—Vmax 306, K 23.01, h 1.06; left eye—Vmax 329, K 23.05, h 1.01. At 1 hour after oral ingestion of 100 mg sildenafil: right eye—Vmax 302, K 23.01, h 0.89; left eye—Vmax 324, K 22.97, h 0.91. At 2 hours after 100 mg oral sildenafil: right eye—Vmax 499.1, K 23.15, h 1.04; left eye—Vmax 449, K 23.19, h 1.03. At 2 hours, compared with baseline, Vmax was notably higher and K was 0.14 log unit lower.",
+            "changes_over_time": "Comparison of parameters between values at baseline, 1 hour, and 2 hours after oral ingestion of 100 mg sildenafil showed a significant difference for Vmax, K, and h. At 2 hours, Vmax was 63.1% higher in the right eye and 36.5% higher in the left eye compared to baseline. K was 0.14 log unit smaller at 2 hours in both eyes. h: No significant variations."
+        }
+    ]
+}

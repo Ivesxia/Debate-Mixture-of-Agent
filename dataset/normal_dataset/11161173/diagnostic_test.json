@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "CBC",
+            "date": "Not specified",
+            "findings": "Leukocytosis of 20,000 white cells/mm3 (20.0 3109/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracentesis",
+            "date": "Not specified",
+            "findings": "Pleural fluid white cell count of 6,830/mm3 (6.83109/L)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Portable chest radiography",
+            "date": "Not specified",
+            "findings": "Diffuse hazy opacification of the right hemithorax and a pleural opacity with lobulation along the right upper lateral chest wall; likely a loculated pleural collection.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic (CT) scan",
+            "date": "Not specified",
+            "findings": "Large loculated right pleural effusion with adjacent right lower lobe consolidation; right middle lobe consolidation; high-attenuation lesion in the bronchus intermedius resembling a chicken vertebra.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Flexible Bronchoscopic Examination",
+            "date": "Not specified",
+            "findings": "Exuberant reactive tissue within the bronchus intermedius causing obstruction.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Rigid Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Identification and removal of impacted foreign body (chicken vertebra).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

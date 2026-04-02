@@ -1,0 +1,25 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Tryptase Level",
+            "date": "Not specified",
+            "findings": "3.07 ng/ml; obtained intraoperatively; described as within normal limits; expected value in adults reported as < 1.5 ng/ml and as 1.5 ng/ml. Also referred to as Tryptase Level Measurement.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin-Prick Testing",
+            "date": "6 weeks after discharge (also reported as 6 weeks after the reaction)",
+            "findings": "All test results were negative, with a good positive histamine control and a negative diluent control. Also referred to as Cutaneous Prick Testing.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hydrocortisone Administration",
+            "date": "During Procedure",
+            "findings": "Administered a dose of hydrocortisone (20 mg intravenously) upon allergy/immunology consultation.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Urinary Free Cortisol (UFC)",
+            "date": "May 2003",
+            "findings": "1507 nmol/24 h (normal, 116–601 nmol/24 h)",
+            "changes_over_time": "Initial UFC levels were 1507 nmol/24 h, reduced to 302 nmol/24 h after surgery, then later increased again to 1296 nmol/24 h."
+        },
+        {
+            "procedure_name": "ACTH",
+            "date": "May 2003",
+            "findings": "134.8 pg/ml (normal, 4.7–41 pg/ml)",
+            "changes_over_time": "ACTH level increased to 603.5 pg/ml 6 months after initial surgery."
+        },
+        {
+            "procedure_name": "Serum Cortisol",
+            "date": "May 2003",
+            "findings": "18.0 µg/dl (496.6 nmol/liter; normal, 2 µg/dl or 54 nmol/liter)",
+            "changes_over_time": "Post-surgery: decreased to 9.4 µg/dl (253 nmol/liter); later after recurrence: remained elevated at 18.6 µg/dl (513 nmol/liter), then decreased to 0.2 µg/dl (5.4 nmol/liter) after second surgery."
+        },
+        {
+            "procedure_name": "Glycosylated Hemoglobin",
+            "date": "March 2005",
+            "findings": "12.5% (normal, 4.5–6.5%)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum Cortisol after Dexamethasone",
+            "date": "March 2005",
+            "findings": "16.5 µg/dl (456.2 nmol/liter) after 1 mg; 18.5 µg/dl (511 nmol/liter) after 2 mg; 4.4 µg/dl (118 nmol/liter) after 8 mg (suppressed over 50%)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "ACTH after DDAVP",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "ACTH gradient greater than 3 pre-surgery, maintaining elevated ratios post-surgery."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Pituitary Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Negative for corticotrope adenoma (initial study), positive for a right-sided microadenoma (subsequent study).",
+            "changes_over_time": "Detected a right pituitary microadenoma after recurrence of symptoms."
+        },
+        {
+            "procedure_name": "Chest/Abdominal Computed Tomography Scan",
+            "date": "Not specified",
+            "findings": "Only bilateral hyperplasia of the adrenal glands.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Corticotropinoma Cell Analysis with Ghrelin",
+            "date": "Not specified",
+            "findings": "Ghrelin induced a marked increase in free cytosolic calcium concentration ([Ca2+]i) in 89.5% of corticotropinoma cells from Case 1 and 85% from Case 2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transsphenoidal Surgery",
+            "date": "May 2003",
+            "findings": "Initial surgery led to improvement, with postoperative UFC reduced to 302 nmol/24 h and serum cortisol to 9.4 μg/dl.",
+            "changes_over_time": "Six months later, symptoms reappeared with ACTH at 603.5 pg/ml, leading to a second surgery."
+        },
+        {
+            "procedure_name": "Transsphenoidal Surgery",
+            "date": "Not specified",
+            "findings": "After the second transsphenoidal surgery, ACTH was not detectable and all biochemical findings normalized.",
+            "changes_over_time": "Post-surgery normalization of both ACTH and cortisol levels."
+        },
+        {
+            "procedure_name": "Petrosal Sinus Catheterization",
+            "date": "Not specified",
+            "findings": "Demonstrated a central/peripheral ACTH gradient greater than 3 and left/right petrosal sinus gradient greater than 1.4.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Corticotropinoma Cell Gene Expression Analysis",
+            "date": "Not specified",
+            "findings": "Detected expression of ghrelin and GHS-R isoforms in adenomatous tissue of corticotropinomas from both patients and additional samples.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

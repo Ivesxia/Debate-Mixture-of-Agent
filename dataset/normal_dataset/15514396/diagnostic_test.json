@@ -1,0 +1,104 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Genetic evaluations",
+            "date": "17 months",
+            "findings": "Results normal, including tests for fragile X and chromosomal microdeletions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic evaluations",
+            "date": "20 months",
+            "findings": "Results normal, including tests for fragile X and chromosomal microdeletions.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Head Ultrasound",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Head circumference measurement",
+            "date": "6 months",
+            "findings": "50th percentile.",
+            "changes_over_time": "Increased to >95th percentile by 9 months."
+        },
+        {
+            "procedure_name": "Weight measurement",
+            "date": "2 months",
+            "findings": "75th percentile.",
+            "changes_over_time": "Increased to >95th percentile by 6 months."
+        },
+        {
+            "procedure_name": "Weight measurement",
+            "date": "4 months",
+            "findings": "90th percentile.",
+            "changes_over_time": "Fluctuated between 75th and 95th percentile until 24 months."
+        },
+        {
+            "procedure_name": "Neurological examination",
+            "date": "15 months",
+            "findings": "Neurological examination essentially normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "EEG",
+            "date": "15 months",
+            "findings": "24-hour EEG showed no findings.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Developmental assessment (Mullen Scales of Early Learning)",
+            "date": "15 months",
+            "findings": "Scores within average range for nonverbal problem-solving skills (14-month level), fine motor (15-month level), and gross motor (16-month level). Significant delays in receptive language (5-month level) and expressive language (9-month level).",
+            "changes_over_time": "Nonverbal cognitive functioning improved from 14-month to 23-month level by 23 months; minimal gains in language. By 34 months, minimal overall progress with gains only in gross motor skills."
+        },
+        {
+            "procedure_name": "Developmental assessment (Mullen Scales of Early Learning)",
+            "date": "23 months",
+            "findings": "Encouraging gains in nonverbal cognitive functioning (from 14-month to 23-month level). Minimal gains in language.",
+            "changes_over_time": "Improvement in nonverbal cognitive functioning compared to 15 months; minimal overall progress by 34 months with gains only in gross motor skills."
+        },
+        {
+            "procedure_name": "Developmental assessment (Mullen Scales of Early Learning)",
+            "date": "34 months",
+            "findings": "Minimal overall progress with gains only in gross motor skills.",
+            "changes_over_time": "Reflects minimal progress since 23 months."
+        },
+        {
+            "procedure_name": "Vineland Adaptive Behavior Scales",
+            "date": "15 months",
+            "findings": "High scores in daily living (14-month level) and motor skills (17-month level). Significant delays in communication (10-month level) and socialization (9-month level).",
+            "changes_over_time": "At 23 months, minimal absolute progress in adaptive skills with a drop in standard scores."
+        },
+        {
+            "procedure_name": "Vineland Adaptive Behavior Scales",
+            "date": "23 months",
+            "findings": "Minimal absolute progress in adaptive skills; communication skills declined in age equivalent scores.",
+            "changes_over_time": "By 34 months, minimal gains; no improvement in socialization."
+        },
+        {
+            "procedure_name": "Vineland Adaptive Behavior Scales",
+            "date": "34 months",
+            "findings": "Minimal gains; no improvement in socialization.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Autism Diagnostic Observation Schedule",
+            "date": "15 months",
+            "findings": "Met criteria for autism.",
+            "changes_over_time": "Scores virtually unchanged at 23 months and 34 months."
+        },
+        {
+            "procedure_name": "pressure-equalization tubes placement",
+            "date": "18 months",
+            "findings": "Following the placement, it was reported that Helen produced a wider range of sounds.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Interalveolar Distance Measurement",
+            "date": "Not specified",
+            "findings": "Initial interalveolar distance was 0.5 cm, improved to 35 mm post-surgery, and maintained at 45 mm at 2 weeks and 6-month follow-up.",
+            "changes_over_time": "Interalveolar distance improved from 0.5 cm to 35 mm immediately post-surgery, and maintained at 45 mm at 2 weeks and 6 months."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Not specified",
+            "date": "Not specified",
+            "findings": "Interalveolar distance improved from 5 mm to 45 mm.",
+            "changes_over_time": "At 6-month follow-up, the patient still maintained a 45 mm interalveolar mouth opening."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Mouth-Opening Device Application",
+            "date": "Not specified",
+            "findings": "Interalveolar distance improved from 5 mm to 45 mm.",
+            "changes_over_time": "Maintained at 6-month follow-up."
+        },
+        {
+            "procedure_name": "Surgical Release of Trismus",
+            "date": "Not specified",
+            "findings": "Maximal mouth opening achieved was 35 mm interalveolar distance.",
+            "changes_over_time": "After 2 weeks of physiotherapy, improved to 45 mm without device assistance."
+        }
+    ]
+}

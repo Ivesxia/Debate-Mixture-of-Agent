@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Umbilical Arterial Blood Gas Analysis",
+            "date": "Not specified",
+            "findings": "pH 7.35; partial pressure of oxygen 47 mm Hg; partial pressure of carbon dioxide 22 mm Hg.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood Glucose",
+            "date": "Not specified",
+            "findings": "Blood glucose 134 mg/dL (7.4 mmol/L) after infusion.",
+            "changes_over_time": "Blood glucose decreased from 72 mg/dL to 34 mg/dL, then rose to 134 mg/dL."
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "On Admission to NICU, 3.75 hours after birth",
+            "findings": "Hematocrit 49.7% (ref 42.0–60.0); Hemoglobin 16.7 g/dL (ref 13.5–19.5); White-cell count 8100/mm3 (ref 9000–30,000); Platelets 239,000/mm3.",
+            "changes_over_time": "Hematocrit decreased to 37.0% by 7th day of life; White-cell count increased to 15,300/mm3 by 7th day of life."
+        },
+        {
+            "procedure_name": "Blood Gas Analysis",
+            "date": "6th Day of Life",
+            "findings": "pH 7.11; partial pressure of carbon dioxide 75 mm Hg; partial pressure of oxygen 19 mm Hg.",
+            "changes_over_time": "pH decreased from 7.35 to 7.11; partial pressure of carbon dioxide increased from 47 mm Hg to 75 mm Hg."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "On admission",
+            "findings": "Sterile.",
+            "changes_over_time": "Antibiotics were stopped due to this finding."
+        },
+        {
+            "procedure_name": "Blood gas analysis",
+            "date": "Not specified",
+            "findings": "pH 7.35; partial pressure of carbon dioxide 47 mm Hg.",
+            "changes_over_time": "pH fluctuated, with subsequent values showing acidosis (7.24 on sixth day and 7.11 before death)."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Bilateral diffuse reticular and granular opacities, normal lung volumes.",
+            "changes_over_time": "On the second day, mild increase in lung volumes, reticular and granular opacities persisted. On the third day, changes consistent with pulmonary edema and increased cardiac silhouette; atelectasis seen on follow-up X-rays. On the fifth day after extubation, new hazy opacity in the right perihilar region. On the sixth day, increased opacification of lungs; bilateral pleural effusions observed 16 hours later. Overall, progressive worsening of atelectasis and pulmonary edema."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "3rd Day of Life",
+            "findings": "Normal segmental anatomy; normal cardiac structures; preserved biventricular systolic function (LVEF 69%); normal ventricular thickness; patent foramen ovale; patent ductus arteriosus (2.3 mm) with left-to-right shunting; estimated right ventricular systolic pressure 55 mm Hg.",
+            "changes_over_time": "On the sixth day, concentric biventricular hypertrophy noted, with preserved biventricular function (LVEF 61%), small pericardial effusion, and no shunting across the ductus arteriosus."
+        },
+        {
+            "procedure_name": "Echocardiogram",
+            "date": "6th Day of Life",
+            "findings": "Concentric biventricular hypertrophy with preserved biventricular systolic function (LVEF 61%); small pericardial effusion; no shunting across the ductus arteriosus.",
+            "changes_over_time": "Biventricular hypertrophy developed over 3 days; preserved systolic function; no evidence of shunting across patent ductus arteriosus."
+        },
+        {
+            "procedure_name": "Brain ultrasonography",
+            "date": "On the third day of life",
+            "findings": "Grade 1 hemorrhage into the germinal matrix bilaterally.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Not specified.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Autopsy",
+            "date": "Not specified",
+            "findings": "Diagnostic of systemic HSV infection involving lungs, liver, and adrenal glands.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function test",
+            "date": "31 months before admission",
+            "findings": "Thyrotropin (µU/ml): 0.20; Total Thyroxine (µg/dl): 7.5.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood chemical values",
+            "date": "6 years before admission",
+            "findings": "Total cholesterol: 294 mg/dL; HDL: 58 mg/dL; LDL: 210 mg/dL; Triglycerides: 128 mg/dL; Glucose: Normal 72–166 mg/dL; Aspartate aminotransferase: 51 U/liter; Sodium: 129 mmol/liter; Potassium: 4.2 mmol/liter; Chloride: 93 mmol/liter; Carbon dioxide: 29 mmol/liter; Osmolality: 264 mOsm/kg of water.",
+            "changes_over_time": "Hyperlipidemia; specific values changed over time."
+        },
+        {
+            "procedure_name": "Blood cultures",
+            "date": "Six months before admission",
+            "findings": "No organisms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cosyntropin stimulation test",
+            "date": "Three months before admission",
+            "findings": "Cortisol in fasting state: 8.9 mg/dL; Cortisol 60 minutes after IV injection: 24.8 mg/dL.",
+            "changes_over_time": "Normal adrenal reserve before corticosteroids; loss of reserve suspected later."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the brain",
+            "date": "Six months before admission",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI study of the brain",
+            "date": "Two months before admission",
+            "findings": "Pituitary gland mass measuring 13 mm (vertical) × 16 mm (transverse) × 12 mm (anteroposterior); enhanced with contrast material; slightly heterogeneous; displaced the optic chiasm superiorly; extended into the hypophyseal stalk; patchy hyperintensity of the T2-weighted signal in the subcortical white matter suggesting microangiopathic changes.",
+            "changes_over_time": "The findings on radiologic examination of the chest were unchanged from those on examination 29 months earlier."
+        },
+        {
+            "procedure_name": "MRI of the pituitary gland",
+            "date": "One month before admission",
+            "findings": "Mass dimensions: 13 mm × 16 mm × 12 mm; enhanced with contrast material; slightly heterogeneous.",
+            "changes_over_time": "Mass enlarged from previous evaluation."
+        },
+        {
+            "procedure_name": "MRI study of the brain",
+            "date": "Not specified",
+            "findings": "Pituitary mass with vertical dimension of 11 mm extending into the suprasellar cistern just inferior to the optic chiasm; multiple small, discrete areas of increased T2-weighted signal in the subcortical periventricular white matter, especially on the left side.",
+            "changes_over_time": "The findings on radiologic examination of the chest were unchanged from those on examination 29 months earlier."
+        },
+        {
+            "procedure_name": "Chest radiologic examination",
+            "date": "Not specified",
+            "findings": "Bilateral reticular and cystic changes in the upper lobes of the lungs, particularly in the apex of the right lung; mediastinum normal.",
+            "changes_over_time": "Unchanged from the examination performed 29 months earlier."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Six months before admission",
+            "findings": "Appearance of fluid: clear, colorless; Cells: 3 lymphocytes (3 cells per mm³); Glucose: 59 mg/dL; Total protein: 50 mg/dL; Microscopical examination: no microorganisms; Culture: no microorganisms.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "6 months before admission",
+            "findings": "Sinus tachycardia at a rate of 118 beats per minute; tendency toward low voltage throughout; mean QRS axis: -30 degrees; nonspecific ST-segment and T-wave abnormalities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electroencephalogram (EEG)",
+            "date": "6 months before admission",
+            "findings": "Focal slowing over the left posterior temporal region; slight-to-moderate slowing of the background rhythm; no epileptiform activity detected.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Specific IgE",
+            "date": "Not specified",
+            "findings": "Negative for cow’s milk; positive for apple (1.9 kU/l), birch (26.2 kU/l), Bet v 1 (29.9 kU/l)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Prick Test (SPT)",
+            "date": "Not specified",
+            "findings": "Positive to parietaria, cypress, birch, beech tree, hazel tree, oak, linden, pine, apple, cherry, peach, carrot, fennel, soybean, hazelnut, peanut and walnut",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Total IgE",
+            "date": "Not specified",
+            "findings": "6 kU/l",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neutrophil Count",
+            "date": "Not specified",
+            "findings": "Elevated to 26.4 x 10^9/l",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Platelet Count",
+            "date": "Not specified",
+            "findings": "Elevated to 615 x 10^9/l",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin I",
+            "date": "Not specified",
+            "findings": "Peak 3.6 µg/l indicating myocardial injury",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatine Kinase",
+            "date": "Not specified",
+            "findings": "Peak 56,000 u/l indicating rhabdomyolysis",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alanine Transaminase (ALT)",
+            "date": "Not specified",
+            "findings": "Peak 3100 iu/l indicating hepatic injury",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Contrast-Enhanced Magnetic Resonance Imaging (ce-MRI)",
+            "date": "Not specified",
+            "findings": "Late gadolinium enhancement (LGE) changes in both left and right ventricle; indicating irreversible changes with signs of acute ongoing inflammation.",
+            "changes_over_time": "Reduction in left ventricular ejection fraction (LVEF – 46%) with diastolic dysfunction noted."
+        },
+        {
+            "procedure_name": "Echocardiography",
+            "date": "Not specified",
+            "findings": "Reduced ejection fraction of the left ventricle (LVEF 46%) with diastolic dysfunction.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Double-Blind Placebo-Controlled Food Challenge (DBPCFC)",
+            "date": "Not specified",
+            "findings": "Positive for hazelnut and Stark apple (oropharyngeal itching and throat-ache that receded spontaneously).",
+            "changes_over_time": "At end of treatment, challenges were negative for all foods except hazelnut that elicited throat constriction, cough, and dysphonia."
+        },
+        {
+            "procedure_name": "Oral Desensitization Treatment",
+            "date": "Not specified",
+            "findings": "No side effects observed during the treatment.",
+            "changes_over_time": "At the end of the treatment, challenges were negative, suggesting successful desensitization."
+        },
+        {
+            "procedure_name": "Upper and Lower Gastrointestinal Endoscopy and Biopsies",
+            "date": "Three weeks after acute presentation",
+            "findings": "Macroscopically mild hemorrhagic gastritis; histological analysis revealed increased eosinophil density in the lamina propria with occasional eosinophil clustering.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopic Evaluation with Bronchoalveolar Lavage (BAL)",
+            "date": "Not specified",
+            "findings": "No macroscopic changes; bronchoalveolar lavage showed 8% eosinophils.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Spirometry",
+            "date": "Not specified",
+            "findings": "FEV1 1.94L, deterioration compared to well-controlled asthma (FEV1 2.2L).",
+            "changes_over_time": "Improved to FEV1 2.22L after increase in steroid dose."
+        }
+    ]
+}

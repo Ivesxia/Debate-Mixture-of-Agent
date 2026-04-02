@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cerebrospinal fluid analysis",
+            "date": "Not specified",
+            "findings": "400 erythrocytes per cubic millimeter and no leukocytes; staining for bacteria, mycobacteria, and fungi was negative.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest tube pleural fluid analysis",
+            "date": "Not specified",
+            "findings": "Glucose 93 mg per deciliter (5.2 mmol per liter); total protein 4.0 g per deciliter; lactate dehydrogenase 901 U per liter; white-cell count 211 per cubic millimeter (79% polymorphonuclear cells, 12% mononuclear cells, and 9% eosinophils); red-cell count 1210 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematologic laboratory tests",
+            "date": "Day of Admission to U.S.N.S. Mercy",
+            "findings": "Hematocrit 50.3%; hemoglobin 17.3 g/dL; white-cell count 6300 per mm³; differential count: neutrophils 45%, lymphocytes 45%, monocytes 4%, eosinophils 5%, basophils 1%; platelet count 163,000 per mm³; mean corpuscular volume 83.0 µm³.",
+            "changes_over_time": "On the third hospital day: hematocrit 25.4%; hemoglobin 8.8 g/dL; white-cell count 8200 per mm³; differential count: neutrophils 61%, lymphocytes 27%, monocytes 4%, eosinophils 7%; platelet count 382,000 per mm³."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Air-space consolidation with a small pleural effusion on the right side.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Large, left-sided pneumothorax with a left apical cavity measuring 2.7 cm by 2.4 cm and air-space infiltrates in the lingula and right upper lobes.",
+            "changes_over_time": "A repeated chest radiograph showed a decrease in the size of the pneumothorax, with nearly full expansion of the left lung."
+        },
+        {
+            "procedure_name": "Contrast-enhanced CT scan of the head",
+            "date": "Not specified",
+            "findings": "Four well-demarcated ring-enhancing lesions in the left cerebral hemisphere with extensive surrounding vasogenic edema.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Chest Tube Placement",
+            "date": "Not specified",
+            "findings": "Pleural fluid that was turbid and yellow; laboratory tests showed elevated levels of glucose, total protein, lactate dehydrogenase, and a white-cell count with 79 percent polymorphonuclear cells.",
+            "changes_over_time": "A repeated chest radiograph showed decreased size of the pneumothorax, with nearly full expansion of the left lung."
+        },
+        {
+            "procedure_name": "Physical Examination",
+            "date": "Not specified",
+            "findings": "Right-sided facial droop and flaccid paralysis of the right arm and leg with brisk reflexes on the right side.",
+            "changes_over_time": "After treatment, the facial droop was gone, and the patient was able to stand unassisted."
+        }
+    ]
+}

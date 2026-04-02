@@ -1,0 +1,36 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hormonal measurements",
+            "date": "3–4 months of age",
+            "findings": "Serum testosterone below detection limits; inhibin B 37 pg/mL (normal range: 193–563 pg/mL); LH undetectable (normal range: 0.65–2.69 IU/L); FSH 0.18 IU/L (normal range: 0.86–2.52 IU/L).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hormonal values measurements",
+            "date": "3.5 months of age",
+            "findings": "Serum testosterone undetectable; FSH 0.18 IU/L; LH 0.07 IU/L; inhibin B 199 pg/mL.",
+            "changes_over_time": "Significant effect on genital development with penile and scrotal growth after testosterone treatment was initiated at 9 months (1 mg daily), followed by 1 mg twice daily from 11–14 months."
+        },
+        {
+            "procedure_name": "Human CG stimulation",
+            "date": "4 months of age",
+            "findings": "Serum testosterone increased to 8.01 nmol/L after human CG (hCG) stimulation.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum hormone measurement",
+            "date": "2 years of age",
+            "findings": "Spontaneous serum testosterone measurements undetectable; FSH and LH low.",
+            "changes_over_time": "Testosterone increased to 3.16 nmol/L after stimulation with human CG (two weekly subcutaneous injections of 100 IU human CG/kg for 3 weeks; reported as occurring at 3 years of age)."
+        },
+        {
+            "procedure_name": "Gonadotropin stimulation test",
+            "date": "3 years of age",
+            "findings": "Serum LH and FSH undetectable both before and after stimulation (GnRH stimulation test).",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": []
+}

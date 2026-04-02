@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Troponin",
+            "date": "Day 0",
+            "findings": "Initial serum troponin concentration was 17.7 µg/L; peak value at 24 hours was 27.3 µg/L.",
+            "changes_over_time": "Initial values increased over 24 hours."
+        },
+        {
+            "procedure_name": "Plasma B-type Natriuretic Peptide",
+            "date": "Not specified",
+            "findings": "Initial plasma B-type natriuretic peptide value on admission was 620.6 ng/L.",
+            "changes_over_time": "Returned to normal by day 2."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiography (Chest X-ray)",
+            "date": "Not specified",
+            "findings": "Extensive, diffuse fine reticular infiltrates.",
+            "changes_over_time": "Hypoxia and interstitial infiltrates progressed over 3 months."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Diffuse reticular infiltrates.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary Function Tests",
+            "date": "Not specified",
+            "findings": "Combined restrictive and obstructive ventilatory defect with a severe reduction in diffusion capacity (27% predicted).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Bronchoscopy with transbronchial biopsies",
+            "date": "Not specified",
+            "findings": "Insufficient tissue for analysis; no lipid-laden macrophages noted in the lavage fluid.",
+            "changes_over_time": "Progressive hypoxia and interstitial infiltrates over the next 3 months, leading to lung biopsy diagnosis."
+        },
+        {
+            "procedure_name": "Wedge biopsy",
+            "date": "Not specified",
+            "findings": "Pathologic diagnosis of exogenous lipoid pneumonia. No pathologic features of hypersensitivity pneumonitis evident.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Coronary angiography",
+            "date": "Not specified",
+            "findings": "Fully patent coronary arteries.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Transthoracic echocardiography",
+            "date": "Not specified",
+            "findings": "Global left ventricular ejection fraction less than 0.20.",
+            "changes_over_time": "Increased to 0.40 on day 2 and to 0.50 on day 3 after levosimendan therapy."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Cryptococcal Titer",
+            "date": "Not specified",
+            "findings": "Positive (1:32)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "HIV Testing",
+            "date": "Not specified",
+            "findings": "Negative",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CD4 Count",
+            "date": "Not specified",
+            "findings": "Normal",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anergic Skin Testing",
+            "date": "Not specified",
+            "findings": "Appropriate immunologic response",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "5 x 3.8 x 4.3-cm mass abutting the femoral neurovascular bundle in the adductor musculature of the proximal part of the right thigh, characterized by areas of subtle increased Tl signal and high T2 signal with heterogeneous enhancement.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography",
+            "date": "Not specified",
+            "findings": "2 x 1.7-cm nonspecific mass in the left lower lobe and several mediastinal lymph nodes, measuring <1 cm.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Core-needle biopsy",
+            "date": "Not specified",
+            "findings": "Histological analysis revealed a florid granulomatous response with scattered small round organisms, and no evidence of malignant cells. Thick-walled, encapsulated cryptococcal organisms were identified.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Surgical intervention (decompression of abscess)",
+            "date": "Not specified",
+            "findings": "Surgical findings included a well-circumscribed mass consisting of thick mucinous fluid. Cryptococcus neoformans was isolated from intraoperative cultures.",
+            "changes_over_time": "At the one-year follow-up, the patient's activity level was nearly normal with no symptoms of systemic infection. At eighteen months postoperatively, no recurrent disease was evident."
+        }
+    ]
+}

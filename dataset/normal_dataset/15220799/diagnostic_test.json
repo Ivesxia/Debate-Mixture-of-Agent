@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial blood gas analysis",
+            "date": "Not specified",
+            "findings": "Initial analysis: pH 7.43, PaO2 210 mmHg, PaCO2 36.9 mmHg, lactate 1.45 mM, HCO3 25.1 mM, base excess 1.6 mM, glucose 113 mg/dl, hemoglobin 13.0 g/dl. Subsequent analyses: (1) pH 7.28, PaO2 177 mmHg, PaCO2 43.5 mmHg, lactate 6.99 mM, HCO3 20.8 mM, base excess -5.1 mM, glucose 136 mg/dl, hemoglobin 12.1 g/dl; (2) pH 7.26, PaO2 155 mmHg, PaCO2 41.9 mmHg, lactate 8.2 mM, HCO3 19.1 mM, base excess -6.9 mM, glucose 125 mg/dl, hemoglobin 10.7 g/dl; (3) pH 7.28, PaO2 162 mmHg, PaCO2 39.6 mmHg, lactate 8.57 mM, HCO3 18.9 mM, base excess -6.7 mM, glucose 129 mg/dl, hemoglobin 10.7 g/dl. Additional measurements: pH 7.30 with base excess -8 (other parameters not specified); one ABG documented methemoglobin 11%, PaO2 235 mmHg, and SaO2 87.5%.",
+            "changes_over_time": "Progressive metabolic acidosis observed over several hours despite fluid administration; the metabolic acidosis partially resolved by the end of the procedure at 720 minutes."
+        },
+        {
+            "procedure_name": "Erythrocyte catalase activity measurement",
+            "date": "Not specified",
+            "findings": "Catalase activity 28 U/g hemoglobin (normal range: 129,000–177,000 U/g hemoglobin); markedly decreased consistent with acatalasemia.",
+            "changes_over_time": "Significantly decreased catalase activity indicating acatalasemia."
+        },
+        {
+            "procedure_name": "Methemoglobin concentration measurement",
+            "date": "Not specified",
+            "findings": "Initial methemoglobin 11%; postoperative day 3 methemoglobin 0.5%.",
+            "changes_over_time": "Initial increase in methemoglobin concentration decreased to normal by postoperative day 3."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Test thoracic spinal analgesia",
+            "date": "Not specified",
+            "findings": "Freedom from pain was obtained with 0.6 ml isobaric bupivacaine. Freedom from pain was obtained with 0.3 ml isobaric bupivacaine (reported multiple times). After administration of alcohol neurolysis, no allodynia or hyperalgesia were noted; pruritus and residual steady burning pain remained at VAS score 2 cm. The patient reported burning pain with VAS score 5 cm after the procedure but no shooting pain. The patient was poorly responsive and continued to experience pain with a VAS score of 8 cm. No reports of side effects or motor deficits; after 10 months the patient was completely free of pain, with complete pain relief reported.",
+            "changes_over_time": "Immediate freedom from pain after test doses; following alcohol neurolysis, responses varied from residual pruritus/steady burning pain at VAS 2 cm to burning pain at VAS 5 cm and poor responsiveness with VAS 8 cm; long-term follow-up indicated complete pain relief at 10 months without side effects or motor deficits."
+        }
+    ]
+}

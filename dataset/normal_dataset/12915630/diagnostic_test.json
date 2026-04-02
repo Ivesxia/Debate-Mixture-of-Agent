@@ -1,0 +1,73 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-h Urine Free Cortisol (HPLC)",
+            "date": "Not specified",
+            "findings": "166 μg/24 h (normal <142).",
+            "changes_over_time": "Several measurements over a 3-month period showed variability: 135 μg/24 h and 463 μg/24 h."
+        },
+        {
+            "procedure_name": "24-h Urine Free Cortisol after Dexamethasone",
+            "date": "Not specified",
+            "findings": "218 μg/24 h.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-h Urine Free Cortisol (RIA)",
+            "date": "Not specified",
+            "findings": "35 μg/24 h (within normal range).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-h Urine Free Cortisol (HPLC-MS/MS)",
+            "date": "Not specified",
+            "findings": "10 μg/24 h (within normal range).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Late-night Salivary Cortisol",
+            "date": "Not specified",
+            "findings": "2300-hour (late-night) salivary cortisol measurements were all within the normal range.",
+            "changes_over_time": "Several measurements over a 3-month period."
+        },
+        {
+            "procedure_name": "1-mg Dexamethasone Suppression Test",
+            "date": "Not specified",
+            "findings": "0.9 μg/dl serum cortisol and 3 pg/ml plasma ACTH.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "24-h Urine Free Cortisol (HPLC) - Case 2",
+            "date": "Not specified",
+            "findings": "Persistently elevated UFC ranging from 80 to 180 μg/24 h (normal <142).",
+            "changes_over_time": "Persistent elevations over a 1-year period. Finally measured at 9 μg/24 h (HPLC-MS/MS), well within the normal range."
+        },
+        {
+            "procedure_name": "24-h Urine Free Cortisol (HPLC/MS-MS) - Case 2",
+            "date": "Not specified",
+            "findings": "9 μg/24 h (well within normal range).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "1-mg Dexamethasone Suppression Test - Case 2",
+            "date": "Not specified",
+            "findings": "1.1 μg/dl serum cortisol.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "2300-hour Salivary Cortisol - Case 2",
+            "date": "Not specified",
+            "findings": "Salivary cortisol measurements were all well within the normal range.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Magnetic Resonance Imaging",
+            "date": "Not specified",
+            "findings": "An empty sella; no discrete pituitary tumor identified.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

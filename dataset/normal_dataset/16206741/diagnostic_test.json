@@ -1,0 +1,31 @@
+{
+    "laboratory_examinations": [],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Craniospinal Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Revealed a lumbosacral myelomeningocele sac, tethered terminal filum, and an associated syringohydromyelic cavity above the thoracic split cord malformation (SCM).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) Scan",
+            "date": "Not specified",
+            "findings": "Detailed the thoracic diastematomyelic median osseous septum, indicating a Type I split cord malformation (SCM).",
+            "changes_over_time": "The SCM was located seven vertebral segments above the proximal border of the myelomeningocele sac."
+        },
+        {
+            "procedure_name": "Plain Radiographs of the Spinal Column (Plain X-ray)",
+            "date": "Not specified",
+            "findings": "Posterior fusion defects at T9–11, L4–5, and S-1 together with partial sacral agenesis and costal abnormalities.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Surgery",
+            "date": "Not specified",
+            "findings": "Myelomeningocele was repaired and distal spinal cord untethering was achieved. The osseous septum was resected with no additional cord-tethering intra-dural osseous septa, fibrous bands, or paramedian nerve roots.",
+            "changes_over_time": "During early postoperative period, the patient displayed clinical evidence of hydrocephalus and subsequently underwent placement of a ventriculoperitoneal shunt."
+        }
+    ]
+}

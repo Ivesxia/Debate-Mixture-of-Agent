@@ -1,0 +1,92 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum total calcium",
+            "date": "Not specified",
+            "findings": "2.92 mmol/liter (elevated, normal range: 2.20–2.60 mmol/liter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum ionized calcium",
+            "date": "Not specified",
+            "findings": "1.55 mmol/liter (elevated, normal range: 1.17–1.31 mmol/liter)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum PTH",
+            "date": "Not specified",
+            "findings": "151.8 ng/liter (elevated, normal range: 15–65 ng/liter)",
+            "changes_over_time": "PTH levels fell into the normal range after vitamin D supplementation."
+        },
+        {
+            "procedure_name": "Serum 25(OH)D",
+            "date": "Not specified",
+            "findings": "8.8 nmol/liter (deficient, <80 nmol/liter considered insufficient)",
+            "changes_over_time": "Increased to sufficient levels with vitamin D supplementation."
+        },
+        {
+            "procedure_name": "Urinary calcium to creatinine clearance ratio (Proband II-2)",
+            "date": "Not specified",
+            "findings": "0.0012 (low, indicating FHH)",
+            "changes_over_time": "Rose to 0.0026 with vitamin D supplementation."
+        },
+        {
+            "procedure_name": "Biochemical assessment of infant (Infant III-1)",
+            "date": "Day 0 (cord blood)",
+            "findings": "Mildly/slightly elevated calcium; markedly elevated PTH and osteocalcin levels; 25(OH)D level of 26.2 nmol/liter.",
+            "changes_over_time": "Serum PTH levels decreased over time as hyperparathyroidism resolved: slightly elevated at day 48 and within normal range at day 70. Calcium rose slightly throughout the postpartum period."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "X-ray",
+            "date": "Not specified",
+            "findings": "No features associated with hyperparathyroidism.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone densitometry (dual-energy x-ray absorptiometry)",
+            "date": "Not specified",
+            "findings": "No reduction of bone mineral density at lumbar spine and hip.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Kidney ultrasound",
+            "date": "Not specified",
+            "findings": "No signs of kidney stones or nephrocalcinosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Neck ultrasonography",
+            "date": "Not specified",
+            "findings": "No enlarged parathyroid gland or ectopic tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed tomography",
+            "date": "Not specified",
+            "findings": "No enlarged parathyroid gland or ectopic tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Tc-99m sestamibi scanning",
+            "date": "Not specified",
+            "findings": "No enlarged parathyroid gland or ectopic tumor.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CASR gene mutation analysis",
+            "date": "Not specified",
+            "findings": "A novel heterozygous mutation (F180C) in exon 4 of the CASR gene was identified, which was unresponsive to increases in extracellular calcium concentrations.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vitamin D supplementation",
+            "date": "From January 2005 to January 2006",
+            "findings": "Vitamin D supplementation resulted in a reduction of serum PTH levels to the normal range while serum calcium remained moderately elevated.",
+            "changes_over_time": "Throughout the supplementation, serum PTH levels fell into the normal range, and serum 25(OH)D levels rose, but serum and ionized calcium levels stayed constant at moderately elevated levels."
+        }
+    ]
+}

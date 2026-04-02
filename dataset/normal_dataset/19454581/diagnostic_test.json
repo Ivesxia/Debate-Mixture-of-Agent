@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "TSH",
+            "date": "Not specified",
+            "findings": "Consistently undetectable or present at very low concentrations in serum, with only slight increases when serum FT4 concentrations fell below normal levels.",
+            "changes_over_time": "Serum TSH concentrations remained undetectable or very low for several years. After radical treatment, TSH levels increased, reaching the normal range."
+        },
+        {
+            "procedure_name": "FT4",
+            "date": "Not specified",
+            "findings": "Mostly in the normal range during follow-up, with specific levels noted over time.",
+            "changes_over_time": "Serum FT4 levels were normal throughout much of the observational period."
+        },
+        {
+            "procedure_name": "FT3",
+            "date": "Not specified",
+            "findings": "Mostly in the normal range during follow-up.",
+            "changes_over_time": "Serum FT3 levels remained within normal range for most of the follow-up period."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Thyroidectomy",
+            "date": "Not specified",
+            "findings": "A large multinodular goiter continued to grow, requiring thyroidectomy. The right lobe was totally resected, except for a small thyroid nodule encircling the right recurrent nerve. The left lobe was partially resected except for a 2 cm x 0.5 cm patch of thyroid tissue close to the left recurrent nerve. Histology revealed no lymphocyte infiltration.",
+            "changes_over_time": "After surgery, a relapse of hyperthyroidism occurred within 2 weeks, necessitating the resumption of carbimazole treatment. Radioiodine therapy was administered 2 years later to control the growth of thyroid tissue from the small thyroid remnants. After thyroidectomy and radioiodine treatment, basal serum TSH concentrations increased, reaching the normal range, and low serum FT4 and FT3 concentrations were associated with appropriate increases in serum TSH concentrations."
+        },
+        {
+            "procedure_name": "Radioiodine therapy",
+            "date": "2 years after thyroidectomy",
+            "findings": "30 mCi of radioiodine was administered to control the growth of thyroid tissue from small remnants.",
+            "changes_over_time": "After radioiodine therapy, thyroid hormone levels gradually decreased, and hypothyroidism was observed, requiring L-T4 substitution."
+        },
+        {
+            "procedure_name": "Carbimazole treatment",
+            "date": "Not specified",
+            "findings": "High doses of carbimazole (up to 1.7 mg/kg/day) were required to control hyperthyroidism.",
+            "changes_over_time": "Relapses of thyrotoxicosis occurred after treatment discontinuation, indicating episodes of poor compliance. Carbimazole treatment was resumed after a post-thyroidectomy relapse of hyperthyroidism within 2 weeks."
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "DNA hybridization",
+            "date": "Not specified",
+            "findings": "Mycobacterium avium was identified from material collected from the right iliac lesion.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immune function studies",
+            "date": "Not specified",
+            "findings": "Normal antigen-specific antibody responses (tetanus toxoid and Haemophilus influenza type b) and normal in vitro T cell lymphoproliferation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genomic DNA analysis",
+            "date": "Not specified",
+            "findings": "Both patients 1 and 2 were heterozygous for a 4-bp deletion (818del TTAA) in exon 6 of IFN-gR1.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Radiologic studies",
+            "date": "Not specified",
+            "findings": "Multiple nodules throughout the lungs, abscesses in the spleen, and lytic lesions in the right occiput, right ilium, and distal right femur.",
+            "changes_over_time": "All evidence of infection resolved over the next several months."
+        },
+        {
+            "procedure_name": "Radiologic studies",
+            "date": "Not specified",
+            "findings": "Lytic lesions in the distal right ulna and radius, right index finger, left distal femur, and proximal tibia, with diffuse sclerosis of the L5 vertebral body.",
+            "changes_over_time": "Subsequent culture from the lytic lesions grew Battey-type mycobacteria."
+        },
+        {
+            "procedure_name": "Radiologic evaluation",
+            "date": "1952",
+            "findings": "Destructive lesions in the right ulna, the distal femurs, the proximal and distal tibia, and the frontal bone of the skull.",
+            "changes_over_time": "Recurrence of symptoms throughout his life after withdrawal of streptomycin therapy."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Bone-lesion biopsy revealed NTM that was identified as 'avian tbc.'",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone marrow examination",
+            "date": "Not specified",
+            "findings": "Malignant infiltration was not evident.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin tests",
+            "date": "Not specified",
+            "findings": "Results of multiple skin tests with intermediate PPD were negative.",
+            "changes_over_time": "Patient 2 experienced a skin test with intermediate PPD at 24 years of age which yielded a 46-mm duration."
+        }
+    ]
+}

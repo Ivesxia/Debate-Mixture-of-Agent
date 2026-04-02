@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Histology (Hematoxylin and Eosin Stain)",
+            "date": "Not specified",
+            "findings": "Myocardial disarray of muscular fibers and pronounced fibrosis.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Good left ventricular (LV) function and a thickened, 28-mm, predominantly anterior LV wall without intraventricular flow turbulence. Pronounced delayed hyperenhancement within hypertrophied muscle areas was observed after gadolinium exposition.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac Magnetic Resonance Imaging (MRI) for family member (father), steady-state free precession MRI",
+            "date": "Not specified",
+            "findings": "Good ventricular function with more pronounced delayed hyperenhancement in the hypertrophied LV, with more septal areas affected.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrophysiological study",
+            "date": "Not specified",
+            "findings": "Ventricular fibrillation induced and electrophysiologically reterminated.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Myocardial biopsy",
+            "date": "Not specified",
+            "findings": "Histology revealed myocardial disarray of muscular fibers and pronounced fibrosis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Left heart catheterization",
+            "date": "Not specified",
+            "findings": "No intraventricular pressure gradient measured.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Treadmill test",
+            "date": "Not specified",
+            "findings": "Insignificant findings.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "24-hour Holter ECG",
+            "date": "Not specified",
+            "findings": "Insignificant findings.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

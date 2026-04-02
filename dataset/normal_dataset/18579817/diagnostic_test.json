@@ -1,0 +1,146 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum Glucose",
+            "date": "18 Days before Admission",
+            "findings": "124 mg/dl (Normal range: 70–110 mg/dl)",
+            "changes_over_time": "Rising levels from 124 mg/dl to 191 mg/dl on Admission."
+        },
+        {
+            "procedure_name": "Sodium",
+            "date": "On Admission",
+            "findings": "120 mmol/liter (Normal range: 135–145 mmol/liter)",
+            "changes_over_time": "Decreased from 137 mmol/liter (18 Days before Admission) to 120 mmol/liter on Admission."
+        },
+        {
+            "procedure_name": "Potassium",
+            "date": "8 Days before Admission",
+            "findings": "5.4 mmol/liter (Hemolyzed sample, Normal range: 3.4–4.8 mmol/liter)",
+            "changes_over_time": "Decreased to 3.4 mmol/liter on 10th Hospital Day."
+        },
+        {
+            "procedure_name": "Chloride",
+            "date": "On Admission",
+            "findings": "84 mmol/liter (Normal range: 100–108 mmol/liter)",
+            "changes_over_time": "Decreased from 98 mmol/liter (18 Days before Admission) to 84 mmol/liter on Admission."
+        },
+        {
+            "procedure_name": "Aspartate aminotransferase",
+            "date": "On Admission",
+            "findings": "83 U/liter (Normal range: 9–32 U/liter)",
+            "changes_over_time": "Increased from 27 U/liter (18 Days before Admission) to 83 U/liter on Admission."
+        },
+        {
+            "procedure_name": "Alanine aminotransferase",
+            "date": "On Admission",
+            "findings": "59 U/liter (Normal range: 7–30 U/liter)",
+            "changes_over_time": "Increased from 25 U/liter (18 Days before Admission) to 59 U/liter on Admission."
+        },
+        {
+            "procedure_name": "Urine Glucose",
+            "date": "On Admission",
+            "findings": "1+ (Negative is normal)",
+            "changes_over_time": "Negative (18 Days before Admission) to 1+ on Admission."
+        },
+        {
+            "procedure_name": "Urine Bilirubin",
+            "date": "On Admission",
+            "findings": "Negative (Normal is Negative)",
+            "changes_over_time": "From 2+ (18 Days before Admission) to Negative on Admission."
+        },
+        {
+            "procedure_name": "Urine Ketones",
+            "date": "On Admission",
+            "findings": "1+ (Negative is normal)",
+            "changes_over_time": "Increased from 2+ (10 Days before Admission) to 1+ on Admission."
+        },
+        {
+            "procedure_name": "Urine White cells",
+            "date": "On Admission",
+            "findings": ">100 (Normal is 0–2)",
+            "changes_over_time": "Increased from 20–50 (2 Days before Admission) to >100 on Admission."
+        },
+        {
+            "procedure_name": "Serum Creatinine",
+            "date": "On Admission",
+            "findings": "Not specified (Normal range: 0.6–1.5 mg/dl)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lipid Panel",
+            "date": "Not specified",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the brain",
+            "date": "Eight days before admission",
+            "findings": "Areas of decreased attenuation in the occipital lobe; additional areas of decreased attenuation noted in the posterior temporal and parietal lobes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Eight days before admission",
+            "findings": "Bilateral cortical and subcortical areas of hyperintensity in the occipital, posterior temporal, and parietal lobes on T2-weighted images. Hyperintensity on diffusion-weighted images and elevated diffusion on apparent diffusion coefficient maps, suggesting posterior reversible encephalopathy.",
+            "changes_over_time": "Resolution of the abnormalities noted on the previous examination."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Two adrenal nodules: one, 3.2 cm in diameter, on the right side, and the other, 1.7 cm in diameter, on the left. No evidence of bowel obstruction or intra-abdominal fluid collection.",
+            "changes_over_time": "The adrenal lesions were unchanged on subsequent imaging."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen (follow-up)",
+            "date": "Not specified",
+            "findings": "No new abnormalities after the administration of oral and intravenous contrast material.",
+            "changes_over_time": "The adrenal lesions were unchanged."
+        },
+        {
+            "procedure_name": "MRI of the spine",
+            "date": "Not specified",
+            "findings": "Multiple disk extrusions from T5–T6 to T7–T8, with narrowing of the left neural foramen at T5–T6 and slight indentation of the ventral cord at T6–T8 and T7–T8, without compression.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "Not specified",
+            "findings": "Sinus bradycardia, with a rate of 41 beats per minute.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "7th day of hospitalization",
+            "findings": "Glucose level of 98 mg/dl, protein level of 40 mg/dl, with 1 white cell per high-power field. No cells or organisms were seen on Gram's staining.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electromyography and nerve-conduction studies",
+            "date": "7th day of hospitalization",
+            "findings": "Changes suggestive of an acute generalized, predominantly motor neuropathy.",
+            "changes_over_time": "Worsening sensorimotor polyneuropathy was noted on the 11th day."
+        },
+        {
+            "procedure_name": "Sural nerve biopsy",
+            "date": "Not specified",
+            "findings": "Severe axonal neuropathy.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Gastrocnemius muscle biopsy",
+            "date": "Not specified",
+            "findings": "Mild neurogenic changes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeated lumbar puncture",
+            "date": "14th day of hospitalization",
+            "findings": "Glucose level of 117 mg/dl and a protein level of 53 mg/dl; negative for varicella–zoster virus and Epstein–Barr virus.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

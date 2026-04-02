@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified.",
+            "findings": "White-cell count: 3.6 per cubic millimeter; hemoglobin: 11.1 g per deciliter; platelet count: 82 per cubic millimeter; vitamin B12: 519 pg per milliliter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Telomere Length Measurement",
+            "date": "Not specified.",
+            "findings": "Telomere length: less than the first percentile for age.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "computed tomography",
+            "date": "2 months before admission",
+            "findings": "diffuse interstitial lung disease with peripheral and basilar distribution associated with honeycombing and bronchiolectasis",
+            "changes_over_time": "The patient's respiratory status declined precipitously; he died of treatment-refractory hypoxemia."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Pulmonary-function testing",
+            "date": "Not specified",
+            "findings": "Severe restrictive ventilatory defect and decreased diffusing capacity.",
+            "changes_over_time": "Patient's respiratory status declined precipitously; died of treatment-refractory hypoxemia."
+        },
+        {
+            "procedure_name": "Bone marrow analysis",
+            "date": "Not specified",
+            "findings": "Bone marrow was moderately hypocellular (30% cellularity).",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Gene sequencing",
+            "date": "Not specified",
+            "findings": "Confirmed a heterozygous mutation in TERT, c:2768C→T, causing a substitution of leucine for proline at amino acid 923.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Autopsy",
+            "date": "Not specified",
+            "findings": "Confirmed severe, diffuse pulmonary fibrosis with honeycomb changes at the lung bases.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

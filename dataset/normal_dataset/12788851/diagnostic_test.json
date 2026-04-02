@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lipid profile",
+            "date": "Not specified",
+            "findings": "Initial total cholesterol: 600 mg/dL; initial triglyceride: 160 mg/dL.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "DNA sequencing",
+            "date": "Not specified",
+            "findings": "Mutation: Insertion of an extra cytosine between nucleotides 599 and 606 in exon 6.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Northern blot analysis",
+            "date": "Day 7 post-seeding (Not specified)",
+            "findings": "ARH mRNA: Not detected in patients' fibroblasts, faint band in the mother. LDL receptor mRNA: Normal levels in patients.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Western blot analysis",
+            "date": "Not specified",
+            "findings": "ARH protein: Not detectable in patients, present in heterozygous mother.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal computed tomography",
+            "date": "Not specified",
+            "findings": "Fatty liver diagnosed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasonogram",
+            "date": "Not specified",
+            "findings": "Fatty liver diagnosed.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Liver biopsy",
+            "date": "Not specified",
+            "findings": "Diagnosis: Fatty liver. Microscopic findings: Swollen hepatocytes, large lipid droplets (identified with Sudan III staining).",
+            "changes_over_time": "An increase of triglyceride was prominent among other lipids."
+        },
+        {
+            "procedure_name": "Muscle biopsy",
+            "date": "Not specified",
+            "findings": "Infiltration of massive inflammatory cells consistent with polymyositis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "LDL apheresis",
+            "date": "1983",
+            "findings": "Not specified",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Percutaneous transluminal coronary angioplasty",
+            "date": "1987",
+            "findings": "Significant stenoses in the coronary artery lesions.",
+            "changes_over_time": "No cardiac symptoms since the procedure"
+        }
+    ]
+}

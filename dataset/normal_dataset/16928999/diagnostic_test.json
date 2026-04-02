@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum ceruloplasmin levels",
+            "date": "Not specified",
+            "findings": "Normal; Normal levels.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Phenylalanine-loading test",
+            "date": "Not specified",
+            "findings": "Produced elevated serum phenylalanine levels and increased phenylalanine: tyrosine ratio.; Elevated serum phenylalanine level and elevated phenylalanine:tyrosine ratio.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Genetic testing for GCH1 mutation",
+            "date": "Not specified",
+            "findings": "Identified a two-nucleotide deletion in exon 6 of the GCH1 gene.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "PET scan (Positron Emission Tomography)",
+            "date": "Not specified",
+            "findings": "Normal; Normal.; Normal results after intravenous injection of 18F-FDG.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Slit-lamp examination",
+            "date": "Not specified",
+            "findings": "Normal; Normal results.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Therapeutic trial with levodopa and carbidopa",
+            "date": "Not specified",
+            "findings": "Marked improvement in her symptoms within 24 hours.",
+            "changes_over_time": "Patient reported improvement in her dystonia and gait over the following days.; Continued improvement in function, with only a trace of dystonia after three years."
+        }
+    ]
+}

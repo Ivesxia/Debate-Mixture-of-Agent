@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Hematocrit",
+            "date": "2–3 Mo before Admission",
+            "findings": "39.8% (normal range: 41.0–53.0%)",
+            "changes_over_time": "Decreased to 34.8% (2 Wk before Admission) and increased to 35.6% (1 Day before Admission)."
+        },
+        {
+            "procedure_name": "Hemoglobin",
+            "date": "2–3 Mo before Admission",
+            "findings": "13.1 g/dL (normal range: 13.5–17.5 g/dL)",
+            "changes_over_time": "Decreased to 11.1 g/dL (2 Wk before Admission) and increased to 11.2 g/dL (1 Day before Admission)."
+        },
+        {
+            "procedure_name": "White cells",
+            "date": "2–3 Mo before Admission",
+            "findings": "8,100 per mm3 (normal range: 4500–11,000 per mm3)",
+            "changes_over_time": "Increased to 14,600 per mm3 (2 Wk before Admission) and decreased to 11,300 per mm3 (1 Day before Admission)."
+        },
+        {
+            "procedure_name": "Erythrocyte sedimentation rate",
+            "date": "2–3 Mo before Admission",
+            "findings": "31 mm/hr (normal range: 0–17 mm/hr)",
+            "changes_over_time": "Increased to 61 mm/hr (2 Wk before Admission) and further to 72 mm/hr (1 Day before Admission)."
+        },
+        {
+            "procedure_name": "Reticulocytes",
+            "date": "2–3 Mo before Admission",
+            "findings": "1.9% (normal range: 0.5–2.5%)",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "C-reactive protein",
+            "date": "2–3 Mo before Admission",
+            "findings": "95.6 mg/L (normal range: <8.0 mg/L)",
+            "changes_over_time": "Increased to 127.7 mg/L (1 Day before Admission) and further to 130.4 mg/L (1 Day before Admission)."
+        },
+        {
+            "procedure_name": "Rheumatoid factor",
+            "date": "2–3 Mo before Admission",
+            "findings": "24.2 IU/ml (normal range: <30 IU/ml)",
+            "changes_over_time": "Increased to 89 IU/ml (2 Wk before Admission)."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "2 Wk before Admission",
+            "findings": "Specific gravity of 1.004; culture was sterile.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Plasma sodium level",
+            "date": "5 Days after Admission",
+            "findings": "136 mmol/L (baseline) to 142 mmol/L after water deprivation test.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) of the head without contrast material",
+            "date": "Approximately 3 months before admission",
+            "findings": "Increased density and possible thickening of the dural and subdural spaces along the frontal lobes.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of the brain with gadolinium",
+            "date": "One day before admission",
+            "findings": "Diffuse thickening and gadolinium enhancement of the dural surfaces, including the falx and tentorium.",
+            "changes_over_time": "The degree of thickening was slightly less than that seen 2.5 months previously."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI) of the brain and pituitary with and without gadolinium",
+            "date": "Seventh hospital day",
+            "findings": "Diffuse dural thickening and smooth enhancement extending to the sella, with nodular thickening and enhancement of the pituitary stalk and posterior pituitary.",
+            "changes_over_time": "Marked improvement in the pachymeningeal enhancement and thickening after 3 months of corticosteroid therapy."
+        },
+        {
+            "procedure_name": "Thoracic and abdominal CT with contrast medium",
+            "date": "One day before admission",
+            "findings": "Large, calcified lymph nodes in the mediastinum and right hilum, parenchymal calcification in the right lung, and punctate calcifications in the spleen and liver.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Lumbar puncture",
+            "date": "Not specified",
+            "findings": "Opening pressure elevated at 310 mm H2O; lymphocytosis (12.2 white cells per mm3, 100% lymphocytes in Tube 1), elevated protein level at 71.4 mg/dl.",
+            "changes_over_time": "On the third hospital day, white cells decreased to 7 (55% lymphocytes, 45% monocytes) in Tube 1 and protein level decreased to 46 mg/dl."
+        },
+        {
+            "procedure_name": "Temporal artery biopsy",
+            "date": "Not specified",
+            "findings": "Mild intimal hyperplasia; no evidence of giant-cell arteritis.",
+            "changes_over_time": "No changes over time described."
+        },
+        {
+            "procedure_name": "Skin test for tuberculosis",
+            "date": "Not specified",
+            "findings": "Negative.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood culture",
+            "date": "Four weeks before admission",
+            "findings": "Grew Klebsiella pneumoniae, Candida albicans, and normal flora.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

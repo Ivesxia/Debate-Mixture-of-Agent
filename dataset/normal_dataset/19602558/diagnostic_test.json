@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Thyroid function tests",
+            "date": "Not specified",
+            "findings": "FT4: 37.6 pmol/L (normal range 12.0–25.0); FT3: 2.60 pmol/L (normal range 3.6–8.5); TSH: 1.4 mU/L (normal). Marked elevation of FT4 at 37.6 pmol/liter, low FT3 at 2.60 pmol/liter, and normal TSH at 1.4 mU/liter.",
+            "changes_over_time": "Thyroid function test abnormalities (high serum T4 and low T3 concentrations in the presence of a normal serum TSH level) were persistent during the initial 7-month period of observation."
+        },
+        {
+            "procedure_name": "Blood selenium",
+            "date": "Not specified",
+            "findings": "Low serum selenium levels. Blood selenium was low.",
+            "changes_over_time": "Over a period of 4 months, and despite treatment with sodium selenite, no changes in serum selenium levels were observed. No changes in serum selenium levels observed despite treatment with sodium selenite for 6 months and later selenomethionine for 4 months."
+        },
+        {
+            "procedure_name": "Growth hormone stimulation test",
+            "date": "Not specified",
+            "findings": "Peak GH response to insulin hypoglycemia was 11.2 mU/liter; Cortisol: 668 nmol/L.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Glutathione peroxidase (GPx) activity",
+            "date": "Not specified",
+            "findings": "Proband: Serum GPx: 7 mU/mL; Leukocytes GPx: 0.61 mU/mg protein. Activity of GPx was markedly reduced in the proband. Both parents were normal with significantly higher values.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiography",
+            "date": "Not specified",
+            "findings": "No evidence of cardiomyopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genotyping",
+            "date": "Not specified",
+            "findings": "Sequencing of the SBP2 gene revealed a novel mutation (R128X).",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

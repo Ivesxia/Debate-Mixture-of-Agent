@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase MB Isoenzymes",
+            "date": "Not specified",
+            "findings": "10.9 ng per milliliter (reference range, 0.0 to 6.9)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatine Kinase",
+            "date": "Not specified",
+            "findings": "89 U per liter (reference range, 40 to 150)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Creatine Kinase Isoenzymes Index",
+            "date": "Not specified",
+            "findings": "12.2% (reference range, 0.0 to 3.5)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Troponin T",
+            "date": "Not specified",
+            "findings": "0.40 ng per milliliter (reference range, 0.00 to 0.09)",
+            "changes_over_time": "Troponin level remained slightly elevated, but less so than on her previous admission."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Low lung volumes, with right basilar subsegmental atelectasis",
+            "changes_over_time": "Unchanged as compared with a study 11 months earlier"
+        },
+        {
+            "procedure_name": "Coronary angiography",
+            "date": "Not specified",
+            "findings": "Left main artery normal; minor stenosis in left anterior descending artery; right coronary artery free of clinically significant disease.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Left ventriculogram",
+            "date": "Not specified",
+            "findings": "Akinesis of the anterior wall, hypokinesis of the apical and distal inferior walls, compensatory hyperkinesis of the basal anterior and basal inferior walls; left ventricular ejection fraction (LVEF) calculated to be 45% during initial hospitalization.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transthoracic echocardiogram",
+            "date": "Not specified",
+            "findings": "Severe segmental left ventricular dysfunction involving the septum, anteroseptal territory, and apex; estimated LVEF was 48%. Left ventricular systolic function was mildly impaired.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electrocardiogram (ECG)",
+            "date": "Not specified",
+            "findings": "Sinus tachycardia at 119 beats per minute; ST-segment elevations up to 3 mm in leads V1, V2, and V3; Q waves present in leads V2 and V3.",
+            "changes_over_time": "Persistent ST-segment elevations during a subsequent episode; complete resolution of ST-segment changes and restoration of R waves in leads V1, V2, and V3 21 months after presentation."
+        }
+    ]
+}

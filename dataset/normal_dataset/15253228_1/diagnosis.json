@@ -1,0 +1,15 @@
+```json
+{
+  "diagnosis": {
+    "final_diagnosis": "malignant eccrine poroma",
+    "differential_diagnosis": [
+      "pyogenic granuloma",
+      "Bowen's disease",
+      "basal cell carcinoma",
+      "amelanotic melanoma",
+      "seborrheic keratosis"
+    ],
+    "diagnostic_reasoning": "The patient presented with a warty lesion on the left scapula that had been diagnosed as a sebaceous wart for 22 years. The lesion started to ulcerate and grow significantly before presentation. An incision biopsy confirmed the diagnosis of malignant eccrine poroma. The tumor's histological characteristics and the patient's clinical history supported this diagnosis."
+  }
+}
+```

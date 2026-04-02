@@ -1,0 +1,86 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "5 months before admission",
+            "findings": "Hematocrit (%) 31.3 (low); Hemoglobin (g/dl) 10.4 (low); White-cell count (per mm3) 5,700 (normal); Neutrophils (%) 81 (elevated); Lymphocytes (%) 15 (low); Monocytes (%) 0 (low); Eosinophils (%) 2 (normal); Basophils (%) 0 (normal); Platelet count (per mm3) 221,000 (normal); Mean corpuscular volume (μm3) 83 (normal); Red-cell distribution width (%) 14.7 (normal); Reticulocytes (%) 1.3 (normal)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "On admission",
+            "findings": "Hematocrit (%) 34.3 (normal); Hemoglobin (g/dl) 11.3 (low); White-cell count (per mm3) 3,700 (low); Neutrophils (%) 71 (normal); Lymphocytes (%) 19 (normal); Monocytes (%) 5 (elevated); Eosinophils (%) 4 (normal); Basophils (%) 1 (normal); Platelet count (per mm3) 158,000 (normal); Mean corpuscular volume (μm3) 85 (normal); Red-cell distribution width (%) 17.1 (elevated); Reticulocytes (%) 1.0 (normal)",
+            "changes_over_time": "Decrease in hemoglobin and hematocrit levels; decrease in white-cell count"
+        },
+        {
+            "procedure_name": "Electrolytes and Renal Function Tests",
+            "date": "On admission",
+            "findings": "Creatinine (mg/dl) 2.09 (elevated); Urea nitrogen (mg/dl) 48 (elevated); Sodium (mmol/liter) 137 (normal); Potassium (mmol/liter) 3.7 (normal); Chloride (mmol/liter) 101 (normal); Carbon dioxide (mmol/liter) 25.1 (normal)",
+            "changes_over_time": "Serum creatinine increased from 2.0 mg/dl 5 months earlier to 2.09 mg/dl on admission"
+        },
+        {
+            "procedure_name": "Glucose",
+            "date": "On admission",
+            "findings": "Glucose (mg/dl) 76 (normal)",
+            "changes_over_time": "Decreased from 206 mg/dl 5 months earlier to 76 mg/dl on admission"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "On admission",
+            "findings": "Lactate dehydrogenase (U/liter) 198 (normal); Direct Bilirubin: Not specified; Indirect Bilirubin: Not specified; Albumin (g/dl) 3.3 (normal); Globulin (g/dl) 4.0 (normal)",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Pleural calcifications and plaques; diffuse, bilateral peripheral reticular opacities, more prominent in the lower lobes.",
+            "changes_over_time": "Unchanged from previous examinations."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "New bilateral pulmonary opacities thought to represent multifocal pneumonia or edema.",
+            "changes_over_time": "Progressive lower-lobe consolidation and ground-glass opacities superimposed on previously described findings."
+        },
+        {
+            "procedure_name": "Computed tomographic (CT) scans of the chest, abdomen, and pelvis",
+            "date": "Not specified",
+            "findings": "Multiple patchy ground-glass opacities and consolidation in gravity-dependent areas of the lungs; mild pulmonary edema; chronic lung and pleural changes consistent with asbestosis; thyroid nodules; mediastinal lymphadenopathy.",
+            "changes_over_time": "All findings had been present on previous examinations."
+        },
+        {
+            "procedure_name": "CT of the neck and thorax",
+            "date": "Not specified",
+            "findings": "Hypodensity in the right thyroid gland; mildly patulous oropharynx and hypopharynx; thickening and irregularity of the esophagus; right hilar and mediastinal lymphadenopathy up to 2.1 cm in diameter; multiple small, low-attenuation lesions in the liver; perihepatic ascites; circumferential thickening of the gallbladder wall.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT of the abdomen",
+            "date": "Not specified",
+            "findings": "Pleural findings seen previously; at least four solid hepatic lesions (up to 2.9 cm in diameter); hypodensities in segment 8 thought to represent thrombosed intrahepatic branches of the right portal vein.",
+            "changes_over_time": "Multiple low-attenuation lesions had not been present previously."
+        },
+        {
+            "procedure_name": "Barium-swallow examination",
+            "date": "Not specified",
+            "findings": "Normal swallowing mechanism; abnormal mucosal pattern of the esophagus, with multiple reticulations and a cobblestone appearance; longitudinal muscular hypertrophy.",
+            "changes_over_time": "Severe dysmotility noted."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Upper gastrointestinal endoscopy (esophagogastroduodenoscopy)",
+            "date": "Not specified",
+            "findings": "Diffuse white esophageal plaques.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fine-needle aspiration and core biopsy of the liver",
+            "date": "Not specified",
+            "findings": "Medium-size cells with oval nuclei and distinct nucleoli, consistent with large lymphoid cells indicative of diffuse large-B-cell lymphoma.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

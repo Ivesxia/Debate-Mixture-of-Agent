@@ -1,0 +1,61 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "HIV RNA quantification",
+            "date": "October 1995",
+            "findings": "Patient 1: HIV RNA level was 85,000 copies/mL.",
+            "changes_over_time": "Patient 1 experienced fluctuations in HIV RNA load with a rebound after initial reduction."
+        },
+        {
+            "procedure_name": "HIV RNA quantification",
+            "date": "June 1996",
+            "findings": "Patient 2: HIV RNA level was 1,500,000 copies/mL.",
+            "changes_over_time": "Patient 2: HIV RNA level decreased over time from 1,500,000 copies/mL to 1,000,000 copies/mL at the point of referral."
+        },
+        {
+            "procedure_name": "CD4 T cell count",
+            "date": "October 1995",
+            "findings": "Patient 1: CD4 T cell count at 55 cells/mL.",
+            "changes_over_time": "Patient 1: CD4 T cell count remained consistently <100 cells/mL during the study; no increase observed throughout the treatment."
+        },
+        {
+            "procedure_name": "CD4 T cell count",
+            "date": "June 1996",
+            "findings": "Patient 2: CD4 T cell count at 48 cells/mL.",
+            "changes_over_time": "Patient 2: CD4 T cell count dropped to 8 cells/mL upon referral; consistent decline over time."
+        },
+        {
+            "procedure_name": "HCMV antigenemia testing",
+            "date": "Not specified",
+            "findings": "Patient 1: initially showed effective reduction in HCMV load; however, mutations indicative of drug resistance emerged. Patient 2: showed mutations in UL97 associated with ganciclovir resistance.",
+            "changes_over_time": "Patient 1: developed persistent relapses of HCMV retinitis with increasing HCMV load over time. Patient 2: developed first episode of HCMV retinitis in June 1999, with presence of mutations in UL97 noted thereafter."
+        },
+        {
+            "procedure_name": "Quantification of HCMV DNA",
+            "date": "Not specified",
+            "findings": "Presence of mutations in UL97 associated with ganciclovir resistance in patient 2.",
+            "changes_over_time": "Presence of multiple ganciclovir-resistant virus variants suggested at second episode."
+        },
+        {
+            "procedure_name": "Monitoring of HCMV infection",
+            "date": "Not specified",
+            "findings": "Emergence of drug-resistant HCMV variants documented, including drug-resistant HCMV strains in both patients with various mutations associated with resistance.",
+            "changes_over_time": "Identification of mixed peaks in sequencing indicating multiple drug-resistant HCMV variants over time; multiple relapses of HCMV retinitis documented; patients developed resistance over time to ganciclovir and foscarnet treatments."
+        },
+        {
+            "procedure_name": "Virologic evaluation of HIV infection",
+            "date": "Not specified",
+            "findings": "Presence of drug-resistant HIV variants documented by sequencing of HIV reverse-transcriptase and protease genes.",
+            "changes_over_time": "Emergence of additional mutations associated with resistance to various antiretroviral drugs observed; poor adherence led to virologic rebound."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Ophthalmoscopic evaluation",
+            "date": "Not specified",
+            "findings": "HCMV retinitis documented in both patients; HCMV retinitis specifically documented in patient 2.",
+            "changes_over_time": "First episodes of retinitis were observed followed by relapses; in patient 2, a second episode of HCMV retinitis was associated with high levels of HCMV load in blood following ganciclovir treatment; one patient showed high levels of HCMV load in blood at a later stage."
+        }
+    ]
+}

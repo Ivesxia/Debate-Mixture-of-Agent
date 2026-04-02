@@ -1,0 +1,122 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "White-cell count",
+            "date": "37 days before admission",
+            "findings": "12,500 per cubic millimeter.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood gases",
+            "date": "On admission",
+            "findings": "Partial pressure of oxygen: 67 mm Hg; partial pressure of carbon dioxide: 52 mm Hg; pH: 7.49.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Blood gases",
+            "date": "27 days after admission (10 days before the 12th hospital day)",
+            "findings": "Partial pressure of oxygen: 54 mm Hg; partial pressure of carbon dioxide: 47 mm Hg; pH: 7.52.",
+            "changes_over_time": "Decreasing pH: 7.46 (37 days before admission) to 7.52 (in the 10 days before the 12th hospital day); partial pressure of carbon dioxide increased from 39 to 47 mm Hg."
+        },
+        {
+            "procedure_name": "Blood gases",
+            "date": "12th hospital day",
+            "findings": "Partial pressure of oxygen: 80 mm Hg; partial pressure of carbon dioxide: 60 mm Hg; pH: 7.36.",
+            "changes_over_time": "pH decreased from 7.49 on admission to 7.36 on the 12th hospital day; partial pressure of carbon dioxide increased from 52 to 60 mm Hg."
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Positive for protein; sediment contained 20 to 50 red cells and 3 to 5 white cells per high-power field.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Hematologic Laboratory Values",
+            "date": "On admission",
+            "findings": "Hematocrit: 30.1%; white-cell count: 9,400 per mm³; platelet count: 117,000 per mm³.",
+            "changes_over_time": "Hematocrit decreased to 24.8% on the 5th day and then increased to 26.7% on the 12th hospital day."
+        },
+        {
+            "procedure_name": "Blood Chemical and Enzyme Values",
+            "date": "On admission",
+            "findings": "Urea nitrogen: 30 mg/dl; glucose: 116 mg/dl; creatine kinase: normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Immunologic Values",
+            "date": "On admission",
+            "findings": "IgG: 2190 mg/dl; IgE: <10 IU/ml; total complement: 196 U/ml.",
+            "changes_over_time": "IgG decreased to 1880 mg/dl on the 5th hospital day."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic (CT) scan of the paranasal sinuses",
+            "date": "Not specified",
+            "findings": "Air–fluid level in the right maxillary antrum.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "On admission to this hospital",
+            "findings": "Air-space opacities at the bases of both lungs.",
+            "changes_over_time": "Unchanged on the sixth hospital day."
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "On the fourth day of hospitalization",
+            "findings": "Dense air-space opacities overlying the right hilar area and in the right lower lung, less dense nodular opacities in the left lung, and diffuse ground-glass opacities suggesting edema of the left lung.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "New density in the right upper lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Computed Tomographic (CT) scan of the thorax",
+            "date": "On admission to the hospital",
+            "findings": "Nodular air-space opacities up to 3 cm in diameter, with air bronchograms; small focus of air in an opacity in the right upper lobe suggesting early cavitation; diffuse ground-glass opacities.",
+            "changes_over_time": "On the sixth hospital day, more numerous lucent areas in the right upper lobe, consistent with the presence of cavitation."
+        },
+        {
+            "procedure_name": "Computed Tomographic (CT) scan of the thorax",
+            "date": "27th hospital day",
+            "findings": "Consolidation in the right middle lobe.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Thoracic CT scan",
+            "date": "Not specified",
+            "findings": "Consolidation in the right middle lobe and multifocal lucent areas consistent with cavitation.",
+            "changes_over_time": "The previously observed consolidation progressed to multiple areas of cavitation."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Sputum culture",
+            "date": "Not specified",
+            "findings": "Yeasts and Pseudomonas were isolated from the culture.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopic examination",
+            "date": "Not specified",
+            "findings": "Scanty purulent tan secretions, slight reddening of both main bronchi, erythema and edema of more distal airways, and streaks of blood in the lingular airways.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Cardiac ultrasonographic study",
+            "date": "Not specified",
+            "findings": "Normal left ventricular function, right ventricular dilatation, and moderate tricuspid regurgitation; calculated pulmonary-artery systolic pressure was 53 to 60 mm Hg.",
+            "changes_over_time": "The rhythm reverted to normal spontaneously, but atrial fibrillation recurred intermittently thereafter."
+        },
+        {
+            "procedure_name": "Lung biopsy",
+            "date": "Not specified",
+            "findings": "Diffuse polymorphous infiltrate of inflammatory cells with necrotizing granulomatous inflammation; some airways plugged by entangled masses of Aspergillus hyphae.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

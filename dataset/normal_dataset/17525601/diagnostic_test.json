@@ -1,0 +1,62 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Arterial Blood Gas",
+            "date": "Not specified",
+            "findings": "pH 7.24; PaO2 83 mmHg; PaCO2 59 mmHg; Bicarbonate 23 mM; Base excess not specified; SaO2 96%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Arterial Blood Gas",
+            "date": "After 12 hours of prone positioning",
+            "findings": "pH 7.43; PaO2 82 mmHg; PaCO2 50 mmHg; Bicarbonate 34 mM; Base excess 7 mM; SaO2 97%.",
+            "changes_over_time": "Improvement in arterial blood gas values after prone positioning."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest radiograph",
+            "date": "Not specified",
+            "findings": "Bilateral alveolointerstitial infiltrates.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Lung computed tomography scan",
+            "date": "Day 7",
+            "findings": "Bilateral posterior alveolar consolidation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Transesophageal echocardiography",
+            "date": "Not specified",
+            "findings": "Acute cor pulmonale.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Positron emission tomography (PET) study",
+            "date": "Week 5",
+            "findings": "Degree of pain associated with changes in regional cerebral blood flow in specific brain regions.",
+            "changes_over_time": "Pain ratings decreased with placebo intervention over the 50-day observation period."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Respiratory mechanics measurements",
+            "date": "Day 7",
+            "findings": "PEEPi 12 cm H2O; lower inflection point 14 cm H2O.",
+            "changes_over_time": "After 12 hours of prone positioning, PEEPi was 2 cm H2O, and lower inflection point was 3 cm H2O."
+        },
+        {
+            "procedure_name": "Respiratory mechanics measurements",
+            "date": "After 12 hours of prone positioning",
+            "findings": "PEEPi 2 cm H2O; lower inflection point 3 cm H2O.",
+            "changes_over_time": "Decrease in PEEPi and lower inflection point after prone positioning."
+        },
+        {
+            "procedure_name": "Naloxone test",
+            "date": "Not specified",
+            "findings": "Naloxone did not abolish the placebo response.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

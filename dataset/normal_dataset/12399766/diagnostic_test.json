@@ -1,0 +1,128 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "Increased testosterone level at 5.8 nmol/L (normal range: 0.28-1.22 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "Increased testosterone level at 3.7 nmol/L (normal range: 0.2-3.0 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Testosterone",
+            "date": "Not specified",
+            "findings": "Increased testosterone level at 3.4 nmol/L (normal range: 0.28-1.22 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Androstenedione",
+            "date": "Not specified",
+            "findings": "Increased androstenedione level at 18.4 nmol/L (normal range: 1.0-16.3 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Androstenedione",
+            "date": "Not specified",
+            "findings": "Increased androstenedione level at 13.3 nmol/L (normal range: 4-10 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Free Testosterone Index",
+            "date": "Not specified",
+            "findings": "Increased free testosterone index at 10.2 (normal range: <11.6)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Free Testosterone Index",
+            "date": "Not specified",
+            "findings": "High free testosterone index at 16.1 (normal range: <11.6)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sex Hormone Binding Globulin",
+            "date": "Not specified",
+            "findings": "Normal at 56.8 nmol/L (normal range: 25.0-120.0 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Sex Hormone Binding Globulin",
+            "date": "Not specified",
+            "findings": "Low at 21.1 nmol/L (normal range: 25-120 nmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dehydroepiandrosterone Sulfate",
+            "date": "Not specified",
+            "findings": "Increased dehydroepiandrosterone sulfate level at 13.4 mol/L (normal range: 1.2-7.3 mol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Calcium",
+            "date": "Not specified",
+            "findings": "High calcium level at 2.65 mmol/L (normal range: 2.2-2.6 mmol/L)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Parathyroid Hormone",
+            "date": "Not specified",
+            "findings": "High parathyroid hormone level at 57.2 ng/L (normal range: 8-63 ng/L)",
+            "changes_over_time": "After parathyroidectomy, calcium levels normalized."
+        },
+        {
+            "procedure_name": "Full blood count",
+            "date": "Not specified",
+            "findings": "All within normal limits.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic scan of the abdomen",
+            "date": "Not specified",
+            "findings": "No abnormalities",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Vaginal ultrasound scan",
+            "date": "Not specified",
+            "findings": "No abnormalities",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Polycystic ovaries",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Laparoscopy",
+            "date": "Not specified",
+            "findings": "Revealed polycystic ovaries.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Dexamethasone suppression test",
+            "date": "Not specified",
+            "findings": "Results were within normal limits.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Short synacthen test",
+            "date": "Not specified",
+            "findings": "Normal 17-hydroxyprogesterone response, excluding congenital adrenal hyperplasia.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolysis treatments",
+            "date": "Not specified",
+            "findings": "Improved hirsutism reported 12 months after starting treatments.",
+            "changes_over_time": "Continued response at 2 years."
+        }
+    ]
+}

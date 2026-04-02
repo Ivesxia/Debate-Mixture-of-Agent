@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "The biopsy specimen showed psoriasiform acanthosis, focal parakeratosis, and Munro microabscess formation.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Biopsy",
+            "date": "Not specified",
+            "findings": "Psoriasiform acanthosis, focal parakeratosis, and Munro microabscess formation.",
+            "changes_over_time": "Similar to the previous skin biopsy specimen obtained at the time of her first admission."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomographic scan",
+            "date": "1998",
+            "findings": "Carcinoma of the caecum with hepatic metastases",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "CT Scan with iopamidol",
+            "date": "Not specified",
+            "findings": "Used for imaging of hepatic metastases; iodinated radiologic contrast medium iopamidol (250 mL of Niopam 300) administered. Metastatic carcinoma of the caecum re-evaluation.",
+            "changes_over_time": "Skin began to deteriorate within 24 hours post-administration."
+        },
+        {
+            "procedure_name": "CT Scan with iohexol",
+            "date": "Not specified",
+            "findings": "Used for evaluating metastatic carcinoma; iodinated radiologic contrast medium iohexol (150 mL of Omnipaque 300) administered.",
+            "changes_over_time": "Skin again began to deteriorate within 24 hours post-administration. Her skin began to deteriorate within 24 hours after administration of both contrast mediums."
+        },
+        {
+            "procedure_name": "Aortoportogram",
+            "date": "Not specified",
+            "findings": "Visualization of the hepatic metastases",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

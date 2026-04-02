@@ -1,0 +1,37 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Anticardiolipin Antibody Test",
+            "date": "Not specified",
+            "findings": "Markedly elevated anticardiolipin antibody level.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone Mineral Density (BMD) Test",
+            "date": "2000",
+            "findings": "T score at the spine was -1.4 and -0.6 at the total hip.",
+            "changes_over_time": "BMD decreased from a T score of −1.4 to −2.3 in the spine and −0.6 to −1.0 in the total hip between 2000 and 2005."
+        },
+        {
+            "procedure_name": "Bone Mineral Density (BMD) Test",
+            "date": "2003",
+            "findings": "Total hip T score: -0.7; spine T score (L1-L4): -1.9; anterior-posterior spine T score: -1.9; femoral neck T score: Not specified.",
+            "changes_over_time": "Follow-up not specified. Decreased from -0.6 in 2003 to -1.0 in 2005 (total hip); from -1.4 to -2.3 (spine). In 2005, total hip T score declined from -0.7 to -1.0 and anterior-posterior spine from -1.9 to -2.3."
+        },
+        {
+            "procedure_name": "Bone Mineral Density (BMD) Test",
+            "date": "2005",
+            "findings": "Total hip T score: -1.0; spine T score (L1-L4): -2.3; femoral neck T score: -1.9.",
+            "changes_over_time": "Follow-up not specified. Decline observed in both total hip and spine from previous measurements. Total hip T score declined from -0.7 in 2003 to -1.0 in 2005. Anterior-posterior spine T score decreased from -1.9 in 2003 to -2.3 in 2005."
+        },
+        {
+            "procedure_name": "Magnetic Resonance Imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Multiple tiny infarcts in the brain.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": []
+}

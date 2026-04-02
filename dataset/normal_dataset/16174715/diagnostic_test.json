@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "LPL mass and activity measurement",
+            "date": "Not specified",
+            "findings": "LPL mass was undetectable in postheparin plasma, with results indicating <H1102120 ng/ml and LPL activity as <H9262 mmol/ml/min.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum triglycerides measurement",
+            "date": "Not specified",
+            "findings": "Maximum serum TG levels reached as high as 40 mmol/liter; levels occasionally reached 11 mmol/liter after lack of compliance with dietary restrictions.",
+            "changes_over_time": "Threshold serum TG level for the onset of acute pancreatitis gradually decreased."
+        },
+        {
+            "procedure_name": "Serum total cholesterol measurement",
+            "date": "Not specified",
+            "findings": "Total cholesterol level was recorded at 5.6 mmol/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Glucose tolerance test",
+            "date": "1973",
+            "findings": "Normal glucose tolerance.",
+            "changes_over_time": "Glucose tolerance worsened over time with insulin secretion decreasing."
+        },
+        {
+            "procedure_name": "Glucose tolerance test",
+            "date": "November 2004",
+            "findings": "Plasma glucose levels reached 13.9 mmol/liter at 2 hours post-glucose loading.",
+            "changes_over_time": "Glucose tolerance worsened over time with insulin secretion decreasing."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography",
+            "date": "Not specified",
+            "findings": "No pancreatic pseudocyst, irregularity of the pancreatic duct, or abnormal pancreatic calcification observed.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Endoscopic Retrograde Cholangiopancreatography",
+            "date": "Not specified",
+            "findings": "No anatomical findings suggesting chronic pancreatitis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Ultrasound",
+            "date": "At the age of 53",
+            "findings": "Thickness of the intima-media complex was normal (0.5 mm) and a minimum atherosclerotic plaque (1.3 mm) in the bilateral carotid bulb.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Enhanced Computed Tomography",
+            "date": "Not specified",
+            "findings": "Neither abnormal calcification nor atherosclerotic plaque in the aorta.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Master's double two-step exercise test and treadmill test",
+            "date": "Not specified",
+            "findings": "No abnormal ST-segment changes suggesting effort-induced myocardial ischemia.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

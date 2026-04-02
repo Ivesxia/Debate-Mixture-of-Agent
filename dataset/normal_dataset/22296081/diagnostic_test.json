@@ -1,0 +1,74 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count (CBC)",
+            "date": "Not specified",
+            "findings": "White cell count 9920 per cubic millimeter; neutrophils 72%; lymphocytes 17%; monocytes 6%; eosinophils 5%; hematocrit 26.8% (decreased from 34.5% 1 year earlier); mean corpuscular volume 86.9 fl; red cell distribution width 13.3%; platelet count 598,000 per cubic millimeter.",
+            "changes_over_time": "Hematocrit decreased from 34.5% 1 year earlier to 26.8%."
+        },
+        {
+            "procedure_name": "Serum Chemistry Panel",
+            "date": "Not specified",
+            "findings": "Sodium 136 mmol per liter; potassium 3.3 mmol per liter; chloride 103 mmol per liter; bicarbonate 24 mmol per liter; blood urea nitrogen 44 mg per deciliter (16 mmol per liter); creatinine 1.28 mg per deciliter (113.2 µmol per liter); glucose 104 mg per deciliter (5.8 mmol per liter); calcium 6.5 mg per deciliter (1.6 mmol per liter); albumin 2.8 g per deciliter; total protein 6.0 g per deciliter; iron 13 µg per deciliter (2.3 µmol per liter); total iron binding capacity 353 µg per deciliter (63 µmol per liter); ferritin 10 ng per milliliter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Vitamin and Mineral Levels",
+            "date": "Not specified",
+            "findings": "Vitamin B12 normal; folate normal; vitamin D low at 15 ng per milliliter; zinc 28 µg per deciliter (normal range 60 to 120 µg per deciliter).",
+            "changes_over_time": "Zinc, vitamin D, and calcium levels all normalized later."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "Not specified",
+            "findings": "Confirmed diverticulosis; no obvious abnormalities of the small bowel; no evidence of lymphadenopathy.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Upper endoscopy",
+            "date": "Not specified",
+            "findings": "Revealed mucosal abnormalities; enlarged folds extending from the stomach to the beginning of the jejunum; multiple nonbleeding erosions; evidence of chronic active gastritis.",
+            "changes_over_time": "Presence of prominent folds and polypoid formation noted upon repeat endoscopy."
+        },
+        {
+            "procedure_name": "Repeat upper endoscopy",
+            "date": "Not specified",
+            "findings": "Prominent folds throughout the stomach and duodenum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Biopsy specimens from the stomach and duodenum were negative for cancer, celiac disease, Whipple’s disease, and eosinophilic gastroenteritis; evidence of chronic active gastritis with nonspecific findings.",
+            "changes_over_time": "Subsequent biopsy from the duodenum revealed villous blunting, stromal edema, and scattered dilated crypts."
+        },
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Subsequent biopsy from the duodenum revealed villous blunting, stromal edema, and scattered dilated crypts.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Prior colonoscopy revealed diverticulosis.",
+            "changes_over_time": "Repeat colonoscopy showed prominent mucus-secreting polypoid folds with intermittent erosions throughout the colon and terminal ileum."
+        },
+        {
+            "procedure_name": "Colonoscopy",
+            "date": "Not specified",
+            "findings": "Prominent mucus-secreting polypoid folds with intermittent erosions throughout the colon and terminal ileum.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Video-Capsule Endoscopy",
+            "date": "Not specified",
+            "findings": "Nodular and polypoid-appearing small bowel with erythematous and edematous mucosa throughout.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

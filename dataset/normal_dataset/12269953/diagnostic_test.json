@@ -1,0 +1,98 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Total serum IgE and specific IgE antibodies",
+            "date": "Not specified",
+            "findings": "Total serum IgE was 1142 kU/l. IgE antibodies were detected to egg white (2.07 kU/l), egg yolk (0.86), ovomucoid (2.26), wheat flour (3.21), barley flour (1.95), alpha-amylase (0.39), lysozyme (2.05), Dermatophagoides pteronyssinus (5.60), D. farinae (5.48), L. destructor (3.70), and T. putrescentiae (5.58); negative to ovalbumin and to canary and pigeon feathers. Specific IgE antibodies detected for various allergens.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Eotaxin Measurement",
+            "date": "Not specified",
+            "findings": "Serum eotaxin level was higher in allergic rhinitis patients but not statistically significant.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest X-ray",
+            "date": "Not specified",
+            "findings": "Normal.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Atelectasis of the left upper lobe confirmed.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Spirometry",
+            "date": "Not specified",
+            "findings": "FVC of 105%, FEV1 of 94%, FEV1/FVC of 93%, FEF25-75 of 64%.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin prick test (SPT)",
+            "date": "Not specified",
+            "findings": "Positive to egg white, egg yolk, ovomucoid, wheat flour, barley flour, Dermatophagoides pteronyssinus, D. farinae, G. fusca, L. destructor, T. putrescentiae, cockroach, and lysozyme; negative to pollen, molds, cat and dog dander, canary and pigeon feathers, ovalbumin, and rye flour; also described as negative to a battery of pollen and molds.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Prick Test",
+            "date": "Not specified",
+            "findings": "Positive with commercial garlic extract (15 mm) and fresh raw garlic (17.8 mm); negative with fresh cooked garlic.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Contact Challenge",
+            "date": "Not specified",
+            "findings": "Positive with raw garlic (urticaria); negative with cooked garlic.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Oral Challenge",
+            "date": "Not specified",
+            "findings": "Positive with raw garlic (generalized urticaria within 10 min); negative with cooked garlic.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Skin Prick Test",
+            "date": "Not specified",
+            "findings": "Positive to Dermatophagoides and negative to other allergens; relationship noted with age and sex.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchoscopy",
+            "date": "Not specified",
+            "findings": "Tumor discovered in the left bronchi identified as carcinoid; histopathological analysis confirmed carcinoid tumor.",
+            "changes_over_time": "Post-lobectomy, patient free from previous symptoms for 1.5 years."
+        },
+        {
+            "procedure_name": "Skin Prick Test",
+            "date": "Not specified",
+            "findings": "Negative for benzylpenicilloyl, fenoxymethylpenicilloyl, AX and ampicillin; positive IgE inferred through RAST.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Intradermal Test",
+            "date": "Not specified",
+            "findings": "Positive reaction to clavulanic acid; required further evaluation due to past reactions.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchial challenge test to lysozyme",
+            "date": "Not specified",
+            "findings": "Elicited an early asthmatic response (22% fall in FEV1 in 10 min).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bronchial challenge test to alpha-amylase",
+            "date": "Not specified",
+            "findings": "Elicited an early asthmatic response (24% fall in FEV1 in 20 min).",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

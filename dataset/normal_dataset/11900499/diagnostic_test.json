@@ -1,0 +1,44 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum tumor marker assays",
+            "date": "Not specified",
+            "findings": "Initially, alpha-fetoprotein level of 265 g/mL and human chorionic gonadotropin level of 120 IU/L; after chemotherapy, results were normal.",
+            "changes_over_time": "Initially elevated tumor marker levels returned to normal after chemotherapy."
+        },
+        {
+            "procedure_name": "Semen analysis",
+            "date": "Not specified",
+            "findings": "Pre-treatment sperm banking reported.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed tomography of the abdomen and pelvis",
+            "date": "Not specified",
+            "findings": "Initially revealed a 4-cm retroperitoneal mass; after chemotherapy, computed tomography showed no abnormalities (normal results).",
+            "changes_over_time": "After chemotherapy, results of computed tomography were normal; the report also noted that tumor marker assays were normal."
+        },
+        {
+            "procedure_name": "Chest radiography",
+            "date": "Not specified",
+            "findings": "No abnormalities.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Left inguinal orchiectomy",
+            "date": "Not specified",
+            "findings": "Pathologic testing showed a nonseminomatous germ-cell tumor.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Annual blood pressure assessment",
+            "date": "Not specified",
+            "findings": "Blood pressure is 135/90 mm Hg.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

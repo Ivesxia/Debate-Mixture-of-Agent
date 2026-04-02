@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Anti-HTLV-I antibody test",
+            "date": "Not specified",
+            "findings": "Patient was negative for anti-HTLV-I antibody before lung transplantation. The younger sister was positive less than 16 times.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-HTLV-I antibody test",
+            "date": "9 months after transplantation",
+            "findings": "Antibody titer 256 times.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-HTLV-I antibody test",
+            "date": "August 2006",
+            "findings": "Antibody titer more than 8192 times.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Anti-HTLV-I antibody test",
+            "date": "April 2008",
+            "findings": "Antibody titer 2048 times.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "chest X-ray",
+            "date": "Not specified",
+            "findings": "abnormal shadows",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Video-assisted thoracoscopic surgical lung biopsy",
+            "date": "Not specified",
+            "findings": "Usual interstitial pneumonia diagnosed.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lung transplantation",
+            "date": "August 2003",
+            "findings": "General condition improved after the lung transplantation.",
+            "changes_over_time": "Oxygen saturation was 98% to 99% at room air in November 2008; serologic follow-up demonstrated HTLV-I infection acquisition."
+        }
+    ]
+}

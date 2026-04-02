@@ -1,0 +1,56 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "Hyperglycemia with a glucose level of 16.3 mmol/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum insulin",
+            "date": "Not specified",
+            "findings": "Undetectable at less than 3.0 mU/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Blood glucose",
+            "date": "Not specified",
+            "findings": "Hyperglycemia with a glucose level of 27.3 mmol/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Serum insulin",
+            "date": "Not specified",
+            "findings": "Undetectable at less than 14 pmol/liter.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Real-time PCR quantification",
+            "date": "Not specified",
+            "findings": "No trace of mutant DNA detected in the father's blood.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Abdominal ultrasound",
+            "date": "Not specified",
+            "findings": "A pancreas was present.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Direct sequencing of leukocyte DNA",
+            "date": "Not specified",
+            "findings": "Identified heterozygous mutation (R201C) in the KCNJ11 gene in two affected paternal half-siblings; mutation not found in unaffected family members.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Quantitative real-time PCR analysis",
+            "date": "Not specified",
+            "findings": "Detected no trace of mutant DNA in the father's leukocyte DNA, indicating he is a mosaic for the mutation.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

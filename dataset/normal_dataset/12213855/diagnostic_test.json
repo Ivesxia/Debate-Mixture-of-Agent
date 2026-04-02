@@ -1,0 +1,79 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "24-h urinary excretion of catecholamines and total metanephrines",
+            "date": "Not specified",
+            "findings": "Increased excretion; total metanephrines: 9.1 micromoles (normal <16.6), norepinephrine: 4622 nmol (normal <1473), epinephrine: 24 nmol (normal <109), dopamine: 2808 nmol (normal <2612).",
+            "changes_over_time": "The levels did not normalize postoperatively and remained elevated and stable during follow-up."
+        },
+        {
+            "procedure_name": "24-h urinary excretion of catecholamines and total metanephrines (post-operative)",
+            "date": "Not specified",
+            "findings": "Normalized after surgery.",
+            "changes_over_time": "Remained normal when checked every 6 months through April 2002."
+        },
+        {
+            "procedure_name": "24-hour urine test (son)",
+            "date": "1997",
+            "findings": "Elevated total metanephrines and catecholamine levels: total metanephrines 9.1 μmol, norepinephrine 4622 nmol, epinephrine 24 nmol, dopamine 2808 nmol.",
+            "changes_over_time": "Postoperatively, 24-h urinary excretion normalized."
+        },
+        {
+            "procedure_name": "Genetic testing of SDHB, SDHC, and SDHD genes",
+            "date": "Not specified",
+            "findings": "A missense point mutation was identified in the SDHB gene: c.725G>A (R242H mutation); no mutations in SDHD and SDHC genes. A missense point mutation (c.725G3A) was detected, altering R242 to H242.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "DNA flow cytometric analysis",
+            "date": "Not specified",
+            "findings": "Tumor was predominantly aneuploid.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Bone scan and plain radiographs",
+            "date": "1979",
+            "findings": "Increased uptake in the proximal left femur, corresponding to a 3.5 cm well defined lytic lesion arising within the medullary cavity.",
+            "changes_over_time": "The metastatic lesion in the femur remained unchanged."
+        },
+        {
+            "procedure_name": "[123I]metaiodobenzylguanidine ([123I]MIBG) scintigraphy",
+            "date": "1999",
+            "findings": "Uptake in the liver, left femur, and posterior mediastinum near the aortic arch.",
+            "changes_over_time": "Findings were unchanged in subsequent imaging in October 2001; results were unchanged over time."
+        },
+        {
+            "procedure_name": "MRI scan of the chest",
+            "date": "1999",
+            "findings": "A 2-cm nodule inferior to the right pulmonary artery.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI of the abdomen",
+            "date": "October 2001",
+            "findings": "A large hypervascular lobulated mass in the caudate and right lobes of the liver, causing complete occlusion of the vena cava.",
+            "changes_over_time": "No pronounced change in size of the mass compared with the size seen on previous computerized images obtained over 22 yr."
+        },
+        {
+            "procedure_name": "MRI of the lumbar spine",
+            "date": "October 2001",
+            "findings": "A 2-cm mass within the superior right aspect of the body of vertebra L3 consistent with metastatic disease.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan of the abdomen",
+            "date": "1997",
+            "findings": "Two masses (1.7 and 1.5 cm) at the level of the right renal vein.",
+            "changes_over_time": "A CT scan performed 1 yr postoperatively showed no evidence of recurrent or metastatic disease."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "1 year postoperatively",
+            "findings": "No evidence of recurrent or metastatic disease.",
+            "changes_over_time": "24-h urinary excretion of catecholamines and total metanephrines remained normal through April 2002."
+        }
+    ],
+    "other_examinations": []
+}

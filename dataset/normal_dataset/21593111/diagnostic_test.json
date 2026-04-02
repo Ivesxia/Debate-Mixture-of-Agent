@@ -1,0 +1,133 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Serum 25-hydroxyvitamin D (25OHD)",
+            "date": "Not specified",
+            "findings": "Below 10 ng/ml",
+            "changes_over_time": "After 8 weeks of ergocalciferol treatment, serum 25OHD was 11 ng/ml. Five months after referral, serum 25OHD level was 62 ng/ml."
+        },
+        {
+            "procedure_name": "Serum 25-hydroxyvitamin D (25OHD)",
+            "date": "After 8 weeks of ergocalciferol treatment",
+            "findings": "11 ng/ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum 25-hydroxyvitamin D (25OHD)",
+            "date": "Five months after referral",
+            "findings": "62 ng/ml (30–80 normal)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Parathyroid Hormone (PTH)",
+            "date": "Not specified",
+            "findings": "169 pg/ml and 196 pg/ml [Normal: 10–65 pg/ml]",
+            "changes_over_time": "Remained elevated at 196 pg/ml after 5 months of treatment."
+        },
+        {
+            "procedure_name": "Serum Parathyroid Hormone (PTH)",
+            "date": "After 8 weeks of ergocalciferol",
+            "findings": "203 pg/ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Parathyroid Hormone (PTH)",
+            "date": "Five months after referral",
+            "findings": "196 pg/ml",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum calcium",
+            "date": "After 8 weeks of ergocalciferol",
+            "findings": "9.0 mg/dl [Normal: 8.9–10.3 mg/dl]",
+            "changes_over_time": "Total calcium was 9.2 mg/dl five months later."
+        },
+        {
+            "procedure_name": "Serum calcium",
+            "date": "Five months after referral",
+            "findings": "9.2 mg/dl",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Alkaline phosphatase",
+            "date": "After 8 weeks of ergocalciferol",
+            "findings": "288 IU/liter [Normal: 32–91 IU/liter]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone-specific alkaline phosphatase",
+            "date": "After 8 weeks of ergocalciferol",
+            "findings": "96 ng/liter; also reported as 96 g/liter [Normal: 4.5–16.9 g/liter]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Osteocalcin",
+            "date": "After 8 weeks of ergocalciferol",
+            "findings": "309 ng/ml [Normal: 11–50 ng/ml]",
+            "changes_over_time": "Downward trend from 309 ng/ml to 266 ng/ml over five months."
+        },
+        {
+            "procedure_name": "Urine N-telopeptide of type I collagen",
+            "date": "Not specified",
+            "findings": "519 nM bone collagen equivalents/mM creatinine [Normal: 21–83 nM]",
+            "changes_over_time": "Decreased from 519 to 495 nM over five months."
+        },
+        {
+            "procedure_name": "Serum fluoride",
+            "date": "Not specified",
+            "findings": "220 µg/liter [Normal: 20–80 µg/liter]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urine fluoride",
+            "date": "Not specified",
+            "findings": "24-h urine collection contained 3.5 mg/liter fluoride [Normal: 0.2–3.2 mg/liter], excreting a high level of urine fluoride of 12.3 mg fluoride/day (3.5 mg/liter) [Normal: < 3 mg/g creatinine]",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Fingernail fluoride level",
+            "date": "Not specified",
+            "findings": "11.78 mg/kg; which was among the highest recorded",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Toenail fluoride level",
+            "date": "Not specified",
+            "findings": "2.76 mg/kg; elevated compared with controls",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum phosphorus",
+            "date": "After 8 weeks of ergocalciferol",
+            "findings": "3.8 mg/dl",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Dual-energy X-ray absorptiometry (DXA)",
+            "date": "Not specified",
+            "findings": "Bone mineral density (BMD) Z-score of -19.9 in the L1-L4 spine and -15.0 in the dual total femurs. Corresponding BMD measurements were 2.342 and 1.586 g/cm2.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone mineral density (DXA)",
+            "date": "Not specified",
+            "findings": "BMD Z-score of -9.9 in the spine and -5.0 in total femurs",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiographs",
+            "date": "Not specified",
+            "findings": "Characteristic findings of skeletal fluorosis including diffuse osteosclerosis, sparse and coarsened trabeculae, thoracic kyphosis, soft tissue calcification, and ossification. No fractures or diaphyseal expansions.",
+            "changes_over_time": "Observations were typical of phase 3 skeletal fluorosis, indicating more advanced ligamentous calcification than previously reported."
+        },
+        {
+            "procedure_name": "Bone scintigraphy",
+            "date": "Not specified",
+            "findings": "Demonstrated a 'superscan' with increased skeletal radioisotope uptake relative to soft tissues and absence of activity in the kidneys. Increased uptake in the periarticular regions of the knees and ankles; consistent with metabolic bone disease.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": []
+}

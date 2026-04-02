@@ -1,0 +1,43 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Lymphocyte Count",
+            "date": "30 months after gene therapy",
+            "findings": "Lymphocyte count rose to 300,000 per cubic millimeter.",
+            "changes_over_time": "Lymphocyte count increased during the interval from 30 to 34 months after gene therapy."
+        },
+        {
+            "procedure_name": "Proviral Integration Analysis (Linear-amplification mediated polymerase-chain-reaction analysis)",
+            "date": "30 months after gene therapy",
+            "findings": "One proviral integration site was found on the short arm of chromosome 11 within the LMO-2 locus.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Translocation Analysis",
+            "date": "Between 30 and 34 months after gene therapy",
+            "findings": "Presence of t(6;13) translocation, which had not been detected 30 months after therapy.",
+            "changes_over_time": "New finding of t(6;13) translocation developed between evaluations."
+        },
+        {
+            "procedure_name": "Tests for Replication-Competent Retrovirus",
+            "date": "Not specified",
+            "findings": "Repeatedly negative in the patient’s lymphocytes.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Lymphocyte analysis",
+            "date": "30 months after gene therapy",
+            "findings": "Lymphocytosis consisting of a monoclonal population of Vg9/Vd1, g/d T cells of mature phenotype was detected. One proviral integration site was found in the LMO-2 locus.",
+            "changes_over_time": "At a routine checkup 30 months after gene therapy, lymphocytosis consisting of a monoclonal population of V9/Vd1, g/n T cells of mature phenotype was detected. Between 30 and 34 months after gene therapy, the patient's lymphocyte count rose to 300,000 per cubic millimeter, and hepatosplenomegaly developed."
+        }
+    ],
+    "radiographic_examinations": [],
+    "other_examinations": [
+        {
+            "procedure_name": "Treatment initiation",
+            "date": "Not specified",
+            "findings": "Initiation of a chemotherapy regimen based on a high-risk protocol for acute lymphocytic leukemia.",
+            "changes_over_time": "Resulted in a dramatic reduction in the abnormal cells."
+        }
+    ]
+}

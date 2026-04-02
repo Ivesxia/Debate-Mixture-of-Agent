@@ -1,0 +1,110 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Complete Blood Count",
+            "date": "Not specified",
+            "findings": "Within normal ranges",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Electrolyte Levels",
+            "date": "Not specified",
+            "findings": "Within normal ranges",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Liver Function Test",
+            "date": "Not specified",
+            "findings": "Within normal ranges",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Renal Function Test",
+            "date": "Not specified",
+            "findings": "Within normal ranges",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Urinalysis",
+            "date": "Not specified",
+            "findings": "Within normal ranges",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Protein Electrophoresis",
+            "date": "19 months after diagnosis",
+            "findings": "IgG lambda, IgA lambda, very-low-concentration bands. Showed two M components at very low concentrations.",
+            "changes_over_time": "At 19 months, for the first time, two M components at very low concentrations were shown. Other laboratory tests remained unchanged."
+        },
+        {
+            "procedure_name": "Beta-2-Microglobulin Test",
+            "date": "3 years",
+            "findings": "1.85 mg per deciliter.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "An intracranial lesion thought to be a meningioma.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "An extra-axial mass near the midline involving the parietal bones with an extracalvarial soft-tissue component.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "CT scan",
+            "date": "Not specified",
+            "findings": "A contrast-enhanced mass, 6.8 by 5.8 by 4.4 cm, invading the dura at the vertex, compressing the right motor strip, with multiple collateral vessels.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Radiographic skeletal survey",
+            "date": "10 days after hospital discharge",
+            "findings": "Lytic lesions in the distal right femoral metaphysis and proximal right tibial metaphysis, additional subtle lucencies in the left radius and left femur, and a sclerotic appearance in the L5 lumbar region.",
+            "changes_over_time": "Follow-up skeletal survey obtained five months later showed a new lytic bone lesion in the left distal clavicle and a lesion in the right greater trochanter. Six months later, another skeletal survey showed no changes."
+        },
+        {
+            "procedure_name": "Radiographic skeletal survey",
+            "date": "Five months after discharge",
+            "findings": "New lytic bone lesion in the left distal clavicle and a lesion in the right greater trochanter.",
+            "changes_over_time": "Six months later, another skeletal survey showed no changes."
+        },
+        {
+            "procedure_name": "Radiographic skeletal survey",
+            "date": "Not specified",
+            "findings": "Lytic expansile lesion of the lateral end of the clavicle extending to the articular surface, and lesions involving the proximal and distal ends of the right femur, distal left femur, and proximal right tibia.",
+            "changes_over_time": "No increase in size of lesions compared to previous studies."
+        },
+        {
+            "procedure_name": "Radiographic skeletal survey",
+            "date": "Three months after initial staging",
+            "findings": "Progression of lytic disease with worsening lesions in the left distal clavicle and right greater trochanter.",
+            "changes_over_time": "Subsequent surveys showed relative stability of these lesions."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Biopsy",
+            "date": "Not specified",
+            "findings": "Histologic examination of the resected specimen showed a cellular tumor invading both dura and bone, with tumor cells negative for the B-cell antigen CD20 but positive for CD79a, indicating a plasma-cell tumor.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Bone Marrow Biopsy",
+            "date": "13 months after diagnosis",
+            "findings": "Minimal increase in plasma cells to 2% with no evidence of a clonal population.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Radiation Therapy",
+            "date": "Thirty-one months after diagnosis",
+            "findings": "Not specified (treatment given for pain control).",
+            "changes_over_time": "The bone lesions were unchanged radiographically."
+        }
+    ]
+}

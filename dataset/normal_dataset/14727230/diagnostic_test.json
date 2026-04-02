@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Leukocytosis and Eosinophilia Tests",
+            "date": "Not specified",
+            "findings": "Laboratory tests revealed leukocytosis with eosinophilia.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Erythrocyte Sedimentation Rate",
+            "date": "Not specified",
+            "findings": "Increased erythrocyte sedimentation rate.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Hemoglobin Level",
+            "date": "Not specified",
+            "findings": "Anemia, hemoglobin level was <10 g/dL.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Culture Tests",
+            "date": "Not specified",
+            "findings": "Cultures of samples obtained from several lymph nodes and skin revealed E. spinifera.",
+            "changes_over_time": "After 6 months, cultures of skin biopsy specimens were negative for fungi."
+        },
+        {
+            "procedure_name": "Skin Biopsy Microscopy",
+            "date": "Not specified",
+            "findings": "Microscopic examination showed scarce spherical septate mycotic elements, with brownish pigment in the dermis.",
+            "changes_over_time": "Not specified. After 6 months of posaconazole therapy, cultures of skin biopsy specimens were negative for fungi."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Chest radiograph",
+            "date": "Not specified",
+            "findings": "Right side, superior mediastinal lymphadenopathy.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "MRI",
+            "date": "Not specified",
+            "findings": "Hypointense bone lesion.",
+            "changes_over_time": "Not specified."
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Dark, septate, branching hyphae and dark spherical elements, resembling chlamydospores observed.",
+            "changes_over_time": "Initially identified fungal pathogen was later confirmed as Exophiala spinifera. Changes in findings over time are not specified."
+        },
+        {
+            "procedure_name": "Needle aspirate from cervical lymph node",
+            "date": "Not specified",
+            "findings": "Dark, septate, branching hyphae and globular chlamydospores.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Biopsy of carotid lymph node",
+            "date": "Not specified",
+            "findings": "Dark septate hyphae and globular chlamydospores.",
+            "changes_over_time": "Fungal pathogen was eventually identified as Exophiala spinifera."
+        }
+    ]
+}

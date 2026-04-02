@@ -1,0 +1,50 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Blood studies",
+            "date": "Not specified",
+            "findings": "Mild microcytic anemia (131 g/L) with acanthocytes; mildly elevated transaminases; serum alpha-tocopherol (vitamin E) 50% of normal (7.2 μmol/L, normal 15–41 μmol/L); vitamin E level 7.0 mmol/L (normal 15–41 mmol/L); vitamin E: total cholesterol ratio 1.46 (normal < 2.22; normal 2.22–10); serum ceruloplasmin 34 mg/L (normal 200 mg/L; 20% of normal); serum copper 1.1 μmol/L (normal 11.0–26.0 μmol/L; 10% of normal); other levels normal for serum folate, B12, iron, ferritin, transferrin saturation, manganese, zinc, vitamin A, and vitamin D.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Repeat serum vitamin E",
+            "date": "6 months after initiation of replacement therapy",
+            "findings": "27.3 mmol/L (normal); Repeat serum alpha-tocopherol test: 27.3 μmol/L (normal).",
+            "changes_over_time": "Moderate improvement in cerebellar function and gait documented after 12 months of vitamin E and copper replacement therapy."
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "MRI of the brain",
+            "date": "Not specified",
+            "findings": "Cerebellar atrophy, most evident in the vermis.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "MRI of the spine",
+            "date": "Not specified",
+            "findings": "Unremarkable.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "CSF examination",
+            "date": "Not specified",
+            "findings": "CSF examination was normal.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "EMG",
+            "date": "Not specified",
+            "findings": "Mild slowing of sensory nerve conduction velocities.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Evoked potentials",
+            "date": "Not specified",
+            "findings": "Delayed visual evoked responses and markedly diminished or absent sensory evoked potentials.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}

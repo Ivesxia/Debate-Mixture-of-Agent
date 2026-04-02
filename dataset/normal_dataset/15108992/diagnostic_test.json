@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Creatine Kinase Test",
+            "date": "Not specified",
+            "findings": "Elevated resting creatine kinase levels (700 U/l)",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Serum Creatine Kinase Level Test",
+            "date": "Not specified",
+            "findings": "Maximal serum creatine kinase elevation of 1655 U/l",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "In Vitro Contracture Test (IVCT)",
+            "date": "Not specified",
+            "findings": "MH-susceptible diagnosis confirmed in halothane/caffeine muscle test.",
+            "changes_over_time": "Both parents were diagnosed as MH-negative, but the mother was found to be MH-susceptible 2 months later."
+        },
+        {
+            "procedure_name": "Histopathologic Examination of Muscle Biopsy",
+            "date": "3 months after the initial symptoms / 3 months after suspected MH symptoms",
+            "findings": "Presence of central core disease",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Haplotype Analysis",
+            "date": "Not specified",
+            "findings": "Segregation analysis confirmed true relationship between generations",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Chromosomal microsatellite markers analysis",
+            "date": "Not specified",
+            "findings": "Confirmed familial relationship and mutations present in MH-susceptible individuals.",
+            "changes_over_time": "Not specified."
+        },
+        {
+            "procedure_name": "Genetic Screening for RYR1 Mutations",
+            "date": "Not specified",
+            "findings": "Arg2435His mutation detected in MH-susceptible family members",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Computed Tomography (CT) scan",
+            "date": "Not specified",
+            "findings": "Anterior mediastinal mass suggestive of thymoma and two small right lower lobe densities.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Peripheral nerve block using nerve stimulator technique",
+            "date": "Not specified",
+            "findings": "Elicited movement sensation in phantom extremity; patient felt a decrement in phantom pain.",
+            "changes_over_time": "Sensation returned in her phantom foot approximately 24 hours after block placement."
+        },
+        {
+            "procedure_name": "Epidural test dose",
+            "date": "Not specified",
+            "findings": "Small thoracic band of anesthesia with no change in heart rate or blood pressure.",
+            "changes_over_time": "Not specified."
+        }
+    ]
+}

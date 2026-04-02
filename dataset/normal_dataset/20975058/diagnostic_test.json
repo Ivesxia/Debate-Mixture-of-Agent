@@ -1,0 +1,38 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Skin biopsy",
+            "date": "Not specified",
+            "findings": "Type 2 fiber atrophy; sudomotor innervation appeared overall poor and well-organized in all samples; absent vasointestinal peptide (VIP)-immunoreactive nerves (no VIP nerves observed); unusually abundant dopamine/H9252-hydroxylase (DbH)-immunoreactive fibers in shoulder skin samples; abundant dopamine/hydroxylase immunoreactive (adrenergic) fibers; evidence of cholinergic fiber absence.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Normal results.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Thermoregulatory sweat test",
+            "date": "Not specified",
+            "findings": "Suggested generalized anhidrosis; paradoxical hyperhidrosis in the upper trunk, neck, shoulders, and armpits (in a cooled room).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Silastic imprint test",
+            "date": "Not specified",
+            "findings": "Showed few scattered sweat droplets on thighs and on the back of hands and feet.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Body temperature 24-hour study",
+            "date": "Not specified",
+            "findings": "Showed minimal difference between mean diurnal and nocturnal values with blunted physiological nocturnal fall; demonstrated circadian fluctuation with significant 24-hour body core temperature fluctuation; normal MESOR (midline estimating statistic of rhythm), reduced amplitude, and slightly advanced acrophase.",
+            "changes_over_time": "Two episodes of hyperhidrosis recorded."
+        }
+    ]
+}

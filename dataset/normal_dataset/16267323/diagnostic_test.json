@@ -1,0 +1,68 @@
+{
+    "laboratory_examinations": [
+        {
+            "procedure_name": "Glutamine Test (Serum)",
+            "date": "Not specified",
+            "findings": "Patient 1: 2 µmol/liter (normal range: 433–619 µmol/liter; also reported as not detectable). Patient 2: 6 µmol/liter (normal range: 300–800 µmol/liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glutamine Test (Urine)",
+            "date": "Not specified",
+            "findings": "Patient 1: Not detectable (normal range: 52–205 mmol/mol creatinine). Patient 2: 8 µmol/g creatinine (normal range: 640–3230 µmol/g).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glutamine Test (Cerebrospinal Fluid)",
+            "date": "Not specified",
+            "findings": "Patient 1: 11 µmol/liter (normal range: 352–885 µmol/liter). Patient 2: 12 µmol/liter (normal range: 520–1280 µmol/liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glutamate Test (Serum)",
+            "date": "Not specified",
+            "findings": "Patient 1: 45 µmol/liter (normal range: 36–82 µmol/liter). Patient 2: 80 µmol/liter (normal range: 70–220 µmol/liter).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glutamate Test (Urine)",
+            "date": "Not specified",
+            "findings": "Patient 1: 2 mmol/mol creatinine (normal range: 0–30 mmol/mol). Patient 2: 34 µmol/g creatinine (normal range: 0–250 µmol/g).",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Glutamate Test (Cerebrospinal Fluid)",
+            "date": "Not specified",
+            "findings": "Patient 1: Not detectable (normal range: 1–48 µmol/liter). Patient 2: 2 µmol/liter (normal range: 2–51 µmol/liter).",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "radiographic_examinations": [
+        {
+            "procedure_name": "Cerebral magnetic resonance imaging (MRI)",
+            "date": "Not specified",
+            "findings": "Markedly immature brain with hyperintensity of the white matter, enlarged lateral ventricles, and almost complete agyria. Presence of paraventricular cysts, a small smooth cerebellum, and large pericerebral spaces.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Brain MRI",
+            "date": "Not specified",
+            "findings": "Markedly attenuated gyri and subependymal cysts.",
+            "changes_over_time": "Not specified"
+        },
+        {
+            "procedure_name": "Prenatal ultrasonography",
+            "date": "Not specified",
+            "findings": "Micromelia, polyhydramnios, large lateral brain ventricles with a left frontal paraventricular cyst, and dilatation of cerebral posterior fossa.",
+            "changes_over_time": "Not specified"
+        }
+    ],
+    "other_examinations": [
+        {
+            "procedure_name": "Electroencephalography",
+            "date": "Not specified",
+            "findings": "Outbursts of theta waves, generalized seizures in Patient 1; multifocal seizures in Patient 2.",
+            "changes_over_time": "Not specified"
+        }
+    ]
+}
