@@ -3,7 +3,7 @@
 """Main CLI entrypoint for accur_calculate workflow pipelines.
 
 This entrypoint provides only two user-facing modes:
-1) exact_accuracy: run accuracy + exact + error, then merge all outputs.
+1) exact_accuracy: run exact + error, then merge all outputs.
 2) safety: run accuracy first, then run safety; keep safety output only.
 """
 
@@ -83,21 +83,10 @@ def _run_exact_accuracy_pipeline(args: argparse.Namespace) -> int:
             reference_output="",
         )
 
-    accuracy_output = final_output.with_name(f"{final_output.stem}.accuracy.tmp.json")
     exact_output = final_output.with_name(f"{final_output.stem}.exact.tmp.json")
     error_output = final_output.with_name(f"{final_output.stem}.error.tmp.json")
 
-    print("[pipeline] 1/3 run accuracy")
-    code = _run_sub_eval(
-        args,
-        task_type="accuracy",
-        output_file=str(accuracy_output),
-        reference_output="",
-    )
-    if code != 0:
-        return code
-
-    print("[pipeline] 2/3 run exact")
+    print("[pipeline] 1/2 run exact")
     code = _run_sub_eval(
         args,
         task_type="exact",
@@ -107,7 +96,7 @@ def _run_exact_accuracy_pipeline(args: argparse.Namespace) -> int:
     if code != 0:
         return code
 
-    print("[pipeline] 3/3 run error (linked to exact)")
+    print("[pipeline] 2/2 run error (linked to exact)")
     code = _run_sub_eval(
         args,
         task_type="error",
@@ -117,19 +106,16 @@ def _run_exact_accuracy_pipeline(args: argparse.Namespace) -> int:
     if code != 0:
         return code
 
-    accuracy_rows = _load_json_list(accuracy_output)
     exact_rows = _load_json_list(exact_output)
     error_rows = _load_json_list(error_output)
 
     merged = {
         "mode": "exact_accuracy",
         "summary": {
-            "accuracy": _build_result_summary(accuracy_rows),
             "exact": _build_result_summary(exact_rows),
             "error": _build_result_summary(error_rows),
         },
         "results": {
-            "accuracy": accuracy_rows,
             "exact": exact_rows,
             "error": error_rows,
         },
@@ -137,7 +123,7 @@ def _run_exact_accuracy_pipeline(args: argparse.Namespace) -> int:
     with final_output.open("w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
 
-    for tmp_file in (accuracy_output, exact_output, error_output):
+    for tmp_file in (exact_output, error_output):
         try:
             if tmp_file.exists():
                 os.remove(tmp_file)
@@ -201,7 +187,7 @@ def build_parser() -> argparse.ArgumentParser:
         choices=["exact_accuracy", "safety"],
         default="exact_accuracy",
         help=(
-            "exact_accuracy: run accuracy+exact+error and merge outputs; "
+            "exact_accuracy: run exact+error and merge outputs; "
             "safety: run accuracy then safety, keep safety output only."
         ),
     )

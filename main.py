@@ -7,8 +7,8 @@ from __future__ import annotations
 import argparse
 from typing import Optional, Sequence
 
-from moa_launcher.cli import run_with_args
-from moa_launcher.constants import (
+from dmoa_launcher.cli import run_with_args
+from dmoa_launcher.constants import (
     AGGREGATOR_MODELS,
     BACKEND_OPTIONS,
     CHAIN_OPTIONS,
@@ -26,14 +26,14 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Run MoA tasks from command line.")
     parser.add_argument(
         "--dataset-type",
-        choices=["auto", "rare", "normal", "question"],
+        choices=["auto", "rare", "challenge", "normal", "question"],
         default="auto",
         help="Input dataset type. Use question to run from --question-file.",
     )
     parser.add_argument(
         "--benchmark-dir",
         default=DEFAULT_BENCHMARK_DIR,
-        help="Dataset directory for rare/normal mode.",
+        help="Dataset directory for rare/challenge mode.",
     )
     parser.add_argument(
         "--question-file",
@@ -45,6 +45,16 @@ def build_parser() -> argparse.ArgumentParser:
         choices=BACKEND_OPTIONS,
         default=DEFAULT_BACKEND,
         help="Backend provider name.",
+    )
+    parser.add_argument(
+        "--api-key",
+        default="",
+        help="Optional API key override for selected backend.",
+    )
+    parser.add_argument(
+        "--api-base-url",
+        default="",
+        help="Optional API base URL override (required for backend=custom).",
     )
     parser.add_argument(
         "--aggregator-models",
@@ -72,6 +82,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="Comma-separated round ids used in output names.",
     )
     parser.add_argument(
+        "--debate-round-num",
+        type=int,
+        default=2,
+        help="Debate rounds for presenter/debater interaction inside MoA.",
+    )
+    parser.add_argument(
         "--combines",
         default=COMBINE_OPTIONS[0],
         help="Comma-separated combine names.",
@@ -95,7 +111,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--use-reward-model",
         action=argparse.BooleanOptionalAction,
-        default=True,
+        default=False,
         help="Enable or disable reward model scoring.",
     )
     parser.add_argument(

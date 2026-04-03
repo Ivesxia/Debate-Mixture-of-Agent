@@ -1,0 +1,17 @@
+"""配置模块"""
+
+from .constants import (
+    AGENT_TYPES,
+    MODEL_SHORT_NAME,
+    AGGREGATOR_MODELS,
+    AVAILABLE_MODELS,
+    DEBATER_MODELS,
+    COMBINE_OPTIONS,
+    TEST_OPTIONS,
+    CHAIN_OPTIONS,
+    STRUCTURE_OPTIONS,
+    STRUCTURE_ITEM_OPTIONS,
+    AGENT_COUNT_OPTIONS,
+    DIAGNOSIS_COUNT_OPTIONS,
+)
+from .presets import PRESET_CONFIGS, get_preset_config
