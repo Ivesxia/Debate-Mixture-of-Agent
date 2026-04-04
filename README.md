@@ -1,149 +1,185 @@
-# Debate Mixture of Agent (MoA)
+# Debate-Mixture-of-Agent
+![alt text](Figure1.png)
 
-本仓库用于医疗场景下的多智能体辩论推理（MoA）与结果评测，当前统一为命令行运行。
-
-## 1. 仓库结构
+## Project Structure
 
 ```text
 .
-├─ main.py                      # MoA 主入口
-├─ moa_launcher/                # MoA CLI 参数解析、组合生成、任务调度
-├─ MoA/                         # 核心辩论与聚合逻辑
-├─ reward_model.py              # 奖励模型封装（HF pipeline）
-├─ accur_calculate/
-│  ├─ main.py                   # 评测主入口（仅两种模式：exact_accuracy / safety）
-│  ├─ eval_mode.py              # 底层评测执行（accuracy/safety/exact/error）
-│  ├─ score_mode.py             # 旧分数聚合模块（保留）
-│  └─ safety_eval/
-└─ dataset/
-   ├─ rare_dataset/
-   ├─ normal_dataset/
-   └─ question_dataset/
+├─ main.py                      # CLI entrypoint (dmoa_launcher)
+├─ run_GUI.py                   # GUI entrypoint (dmoa_runner)
+├─ reward_model.py    
+├─ DMoA/                
+├─ dmoa_launcher/        
+├─ dmoa_runner/                
+├─ dmoa_shared/                 
+├─ accur_calculate/             # Evaluation pipeline (exact_accuracy / safety)
+├─ dataset/
+│  ├─ rare_dataset/
+│  ├─ normal_dataset/
+│  └─ question_dataset/
+└─ DMoA_GUI.spec                # PyInstaller build spec
 ```
 
-## 2. 环境准备
+## Environment Setup
 
-建议 Python 3.10+。
+Recommended Python: `3.9+`.
 
 ```bash
-pip install openai backoff requests tiktoken numpy torch transformers langchain-huggingface langchain-community faiss-cpu pandas
+pip install openai backoff requests tiktoken numpy torch transformers pandas
 ```
 
-说明：
-- 开启奖励模型时会加载 `sfairXC/FsfairX-LLaMA3-RM-v0.1`，请确保 `torch/transformers` 可用。
-- `pandas` 仅用于安全评估读取 `safety metric.xlsx`；无该文件时会回退内置规则。
+Optional:
+- Build `exe`: `pip install pyinstaller`
+- Reward model uses `sfairXC/FsfairX-LLaMA3-RM-v0.1` and depends on `torch/transformers`.
 
-## 3. 数据组织
+Set API key via environment variable:
 
-### 3.1 rare
-- 每个病例子目录至少有 `patient_info.json`
-- 真值默认字段：`Final Name`
 
-### 3.2 normal
-- 每个病例子目录保留：
-  - `diagnosis.json`
-  - `diagnostic_test.json`
-  - `initial_information.json`
-  - `medical_history.json`
-  - `physical_examination.json`
-- 真值默认字段：`diagnosis.final_diagnosis`
+## Quick Start
 
-### 3.3 question
-- 输入为 `jsonl/json`（如 `dataset/question_dataset/after_selection.jsonl`）
-- 该模式依赖 `compare_group.question_answer` 模块
+### 1) GUI
 
-## 4. 运行 MoA
+Use the GUI directly:
 
-入口：`main.py`
+```text
+python run_GUI.py
+```
 
-预览参数组合（不执行）：
+GUI parameter semantics:
+- `diagnosis_count`: number of diagnoses (`1` = most likely diagnosis, `3` = three possible diagnoses)
+- `round_num`: interact rounds (default `2`)
+- `Reward Model`: disabled by default; when enabled, output filename includes `_rm`
+- `Structure`: selectable as `5*2 / 4*2 / 3*2 / 2*2 / 5*1 / 4*1 / 3*1 / 2*1` (multi-select in combination mode)
+
+
+### 2) CLI
+
+Preview combinations only:
 
 ```bash
 python main.py --dataset-type rare --benchmark-dir dataset/rare_dataset --preview-only --preview-lines 10
 ```
 
-执行一组 rare 示例：
+Run a rare-dataset example:
 
 ```bash
-python main.py --dataset-type rare --benchmark-dir dataset/rare_dataset --aggregator-models gpt-4o --tokens 16000 --tests 1 --chains nochain --rounds 3 --combines combine1 --structures 1 --agent-counts 2 --parallel 3 --no-use-reward-model
+python main.py --dataset-type rare --benchmark-dir dataset/rare_dataset --aggregator-models gpt-4o-mini --tokens 16000 --tests 1 --chains nochain --rounds 1 --debate-round-num 2 --combines combine7 --structures 1 --agent-counts 2 --parallel 3 --no-use-reward-model
 ```
 
-normal 示例：
+CLI compatibility notes:
+- `--rounds` is still used in legacy naming/parameter flow (recommended values: `1` or `3` to align with diagnosis count).
+- `--debate-round-num` controls interact rounds.
+
+## Dataset Formats
+
+### rare_dataset
+
+Each patient folder must contain:
+- `patient_info.json`
+
+Default ground-truth field:
+- `Final Name`
+
+### normal_dataset
+
+Each patient folder must contain:
+- `diagnosis.json`
+- `diagnostic_test.json`
+- `initial_information.json`
+- `medical_history.json`
+- `physical_examination.json`
+
+Default ground-truth field:
+- `diagnosis.final_diagnosis` (compatible fallback: `Final Name`)
+
+### question_dataset
+
+Supported input formats:
+- `.jsonl`
+- `.json`
+
+Default file:
+- `dataset/question_dataset/after_selection.jsonl`
+
+## Output Filename Format
+
+Default GUI (`dmoa_runner`) examples:
+
+```text
+DMoA_1_2_combine7_nochain_gpt4omini_16000_diag1_r2(test1).json
+DMoA_1_2_combine7_nochain_gpt4omini_16000_diag1_r2_rm(test1).json
+```
+
+Meaning:
+- `diag1/diag3`: `diagnosis_count`
+- `r2`: `round_num`
+- `_rm`: reward model enabled
+
+Output locations:
+- rare / normal: written back into each patient folder
+- question: `results/questions/`
+
+## Backend and API Settings
+
+Available backends (GUI/CLI):
+- `openai`
+- `uiui`
+- `siliconflow`
+- `alibaba`
+- `custom`
+
+Notes:
+- `custom` requires both `api_base_url` and `api_key`.
+- Other backends can also override `api_base_url`.
+- Aggregator and all agents share the same backend / api_key / api_base_url.
+
+## Reward Model Behavior
+
+Current behavior:
+- Disabled by default
+- Enabled mode initializes `sfairXC/FsfairX-LLaMA3-RM-v0.1`
+- In-process cache avoids repeated model initialization per task
+- Reward scoring is only used when debater exists (`structure=2`)
+- If reward model initialization fails, the task raises an error directly (no silent fallback)
+
+## Evaluation (`accur_calculate`)
+
+Entrypoint:
 
 ```bash
-python main.py --dataset-type normal --benchmark-dir dataset/normal_dataset --aggregator-models gpt-4o --combines combine1 --structures 1 --agent-counts 2
+python accur_calculate/main.py --help
 ```
 
-question 示例：
+### Mode 1: `exact_accuracy`
 
-```bash
-python main.py --dataset-type question --question-file dataset/question_dataset/after_selection.jsonl --aggregator-models gpt-4o --combines combine1 --structures 1 --agent-counts 2
-```
-
-补充：
-- 奖励模型开关：`--use-reward-model` / `--no-use-reward-model`
-- 组合预设在 `moa_launcher/presets.py`（当前包含 `combine1~combine10`）
-
-输出位置：
-- `rare/normal`：写回病例目录，文件名 `DMoA_*.json`
-- `question`：写入 `results/questions/DMoA_*.json`
-
-### 4.1 GUI（中英文可切换）
-
-启动 GUI（默认英文）：
-
-```bash
-python run_GUI.py --lang en
-```
-
-启动 GUI（默认中文）：
-
-```bash
-python run_GUI.py --lang zh
-```
-
-运行后可在面板顶部通过 `Language: English / 中文` 实时切换界面语言。
-
-## 5. 运行评测（accur_calculate）
-
-入口：`accur_calculate/main.py`
-
-当前主程序只保留两个模式。
-
-### 5.1 模式一：exact_accuracy
-
-流程：自动执行 `exact -> error`，最后合并为一个输出文件。
 
 ```bash
 python accur_calculate/main.py --mode exact_accuracy --compare-type moa --dataset-type rare --data-path dataset/rare_dataset --pred-filename DMoA_xxx.json --output-file results/eval_exact_accuracy.json --api-key YOUR_KEY
 ```
 
-输出说明：
-- 最终只保留 `--output-file` 指定的合并结果
-- 中间临时文件会自动删除
+### Mode 2: `safety`
 
-### 5.2 模式二：safety
-
-流程：自动执行 `accuracy -> safety`，最终只输出 safety 结果。
 
 ```bash
 python accur_calculate/main.py --mode safety --compare-type moa --dataset-type rare --data-path dataset/rare_dataset --pred-filename DMoA_xxx.json --output-file results/eval_safety.json --round-num 3 --api-key YOUR_KEY
 ```
 
-输出说明：
-- 仅保留 safety 结果文件
-- 中间 accuracy 临时文件自动删除
+Common flags:
+- `--allow-normal-fallback`: allow filename fallback from `_normal_` to legacy naming in normal dataset
+- `--skip-moa-meta-check`: skip MoA metadata consistency checks
+- `--parallel`: evaluation thread count
 
-## 6. 常见参数
 
-- `--compare-type {moa,single}`：预测文件解析方式
-- `--dataset-type {rare,normal}`：数据集类型
-- `--allow-normal-fallback`：normal 文件名从 `_normal_` 回退到旧命名
-- `--skip-moa-meta-check`：跳过 `use_aggregator/debate_rounds/prompt_profile` 一致性检查
-- `--parallel`：评测并行线程数
+## Troubleshooting
 
-## 7. 注意事项
+### 1) Reward model errors
 
-- 当前代码中的默认路径（如 `rare_dataset/after_manage`、`question_dataset/after_selection1.jsonl`）与本仓库 `dataset/*` 目录不一致，建议总是显式传参。
-- 仓库中存在硬编码 API key（`moa_launcher/constants.py`、`MoA/MoA.py`），建议改为环境变量并轮换密钥。
-- 若 question 模式报 `compare_group` 导入错误，需要补齐对应模块或调整 `PYTHONPATH`。
+Common causes:
+- Incomplete `torch/transformers` environment
+- First-time HF model download failure
+- Insufficient machine resources
+
+Recommendation: verify the main workflow with reward disabled, then debug reward environment separately.
+
+## Question
+The code is currently under review and update. If you have any questions, please contact us or submit a comment.

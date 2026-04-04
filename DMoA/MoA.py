@@ -1,9 +1,13 @@
 import json
 import os
+import threading
 from .debate.interact import Debate
 from .utils.api_agent import Api_Agent
 
 class MoA():
+    _reward_model_cache = {}
+    _reward_model_lock = threading.Lock()
+
     def __init__(self,
                  api_key:str,
                  backend:str,
@@ -57,12 +61,21 @@ class MoA():
     def _init_reward_model(self):
         if not self.use_reward_model:
             return None
+        reward_model_name = "sfairXC/FsfairX-LLaMA3-RM-v0.1"
+        cached = self._reward_model_cache.get(reward_model_name)
+        if cached is not None:
+            return cached
         try:
-            from reward_model import RewardModel
-            return RewardModel(reward_model="sfairXC/FsfairX-LLaMA3-RM-v0.1")
+            with self._reward_model_lock:
+                cached = self._reward_model_cache.get(reward_model_name)
+                if cached is not None:
+                    return cached
+                from reward_model import RewardModel
+                model = RewardModel(reward_model=reward_model_name)
+                self._reward_model_cache[reward_model_name] = model
+                return model
         except Exception as e:
-            print(f"failed to init reward model, skip reward scoring: {e}")
-            return None
+            raise RuntimeError(f"failed to init reward model: {e}") from e
 
     def debater(self,presenter,debater,patient_info,agent_type):
         debate=Debate(
@@ -148,6 +161,5 @@ class MoA():
     def get_result(self, timeout=1000, max_attempt=3) -> str:
         self.run_aggregator()
         return self.aggregator.ask(timeout=timeout, max_attempt=max_attempt)
-
 
 

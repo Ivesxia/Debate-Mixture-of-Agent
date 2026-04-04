@@ -81,7 +81,7 @@ class Debate():
         self.presenter_one_ans = self.presenter.ask()
 
         # Debater only responds in the first round
-        if round_index == 0:
+        if round_index == 0 and len(self.player) > 1:
             debater_input = self.presenter_one_ans
             reward_score = self._score_presenter_answer(self.patient_info, self.presenter_one_ans)
             if reward_score is not None:
