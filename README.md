@@ -168,6 +168,7 @@ Common flags:
 - `--allow-normal-fallback`: allow filename fallback from `_normal_` to legacy naming in normal dataset
 - `--skip-moa-meta-check`: skip MoA metadata consistency checks
 - `--parallel`: evaluation thread count
+- Runtime prompt: `accur_calculate/main.py` asks for `API base URL` at startup; press Enter to keep `--base-url` (default `https://api.openai.com/v1`)
 
 
 ## Troubleshooting

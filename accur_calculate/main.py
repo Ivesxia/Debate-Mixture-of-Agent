@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import sys
 from pathlib import Path
 from typing import Iterable, Optional
 
@@ -19,6 +20,8 @@ try:
     from .eval_mode import register_eval_args, run_eval_mode, validate_eval_args
 except ImportError:
     from eval_mode import register_eval_args, run_eval_mode, validate_eval_args
+
+DEFAULT_EVAL_BASE_URL = "https://api.openai.com/v1"
 
 
 def _clone_args(args: argparse.Namespace, **updates) -> argparse.Namespace:
@@ -200,9 +203,25 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def _resolve_runtime_base_url(args: argparse.Namespace) -> None:
+    default_base_url = str(getattr(args, "base_url", "") or DEFAULT_EVAL_BASE_URL).strip()
+
+    if not sys.stdin.isatty():
+        args.base_url = default_base_url
+        return
+
+    try:
+        entered = input(f"[input] API base URL (default: {default_base_url}): ").strip()
+    except EOFError:
+        entered = ""
+
+    args.base_url = entered or default_base_url
+
+
 def main(argv: Optional[Iterable[str]] = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+    _resolve_runtime_base_url(args)
 
     error = validate_eval_args(args)
     if error:

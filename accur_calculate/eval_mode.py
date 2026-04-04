@@ -86,7 +86,7 @@ def register_eval_args(parser: argparse.ArgumentParser) -> None:
     parser.add_argument(
         "--base-url",
         type=str,
-        default="https://sg.uiuiapi.com/v1",
+        default="https://api.openai.com/v1",
         help="[eval mode] Base URL for OpenAI-compatible API.",
     )
     parser.add_argument(
