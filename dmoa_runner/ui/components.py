@@ -54,6 +54,11 @@ class CollapsibleFrame(tk.Frame):
             self.toggle_btn.config(text="▶ ")
         self.is_collapsed = not self.is_collapsed
 
+    def set_collapsed(self, collapsed: bool):
+        """编程方式设置折叠状态（仅在需要变化时触发 toggle）。"""
+        if self.is_collapsed != collapsed:
+            self.toggle()
+
 
 class ScrollableFrame(tk.Frame):
     """带滚动条的框架"""

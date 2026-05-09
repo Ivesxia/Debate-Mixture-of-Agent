@@ -53,7 +53,6 @@ class Debate():
                                if model_name is not None]
         
         self.presenter=self.player[0]
-        print('successfully init agent')
 
 
     def init_prompt(self):
@@ -71,7 +70,6 @@ class Debate():
         self.presenter.set_meta_prompt(presenter_prompt)
         for player in self.player[1:]:
             player.set_meta_prompt(other_prompt)
-        print('successfully init prompt')
 
 
     def single_debate_round(self, round_index: int):

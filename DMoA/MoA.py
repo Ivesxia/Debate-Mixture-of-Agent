@@ -108,7 +108,6 @@ class MoA():
             backend=self.backend,
             base_url=self.api_base_url
         )
-        print('successfully init aggregator')
 
 
     def init_aggregator_prompt(self):
@@ -138,28 +137,50 @@ class MoA():
 
 
 
-    def run_aggregator(self):
+    def run_aggregator(self, intermediate_callback=None, agent_start_callback=None, agent_result_callback=None):
         self.init_aggregator()
         self.init_aggregator_prompt()
 
-        #并发
-        for presenter,debater,agent_type,patient_info in zip(
+        total_agents = len(self.presenter_model_list)
+        for idx, (presenter, debater, agent_type, patient_info) in enumerate(zip(
             self.presenter_model_list,
             self.debate_model_list,
             self.agent_type_list,
             self.patient_info_list
-        ):
-            single_result=self.debater(presenter=presenter,debater=debater,agent_type=agent_type,patient_info=patient_info)
+        )):
+            if agent_start_callback is not None:
+                agent_start_callback(idx + 1, total_agents, agent_type, presenter)
+            single_result = self.debater(presenter=presenter, debater=debater,
+                                         agent_type=agent_type, patient_info=patient_info)
+
+            # Push the actual agent result to the UI (non-blocking)
+            if agent_result_callback is not None:
+                agent_result_callback(idx + 1, total_agents, agent_type, single_result)
+
             if self.dataset_type == "question":
-                self.aggregator.add_event(f"The following are possible answers may be correct, it is less important, can only be used as a reference: ")
+                self.aggregator.add_event(
+                    "The following are possible answers may be correct, it is less important, can only be used as a reference: "
+                )
             else:
-                self.aggregator.add_event(f"The following are possible illnesses may be correct, it is less important, can only be used as a reference: ")
+                self.aggregator.add_event(
+                    "The following are possible illnesses may be correct, it is less important, can only be used as a reference: "
+                )
             self.aggregator.add_event(single_result)
 
+            # Human-in-the-loop: pause for user feedback after each agent
+            if intermediate_callback is not None:
+                feedback = intermediate_callback(idx + 1, total_agents, single_result)
+                if feedback:
+                    self.aggregator.add_event(
+                        f"[Expert Feedback on Agent {idx + 1} result]: {feedback}"
+                    )
 
-
-    def get_result(self, timeout=1000, max_attempt=3) -> str:
-        self.run_aggregator()
+    def get_result(self, timeout=1000, max_attempt=3, intermediate_callback=None, agent_start_callback=None, agent_result_callback=None) -> str:
+        self.run_aggregator(
+            intermediate_callback=intermediate_callback,
+            agent_start_callback=agent_start_callback,
+            agent_result_callback=agent_result_callback,
+        )
         return self.aggregator.ask(timeout=timeout, max_attempt=max_attempt)
 
 

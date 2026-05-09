@@ -18,6 +18,10 @@ from dmoa_shared.question_utils import (
     question_get,
 )
 
+class UserAbortError(Exception):
+    """由 intermediate_callback 抛出，用于从 ReviewDialog 立即中止当前 MoA 运行。"""
+
+
 # 延迟导入 MoA
 MoA = None
 
@@ -44,6 +48,11 @@ class TaskRunner:
         api_key_override: Optional[str] = None,
         api_base_url: Optional[str] = None,
         use_reward_model: bool = False,
+        kg_text: str = "",
+        kg_targets: Optional[set] = None,
+        intermediate_callback: Optional[Callable] = None,
+        agent_start_callback: Optional[Callable] = None,
+        agent_result_callback: Optional[Callable] = None,
     ):
         self.log_callback = log_callback
         self.progress_callback = progress_callback
@@ -58,9 +67,14 @@ class TaskRunner:
             self.api_key = DEFAULT_API_KEY
         self.backend = backend
         self.api_base_url = (api_base_url or "").strip() or None
-        
+
         self.use_reward_model = use_reward_model
-        
+        self.kg_text = kg_text.strip()
+        self.kg_targets: set = kg_targets or set()
+        self.intermediate_callback = intermediate_callback  # human-in-the-loop
+        self.agent_start_callback = agent_start_callback
+        self.agent_result_callback = agent_result_callback
+
         self.stop_flag = False
         self.executor: Optional[ThreadPoolExecutor] = None
         self.counter_lock = threading.Lock()
@@ -70,6 +84,130 @@ class TaskRunner:
         self.stop_flag = True
         if self.executor:
             self.executor.shutdown(wait=False, cancel_futures=True)
+
+    # ── 手动病例模式 ───────────────────────────────────────────────────
+    def run_manual_case(
+        self,
+        patient_info: Dict,
+        param_combinations: List[Tuple],
+        all_config_params: Dict,
+        parallel_count: int,
+        on_complete,
+        output_dir: str = "results/manual_runs",
+        case_name: str = "",
+    ):
+        """使用手动输入的病人信息，对每个参数组合运行一次 MoA（单病例模式）。"""
+        import os as _os
+        from datetime import datetime
+        _os.makedirs(output_dir, exist_ok=True)
+
+        self.stop_flag = False
+        total = len(param_combinations)
+        done, success, skipped, failed = [0], [0], [0], [0]
+
+        self.log_callback(f"📋 手动病例模式 — 共 {total} 个参数组合", "header")
+        self.log_callback(f"  字段: {list(patient_info.keys())}", "info")
+        self.log_callback("", None)
+
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        name_prefix = case_name if case_name else f"manual_{timestamp}"
+
+        for idx, combo in enumerate(param_combinations, 1):
+            if self.stop_flag:
+                self.log_callback("🛑 检测到停止信号", "error")
+                break
+
+            (model_name, token_num, combine, structure, agent_count,
+             test_num, chain_option, diagnosis_count, round_num) = combo
+
+            config_key = f"{combine}_s{structure}_a{agent_count}"
+            agent_params = all_config_params.get(config_key)
+            if not agent_params:
+                self.log_callback(f"⚠️ 找不到配置 {config_key}，跳过", "warning")
+                continue
+
+            agent_type_list      = agent_params["agent_type_list"]
+            presenter_model_list = agent_params["presenter_model_list"]
+            debate_model_list    = agent_params["debate_model_list"]
+            if_single_chain      = (chain_option == "chain")
+
+            output_name = CombinationGenerator.generate_output_name(
+                model_name, token_num, combine, structure, agent_count,
+                test_num, chain_option, diagnosis_count, round_num,
+                dataset_type="rare", use_reward_model=self.use_reward_model,
+            )
+            output_path = _os.path.join(output_dir, f"{name_prefix}_{output_name}")
+
+            model_short = MODEL_SHORT_NAME.get(model_name, model_name)
+            self.ui_after(0, lambda c=f"[{idx}/{total}] {combine}|S{structure}|A{agent_count} | {model_short}",
+                          o=output_name: self.status_callback(c, o, None))
+            self._log_combo_header(idx, total, combine, structure,
+                                   "P" if structure == 1 else "P+D",
+                                   agent_count, diagnosis_count, round_num,
+                                   model_short, token_num, test_num, chain_option, output_name)
+
+            start_time = time.time()
+            try:
+                if "_raw" in patient_info:
+                    # 未拆分：所有 agent 收到完整原始文本
+                    raw_text = patient_info["_raw"]
+                    patient_info_list = self._inject_kg_list([raw_text] * len(agent_type_list))
+                    follow_up_for_agg = self._inject_kg(raw_text, "aggregator")
+                else:
+                    # 已拆分：按字段映射分配给各 agent
+                    patient_info_list = self._inject_kg_list(
+                        self._build_patient_info_list(patient_info, agent_type_list)
+                    )
+                    follow_up_for_agg = self._inject_kg(patient_info, "aggregator")
+
+                MoAClass = get_moa_class()
+                moa = MoAClass(
+                    api_key=self.api_key,
+                    backend=self.backend,
+                    api_base_url=self.api_base_url,
+                    aggregator_model_name=model_name,
+                    patient_info_list=patient_info_list,
+                    aggregator_token_number=token_num,
+                    agent_type_list=agent_type_list,
+                    presenter_model_list=presenter_model_list,
+                    debate_model_list=debate_model_list,
+                    if_single_chain=if_single_chain,
+                    all_patient_info=follow_up_for_agg,
+                    dataset_type="rare",
+                    use_reward_model=self.use_reward_model,
+                    diagnosis_count=diagnosis_count,
+                    round_num=round_num,
+                )
+                result = moa.get_result(intermediate_callback=self.intermediate_callback,
+                                       agent_start_callback=self.agent_start_callback,
+                                       agent_result_callback=self.agent_result_callback)
+                with open(output_path, "w", encoding="utf-8") as f:
+                    json.dump({"patient_info": patient_info, "result": result}, f,
+                              ensure_ascii=False, indent=2)
+                elapsed = time.time() - start_time
+                done[0] += 1
+                success[0] += 1
+                self.log_callback(
+                    f"  ✅ 组合 {idx}/{total} 完成 ({elapsed:.1f}s) → {output_path}", "success")
+            except UserAbortError:
+                elapsed = time.time() - start_time
+                done[0] += 1
+                failed[0] += 1
+                self.stop_flag = True
+                self.log_callback(
+                    f"  🛑 组合 {idx}/{total} 已被用户中止 ({elapsed:.1f}s)", "warning")
+            except Exception as e:
+                elapsed = time.time() - start_time
+                done[0] += 1
+                failed[0] += 1
+                self.log_callback(
+                    f"  ❌ 组合 {idx}/{total} 失败: {str(e)[:100]}", "error")
+
+            progress = done[0] / total * 100
+            self.ui_after(0, lambda p=progress, d=done[0], t=total:
+                          self.progress_callback(p, d, t))
+
+        on_complete(done[0], total, success[0], skipped[0], failed[0], self.stop_flag)
     
     def run(
         self,
@@ -212,7 +350,7 @@ class TaskRunner:
                     
                     with self.counter_lock:
                         done_tasks[0] += 1
-                        
+
                         if status == "success":
                             self.log_callback(
                                 f"  ✅ [{folder_idx}/{total_folders}] {folder_name} - 完成 ({elapsed:.1f}s)",
@@ -224,13 +362,19 @@ class TaskRunner:
                                 f"  ⏭️ [{folder_idx}/{total_folders}] {folder_name} - {error_msg}，跳过",
                                 "info"
                             )
+                        elif status == "aborted":
+                            failed_tasks[0] += 1
+                            self.log_callback(
+                                f"  🛑 [{folder_idx}/{total_folders}] {folder_name} - 已被用户中止",
+                                "warning"
+                            )
                         elif status == "failed":
                             failed_tasks[0] += 1
                             self.log_callback(
                                 f"  ❌ [{folder_idx}/{total_folders}] {folder_name} - 失败: {error_msg}",
                                 "error"
                             )
-                        
+
                         update_ui_progress()
             
             combo_elapsed = time.time() - combo_start_time
@@ -319,7 +463,11 @@ class TaskRunner:
                         follow_up = json.loads(follow_up)
 
                     patient_info_list = self._build_patient_info_list(follow_up, agent_type_list)
-            
+
+            # KG 注入
+            patient_info_list = self._inject_kg_list(patient_info_list)
+            follow_up_for_agg = self._inject_kg(follow_up, "aggregator")
+
             MoAClass = get_moa_class()
             moa = MoAClass(
                 api_key=self.api_key,
@@ -332,24 +480,47 @@ class TaskRunner:
                 presenter_model_list=presenter_model_list,
                 debate_model_list=debate_model_list,
                 if_single_chain=if_single_chain,
-                all_patient_info=follow_up,
+                all_patient_info=follow_up_for_agg,
                 dataset_type=dataset_type,
                 use_reward_model=self.use_reward_model,
                 diagnosis_count=diagnosis_count,
                 round_num=round_num,
             )
             
-            result = moa.get_result()
-            
+            result = moa.get_result(intermediate_callback=self.intermediate_callback,
+                                   agent_start_callback=self.agent_start_callback,
+                                       agent_result_callback=self.agent_result_callback)
+
             with open(output_path, 'w', encoding='utf-8') as f:
                 json.dump({"result": result}, f, ensure_ascii=False, indent=2)
-            
+
             elapsed = time.time() - start_time
             return ("success", folder_name, folder_idx, total_folders, elapsed, None, output_name, combo_idx)
-        
+
+        except UserAbortError:
+            self.stop_flag = True
+            elapsed = time.time() - start_time
+            return ("aborted", folder_name, folder_idx, total_folders, elapsed, "User aborted", output_name, combo_idx)
+
         except Exception as e:
             elapsed = time.time() - start_time
             return ("failed", folder_name, folder_idx, total_folders, elapsed, str(e)[:80], output_name, combo_idx)
+
+    # ── KG 注入 ────────────────────────────────────────────────────────
+    def _inject_kg(self, info, target_key: str):
+        """将 KG 文本注入到 patient_info（dict 或 str）中。"""
+        if not self.kg_text or target_key not in self.kg_targets:
+            return info
+        kg_prefix = f"[Knowledge Graph]\n{self.kg_text}\n\n"
+        if isinstance(info, dict):
+            return {"Knowledge Graph": self.kg_text, **info}
+        return kg_prefix + str(info)
+
+    def _inject_kg_list(self, info_list: list) -> list:
+        """对 patient_info_list 中的每个条目注入 KG（presenter 目标）。"""
+        if not self.kg_text or "presenter" not in self.kg_targets:
+            return info_list
+        return [self._inject_kg(item, "presenter") for item in info_list]
 
     def _build_patient_info_list(self, follow_up: Dict, agent_type_list: List[str]) -> List[Dict]:
         """根据agent_type_list构建对应的patient_info_list
@@ -519,8 +690,8 @@ class TaskRunner:
         start_time = time.time()
         try:
             prompt = self._build_question_prompt(question)
-            patient_info_list = [prompt] * len(agent_type_list)
-            all_info = prompt
+            patient_info_list = self._inject_kg_list([prompt] * len(agent_type_list))
+            all_info = self._inject_kg(prompt, "aggregator")
 
             MoAClass = get_moa_class()
             moa = MoAClass(
@@ -541,7 +712,9 @@ class TaskRunner:
                 round_num=round_num,
             )
 
-            response = moa.get_result()
+            response = moa.get_result(intermediate_callback=self.intermediate_callback,
+                                     agent_start_callback=self.agent_start_callback,
+                                       agent_result_callback=self.agent_result_callback)
 
             predicted = extract_answer(response)
             is_correct = is_question_correct(predicted, question)
@@ -561,6 +734,22 @@ class TaskRunner:
 
             elapsed = time.time() - start_time
             return ("success", question_idx, elapsed, result, None)
+
+        except UserAbortError:
+            self.stop_flag = True
+            elapsed = time.time() - start_time
+            result = {
+                "question_idx": question_idx + 1,
+                "question": question_get(question, "question", ""),
+                "predicted": "ABORTED",
+                "correct": question_get(question, "answer", ""),
+                "is_correct": False,
+                "error": "User aborted",
+                "domain": question_get(question, "blueprint_domain", "unknown"),
+                "source_lang": question_get(question, "source_lang", "unknown")
+            }
+            return ("aborted", question_idx, elapsed, result, "User aborted")
+
         except Exception as e:
             elapsed = time.time() - start_time
             result = {
@@ -697,6 +886,12 @@ class TaskRunner:
                             self.log_callback(
                                 f"  ✅ [{q_idx + 1}/{total_questions}] 题目 - 完成 ({elapsed:.1f}s)",
                                 "success"
+                            )
+                        elif status == "aborted":
+                            failed_tasks[0] += 1
+                            self.log_callback(
+                                f"  🛑 [{q_idx + 1}/{total_questions}] 题目 - 已被用户中止",
+                                "warning"
                             )
                         else:
                             failed_tasks[0] += 1

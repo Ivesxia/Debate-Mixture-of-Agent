@@ -54,25 +54,11 @@ class ParamsSection(BaseSection):
     def build(self):
         """构建 UI"""
         content = self.parent
-        
-        # 模式选择
-        mode_frame = tk.Frame(content)
-        mode_frame.pack(fill="x", pady=5)
-        
-        self.combo_mode_check = tk.Checkbutton(
-            mode_frame,
-            text=self._t("Enable combination mode (multi-parameter run)", "启用组合模式（多参数组合运行）"),
-            variable=self.combo_mode_var,
-            command=self._on_mode_change,
-            font=("Arial", 10, "bold"),
-            fg="blue"
-        )
-        self.combo_mode_check.pack(side="left")
 
-        # Backend + API 配置（保持原风格的平铺行）
+        # Backend + API 配置（最顶部）
         backend_frame = tk.Frame(content)
         backend_frame.pack(fill="x", pady=5)
-        
+
         tk.Label(backend_frame, text=self._t("Backend:", "Backend:"), font=("Arial", 9)).pack(side="left")
         self.backend_combo = ttk.Combobox(
             backend_frame,
@@ -105,9 +91,23 @@ class ParamsSection(BaseSection):
         self.api_key_entry.pack(side="left", padx=5)
         self.api_key_entry.bind("<KeyRelease>", lambda e: self.notify_change())
 
+        # 模式选择（API配置之后）
+        mode_frame = tk.Frame(content)
+        mode_frame.pack(fill="x", pady=5)
+
+        self.combo_mode_check = tk.Checkbutton(
+            mode_frame,
+            text=self._t("Enable combination mode (multi-parameter run)", "启用组合模式（多参数组合运行）"),
+            variable=self.combo_mode_var,
+            command=self._on_mode_change,
+            font=("Arial", 10, "bold"),
+            fg="blue"
+        )
+        self.combo_mode_check.pack(side="left")
+
         params_grid = tk.Frame(content)
         params_grid.pack(fill="x", pady=5)
-        
+
         self._build_single_mode_frame(params_grid)
         self._build_multi_mode_frame(params_grid)
     

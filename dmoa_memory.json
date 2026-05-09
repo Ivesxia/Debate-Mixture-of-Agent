@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "0bc9087d-a271-4e17-b6fe-d8c0f1d87fb1",
+      "timestamp": "2026-05-09 20:14:33",
+      "label": "  |  gpt-4o-mini | tok:16000 | combine7|S2|A2 | test:1 …  |  ✅1 ⏭0 ❌0 / 297",
+      "dataset": "dataset/rare_dataset",
+      "dataset_type": "rare",
+      "stats": {
+        "total": 297,
+        "success": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "param_combos": [
+        "gpt-4o-mini | tok:16000 | combine7|S2|A2 | test:1 | nochain | diag:1 | round:2"
+      ],
+      "log_content": "=== Single mode: 1 combinations ===\n📁 扫描到 297 个文件夹\n🔢 参数组合数: 1\n📊 总任务数: 297\n⚡ 并行数: 3\n\n\n╔════════════════════════════════════════════════════════════════════════════════╗\n║  📋 组合 1/1: combine7 | 结构2(P+D) | 2Agents | Diag1 | Round2\n╠════════════════════════════════════════════════════════════════════════════════╣\n║  🤖 Aggregator: gpt4omini  |  🔢 Token(all roles): 16000  |  🧪 Test: 1  |  🔗 nochain  |  🩺 Diag: 1  |  🔄 Interact Round: 2\n╠════════════════════════════════════════════════════════════════════════════════╣\n║  📄 输出: DMoA_2_2_combine7_nochain_gpt4omini_16000_diag1_r2(test1).json\n╚════════════════════════════════════════════════════════════════════════════════╝\n  ✅ [1/297] patient0 - 完成 (124.3s)\n⚠️ Stop requested, waiting for current task...",
+      "cached_summary": null
+    }
+  ]
+}
